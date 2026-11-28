@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 from typing import Any, Literal
 
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse, RedirectResponse
 from fastapi.routing import APIRoute
@@ -85,6 +85,29 @@ app.include_router(mht_cet_router)
 app.include_router(db_router)
 app.include_router(auth_router)
 app.include_router(mba_router)
+
+
+# Public MBA reference data (exams, papers, colleges, programs) is the same for
+# every student, so Vercel's edge may keep a copy for 5 minutes and serve it from
+# the region nearest the student instead of starting this function in iad1, where
+# each cold instance reloads the whole question bank. Load test, 28 Nov 2026:
+# /mba/exams/cat failed 38% of requests at 10 concurrent users.
+# Only these exact paths: nothing under /me/ or any other per-student route.
+EDGE_CACHEABLE = re.compile(r"^/api/v1/mba/(?:(?:exams|papers|colleges|programs)|(?:exams|programs)/[A-Za-z0-9_.-]+)/?$")
+EDGE_CACHE_CONTROL = "public, s-maxage=300, stale-while-revalidate=600"
+
+
+@app.middleware("http")
+async def edge_cache_public_mba(request: Request, call_next: Any) -> Any:
+    response = await call_next(request)
+    if (
+        request.method == "GET"
+        and response.status_code == 200
+        and EDGE_CACHEABLE.match(request.url.path)
+        and "set-cookie" not in response.headers
+    ):
+        response.headers["Cache-Control"] = EDGE_CACHE_CONTROL
+    return response
 
 
 @app.exception_handler(DatabaseConfigError)
