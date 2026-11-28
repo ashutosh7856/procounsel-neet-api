@@ -399,7 +399,7 @@ def build_feedback_messages(session_kind: str, item: dict[str, Any], answer_text
     return [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": "\n\n".join(parts)}]
 
 
-def call_openai_json(messages: list[dict[str, str]]) -> str:
+def call_openai_json(messages: list[dict[str, str]], max_tokens: int = FEEDBACK_MAX_TOKENS) -> str:
     """One JSON-mode Chat Completions call; isolated so tests can replace it."""
     from openai import OpenAI, OpenAIError
 
@@ -408,7 +408,7 @@ def call_openai_json(messages: list[dict[str, str]]) -> str:
         response = client.chat.completions.create(
             model=os.getenv("OPENAI_MODEL") or DEFAULT_MODEL,
             messages=messages,  # type: ignore[arg-type]
-            max_completion_tokens=FEEDBACK_MAX_TOKENS,
+            max_completion_tokens=max_tokens,
             response_format={"type": "json_object"},
         )
     except OpenAIError as error:
