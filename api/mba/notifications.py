@@ -16,12 +16,14 @@ from pydantic import BaseModel, Field
 from api.auth import CurrentUser
 from api.db import SafeFirestore, get_db
 
+from . import phase as season
 from .attempts import user_attempts
 from .community import student_notifications as doubt_notifications
 from .counsellor_requests import student_notifications as counsellor_notifications
 from .deps import student
+from .exam_updates import cat_result_update
 from .exam_updates import student_notifications as exam_update_notifications
-from .planner import _week_tasks, exam_date_for, parse_day, week_start_of
+from .planner import _week_tasks, parse_day, week_start_of
 from .profile import load_profile
 from .shortlist import known_institutes
 from .stats import is_due
@@ -35,10 +37,11 @@ SHORTLISTS = "mbaShortlists"
 MILESTONES = (30, 14, 7, 1)
 DEADLINE_WINDOW_DAYS = 7
 NEW_MOCK_WINDOW_DAYS = 14
+POST_EXAM_WINDOW_DAYS = 45  # the one "exam done" note stays listed this long (or until the result is declared)
 MAX_DISMISSED = 200
 
 Kind = Literal["plan_today", "plan_overdue", "mistakes_due", "resume_mock", "cat_countdown", "shortlist_deadline", "new_mock",
-               "counsellor_update", "doubt_reply", "support_reply", "exam_update"]
+               "counsellor_update", "doubt_reply", "support_reply", "exam_update", "exam_done"]
 
 
 class Notification(BaseModel):
@@ -75,12 +78,12 @@ def _plural(n: int, word: str) -> str:
     return f"{n} {word}{'' if n == 1 else 's'}"
 
 
-def _countdown(exam: date, today: date, source: str | None) -> dict[str, Any] | None:
+def _countdown(exam: date, today: date, source: str | None, label: str = "CAT") -> dict[str, Any] | None:
     days_left = (exam - today).days
     if days_left < 0:
         return None
     if days_left == 0:
-        return {"id": f"cat-{exam.isoformat()}-0", "kind": "cat_countdown", "title": "CAT is today",
+        return {"id": f"cat-{exam.isoformat()}-0", "kind": "cat_countdown", "title": f"{label[0].upper()}{label[1:]} is today",
                 "detail": "All the best. Read every question fully and keep an eye on the section timer.",
                 "href": "/mba/dashboard", "at": _day_start(exam)}
     milestone = next((m for m in sorted(MILESTONES) if days_left <= m), None)
@@ -88,9 +91,26 @@ def _countdown(exam: date, today: date, source: str | None) -> dict[str, Any] | 
         return None
     whose = "" if source == "profile" else " (official date)"
     return {"id": f"cat-{exam.isoformat()}-{milestone}", "kind": "cat_countdown",
-            "title": f"{_plural(days_left, 'day')} to CAT",
-            "detail": f"CAT is on {exam.strftime('%d %b %Y')}{whose}. Your study plan paces the mocks for the final weeks.",
+            "title": f"{_plural(days_left, 'day')} to {label}",
+            "detail": f"{label[0].upper()}{label[1:]} is on {exam.strftime('%d %b %Y')}{whose}. Your study plan paces the mocks for the final weeks.",
             "href": "/mba/planner", "at": _day_start(exam - timedelta(days=milestone))}
+
+
+def _exam_done(timeline: season.ExamTimeline, today: date, result: dict[str, Any] | None) -> dict[str, Any] | None:
+    """One note the day after the exam (stable id, so it is read once): what happens next. No daily repeats."""
+    exam = timeline.exam_date
+    since = (today - exam).days
+    if since < 1 or since > POST_EXAM_WINDOW_DAYS or (result and result["declared"]):
+        return None
+    if result:
+        expected = result["expectedText"][0].lower() + result["expectedText"][1:]
+        title = f"{timeline.label} done. Results: {expected}"
+        detail = "Tentative, as the official bulletin says. Meanwhile your study plan has switched to interview prep."
+    else:
+        title = f"Exam done on {exam.strftime('%d %b')}"
+        detail = "Your study plan has switched to interview prep: WAT, PI practice and AI mock interviews."
+    return {"id": f"exam-done-{exam.isoformat()}", "kind": "exam_done", "title": title, "detail": detail,
+            "href": "/mba/dashboard", "at": _day_start(exam + timedelta(days=1))}
 
 
 def compute(db: SafeFirestore, user: CurrentUser) -> list[dict[str, Any]]:
@@ -130,11 +150,15 @@ def compute(db: SafeFirestore, user: CurrentUser) -> list[dict[str, Any]]:
                       "detail": "Spaced review: retry them while they're fresh.", "href": "/mba/mistakes?due=true", "at": today_start})
 
     profile = load_profile(db, user.user_id)
-    exam, source = exam_date_for(profile)
-    if exam:
-        countdown = _countdown(exam, today, source)
+    timeline = season.exam_timeline(profile)
+    if timeline and today <= timeline.exam_date:
+        countdown = _countdown(timeline.exam_date, today, timeline.source, timeline.label)
         if countdown:
             items.append(countdown)
+    elif timeline:
+        done = _exam_done(timeline, today, season.result_info(timeline, cat_result_update(db, timeline)))
+        if done:
+            items.append(done)
 
     shortlist = (get_doc(db, SHORTLISTS, user.user_id) or {}).get("items")
     institutes = known_institutes(db) if isinstance(shortlist, dict) and shortlist else {}

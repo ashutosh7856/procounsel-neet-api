@@ -432,11 +432,29 @@ class DashboardTotals(BaseModel):
     mocksCompleted: int
 
 
+PriorityKind = Literal[
+    "resume_mock", "review_mistakes", "practice_weak_section", "take_diagnostic", "daily_challenge",
+    # after the exam (phase.py): href may be a public site path (/cat-percentile-predictor) as well as /mba/...
+    "check_percentile", "explore_colleges", "interview_prep",
+]
+
+
 class Priority(BaseModel):
-    kind: Literal["resume_mock", "review_mistakes", "practice_weak_section", "take_diagnostic", "daily_challenge"]
+    kind: PriorityKind
     title: str
     detail: str
     href: str
+
+
+class ResultInfo(BaseModel):
+    """The exam's result line as the official bulletin states it (CAT only), never an invented date."""
+
+    expectedText: str  # verbatim, e.g. "Likely by the first week of January 2027"
+    tentative: bool
+    sourceTitle: str | None
+    sourceUrl: str | None
+    declared: bool  # an official "result" exam update was published after the exam
+    declaredSourceUrl: str | None
 
 
 class Streak(BaseModel):
@@ -446,7 +464,13 @@ class Streak(BaseModel):
 
 class Dashboard(BaseModel):
     profile: MbaProfile | None
-    daysToExam: int | None
+    daysToExam: int | None  # from the profile's examDate; 0 on exam day, null once it is over (or no date)
+    phase: Literal["preparing", "exam_day", "awaiting_result"] = "preparing"
+    examDate: str | None = None  # profile examDate, else the official CAT date
+    examDateSource: Literal["profile", "official"] | None = None
+    examLabel: str | None = None  # "CAT", or "your exam" for a profile date that is not the official CAT date
+    daysSinceExam: int | None = None
+    result: ResultInfo | None = None
     sections: list[SectionProgress]
     totals: DashboardTotals
     recentAttempts: list[AttemptSummary]

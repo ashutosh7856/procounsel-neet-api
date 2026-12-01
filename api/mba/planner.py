@@ -5,8 +5,13 @@ inputs always give the same week. Every rule is reported back to the student in
 ``basis.rules`` so the plan is transparent. Rules (``planner-v1``):
 
 * Time: ``weeklyStudyHours`` is split evenly over the profile's study days; other
-  days are rest days. Nothing is planned on or after the exam date, and the day
-  before the exam only gets light revision.
+  days are rest days. Nothing is planned on the exam date, and the day before the
+  exam only gets light revision.
+* After the exam (``planner-v2``): study days get interview prep instead of exam
+  practice, at most ``INTERVIEW_DAY_MAX`` minutes a day, rotating a live AI mock
+  interview, timed WAT essays, AI PI practice and "Tell me about yourself" / "Why MBA"
+  rehearsal (``INTERVIEW_CYCLE``). Setting a later exam date in the profile switches
+  the plan back to exam practice.
 * Mocks per week by weeks left to the exam: > 8 weeks → 1, 5–8 → 2, final 4 → 3
   (1 when no exam date is known). A student who has not submitted a mock yet gets a
   full mock first (diagnostic); beginners more than 8 weeks out take a sectional of
@@ -32,13 +37,10 @@ so no composite index is needed.
 
 from __future__ import annotations
 
-import json
 import math
 import uuid
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
-from functools import lru_cache
-from pathlib import Path
 from typing import Any, Literal
 
 from fastapi import APIRouter, Depends, HTTPException, Query
@@ -51,6 +53,7 @@ from api.auth import CurrentUser
 from api.db import SafeFirestore, get_db
 from api.db.firebase import DB_TIMEOUT
 
+from . import phase
 from .attempts import user_attempts
 from .deps import student
 from .models import SECTION_IDS
@@ -62,10 +65,10 @@ from .store import Bank, as_dict, get_bank, iso, local_date, occ_update, parse_i
 router = APIRouter()
 
 TASKS = "mbaStudyTasks"
-RULE_VERSION = "planner-v1"
-ROOT = Path(__file__).resolve().parents[2]
+RULE_VERSION = "planner-v2"  # v2: interview-prep plan after the exam date
 
-TaskType = Literal["practice", "sectional_mock", "full_mock", "revise_mistakes", "daily_challenge", "learn", "custom"]
+TaskType = Literal["practice", "sectional_mock", "full_mock", "revise_mistakes", "daily_challenge", "learn", "custom",
+                   "wat_practice", "pi_practice", "mock_interview"]  # the last three: interview prep after the exam
 TaskStatus = Literal["pending", "done", "skipped"]
 MOCK_TYPES = {"sectional_mock", "full_mock"}
 WEEKDAY = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
@@ -80,6 +83,20 @@ MAX_MOCK_SHARE = 0.6
 MAX_CUSTOM_PER_WEEK = 50
 WEAK_MIN_ATTEMPTED = 5
 TOPIC_MIN_ATTEMPTED = 3
+INTERVIEW_DAY_MAX = 60       # minutes of interview prep a study day after the exam
+TMAY_HREF = "/mba/gdpi?tab=pi"
+# Interview-prep task kinds: (type, title, detail, minutes, href). Rotated over the study days after the exam.
+INTERVIEW_TASKS: dict[str, tuple[str, str, str, int, str]] = {
+    "live_mock": ("mock_interview", "Live AI mock interview",
+                  "A full practice panel with follow-up questions, then read the report and note two fixes.", 45, "/mba/gdpi/live"),
+    "wat": ("wat_practice", "Timed WAT essay", "Write one essay against the clock, then go through the feedback.", 30,
+            "/mba/gdpi/wat"),
+    "pi": ("pi_practice", "AI PI practice", "Answer a five-question mock interview, typed or spoken, and read the feedback.", 30,
+           "/mba/gdpi/interview"),
+    "tmay": ("pi_practice", "Rehearse 'Tell me about yourself' and 'Why MBA'",
+             "Say both answers aloud; aim for 60 to 90 seconds each.", 20, TMAY_HREF),
+}
+INTERVIEW_CYCLE = ("tmay", "wat", "pi", "live_mock", "wat", "pi")
 
 
 # ---------------------------------------------------------------- dates
@@ -106,31 +123,15 @@ def user_week(user_id: str, week_start: date) -> str:
     return f"{user_id}|{week_start.isoformat()}"
 
 
-@lru_cache(maxsize=1)
 def official_cat_date() -> date | None:
     """The CAT exam date from data/mba/exams/cat.json (``keyDates`` entry for the exam)."""
-    try:
-        data = json.loads((ROOT / "data" / "mba" / "exams" / "cat.json").read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return None
-    for entry in data.get("keyDates") or []:
-        if not isinstance(entry, dict):
-            continue
-        event = str(entry.get("event") or "").lower()
-        if "exam" in event and "registration" not in event and "admit" not in event:
-            found = parse_day(entry.get("date"))
-            if found:
-                return found
-    return None
+    return phase.official_cat_date()
 
 
 def exam_date_for(profile: dict[str, Any] | None) -> tuple[date | None, str | None]:
-    """The student's own CAT date if set, else the official one."""
-    own = parse_day((profile or {}).get("examDate"))
-    if own:
-        return own, "profile"
-    official = official_cat_date()
-    return (official, "official") if official else (None, None)
+    """The student's own exam date if set, else the official CAT date."""
+    timeline = phase.exam_timeline(profile)
+    return (timeline.exam_date, timeline.source) if timeline else (None, None)
 
 
 def _round5(value: float) -> int:
@@ -165,6 +166,7 @@ class PlanInputs:
     mocks_submitted: int
     daily_available: bool = True
     kept: list[dict[str, Any]] = field(default_factory=list)  # tasks the generator must not replace
+    exam_label: str = "CAT"  # "your exam" when the profile date is not the official CAT date
 
 
 def mocks_per_week(weeks_left: int | None) -> int:
@@ -202,18 +204,26 @@ def build_week_plan(inp: PlanInputs) -> tuple[list[dict[str, Any]], dict[str, An
     if exam:
         days_left = (exam - inp.week_start).days
         weeks_left = max(0, math.ceil(days_left / 7))
-    target_mocks = mocks_per_week(weeks_left)
+    exam_over = exam is not None and exam < inp.week_start  # the whole week is after the exam
+    target_mocks = 0 if exam_over else mocks_per_week(weeks_left)
+    label = inp.exam_label
     if exam:
         whose = "your profile" if inp.exam_date_source == "profile" else "the official CAT date"
-        band = "more than 8 weeks out" if (weeks_left or 0) > 8 else ("5–8 weeks out" if (weeks_left or 0) > 4 else "final 4 weeks")
-        rules.append(f"CAT on {exam.isoformat()} ({whose}): {_plural(weeks_left or 0, 'week')} left, {band} → {_plural(target_mocks, 'mock')} this week.")
+        if exam_over:
+            rules.append(f"{label} on {exam.isoformat()} ({whose}) is over → this week is interview prep: WAT, PI practice and "
+                         f"AI mock interviews. Writing another exam? Set its date in Profile to plan practice for it.")
+        else:
+            band = "more than 8 weeks out" if (weeks_left or 0) > 8 else ("5–8 weeks out" if (weeks_left or 0) > 4 else "final 4 weeks")
+            rules.append(f"{label} on {exam.isoformat()} ({whose}): {_plural(weeks_left or 0, 'week')} left, {band} → "
+                         f"{_plural(target_mocks, 'mock')} this week.")
     else:
         rules.append("No CAT date yet → 1 mock a week. Add your exam date in Profile to pace the plan.")
 
     eve = exam - timedelta(days=1) if exam else None
     eligible = [d for d in days if js_weekday(d) in study_set and d >= inp.today and (exam is None or d < exam)]
+    after_exam = [d for d in days if js_weekday(d) in study_set and d >= inp.today and exam is not None and d > exam]
     if exam and exam in days:
-        rules.append("Nothing is planned on exam day or after it; the day before gets light revision only.")
+        rules.append("Nothing is planned on exam day; the day before gets light revision only and the days after it get interview prep.")
 
     # Kept tasks (done / skipped / edited / custom): they use their day's time and count as mocks.
     kept_minutes: dict[date, int] = {}
@@ -234,9 +244,9 @@ def build_week_plan(inp: PlanInputs) -> tuple[list[dict[str, Any]], dict[str, An
     weakest = max(SECTION_IDS, key=lambda s: (weights[s], -SECTION_IDS.index(s)))
     for sid in SECTION_IDS:
         sec = inp.sections.get(sid, SectionInput())
-        if weights[sid] > 1:
+        if weights[sid] > 1 and not exam_over:
             rules.append(f"{sid} gets more practice time: accuracy {_pct(sec.accuracy)} over {sec.attempted} questions (weight {weights[sid]:g}).")
-    if all(w == 1 for w in weights.values()):
+    if all(w == 1 for w in weights.values()) and not exam_over:
         rules.append(f"Practice is split evenly across VARC, DILR and QA until a section has {WEAK_MIN_ATTEMPTED}+ answered questions below 75% accuracy.")
 
     # Mocks: count, kind, placement.
@@ -284,9 +294,12 @@ def build_week_plan(inp: PlanInputs) -> tuple[list[dict[str, Any]], dict[str, An
         for d in others:
             budget[d] = max(0, _round5(budget[d] - cut))
 
-    if inp.mistakes_due:
+    if inp.mistakes_due and not exam_over:
         rules.append(f"{_plural(inp.mistakes_due, 'mistake')} due for review → a revision task every third study day.")
     learn_target = 0 if (weeks_left is not None and weeks_left <= 4) else {"beginner": 2, "intermediate": 1}.get(inp.level, 0)
+    if after_exam:
+        rules.append(f"After {label}: up to {min(per_day, INTERVIEW_DAY_MAX)} min of interview prep a study day, rotating "
+                     "'Tell me about yourself' rehearsal, timed WAT essays, AI PI practice and a live AI mock interview.")
     if learn_target:
         rules.append(f"{inp.level.capitalize()} level → {_plural(learn_target, 'learn session')} a week ({weakest}).")
     rules.append("Tasks are never planned before today. Done, skipped, edited and your own tasks are never changed.")
@@ -361,6 +374,13 @@ def build_week_plan(inp: PlanInputs) -> tuple[list[dict[str, Any]], dict[str, An
         elif left >= 15:
             practice(day, _round5(left))
 
+    # The rotation counts every study day after the exam in this week, so re-generating mid-week keeps each day's task.
+    rotation = [d for d in days if js_weekday(d) in study_set and exam is not None and d > exam]
+    for day in after_exam:
+        for key in interview_day(rotation.index(day), min(per_day, INTERVIEW_DAY_MAX) - kept_minutes.get(day, 0), kept_types.get(day, set())):
+            kind, title, detail, minutes, href = INTERVIEW_TASKS[key]
+            add(day, kind, title, detail, minutes, href)
+
     basis = {
         "ruleVersion": RULE_VERSION,
         "examDate": exam.isoformat() if exam else None,
@@ -380,6 +400,26 @@ def build_week_plan(inp: PlanInputs) -> tuple[list[dict[str, Any]], dict[str, An
         "rules": rules,
     }
     return specs, basis
+
+
+def interview_day(index: int, minutes: int, taken: set[str]) -> list[str]:
+    """Interview-prep task keys for the ``index``-th study day after the exam, within ``minutes``.
+
+    The day's main task follows ``INTERVIEW_CYCLE``; a short "Tell me about yourself" rehearsal is added when it
+    fits and the main task is not already one. A task type the student already has on that day is not repeated.
+    """
+    if minutes < 15:
+        return []
+    main = INTERVIEW_CYCLE[index % len(INTERVIEW_CYCLE)]
+    # Too little time for the main task: fall back to the longest one that fits.
+    if INTERVIEW_TASKS[main][3] > minutes:
+        fits = [k for k in ("pi", "tmay") if INTERVIEW_TASKS[k][3] <= minutes]
+        main = fits[0] if fits else "tmay"
+    out = [main] if INTERVIEW_TASKS[main][0] not in taken else []
+    left = minutes - (INTERVIEW_TASKS[main][3] if out else 0)
+    if main != "tmay" and left >= INTERVIEW_TASKS["tmay"][3] and "pi_practice" not in taken and index % 2 == 0:
+        out.append("tmay")
+    return out
 
 
 # ---------------------------------------------------------------- inputs from the student's data
@@ -402,7 +442,8 @@ def plan_inputs(profile: dict[str, Any] | None, stats: dict[str, dict[str, Any]]
             acc, neg_n, topic = min(weak)
             sec.weak_topic, sec.weak_topic_accuracy, sec.weak_topic_attempted = topic, round(acc, 4), -neg_n
         sections[sid] = sec
-    exam, source = exam_date_for(profile)
+    timeline = phase.exam_timeline(profile)
+    exam, source = (timeline.exam_date, timeline.source) if timeline else (None, None)
     hours = (profile or {}).get("weeklyStudyHours")
     return PlanInputs(
         week_start=week_start,
@@ -417,6 +458,7 @@ def plan_inputs(profile: dict[str, Any] | None, stats: dict[str, dict[str, Any]]
         mocks_submitted=sum(1 for a in attempts if a.get("status") == "submitted"),
         daily_available=bool(bank.questions),
         kept=kept,
+        exam_label=timeline.label if timeline else "CAT",
     )
 
 
