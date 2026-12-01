@@ -1,0 +1,75 @@
+{
+  "slug": "iim-sirmaur",
+  "shortName": "IIM Sirmaur",
+  "policyBatch": "2026-28",
+  "catYear": 2025,
+  "stage": "shortlisting",
+  "stageLabel": "Phase 1: Shortlist for the common CAP Personal Interview (PI)",
+  "status": "previous_policy",
+  "statusReason": "No IIM Sirmaur MBA admissions policy for 2027-29 found on 2026-12-01: the admissions portal (https://admissions.iimsirmaur.ac.in/) links only *-2026 policies, https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2027 returns 404, and cap2027.iimj.ac.in does not resolve. Phase 1 (PI shortlist) uses no multi-factor composite: candidates meeting category-wise cut-offs are shortlisted, with the cut-off and number of PI calls decided at the CAP Directors' meeting (the CAP 2026 notice says on CAT 2025 percentile against intake slots). The Table 1 composite (scaled CAT 35, PI 20, academics 15, work experience 20, gender 5, Trailblazer 5) is for the Phase 2 final merit list only.",
+  "commonProcess": "CAP 2026",
+  "formulaSummary": "Shortlisting score = CAT 2025 percentile (100%) through CAP 2026: candidates must meet the category-wise VARC, DILR, QA and total percentile cut-offs (General 65/65/65/90 male, 85 total female) and are then shortlisted on CAT percentile against intake slots; the final merit list (not this stage) is scaled CAT 35 + PI 20 + academics 15 + work experience 20 + gender diversity 5 + Trailblazer (discipline) 5.",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "CAT 2025 percentile (CAP 2026 shortlist)",
+      "weight": 100,
+      "maxRaw": 100,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "cat_total",
+          "label": "CAT 2025 percentile",
+          "input": "catOverall",
+          "maxPoints": 100,
+          "rule": {
+            "type": "linear",
+            "factor": 1
+          },
+          "computable": true,
+          "note": "IIM Sirmaur's own policy says only that candidates who meet the cut-off criteria are shortlisted and that the cut-off and number of PI calls are decided at the CAP Directors' meeting; the ranking basis ('Based on the CAT 2025 percentile and the number of intake slots') comes from the common CAP 2026 notice."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [
+    "IIM Sirmaur's cut-off table labels the lower-total columns 'Female', while the common CAP 2026 notice labels the same numbers 'Female & Transgender'; the numbers themselves match."
+  ],
+  "source": {
+    "kind": "official",
+    "title": "IIM Sirmaur - MBA Admission Policy (AY 2026-28)",
+    "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+    "year": 2026,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "This document details the process that will be adopted for selecting candidates for Admission to the Master of Business Administration (MBA) at the Indian Institute of Management Sirmaur (IIMS) for AY 2026-28.",
+      "The first phase of the process is applied to all eligible candidates who meet the cut-off criteria to be shortlisted for a personal interview (PI).",
+      "The second phase consists of preparing the final selection/merit list based on the composite score arrived at using weightages as per valid CAT-2025 score, PI score, academic profile, work experience and gender diversity, Trailblazer score as mentioned in Table-1.",
+      "Phase 1: Shortlist for Personal Interview (PI) based on CAT 2025",
+      "The final decision regarding shortlisting cut-off and the number of shortlisted candidates to be invited for PI will be taken at CAP Directors' meeting.",
+      "MBA (CAP 2026) Cut Off Male Female VARC DILR QA Overall VARC DILR QA Overall General 65 65 65 90 65 65 65 85 EWS 50 50 50 75 50 50 50 70 NC OBC 45 45 45 75 45 45 45 70 SC 40 40 40 60 40 40 40 55 ST 25 30 30 38 25 30 30 35 PwD 25 30 30 38 25 30 30 35",
+      "Scaled CAT Score 35",
+      "PI Score 20",
+      "Academic Performance 15",
+      "Work Experience 20",
+      "Gender Diversity 5",
+      "Trailblazer score 5"
+    ]
+  },
+  "extraSources": [
+    {
+      "kind": "official",
+      "title": "CAP 2026 - Cut-off percentile for PI of Common Admission Process 2026 (linked from the IIM Jammu MBA Admission Policy page)",
+      "url": "https://drive.google.com/file/d/18yXx3AiYHVPpiwwSLIM0FBgOuWGFWL8g/view?usp=sharing",
+      "year": 2026,
+      "retrievedAt": "2026-12-01",
+      "quotes": [
+        "Based on the CAT 2025 percentile and the number of intake slots, candidates will be shortlisted for Stage II.",
+        "*Includes male and gender-neutral candidates."
+      ]
+    }
+  ]
+}

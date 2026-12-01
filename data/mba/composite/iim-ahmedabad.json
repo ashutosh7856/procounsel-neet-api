@@ -1,0 +1,175 @@
+{
+  "slug": "iim-ahmedabad",
+  "shortName": "IIM Ahmedabad",
+  "policyBatch": "2027-29",
+  "catYear": 2026,
+  "stage": "shortlisting",
+  "stageLabel": "Shortlist for the Analytical Writing Test (AWT) and Personal Interview (PI)",
+  "status": "published",
+  "statusReason": null,
+  "commonProcess": null,
+  "formulaSummary": "Raw composite = 0.65 x (CAT 2026 total percentile / 100) + 0.35 x normalised application rating (AR); AR = Class 10 + Class 12 + bachelor's points (up to 10 each) + work experience (up to 5) + gender diversity (3); the raw composite is then normalised within the undergraduate discipline.",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "CAT 2026 total percentile",
+      "weight": 65,
+      "maxRaw": 100,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "cat_total",
+          "label": "CAT total percentile",
+          "input": "catOverall",
+          "maxPoints": 100,
+          "rule": {
+            "type": "linear",
+            "factor": 1
+          },
+          "computable": true,
+          "note": "The policy multiplies the total CAT percentile by 65%."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "ar",
+      "label": "Application rating (AR)",
+      "weight": 35,
+      "maxRaw": 38,
+      "poolNormalisation": "Raw AR is divided by the average of the top 50 AR scores across the applicant pool.",
+      "components": [
+        {
+          "id": "class10",
+          "label": "Class 10 % (Rating Score A)",
+          "input": "class10",
+          "maxPoints": 10,
+          "rule": {
+            "type": "bands",
+            "bands": [
+              {
+                "lte": 55,
+                "points": 1
+              },
+              {
+                "gt": 55,
+                "lte": 60,
+                "points": 2
+              },
+              {
+                "gt": 60,
+                "lte": 70,
+                "points": 3
+              },
+              {
+                "gt": 70,
+                "lte": 80,
+                "points": 5
+              },
+              {
+                "gt": 80,
+                "lte": 90,
+                "points": 8
+              },
+              {
+                "gt": 90,
+                "points": 10
+              }
+            ]
+          },
+          "computable": true,
+          "note": "All subjects on the marksheet count, regardless of the board's own aggregate rule."
+        },
+        {
+          "id": "class12",
+          "label": "Class 12 % (Rating Score B)",
+          "input": "class12",
+          "maxPoints": 10,
+          "rule": {
+            "type": "sameAs",
+            "component": "class10"
+          },
+          "computable": true,
+          "note": "Same Table 1 bands as Class 10."
+        },
+        {
+          "id": "graduation",
+          "label": "Bachelor's degree % (Rating Score C)",
+          "input": "graduation",
+          "maxPoints": 10,
+          "rule": {
+            "type": "sameAs",
+            "component": "class10"
+          },
+          "computable": true,
+          "note": "Same Table 1 bands. CA/CS/ICWA: (Inter % + Final %)/2 as entered in the CAT form."
+        },
+        {
+          "id": "workex",
+          "label": "Full-time work experience (Rating Score D)",
+          "input": "workexMonths",
+          "maxPoints": 5,
+          "rule": {
+            "type": "bands",
+            "bands": [
+              {
+                "lt": 12,
+                "points": 0
+              },
+              {
+                "gte": 12,
+                "lte": 36,
+                "slope": 0.2,
+                "intercept": -2.2
+              },
+              {
+                "gt": 36,
+                "points": 5
+              }
+            ]
+          },
+          "computable": true,
+          "note": "MF x (months - 11) with MF = 0.20 for 12 to 36 months, i.e. 0.2 x months - 2.2."
+        },
+        {
+          "id": "gender",
+          "label": "Gender diversity (Rating Score E)",
+          "input": "gender",
+          "maxPoints": 3,
+          "rule": {
+            "type": "categorical",
+            "map": {
+              "male": 0,
+              "female": 3,
+              "transgender": 3
+            }
+          },
+          "computable": true,
+          "note": "3 points for all non-male candidates."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": "The raw composite is normalised within the applicant's undergraduate discipline: divided by the average of the top 1% raw composite scores in that discipline (minimum 5, maximum 100 scores).",
+  "workedExample": null,
+  "conflicts": [],
+  "source": {
+    "kind": "official",
+    "title": "IIM Ahmedabad - Admission Policy for PGP 2027-29 Batch (Domestic)",
+    "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+    "year": 2026,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "The first part of the raw composite score is the raw application rating, which is based on the applicant's 10th percentage, 12th percentage, undergraduate percentage, gender, and full- time work experience.",
+      "<= 55 1 > 55 and <= 60 2 > 60 and <= 70 3 > 70 and <= 80 5 > 80 and <= 90 8 > 90 10",
+      "< 12 months 0 >= 12 and <= 36 months MF * (number of months of work",
+      "> 36 months 5 Work-experience Multiplication Factor (MF) = 0.20",
+      "We award 3 points for all non-Male candidates. Male candidates receive 0 points.",
+      "We normalize this raw application rating by dividing it by the average of the top 50 AR scores across the applicant pool. The normalized application rating is given 35% weightage for the raw composite score calculation.",
+      "Raw Composite Score = 0.35* Normalized application rating + 0.65 * (Normalized total percentile obtained in CAT-2026/100)",
+      "Normalized Composite Score = Raw Composite Score/ (Average of the top 1% raw composite scores within the applicant's undergraduate discipline)"
+    ]
+  },
+  "extraSources": []
+}

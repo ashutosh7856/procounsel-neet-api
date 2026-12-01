@@ -45,7 +45,7 @@
   ],
   "cutoffs": [
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "General",
@@ -54,19 +54,19 @@
       "varc": 80,
       "dilr": 80,
       "qa": 80,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimidr.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Indore — Two-Year PGP 2026-28 Batch Admission Procedure for CAT 2025 Applicants, Table 1: CAT 2025 Sectional and Overall Percentile Cut-offs",
-        "url": "https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
+        "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+        "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
         "quote": "General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 40.00 40.00 40.00 45.00 / PwD 40.00 40.00 40.00 45.00 (QA, DILR, VARC, Overall)"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "EWS",
@@ -75,19 +75,19 @@
       "varc": 80,
       "dilr": 80,
       "qa": 80,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimidr.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Indore — Two-Year PGP 2026-28 Batch Admission Procedure for CAT 2025 Applicants, Table 1: CAT 2025 Sectional and Overall Percentile Cut-offs",
-        "url": "https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
+        "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+        "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
         "quote": "General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 40.00 40.00 40.00 45.00 / PwD 40.00 40.00 40.00 45.00 (QA, DILR, VARC, Overall)"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "NC-OBC",
@@ -96,19 +96,19 @@
       "varc": 70,
       "dilr": 70,
       "qa": 70,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimidr.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Indore — Two-Year PGP 2026-28 Batch Admission Procedure for CAT 2025 Applicants, Table 1: CAT 2025 Sectional and Overall Percentile Cut-offs",
-        "url": "https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
+        "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+        "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
         "quote": "General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 40.00 40.00 40.00 45.00 / PwD 40.00 40.00 40.00 45.00 (QA, DILR, VARC, Overall)"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "SC",
@@ -117,19 +117,19 @@
       "varc": 55,
       "dilr": 55,
       "qa": 55,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimidr.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Indore — Two-Year PGP 2026-28 Batch Admission Procedure for CAT 2025 Applicants, Table 1: CAT 2025 Sectional and Overall Percentile Cut-offs",
-        "url": "https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
+        "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+        "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
         "quote": "General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 40.00 40.00 40.00 45.00 / PwD 40.00 40.00 40.00 45.00 (QA, DILR, VARC, Overall)"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "ST",
@@ -138,19 +138,19 @@
       "varc": 40,
       "dilr": 40,
       "qa": 40,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimidr.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Indore — Two-Year PGP 2026-28 Batch Admission Procedure for CAT 2025 Applicants, Table 1: CAT 2025 Sectional and Overall Percentile Cut-offs",
-        "url": "https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
+        "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+        "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
         "quote": "General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 40.00 40.00 40.00 45.00 / PwD 40.00 40.00 40.00 45.00 (QA, DILR, VARC, Overall)"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "General",
@@ -159,19 +159,19 @@
       "varc": 40,
       "dilr": 40,
       "qa": 40,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimidr.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Indore — Two-Year PGP 2026-28 Batch Admission Procedure for CAT 2025 Applicants, Table 1: CAT 2025 Sectional and Overall Percentile Cut-offs",
-        "url": "https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
+        "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+        "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
         "quote": "General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 40.00 40.00 40.00 45.00 / PwD 40.00 40.00 40.00 45.00 (QA, DILR, VARC, Overall)"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "EWS",
@@ -180,19 +180,19 @@
       "varc": 40,
       "dilr": 40,
       "qa": 40,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimidr.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Indore — Two-Year PGP 2026-28 Batch Admission Procedure for CAT 2025 Applicants, Table 1: CAT 2025 Sectional and Overall Percentile Cut-offs",
-        "url": "https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
+        "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+        "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
         "quote": "General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 40.00 40.00 40.00 45.00 / PwD 40.00 40.00 40.00 45.00 (QA, DILR, VARC, Overall)"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "NC-OBC",
@@ -201,19 +201,19 @@
       "varc": 40,
       "dilr": 40,
       "qa": 40,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimidr.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Indore — Two-Year PGP 2026-28 Batch Admission Procedure for CAT 2025 Applicants, Table 1: CAT 2025 Sectional and Overall Percentile Cut-offs",
-        "url": "https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
+        "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+        "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
         "quote": "General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 40.00 40.00 40.00 45.00 / PwD 40.00 40.00 40.00 45.00 (QA, DILR, VARC, Overall)"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "SC",
@@ -222,19 +222,19 @@
       "varc": 40,
       "dilr": 40,
       "qa": 40,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimidr.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Indore — Two-Year PGP 2026-28 Batch Admission Procedure for CAT 2025 Applicants, Table 1: CAT 2025 Sectional and Overall Percentile Cut-offs",
-        "url": "https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
+        "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+        "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
         "quote": "General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 40.00 40.00 40.00 45.00 / PwD 40.00 40.00 40.00 45.00 (QA, DILR, VARC, Overall)"
       },
       "gender": null
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "ST",
@@ -243,13 +243,13 @@
       "varc": 40,
       "dilr": 40,
       "qa": 40,
-      "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimidr.ac.in on 2026-11-11.",
+      "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
       "source": {
         "kind": "official",
-        "title": "IIM Indore — Two-Year PGP 2026-28 Batch Admission Procedure for CAT 2025 Applicants, Table 1: CAT 2025 Sectional and Overall Percentile Cut-offs",
-        "url": "https://iimidr.ac.in/wp-content/uploads/2025/12/Admissions-Procedure-PGP-2026-28-Batch.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
+        "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+        "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
         "quote": "General 80.00 80.00 80.00 90.00 / EWS 80.00 80.00 80.00 90.00 / NC-OBC 70.00 70.00 70.00 80.00 / SC 55.00 55.00 55.00 60.00 / ST 40.00 40.00 40.00 45.00 / PwD 40.00 40.00 40.00 45.00 (QA, DILR, VARC, Overall)"
       },
       "gender": null

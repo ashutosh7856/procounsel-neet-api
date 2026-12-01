@@ -1,0 +1,61 @@
+{
+  "slug": "cap-2026",
+  "shortName": "CAP 2026 (IIM Bodh Gaya, IIM Jammu, IIM Sirmaur)",
+  "policyBatch": "2026-28",
+  "catYear": 2025,
+  "stage": "shortlisting",
+  "stageLabel": "CAP Stage I: Expression of Interest above cut-offs, then shortlist for the common Personal Interview (PI)",
+  "status": "previous_policy",
+  "statusReason": "No CAP 2027 (2027-29 batch) document found on 2026-12-01: cap2027.iimj.ac.in does not resolve; the IIM Jammu MBA admission-policy page still links only the 'CAP 2026 - PI shortlisting criteria' file; IIM Bodh Gaya's uploads (WordPress media search for 2027 / Admission-Policy / CAP) and the IIM Sirmaur admissions portal carry only 2026-28 (CAP 2026) material. CAP 2026 has no multi-factor shortlisting composite: candidates at or above the category-wise sectional and total CAT percentile cut-offs submit an EoI and are then shortlisted 'Based on the CAT 2025 percentile and the number of intake slots'. Academics, work experience and gender enter only each IIM's own final merit list.",
+  "commonProcess": "CAP 2026",
+  "formulaSummary": "Shortlisting score = CAT 2025 percentile (100%): candidates must first meet category-wise VARC, DILR, QA and total percentile cut-offs (lower total cut-off for female and transgender candidates), then are ranked on CAT percentile against the number of intake slots; the actual cut-offs may end up higher than the published minimums.",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "CAT 2025 percentile",
+      "weight": 100,
+      "maxRaw": 100,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "cat_total",
+          "label": "CAT 2025 percentile",
+          "input": "catOverall",
+          "maxPoints": 100,
+          "rule": {
+            "type": "linear",
+            "factor": 1
+          },
+          "computable": true,
+          "note": "The CAP 2026 notice says Stage II shortlisting is 'Based on the CAT 2025 percentile and the number of intake slots'; it does not say 'total' explicitly, nor give any other factor. Only candidates meeting all sectional and total cut-offs are eligible."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [],
+  "source": {
+    "kind": "official",
+    "title": "CAP 2026 - Cut-off percentile for PI of Common Admission Process 2026 (IIM Bodh Gaya, IIM Jammu, IIM Sirmaur), CAP 2026 Coordinator, Admission Office, IIM Jammu, 20 Jan 2026 (Google Drive file linked as 'CAP 2026 - PI shortlisting criteria' from the official IIM Jammu MBA Admission Policy page)",
+    "url": "https://drive.google.com/file/d/18yXx3AiYHVPpiwwSLIM0FBgOuWGFWL8g/view?usp=sharing",
+    "year": 2026,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "Following is the sectional and overall percentile cut-off for Common Admission Process 2026 of 3 participating IIMs (IIM Bodh Gaya, IIM Jammu, IIM Sirmaur) for the MBA Program.",
+      "Stage I: Submission of Expression of Interest for the program based on the respective cutoff. This is a mandatory step but not a call for PI. Based on the CAT 2025 percentile and the number of intake slots, candidates will be shortlisted for Stage II.",
+      "The participating Institute reserves the right to shortlist the number of candidates for Stage II.",
+      "Please note that the actual section-wise and total percentile may be higher than the minimum cut-off percentiles provided in the above table as it will depend on the final number of candidates called for the PI process.",
+      "For the further stages, academic cut-offs, and the weights allocated to the evaluation parameters may vary across IIMs.",
+      "The admission policy, merit list finalization, and subsequent admission offers are independent at all three IIMs.",
+      "General* 65 General (Female & Transgender) 65 EWS* 50 EWS (Female & Transgender) 50 NC-OBC* 45 NC-OBC (Female & Transgender) 45 SC* 40 SC (Female & Transgender) 40 ST* 25 ST (Female & Transgender) 25 PwD* 25 PwD (Female & Transgender) 25",
+      "*Includes male and gender-neutral candidates.",
+      "DILR Percentile 65 65 50 50 45 45 40 40 30 30 30 30",
+      "QA Percentile 65 65 50 50 45 45 40 40 30 30 30 30",
+      "Total Percentile 90 85 75 70 75 70 60 55 38 35 38 35",
+      "Note: Above cut-off is for MBA only."
+    ]
+  },
+  "extraSources": []
+}

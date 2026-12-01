@@ -1,0 +1,271 @@
+{
+  "slug": "iim-sambalpur",
+  "shortName": "IIM Sambalpur",
+  "policyBatch": "2026-28",
+  "catYear": 2025,
+  "stage": "shortlisting",
+  "stageLabel": "Pre-PI score (Stage 2) for the Personal Interview shortlist",
+  "status": "previous_policy",
+  "statusReason": "No 2027-29 (CAT 2026) MBA admission policy was found on 2026-12-01: iimsambalpur.ac.in/programmes/mba/admission, /admissions/mba-mba-ba and the home-page notices link only the MBA 2026-28 policy (revised upload 2026/01/MBA-2026-28-Admission-Policy-1.pdf). This file encodes the 2026-28 (CAT 2025) policy.",
+  "commonProcess": null,
+  "formulaSummary": "Pre-PI score out of 75 = CAT score (0.31 x overall percentile + 0.03 x each of VARC, DILR and QA percentiles; max 40) + Class X (up to 3) + Class XII (up to 3) + graduation (up to 4) + work experience (up to 20, peaking at 30 months) + gender diversity (5 for female and transgender candidates); only candidates above the Stage-1 CAT overall-percentile minimum (General 90, or 85 for women and men with 1+ year relevant work experience) with a positive scaled score in every section are scored.",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "CAT score",
+      "weight": 40,
+      "maxRaw": 40,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "cat_overall",
+          "label": "CAT overall percentile",
+          "input": "catOverall",
+          "maxPoints": 31,
+          "rule": {
+            "type": "linear",
+            "factor": 0.31
+          },
+          "computable": true,
+          "note": "Stage-1 gate (2026-28): overall percentile minimum General 90 (85 for male candidates with at least one year of relevant work experience and for all female candidates), EWS 80, NC-OBC 75, SC 55, ST 40, DAP 40, and a positive scaled score in all sections."
+        },
+        {
+          "id": "cat_varc",
+          "label": "CAT VARC percentile",
+          "input": "catVarc",
+          "maxPoints": 3,
+          "rule": {
+            "type": "linear",
+            "factor": 0.03
+          },
+          "computable": true,
+          "note": null
+        },
+        {
+          "id": "cat_dilr",
+          "label": "CAT DILR percentile",
+          "input": "catDilr",
+          "maxPoints": 3,
+          "rule": {
+            "type": "linear",
+            "factor": 0.03
+          },
+          "computable": true,
+          "note": null
+        },
+        {
+          "id": "cat_qa",
+          "label": "CAT QA percentile",
+          "input": "catQa",
+          "maxPoints": 3,
+          "rule": {
+            "type": "linear",
+            "factor": 0.03
+          },
+          "computable": true,
+          "note": null
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "academics",
+      "label": "Prior academic performance",
+      "weight": 10,
+      "maxRaw": 10,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "class10",
+          "label": "Class X %",
+          "input": "class10",
+          "maxPoints": 3,
+          "rule": {
+            "type": "bands",
+            "bands": [
+              {
+                "lt": 75,
+                "points": 0
+              },
+              {
+                "gte": 75,
+                "lt": 80,
+                "points": 0.75
+              },
+              {
+                "gte": 80,
+                "lt": 85,
+                "points": 1.5
+              },
+              {
+                "gte": 85,
+                "lt": 90,
+                "points": 2.25
+              },
+              {
+                "gte": 90,
+                "points": 3
+              }
+            ]
+          },
+          "computable": true,
+          "note": "Aggregate of all subjects on the marksheet, irrespective of the board's own rule. Table 2 verified against the rendered PDF table."
+        },
+        {
+          "id": "class12",
+          "label": "Class XII %",
+          "input": "class12",
+          "maxPoints": 3,
+          "rule": {
+            "type": "sameAs",
+            "component": "class10"
+          },
+          "computable": true,
+          "note": "Same Table 2 bands as Class X."
+        },
+        {
+          "id": "graduation",
+          "label": "Graduation %",
+          "input": "graduation",
+          "maxPoints": 4,
+          "rule": {
+            "type": "bands",
+            "bands": [
+              {
+                "lt": 75,
+                "points": 0
+              },
+              {
+                "gte": 75,
+                "lt": 80,
+                "points": 1
+              },
+              {
+                "gte": 80,
+                "lt": 85,
+                "points": 2
+              },
+              {
+                "gte": 85,
+                "lt": 90,
+                "points": 3
+              },
+              {
+                "gte": 90,
+                "points": 4
+              }
+            ]
+          },
+          "computable": true,
+          "note": "CA/ICWA/CS without a bachelor's degree: average of Inter and Final %. Final-year students: % for completed years/semesters as entered in the CAT form. CGPA converted per the university's formula, else CGPA as % of maximum."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "workex",
+      "label": "Work experience",
+      "weight": 20,
+      "maxRaw": 20,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "workex",
+          "label": "Relevant full-time work experience (completed months)",
+          "input": "workexMonths",
+          "maxPoints": 20,
+          "rule": {
+            "type": "bands",
+            "bands": [
+              {
+                "lt": 12,
+                "points": 0
+              },
+              {
+                "gte": 12,
+                "lte": 30,
+                "slope": 0.8333333333,
+                "intercept": -5
+              },
+              {
+                "gt": 30,
+                "lte": 48,
+                "slope": -0.8333333333,
+                "intercept": 45
+              },
+              {
+                "gt": 48,
+                "points": 0
+              }
+            ]
+          },
+          "computable": true,
+          "note": "Table 3: 12 m = 5, 18 m = 10, 24 m = 15, 30 m = 20, 36 m = 15, 42 m = 10, 48 m = 5, <12 or >48 m = 0, linearly interpolated between the listed months. Completed months as of 31 December 2025 in the 2026-28 policy; only paid post-graduation work counts (no internships, articleship, or cash/UPI salary)."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "gender",
+      "label": "Gender diversity",
+      "weight": 5,
+      "maxRaw": 5,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "gender",
+          "label": "Gender diversity",
+          "input": "gender",
+          "maxPoints": 5,
+          "rule": {
+            "type": "categorical",
+            "map": {
+              "male": 0,
+              "female": 5,
+              "transgender": 5
+            }
+          },
+          "computable": true,
+          "note": "5 marks to female and transgender candidates only."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [
+    "An earlier upload of the same 2026-28 policy (wp-content/uploads/2025/12/MBA-2026-28-Admission-Policy.pdf) required a positive 'raw score' in all sections; the revised January 2026 upload encoded here says positive 'scaled score'. The Pre-PI formula is identical in both."
+  ],
+  "source": {
+    "kind": "official",
+    "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28)",
+    "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+    "year": 2026,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "IIM Sambalpur will first shortlist candidates who have secured a pre-determined minimum percentile overall, in CAT 2025. While there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered.",
+      "General 90# EWS 80 NC-OBC 75 SC 55 ST 40 DAP 40",
+      "# For male candidates having at least one year of relevant work experience, and for all the female candidates, the minimum overall percentile in the General Category will be reduced to 85",
+      "a Pre-PI Score will be calculated out of 75 as follows:",
+      "CAT score = 40",
+      "Class X = 3",
+      "Class XII = 3",
+      "Graduation = 4",
+      "Work Experience = 20",
+      "Gender Diversity = 5",
+      "CAT Score = 0.31*Overall Percentile + 0.03*Percentile in VARC section + 0.03*Percentile in QA section + 0.03*Percentile in DILR section",
+      "Ranges < 75% >= 75% and < 80% >= 80% and < 85% >= 85% and < 90% >= 90%",
+      "Class X 0 0.75 1.50 2.25 3",
+      "Class XII 0 0.75 1.50 2.25 3",
+      "Graduation 0 1 2 3 4",
+      "The percentage of marks obtained in Class X and Class XII would be the aggregate marks of all subjects that appear in the marks sheet or grade sheet, irrespective of whether the Board considers them for calculation of percentage.",
+      "For a candidate who has completed CA/ICWA/CS without having a bachelor's degree, the average of the percentage marks obtained in the Inter and Final examination in CA/ICWA/CS will be considered as the bachelor's degree marks percentage.",
+      "The score for the Work Experience will be calculated based on the total months of completed work experience of the candidate as of 31st December 2025. Table 3 provides details of the marks allocated for the work experience component. For number of months falling in between the range ends, the score will be accordingly interpolated.",
+      "Months of work experience < 12 months 12 months 18 months 24 months 30 months 36 months 42 months 48 months > 48 months",
+      "Marks 0 5 10 15 20 15 10 5 0",
+      "5 marks will be awarded to female and transgender candidates only."
+    ]
+  },
+  "extraSources": []
+}

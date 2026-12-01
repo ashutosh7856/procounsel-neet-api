@@ -1,0 +1,35 @@
+{
+  "slug": "iim-udaipur",
+  "shortName": "IIM Udaipur",
+  "policyBatch": "2026-28",
+  "catYear": 2025,
+  "stage": "shortlisting",
+  "stageLabel": "Step-2: Short listing candidates for Personal Interview (PI) process",
+  "status": "not_published",
+  "statusReason": "No 2027-29 (CAT 2026) MBA admission policy found on 2026-12-01: mba.iimu.ac.in/admissions/ (last modified 2026-01-08) still describes the 16th MBA Batch (2026-28); a WordPress search of mba.iimu.ac.in shows only a 2027-29 fee-structure page. The 2026-28 policy says PI shortlisting is 'based on the candidate's CAT 2025 score and profile (profile includes 10th, 12th, graduation, work experience and gender diversity details)' with no weights. Weights are published only for the post-PI final merit list: 55% normalised CAT score (CAT score / max CAT score among applicants who attended PI; score, not percentile) + 25% PI + 20% profile (academic 6, work experience 6, diversity 8).",
+  "commonProcess": null,
+  "formulaSummary": "Shortlisting weights not published: IIM Udaipur shortlists for PI on CAT score plus profile (Class 10, Class 12, graduation, work experience, gender diversity) without stating how they are combined.",
+  "parts": [],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [],
+  "source": {
+    "kind": "official",
+    "title": "IIM Udaipur - MBA Admission Policy (16th MBA Batch 2026-28)",
+    "url": "https://mba.iimu.ac.in/admissions/",
+    "year": 2026,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "You can read below the approach of IIM Udaipur to prepare the admission list for its 16th MBA Batch (2026-28).",
+      "The shortlisting of the candidates will be based on the candidate’s CAT 2025 score and profile (profile includes 10th, 12th, graduation, work experience and gender diversity details as provided in CAT application form).",
+      "Normalised CAT Score*: 55% weightage",
+      "Personal Interview (PI): 25% weightage",
+      "Profile: 20% weightage",
+      "*CAT Score of the candidate divided by maximum CAT Score among candidates who have applied to IIMU and attended PI. It is clarified that the CAT Score would be used and not the CAT Percentile.",
+      "i. Academic Profile: 6",
+      "ii. Work Experience: 6",
+      "iii. Diversity: 8"
+    ]
+  },
+  "extraSources": []
+}

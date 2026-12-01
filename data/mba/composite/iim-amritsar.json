@@ -1,0 +1,199 @@
+{
+  "slug": "iim-amritsar",
+  "shortName": "IIM Amritsar",
+  "policyBatch": "2027-29",
+  "catYear": 2026,
+  "stage": "shortlisting",
+  "stageLabel": "Stage 1: Pre-PI score, ranked to call candidates for the Personal Interview (PI)",
+  "status": "published",
+  "statusReason": null,
+  "commonProcess": null,
+  "formulaSummary": "Among candidates who clear the Table 1 sectional and total CAT 2026 percentile minimums (with a positive raw score in every section), the Pre-PI score = CAT score 50% + Class 10 10% + Class 12 10% + graduation 5% + gender diversity 10% + work experience 15%, with Class 10 and 12 percentages first divided by the 90th-percentile score of the candidate's board and graduation scored 0 to 5 by Table 2; candidates are called for PI in Pre-PI rank order. The policy does not give the scoring for CAT, gender or work experience.",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "CAT score",
+      "weight": 50,
+      "maxRaw": null,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "cat_score",
+          "label": "CAT 2026 score",
+          "input": "other",
+          "maxPoints": null,
+          "rule": {
+            "type": "unknown",
+            "reason": "The policy says only 'CAT score = 50%' and elsewhere refers to the 'candidate's section wise scores in CAT'; it does not say whether percentile or scaled score is used, how sections are combined, or how the score is scaled to 50."
+          },
+          "computable": false,
+          "note": "Not stated whether overall/sectional percentile or scaled score; no normalisation given."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "class10",
+      "label": "Class 10 board",
+      "weight": 10,
+      "maxRaw": null,
+      "poolNormalisation": "Class 10 percentage is divided by the 90th percentile score obtained in the candidate's board.",
+      "components": [
+        {
+          "id": "class10",
+          "label": "Class 10 % / board 90th percentile",
+          "input": "class10",
+          "maxPoints": null,
+          "rule": {
+            "type": "unknown",
+            "reason": "Percentage divided by the 90th percentile score of the candidate's board; the board's 90th percentile and the conversion of this ratio into the 10% weight are not published."
+          },
+          "computable": false,
+          "note": "Needs the board's 90th-percentile score, which the student cannot know."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "class12",
+      "label": "Class 12 board",
+      "weight": 10,
+      "maxRaw": null,
+      "poolNormalisation": "Class 12 percentage is divided by the 90th percentile score obtained in the candidate's board.",
+      "components": [
+        {
+          "id": "class12",
+          "label": "Class 12 % / board 90th percentile",
+          "input": "class12",
+          "maxPoints": null,
+          "rule": {
+            "type": "unknown",
+            "reason": "Percentage divided by the 90th percentile score of the candidate's board; the board's 90th percentile and the conversion of this ratio into the 10% weight are not published."
+          },
+          "computable": false,
+          "note": "Needs the board's 90th-percentile score, which the student cannot know."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "graduation",
+      "label": "Graduation",
+      "weight": 5,
+      "maxRaw": 5,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "graduation",
+          "label": "Graduation score (Table 2)",
+          "input": "graduation",
+          "maxPoints": 5,
+          "rule": {
+            "type": "bands",
+            "bands": [
+              {
+                "lte": 55,
+                "points": 0
+              },
+              {
+                "gte": 55.01,
+                "lte": 65,
+                "points": 1
+              },
+              {
+                "gte": 65.01,
+                "lte": 70,
+                "points": 2
+              },
+              {
+                "gte": 70.01,
+                "lte": 80,
+                "points": 3
+              },
+              {
+                "gte": 80.01,
+                "lte": 90,
+                "points": 4
+              },
+              {
+                "gte": 90.01,
+                "points": 5
+              }
+            ]
+          },
+          "computable": true,
+          "note": "Table 2 bands as written (55.01 to 65 etc.). Final-year candidates: marks up to one year before the final examinations. CGPA converted per the university's norm, else CGPA as % of maximum. The policy does not state any further scaling of the 0-5 score to the 5% weight."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "gender",
+      "label": "Gender diversity",
+      "weight": 10,
+      "maxRaw": null,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "gender",
+          "label": "Gender diversity",
+          "input": "gender",
+          "maxPoints": null,
+          "rule": {
+            "type": "unknown",
+            "reason": "The policy gives Gender Diversity = 10% but not the points awarded to each gender."
+          },
+          "computable": false,
+          "note": "Weight only; scoring not published."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "workex",
+      "label": "Work experience",
+      "weight": 15,
+      "maxRaw": null,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "workex",
+          "label": "Work experience",
+          "input": "workexMonths",
+          "maxPoints": null,
+          "rule": {
+            "type": "unknown",
+            "reason": "The policy gives Work Experience = 15% and refers to 'quality of work experience' but publishes no month bands or scoring."
+          },
+          "computable": false,
+          "note": "Weight only; scoring not published."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [],
+  "source": {
+    "kind": "official",
+    "title": "IIM Amritsar - Admission Policy for MBA Batch of 2027-29",
+    "url": "https://iimamritsar.ac.in/academics/mba/admission",
+    "year": 2026,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "Admission Policy for MBA Batch of 2027-29",
+      "IIM Amritsar uses a composite score of multiple parameters like marks in 10 th and 12 th board exams, marks of graduation programme, quality of work experience, gender and academic diversity, and candidate's section wise scores in CAT to judge the suitability of a candidate for the MBA programme.",
+      "The first shortlist comprises candidates who have secured a pre-determined minimum percentile score in each section and an overall score in CAT 2026. Candidates obtaining a positive (greater than zero) raw score in all sections of CAT 2026 will only be considered.",
+      "Table 1: Minimum Eligibility requirements for the MBA batch of 2027-2029 Category Quantitative Aptitude (Percentile) Data Interpretation & Logical Reasoning (Percentile) Verbal & Reading Comprehension (Percentile) Total (Overall Percentile) Section-1 Section-2 Section-3 General 80 75 80 90 EWS 80 75 77 90 Non Creamy Other Backward Classes (NC-OBC) 65 60 65 80 Scheduled Castes (SC) 55 50 52 55 Scheduled Tribes (ST) 40 35 37 40 Persons with Disabilities (PwD) 40 35 37 40",
+      "candidate's percentage scores in the 10th and 12th board exams are initially adjusted by dividing each such score by the 90th percentile score obtained in their particular board.",
+      "Table 2: Graduation Scores Range of Marks (in %) Graduation Score <= 55 0 55.01 to 65 1 65.01 to 70 2 70.01 to 80 3 80.01 to 90 4 90.01 >= 5",
+      "the weights for the parameters are fixed as: CAT score = 50%, 10 th board = 10%, 12 th board = 10%, Graduation = 5%, Gender Diversity = 10%, and Work Experience = 15%.",
+      "The pre-PI score is calculated for each candidate based on the above weights, and the above process results in a list of candidates ranked in order of merit based on their pre-PI score. From the ranking list prepared by the process outlined above, a reasonable number of candidates will be called for PI based on the order of their rank.",
+      "For the candidates appearing in their final year examination, the marks up to one year before the final examinations shall be considered for the entire admission process.",
+      "In case a conversion formula is not provided by the university/institution, the obtained CGPA computed as the percent of maximum cumulative grade points shall be considered the aggregate percentage.",
+      "Aggregate Score = 0.7 X Pre-PI Score + 0.3 X Post-PI Score"
+    ]
+  },
+  "extraSources": []
+}

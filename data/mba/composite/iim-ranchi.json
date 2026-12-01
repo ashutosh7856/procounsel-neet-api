@@ -1,0 +1,77 @@
+{
+  "slug": "iim-ranchi",
+  "shortName": "IIM Ranchi",
+  "policyBatch": "2026-28",
+  "catYear": 2025,
+  "stage": "shortlisting",
+  "stageLabel": "Initial Shortlisting for PI Process (JAP 2026)",
+  "status": "previous_policy",
+  "statusReason": "IIM Ranchi's admissions page (https://iimranchi.ac.in/admissions/) still links 'Admission-Criteria-2026.pdf' (MBA/MBA-BA/MBA-HRM 2026-28 through JAP); the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Ranchi's initial shortlist ranks candidates within category on the CAT criteria of its Table 1, and the shortlists of all JAP IIMs are merged.",
+  "commonProcess": "JAP 2026",
+  "formulaSummary": "PI shortlisting ranks candidates within their category (General, EWS, NC-OBC, SC, ST, DAP) on CAT 2025 alone (100% CAT), subject to a positive scaled score and minimum sectional/total percentiles (Table 1); the 65% CAT / 20% profile / 15% PI Consolidated Merit List applies only after the PI.",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "CAT 2025 (category-wise ranking on Table 1 criteria)",
+      "weight": 100,
+      "maxRaw": 100,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "cat_total",
+          "label": "CAT 2025 overall percentile",
+          "input": "catOverall",
+          "maxPoints": 100,
+          "rule": {
+            "type": "linear",
+            "factor": 1
+          },
+          "computable": true,
+          "note": "The policy says the Table 1 criteria (scaled score >0 in each section, sectional and total percentiles) 'will be used to rank the candidates'; it does not spell out the ranking key, so ranking on total percentile is the reading taken here. Table 1 (2026-28) gates: General 75/75/75 sectional, total 95.25; EWS 60/60/60, 89; NC-OBC 60/60/60, 88.5; SC 45/45/45, 75; ST 25/25/25, 44; PwD 25/25/25, 30 (read from a column-scrambled extraction, matching IIM Tiruchirappalli's identical table)."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [
+    "IIM Ranchi's Table 1 (and IIM Tiruchirappalli's) PI cut-offs are higher than the JAP 2026 registration minimums (e.g. General total 95.25 vs 90; EWS 89 and NC-OBC 88.5 vs 75; SC 75 vs 50; ST 44 vs 30) - these appear to be the actual 2026-28 PI cut-offs, while the JAP table is the registration gate."
+  ],
+  "source": {
+    "kind": "official",
+    "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
+    "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+    "year": 2026,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "1. Initial Shortlisting for PI Process",
+      "An initial shortlist shall be prepared comprising of candidates who will be eligible for the PI process for admission to the MBA/MBA-BA/MBA-HRM 2026-28 Batch of IIM Ranchi. The CAT cut-off percentile scores for consideration for admission to IIM Ranchi is mentioned in Table 1.",
+      "The shortlisted candidates of all the participating IIMs will be merged to make a combined shortlist for further processing. The criteria given in Table 1 will be used to rank the candidates in different categories (namely General, EWS, NC-OBC, SC, ST and DAP) for shortlisting based on ranking within categories for further processing.",
+      "After the completion of the PI process, admission offers for IIM Ranchi would be made based on a Consolidated Merit List (CML)",
+      "Based on the CAT 2025 scores, registered candidates will be selected from this pool to appear in the PI."
+    ]
+  },
+  "extraSources": [
+    {
+      "kind": "official",
+      "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (common MBA admission policy, v25.12.2025)",
+      "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+      "year": 2025,
+      "retrievedAt": "2026-12-01",
+      "quotes": [
+        "A shortlist of candidates in each category (GEN, EWS, NC-OBC, SC, ST, PwD) will be prepared based on the CAT 2025 scores for participation in the Personal Interview (PI) process."
+      ]
+    },
+    {
+      "kind": "official",
+      "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
+      "url": "https://jap2027.iimtrichy.ac.in/",
+      "year": 2026,
+      "retrievedAt": "2026-12-01",
+      "quotes": [
+        "Please keep visiting the official website for the admission policy and important updates."
+      ]
+    }
+  ]
+}

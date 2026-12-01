@@ -1,0 +1,176 @@
+{
+  "slug": "iim-calcutta",
+  "shortName": "IIM Calcutta",
+  "policyBatch": "2027-29",
+  "catYear": 2026,
+  "stage": "shortlisting",
+  "stageLabel": "Stage II: Shortlisting for Personal Interview (PI) and Writing Ability Test (WAT)",
+  "status": "published",
+  "statusReason": null,
+  "commonProcess": null,
+  "formulaSummary": "Composite (out of 85) = 56 x (CAT 2026 total scaled score / maximum possible CAT 2026 total scaled score) + Class 10 points (up to 10) + Class 12 points (up to 15) + 4 points for female and transgender candidates; only candidates meeting the Table 1 sectional and overall percentile minimums with non-negative raw scores in all sections are scored, and composite cut-offs are set per category.",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "CAT 2026 total overall scaled score",
+      "weight": 56,
+      "maxRaw": 56,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "cat_scaled",
+          "label": "CAT 2026 total overall scaled score",
+          "input": "catScaledOverall",
+          "maxPoints": 56,
+          "rule": {
+            "type": "unknown",
+            "reason": "(A/B) x 56, where A = candidate's CAT 2026 total overall scaled score and B = maximum possible CAT 2026 total overall scaled score; B is not published."
+          },
+          "computable": false,
+          "note": "Uses the scaled score, not the percentile. A student can compute it only if the maximum possible scaled score (B) is known."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "academics",
+      "label": "Class 10 and Class 12 marks",
+      "weight": 25,
+      "maxRaw": 25,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "class10",
+          "label": "Class 10 marks (%)",
+          "input": "class10",
+          "maxPoints": 10,
+          "rule": {
+            "type": "bands",
+            "bands": [
+              {
+                "gte": 80,
+                "points": 10
+              },
+              {
+                "gte": 75,
+                "lt": 80,
+                "points": 8
+              },
+              {
+                "gte": 70,
+                "lt": 75,
+                "points": 6
+              },
+              {
+                "gte": 65,
+                "lt": 70,
+                "points": 4
+              },
+              {
+                "gte": 60,
+                "lt": 65,
+                "points": 2
+              },
+              {
+                "lt": 60,
+                "points": 0
+              }
+            ]
+          },
+          "computable": true,
+          "note": "Aggregate of all subjects on the mark sheet, whether or not the board counts them."
+        },
+        {
+          "id": "class12",
+          "label": "Class 12 marks (%)",
+          "input": "class12",
+          "maxPoints": 15,
+          "rule": {
+            "type": "bands",
+            "bands": [
+              {
+                "gte": 80,
+                "points": 15
+              },
+              {
+                "gte": 75,
+                "lt": 80,
+                "points": 12
+              },
+              {
+                "gte": 70,
+                "lt": 75,
+                "points": 9
+              },
+              {
+                "gte": 65,
+                "lt": 70,
+                "points": 6
+              },
+              {
+                "gte": 60,
+                "lt": 65,
+                "points": 3
+              },
+              {
+                "lt": 60,
+                "points": 0
+              }
+            ]
+          },
+          "computable": true,
+          "note": "Aggregate of all subjects on the mark sheet, whether or not the board counts them."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "gender",
+      "label": "Gender diversity factor",
+      "weight": 4,
+      "maxRaw": 4,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "gender",
+          "label": "Gender diversity factor",
+          "input": "gender",
+          "maxPoints": 4,
+          "rule": {
+            "type": "categorical",
+            "map": {
+              "male": 0,
+              "female": 4,
+              "transgender": 4
+            }
+          },
+          "computable": true,
+          "note": "4 points for female and transgender candidates only."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [],
+  "source": {
+    "kind": "official",
+    "title": "IIM Calcutta - Admission Policy for the MBA Programme (Batch 2027-29), Admission Procedure for Domestic Candidates",
+    "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+    "year": 2026,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "Admission Policy for the MBA Programme (Batch 2027-29)",
+      "In Stage I, candidates meeting the minimum requirements on both section-wise and overall percentiles in CAT 2026 as given in Table 1 will be shortlisted for consideration in Stage II, subject to securing non-negative raw scores in all sections of CAT 2026:",
+      "Category Section – I Verbal Ability & Reading Comprehension (VARC) Section – II Data Interpretation & Logical Reasoning (DILR) Section – III Quantitative Ability (QA) Overall Percentile OPEN ≥80 ≥80 ≥75 ≥85 EWS ≥70 ≥65 ≥65 ≥75 NC-OBC ≥70 ≥65 ≥65 ≥75 SC ≥65 ≥60 ≥60 ≥70 ST ≥55 ≥55 ≥55 ≥65 PwD ≥45 ≥45 ≥45 ≥55",
+      "Please note that the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles",
+      "CAT 2026 Score* 56 (A/B) x 56 Class 10 marks 10 As per Table 3 below Class 12 marks 15 As per Table 3 below Gender Diversity Factor 4 4 points will be awarded for female and transgender candidates only. Total 85",
+      "*A = Candidate’s CAT 2026 Total Overall Scaled Score & B = Maximum possible CAT 2026 Total Overall Scaled Score",
+      "Class 10 Marks (in %) Points Class 12 Marks (in %) Points ≥80 10 ≥80 15 ≥75 and <80 8 ≥75 and <80 12 ≥70 and <75 6 ≥70 and <75 9 ≥65 and <70 4 ≥65 and <70 6 ≥60 and <65 2 ≥60 and <65 3 <60 0 <60 0",
+      "the aggregate marks of all subjects that appear in the mark sheet/grade sheet would be considered irrespective of whether the Board considers them for calculation of percentage or not.",
+      "After deriving the composite scores, composite cut-offs will be decided in each category for shortlisting candidates for Stage II of the selection process."
+    ]
+  },
+  "extraSources": []
+}
