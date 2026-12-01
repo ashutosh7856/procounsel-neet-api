@@ -6,6 +6,8 @@ from typing import Annotated, Literal
 
 from pydantic import BaseModel, Field, StringConstraints, field_validator
 
+from .program_models import Category, Gender
+
 SectionId = Literal["VARC", "DILR", "QA"]  # CAT; CAT-only features (drills, planner, estimator…) keep using it
 # Any exam's section id (CAT: VARC/DILR/QA; others from data/mba/exams-config/<examId>.json), validated
 # against the exam's config by the importer and the test engine — not a fixed enum.
@@ -204,7 +206,65 @@ class DailyResponse(BaseModel):
 
 
 # ---------------------------------------------------------------- profile
-class MbaProfileInput(BaseModel):
+GraduationDiscipline = Literal["engineering", "commerce", "science", "arts", "management", "medicine", "law", "other"]
+GRADUATION_DISCIPLINES: tuple[str, ...] = GraduationDiscipline.__args__  # type: ignore[attr-defined]
+Percent = Field(default=None, ge=0, le=100)
+
+
+def _two_decimals(value: float | None) -> float | None:
+    return None if value is None else round(float(value), 2)
+
+
+class CatResult(BaseModel):
+    """The student's official CAT percentiles, typed from the scorecard (overall required, sections optional).
+
+    Same names and range as ``EligibilityInput`` (overall/varc/dilr/qa) so the eligibility check, the counsellor
+    view and a call predictor can reuse it without mapping.
+    """
+
+    model_config = {"extra": "forbid"}
+
+    overall: float = Field(ge=0, le=100)
+    varc: float | None = Percent
+    dilr: float | None = Percent
+    qa: float | None = Percent
+    year: int | None = Field(default=None, ge=2015, le=2100)  # the CAT year the scorecard is for
+
+    _round = field_validator("overall", "varc", "dilr", "qa")(classmethod(lambda cls, v: _two_decimals(v)))
+
+
+class MbaProfileDetails(BaseModel):
+    """Profile 2.0: background entered once and reused (dashboard phase, interview prefill, TMAY drafts,
+    eligibility and call-predictor prefill). Every field is optional; ``null`` = not given.
+
+    In ``PUT /me/profile`` a detail field that is not sent keeps its stored value, so clients that predate these
+    fields never wipe them; ``PATCH /me/profile`` changes only the fields it sends.
+    """
+
+    catResult: CatResult | None = None
+    class10Percent: float | None = Percent
+    class12Percent: float | None = Percent
+    graduationPercent: float | None = Percent  # aggregate so far (final-year students: up to the latest semester)
+    graduationDiscipline: GraduationDiscipline | None = None
+    workExMonths: int | None = Field(default=None, ge=0, le=240)  # full-time months; same range as the live interview
+    category: Category | None = None  # CAT categories, as in the eligibility check
+    gender: Gender | None = None
+    pwd: bool | None = None
+
+    _round = field_validator("class10Percent", "class12Percent", "graduationPercent")(
+        classmethod(lambda cls, v: _two_decimals(v)))
+
+
+PROFILE_DETAIL_FIELDS: tuple[str, ...] = tuple(MbaProfileDetails.model_fields)
+
+
+class MbaProfileDetailsPatch(MbaProfileDetails):
+    """``PATCH /me/profile``: only the fields sent change; ``null`` clears one."""
+
+    model_config = {"extra": "forbid"}
+
+
+class MbaProfileInput(MbaProfileDetails):
     targetExam: Literal["cat"]
     examDate: str | None = Field(default=None, pattern=r"^\d{4}-\d{2}-\d{2}$")
     targetPercentile: float | None = Field(default=None, ge=0, le=100)
@@ -435,8 +495,11 @@ class DashboardTotals(BaseModel):
 PriorityKind = Literal[
     "resume_mock", "review_mistakes", "practice_weak_section", "take_diagnostic", "daily_challenge",
     # after the exam (phase.py): href may be a public site path (/cat-percentile-predictor) as well as /mba/...
-    "check_percentile", "explore_colleges", "interview_prep",
+    "check_percentile", "explore_colleges", "interview_prep", "enter_result", "check_eligibility", "tmay",
+    "track_applications", "next_interview", "add_interview_dates", "live_mock", "wat_practice", "decide_offer",
+    "log_results", "compare_offers",
 ]
+Phase = Literal["preparing", "exam_day", "awaiting_result", "calls", "interviews", "decisions"]
 
 
 class Priority(BaseModel):
@@ -462,15 +525,33 @@ class Streak(BaseModel):
     lastActiveDate: str | None
 
 
+class UpcomingInterview(BaseModel):
+    slug: str
+    name: str
+    date: str  # YYYY-MM-DD, the call's interviewDate
+    daysLeft: int
+
+
+class ApplicationCounts(BaseModel):
+    shortlisted: int  # institutes on the shortlist
+    applied: int
+    calls: int  # WAT / GD / PI calls
+    interviewsDone: int
+    admits: int
+    waitlists: int
+
+
 class Dashboard(BaseModel):
     profile: MbaProfile | None
     daysToExam: int | None  # from the profile's examDate; 0 on exam day, null once it is over (or no date)
-    phase: Literal["preparing", "exam_day", "awaiting_result"] = "preparing"
+    phase: Phase = "preparing"
     examDate: str | None = None  # profile examDate, else the official CAT date
     examDateSource: Literal["profile", "official"] | None = None
     examLabel: str | None = None  # "CAT", or "your exam" for a profile date that is not the official CAT date
     daysSinceExam: int | None = None
     result: ResultInfo | None = None
+    interviews: list[UpcomingInterview] = []  # pending interviews dated today or later, soonest first (max 5)
+    applications: ApplicationCounts | None = None
     sections: list[SectionProgress]
     totals: DashboardTotals
     recentAttempts: list[AttemptSummary]

@@ -45,6 +45,7 @@ file first, then the code. Base path: `/api/v1/mba`. JSON, camelCase.
 | `mbaGdpiItems` | item id (`pi-personal-why-mba`) | GDPI guidance: WAT topics, GD topics, PI questions (see "GDPI") |
 | `mbaGdpiSessions` | auto | AI mock PI / timed WAT sessions with answers and feedback |
 | `mbaLiveInterviews` | auto | Live AI mock interviews: profile, question/answer turns, final report |
+| `mbaInterviewAnswers` | `{userId}_{tmay\|why_mba}` | "Tell me about yourself" / "Why MBA": notes, versions (≤ 20), rehearsal numbers (≤ 20) |
 | `mbaTestScoreStats` | testId | Histogram of every student's FIRST submitted score on a test: `{testId, paperId, count, scores: {"<int score>": n}, updatedAt}` (ProCounsel percentile) |
 | `mbaDoubts` | auto (uuid hex) | Doubt threads on a question (`scope: "question"`) and study-group posts (`scope: "group"`), replies embedded (see "Community") |
 | `mbaGroupMembers` | userId | The student's study group (`{exam}-{year}`, e.g. `cat-2026`) |
@@ -106,40 +107,70 @@ interface QuestionReveal { correctAnswer: string; solutionHtml?: string; isCorre
 ## Student endpoints 🔒
 ### Profile / onboarding
 - `GET /me/profile` → `MbaProfile | 404` (404 = not onboarded)
-- `PUT /me/profile` body `MbaProfileInput` → `MbaProfile`
+- `PUT /me/profile` body `MbaProfileInput` → `MbaProfile`. A Profile 2.0 field (`MbaProfileDetails`) that is not
+  sent keeps its stored value (older clients send only the onboarding answers); send `null` to clear one.
+- `PATCH /me/profile` body `Partial<MbaProfileDetails>` → `MbaProfile`. Only the fields sent change (`null` clears).
+  404 not onboarded; 422 empty body, an onboarding field (use PUT) or an invalid value.
 ```ts
-interface MbaProfileInput { targetExam: "cat"; examDate?: string /*YYYY-MM-DD*/; targetPercentile?: number /*0-100*/;
+interface MbaProfileInput extends MbaProfileDetails { targetExam: "cat"; examDate?: string /*YYYY-MM-DD*/; targetPercentile?: number /*0-100*/;
   currentLevel: "beginner" | "intermediate" | "advanced"; weeklyStudyHours: number /*1-80*/; studyDays: number[] /*0=Sun..6*/;
   targetPrograms?: string[];
   targetExams?: ExamId[] | null /* multi-select; de-duplicated, returned in ExamId order; null = CAT only */ }
 interface MbaProfile extends MbaProfileInput { userId: string; createdAt: string; updatedAt: string }
+// Profile 2.0: entered once, reused (dashboard phase, interview prefill, TMAY drafts, eligibility / call-predictor prefill).
+interface MbaProfileDetails {
+  catResult?: CatResult | null;
+  class10Percent?: number | null; class12Percent?: number | null; graduationPercent?: number | null; // 0-100, 2 decimals
+  graduationDiscipline?: "engineering" | "commerce" | "science" | "arts" | "management" | "medicine" | "law" | "other" | null;
+  workExMonths?: number | null /* full-time, 0-240 */;
+  category?: "General" | "EWS" | "NC-OBC" | "SC" | "ST" | null /* as EligibilityInput */;
+  gender?: "Male" | "Female" | "Transgender" | null; pwd?: boolean | null }
+// Same names and ranges as EligibilityInput's percentiles; overall required, sections optional; 2 decimals.
+interface CatResult { overall: number; varc?: number | null; dilr?: number | null; qa?: number | null; year?: number | null /* 2015-2100 */ }
 ```
+A future IIM call predictor reads these through `profile.candidate_profile()` (API) / `candidateFromProfile()`
+(website `src/lib/mbaCandidateProfile.ts`): `{ overall, varc, dilr, qa, catYear, class10Percent, class12Percent,
+graduationPercent, graduationDiscipline, workExMonths, category, gender, pwd }`, `null` when not given.
 ### Dashboard
 - `GET /me/dashboard` →
 ```ts
 { profile: MbaProfile | null;
   daysToExam: number | null /* from profile.examDate: 0 on exam day, null once it is over or when unset */;
-  phase: "preparing" | "exam_day" | "awaiting_result";
+  phase: "preparing" | "exam_day" | "awaiting_result" | "calls" | "interviews" | "decisions";
   examDate: string | null /* profile examDate, else the official CAT date */; examDateSource: "profile" | "official" | null;
   examLabel: "CAT" | "your exam" | null /* "your exam" = a profile date that is not the official CAT date */;
   daysSinceExam: number | null /* ≥ 1 after the exam, else null */;
   result: ResultInfo | null /* CAT result line, only when the exam date is the official CAT date */;
+  interviews: { slug: string; name: string; date: string; daysLeft: number }[] /* pending, dated today or later, soonest first, ≤ 5 */;
+  applications: { shortlisted: number; applied: number; calls: number; interviewsDone: number; admits: number; waitlists: number } | null;
   sections: { id: SectionId; attempted: number; correct: number; accuracy: number | null }[];
   totals: { questionsAttempted: number; correct: number; bookmarked: number; mistakesDue: number; mocksCompleted: number };
   recentAttempts: AttemptSummary[]; inProgressAttempt: AttemptSummary | null;
   priorities: { kind: "resume_mock" | "review_mistakes" | "practice_weak_section" | "take_diagnostic" | "daily_challenge"
-      | "check_percentile" | "explore_colleges" | "interview_prep"; title: string; detail: string; href: string }[];  // max 3
+      | "check_percentile" | "explore_colleges" | "interview_prep" | "enter_result" | "check_eligibility" | "tmay"
+      | "track_applications" | "next_interview" | "add_interview_dates" | "live_mock" | "wat_practice" | "decide_offer"
+      | "log_results" | "compare_offers"; title: string; detail: string; href: string }[];  // max 3
   streak: { current: number; lastActiveDate: string | null } }
 interface ResultInfo { expectedText: string /* verbatim from the bulletin, e.g. "Likely by the first week of January 2027" */;
   tentative: boolean; sourceTitle: string | null; sourceUrl: string | null;
   declared: boolean /* a published CAT exam update of kind "result" posted after the exam */; declaredSourceUrl: string | null }
 ```
-Phase (api/mba/phase.py, derived, no manual toggle): before the exam date `preparing`, on it `exam_day`, after it
-`awaiting_result`. The exam date is the profile's `examDate` (any MBA exam), else the official CAT date
-(`data/mba/exams/cat.json`). From exam day on, `priorities` stop suggesting practice: exam day → `check_percentile`;
-after it → `check_percentile` (href `/cat-percentile-predictor`, a public site path), `explore_colleges` (`/mba/colleges`),
-`interview_prep` (`/mba/gdpi`); an in-progress mock (`resume_mock`) still comes first. No result date is invented:
-`result.expectedText` is the bulletin's own wording and `declared` flips only on an admin-posted official update.
+Phase (api/mba/phase.py, derived from data, no manual toggle). The exam date is the profile's `examDate` (any MBA
+exam), else the official CAT date (`data/mba/exams/cat.json`). Before it `preparing`, on it `exam_day`. After it, from
+the student's records (profile `catResult`; shortlist `outcome`s, plus the entry status `interview`/`offer`):
+`interviews` = a WAT/GD/PI call with no interview done and no result; else `decisions` = an interview done or a result
+recorded; else `calls` = CAT result entered or a call recorded; else `awaiting_result`. From exam day on, `priorities`
+are the phase's three (exam day: one), not practice drills; an in-progress mock (`resume_mock`) still comes first:
+- `awaiting_result`: `check_percentile` (`/cat-percentile-predictor`, a public site path; detail quotes the bulletin's
+  result line), `explore_colleges` (`/mba/colleges`), `tmay` (`/mba/gdpi/tmay`); once the result is declared and not
+  entered, `enter_result` (`/mba/dashboard#cat-result`) comes first instead of the estimate.
+- `calls`: `check_eligibility` (with the entered percentile) or `enter_result`, `track_applications` (`/mba/shortlist`), `tmay`.
+- `interviews`: `next_interview` (soonest dated interview) or `add_interview_dates`, `live_mock` (`/mba/gdpi/live`),
+  `wat_practice` (`/mba/gdpi/wat`).
+- `decisions`: `decide_offer` (an admit without a decision) or `log_results`, `compare_offers` (`/mba/colleges`), then
+  `live_mock` if waitlisted, else `track_applications`.
+No result date is invented: `result.expectedText` is the bulletin's own wording and `declared` flips only on an
+admin-posted official update (`mbaExamUpdates`, exam `cat`, kind `result`, published after the exam).
 ### Practice
 - `GET /questions?examId=cat&section=&topic=&year=&slot=&paperId=&source=all|pyq|original&filter=all|unsolved|incorrect|bookmarked&limit=20&cursor=` → `{ questions: QuestionPublic[]; nextCursor: string | null }`
   Each returned question also has `bookmarked: boolean`. `accuracy` fields everywhere are fractions 0–1.
@@ -543,7 +574,8 @@ interface ApplicationDocument { id: string; itemId: string; fileName: string; co
 ### Admission outcomes 🔒 (`mbaStudent`; aggregate 🛡)
 Stored on the shortlist entry as `outcome` (`PUT /me/shortlist/{slug}` keeps it).
 ```ts
-interface Outcome { applied: { date: string | null } | null; shortlisted: { date: string | null } | null /* WAT / GD / PI call */;
+interface Outcome { applied: { date: string | null } | null;
+  shortlisted: { date: string | null; interviewDate?: string | null /* the WAT / GD / PI day; may be upcoming */ } | null /* call */;
   interviewDone: { date: string | null } | null; result: { value: "admit" | "waitlist" | "reject"; date: string | null } | null;
   decision: { value: "accepted" | "declined"; date: string | null } | null }   // null = stage not reached
 interface OutcomeFunnel { applications: number /* shortlisted institutes */; applied: number; shortlisted: number; interviewDone: number;
@@ -551,7 +583,9 @@ interface OutcomeFunnel { applications: number /* shortlisted institutes */; app
 ```
 - `PUT /me/applications/{slug}/outcome` body `Outcome` (full replace; omitted = null) → `Application`. 422: a call / result
   without `applied`, `interviewDone` without `shortlisted`, a `decision` without an admit, dates not YYYY-MM-DD, in the
-  future (India time) or out of stage order, unknown fields. 404 not shortlisted. Same value writes nothing.
+  future (India time) or out of stage order, unknown fields. `shortlisted.interviewDate` is the exception to "not in the
+  future": any day within a year of today (either side), not before the call date. It feeds the dashboard's
+  `interviews`, the `interviews` phase and the `interview_upcoming` notification. 404 not shortlisted. Same value writes nothing.
 - 🛡 `GET /admin/application-outcomes` (capability `analytics`) → `{ colleges: ({ slug; name: string | null; shortName: string | null }
   & Omit<OutcomeFunnel, "applications">)[] /* most applied first */; totals: same shape, slug "all"; generatedAt }`. Anonymous:
   counts only, from every student's shortlist entries that have any recorded stage; no user ids, names or dates.
@@ -578,7 +612,7 @@ interface AdminCounsellorRequest extends CounsellorRequest { userId: string; stu
   notes: { id: string; at: string; by: string /* admin email */; text: string }[] /* newest first, last 200 */;
   updatedBy: string | null; history: { at: string; by: string /* "student" or admin email */; summary: string }[] /* last 50 */ }
 interface SharedStudentData { profile: { targetExam: string; examDate: string | null; targetPercentile: number | null; currentLevel: string;
-    weeklyStudyHours: number; targetPrograms: string[] | null } | null;
+    weeklyStudyHours: number; targetPrograms: string[] | null } & MbaProfileDetails /* Profile 2.0, null when not given */ | null;
   shortlist: { slug: string; status: string; deadline: string | null }[] /* student's private notes are never shared */;
   mocksSubmitted: number; recentMocks: { title: string; submittedAt: string | null; score: number | null; maxScore: number | null;
     sections: { id: string; score: number | null; maxScore: number | null; accuracy: number | null }[] }[] /* newest 5 */ }
@@ -686,6 +720,35 @@ interface GdpiSessionSummary { id; kind; status; title; focus: string | null; an
   words/min from the recording length). Same shared daily AI quota (checked before transcription, counted once on
   success) → same response as `/answers`. 415 not audio; 413 too large; 422 empty/too short a recording, transcript under
   20 characters, or a WAT session; 404 / 409 / 429 / 503 as for `/answers`.
+
+## Interview answers: "Tell me about yourself" / "Why MBA" 🔒 (`mbaStudent`)
+`kind` is `tmay` or `why_mba` (404 otherwise). Stored in `mbaInterviewAnswers/{userId}_{kind}`.
+- The AI drafts from Profile 2.0 (`graduationDiscipline`, `workExMonths`, `targetPrograms`) plus the student's own
+  `notes`; it never invents facts — missing specifics become `[placeholders]` — and is never sent CAT scores,
+  category or gender. Drafts and rehearsals share the daily AI quota (`MBA_AI_DAILY_LIMIT`, `mbaAiUsage`) with the
+  tutor, GDPI feedback and the live interview; only successful ones count. No `OPENAI_API_KEY` → 503.
+- Length: estimated at 140 words a minute against a 60–90 second target (`length.status` short / ok / long); a
+  rehearsal uses the real recording length instead.
+```ts
+interface AnswerVersion { id: string; text: string; source: "ai" | "edited"; basedOn: string | null;
+  length: { words: number; estimatedSeconds: number; status: "short" | "ok" | "long" }; placeholders: string[]; createdAt: string }
+interface Rehearsal { at: string; versionId: string | null; durationSeconds: number; wordsPerMinute: number; fillerCount: number;
+  lengthStatus: "short" | "ok" | "long"; coverage: number | null /* % of the script's 4+-letter words said */ }
+interface AnswerSet { kind: "tmay" | "why_mba"; label: string; notes: string | null;
+  versions: AnswerVersion[] /* newest first, ≤ 20 */; rehearsals: Rehearsal[] /* newest first, ≤ 20 */; updatedAt: string | null }
+```
+- `GET /me/interview-answers` → `{ items: AnswerSet[] /* tmay, why_mba */; lengthGuide: { wordsPerMinute: 140; minSeconds: 60;
+  maxSeconds: 90 }; profileFieldsUsed: string[]; remainingToday: number }`
+- `POST /me/interview-answers/{kind}/draft` body `{ notes?: string (≤1500) }` → `{ set: AnswerSet; version: AnswerVersion;
+  remainingToday }`. Saves the notes and the draft as a new version (`source: "ai"`). 409 not onboarded; 429 daily AI
+  limit; 503 AI not configured, unavailable, or an unusable draft (not counted).
+- `POST /me/interview-answers/{kind}/versions` body `{ text: string (20-3000 after trimming); basedOn?: string }` →
+  `AnswerSet`. No AI. Text identical to the latest version adds nothing. 422 too short/long.
+- `POST /me/interview-answers/{kind}/rehearsals?durationSeconds=&versionId=` body = raw audio (as the GDPI voice
+  answer: webm/ogg/mp4/m4a/mp3/wav, ≤ 4 MB, 3–185 s) → `{ rehearsal: Rehearsal & { pace; fillers: {word; count}[];
+  notes: string[]; transcript: string }; set: AnswerSet; remainingToday }`. Compared with `versionId` (default: the
+  latest version). The audio is transcribed once and discarded; the transcript is returned, not stored — only the
+  numbers are kept. 404 unknown version, 413/415/422 as the GDPI voice answer, 429, 503.
 
 ## Live AI interview 🔒 (`mbaStudent`)
 A conversational mock personal interview. The opening question is fixed; every later question is written by an AI
@@ -831,7 +894,10 @@ Computed on each request from real state (no cron): `resume_mock` (in-progress a
 today), `plan_overdue` (pending tasks from earlier this week), `mistakes_due`, `cat_countdown` (30/14/7/1 day
 milestones and exam day; profile date, else official; says "your exam" for a non-CAT profile date; stops after exam day),
 `exam_done` (ONE note, id `exam-done-{examDate}`, dated the day after the exam and listed for 45 days or until the CAT result
-is declared: the bulletin's result wording for CAT, and that the plan switched to interview prep), `shortlist_deadline` (shortlist deadline within 7 days, not
+is declared: the bulletin's result wording for CAT, and that the plan switched to interview prep), `result_entry` (once
+the CAT result is declared and the profile has no `catResult`; id `cat-result-entry-{examDate}`, href
+`/mba/dashboard#cat-result`; gone once entered), `interview_upcoming` (each pending interview with an `interviewDate`
+in the next 7 days; id `interview-{slug}-{date}`, href `/mba/gdpi/tmay`), `shortlist_deadline` (shortlist deadline within 7 days, not
 declined/offer), `new_mock` (paper `publishedAt` within 14 days and not attempted), `counsellor_update` (the latest
 admin-made change on each of the student's counsellor requests — assignment or status — within 30 days; id changes
 with each update; href `/mba/shortlist#counsellor`), `doubt_reply` (newest visible reply by someone else on each thread the
@@ -841,7 +907,7 @@ update published in the last 30 days for one of the student's target exams; id `
 ```ts
 interface MbaNotification { id: string /* stable while the condition lasts; day-scoped ones change daily */;
   kind: "plan_today" | "plan_overdue" | "mistakes_due" | "resume_mock" | "cat_countdown" | "shortlist_deadline" | "new_mock"
-    | "counsellor_update" | "doubt_reply" | "support_reply" | "exam_update" | "exam_done";
+    | "counsellor_update" | "doubt_reply" | "support_reply" | "exam_update" | "exam_done" | "result_entry" | "interview_upcoming";
   title: string; detail: string; href: string /* in-app path */; at: string /* ISO */; unread: boolean }
 ```
 - `GET /me/notifications` → `{ items: MbaNotification[] /* unread first, newest first */; unreadCount: number; lastSeenAt: string | null }`
@@ -1128,7 +1194,7 @@ interface AdminExamUpdate extends ExamUpdate { status: "draft" | "published"; cr
 ## Delete my MBA data 🔒 (`mbaStudent`)
 - `POST /me/data/delete` body `{ confirm: "DELETE" }` → `{ deleted: Record<collection, number>; anonymised: { mbaQuestionReports: number; mbaDoubts: number }; completedAt }`.
   Deletes every document of the caller in `mbaAttempts`, `mbaAttemptAnalyses`, `mbaQuestionStats`, `mbaStudyTasks`,
-  `mbaAiUsage`, `mbaGdpiSessions`, `mbaLiveInterviews`, `mbaCounsellorRequests`, `mbaDailyResults`, `mbaLeaderboardPrefs`,
+  `mbaAiUsage`, `mbaGdpiSessions`, `mbaLiveInterviews`, `mbaInterviewAnswers`, `mbaCounsellorRequests`, `mbaDailyResults`, `mbaLeaderboardPrefs`,
   `mbaNotificationState`, `mbaShortlists`, `mbaProfiles`, `mbaCoachChats`, `mbaSyllabusProgress`, `mbaApplicationDocs` (uploaded files first, then their records). Question reports are kept for content quality but anonymised
   (moved to a random id, `userId` and rate-limit fields removed). Also deletes `mbaGroupMembers`, `mbaCommunityUsage` and
   `mbaSupportTickets`; in `mbaDoubts` threads (which hold other students' answers) the student is anonymised: their posts

@@ -36,6 +36,7 @@ from api.db.firebase import DB_TIMEOUT
 from . import doc_store
 from .admin_roles import support_admin as content_admin  # MBA "support" capability (admin_roles.py)
 from .deps import student
+from .models import CatResult
 from .profile import load_profile
 from .program_models import SLUG_RE
 from .store import ATTEMPTS, get_doc, iso, local_date, occ_update, parse_iso, query_eq, stream_all, utcnow
@@ -200,6 +201,16 @@ class SharedProfile(BaseModel):
     currentLevel: str
     weeklyStudyHours: float
     targetPrograms: list[str] | None
+    # Profile 2.0 (only when the student shares): what a counsellor needs for shortlisting and interview prep.
+    catResult: CatResult | None = None
+    class10Percent: float | None = None
+    class12Percent: float | None = None
+    graduationPercent: float | None = None
+    graduationDiscipline: str | None = None
+    workExMonths: int | None = None
+    category: str | None = None
+    gender: str | None = None
+    pwd: bool | None = None
 
 
 class SharedShortlistItem(BaseModel):

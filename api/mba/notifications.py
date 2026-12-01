@@ -20,6 +20,7 @@ from . import phase as season
 from .attempts import user_attempts
 from .community import student_notifications as doubt_notifications
 from .counsellor_requests import student_notifications as counsellor_notifications
+from .dashboard import application_states
 from .deps import student
 from .exam_updates import cat_result_update
 from .exam_updates import student_notifications as exam_update_notifications
@@ -41,7 +42,9 @@ POST_EXAM_WINDOW_DAYS = 45  # the one "exam done" note stays listed this long (o
 MAX_DISMISSED = 200
 
 Kind = Literal["plan_today", "plan_overdue", "mistakes_due", "resume_mock", "cat_countdown", "shortlist_deadline", "new_mock",
-               "counsellor_update", "doubt_reply", "support_reply", "exam_update", "exam_done"]
+               "counsellor_update", "doubt_reply", "support_reply", "exam_update", "exam_done", "result_entry",
+               "interview_upcoming"]
+INTERVIEW_WINDOW_DAYS = 7
 
 
 class Notification(BaseModel):
@@ -113,6 +116,33 @@ def _exam_done(timeline: season.ExamTimeline, today: date, result: dict[str, Any
             "href": "/mba/dashboard", "at": _day_start(exam + timedelta(days=1))}
 
 
+def _result_entry(timeline: season.ExamTimeline, result: dict[str, Any] | None, profile: dict[str, Any] | None,
+                  declared_at: datetime | None) -> dict[str, Any] | None:
+    """Once the CAT result is officially out: one nudge to enter it, gone as soon as it is entered."""
+    if not result or not result["declared"] or isinstance((profile or {}).get("catResult"), dict):
+        return None
+    return {"id": f"cat-result-entry-{timeline.exam_date.isoformat()}", "kind": "result_entry",
+            "title": "CAT results are out: add your percentile",
+            "detail": "Enter it once. Colleges, interview prep and your counsellor use it from then on.",
+            "href": "/mba/dashboard#cat-result", "at": declared_at or _day_start(timeline.exam_date + timedelta(days=1))}
+
+
+def _interviews(apps: list[season.AppState], today: date) -> list[dict[str, Any]]:
+    """One note per upcoming interview in the next week (stable id per institute and date)."""
+    items = []
+    for app in season.upcoming_interviews(today, apps):
+        left = (app.interview_date - today).days
+        if left > INTERVIEW_WINDOW_DAYS:
+            break
+        when = "today" if left == 0 else ("tomorrow" if left == 1 else f"in {left} days")
+        items.append({"id": f"interview-{app.slug}-{app.interview_date.isoformat()}", "kind": "interview_upcoming",
+                      "title": f"{app.name} interview {when}",
+                      "detail": "Rehearse 'Tell me about yourself' and take one live AI mock before the day.",
+                      "href": "/mba/gdpi/tmay",
+                      "at": _day_start(app.interview_date - timedelta(days=INTERVIEW_WINDOW_DAYS))})
+    return items
+
+
 def compute(db: SafeFirestore, user: CurrentUser) -> list[dict[str, Any]]:
     bank = get_bank(db)
     now = utcnow()
@@ -156,9 +186,13 @@ def compute(db: SafeFirestore, user: CurrentUser) -> list[dict[str, Any]]:
         if countdown:
             items.append(countdown)
     elif timeline:
-        done = _exam_done(timeline, today, season.result_info(timeline, cat_result_update(db, timeline)))
-        if done:
-            items.append(done)
+        declared = cat_result_update(db, timeline)
+        result = season.result_info(timeline, declared)
+        for item in (_exam_done(timeline, today, result),
+                     _result_entry(timeline, result, profile, parse_iso((declared or {}).get("publishedAt")))):
+            if item:
+                items.append(item)
+    items.extend(_interviews(application_states(db, user.user_id), today))
 
     shortlist = (get_doc(db, SHORTLISTS, user.user_id) or {}).get("items")
     institutes = known_institutes(db) if isinstance(shortlist, dict) and shortlist else {}

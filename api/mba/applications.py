@@ -9,7 +9,8 @@ Official application dates come from the bundled data files (``data/mba/{college
 Documents uploaded against a checklist item live in Storage + ``mbaApplicationDocs`` (doc_store.py); every document
 write answers with the refreshed ``Application``. Admission outcomes (applied → WAT/PI call → interview → admit /
 waitlist / reject → accepted / declined, each with an optional date) are stored on the entry as ``outcome``; Admin
-gets anonymous per-institute counts only (``GET /admin/application-outcomes``).
+gets anonymous per-institute counts only (``GET /admin/application-outcomes``). Stage dates are past or today; the
+call's ``interviewDate`` (the WAT / GD / PI day) may also be upcoming, within a year.
 """
 
 from __future__ import annotations
@@ -90,6 +91,7 @@ class ChecklistItem(BaseModel):
 OutcomeResult = Literal["admit", "waitlist", "reject"]
 OutcomeDecision = Literal["accepted", "declined"]
 STAGES = ("applied", "shortlisted", "interviewDone")
+INTERVIEW_DAYS_AHEAD = 366
 
 
 class StageMark(BaseModel):
@@ -101,6 +103,17 @@ class StageMark(BaseModel):
     @classmethod
     def _day(cls, value: str | None) -> str | None:
         return _outcome_day(value)
+
+
+class CallMark(StageMark):
+    """A WAT / GD / PI call. ``interviewDate`` is the day of the interview itself and may be in the future."""
+
+    interviewDate: str | None = None  # YYYY-MM-DD, optional, up to a year ahead
+
+    @field_validator("interviewDate")
+    @classmethod
+    def _interview(cls, value: str | None) -> str | None:
+        return _interview_day(value)
 
 
 class ResultMark(StageMark):
@@ -117,7 +130,7 @@ class Outcome(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     applied: StageMark | None = None
-    shortlisted: StageMark | None = None    # called for WAT / GD / PI
+    shortlisted: CallMark | None = None     # called for WAT / GD / PI
     interviewDone: StageMark | None = None  # WAT / GD / PI done
     result: ResultMark | None = None        # admit / waitlist / reject
     decision: DecisionMark | None = None    # student accepted / declined an admit
@@ -264,6 +277,18 @@ def _outcome_day(value: str | None) -> str | None:
     return value
 
 
+def _interview_day(value: str | None) -> str | None:
+    if value is None or value == "":
+        return None
+    if not DATE_RE.match(value):
+        raise ValueError("dates must be YYYY-MM-DD")
+    day = date.fromisoformat(value)
+    today = local_date()
+    if (day - today).days > INTERVIEW_DAYS_AHEAD or (today - day).days > INTERVIEW_DAYS_AHEAD:
+        raise ValueError("the interview date must be within a year of today")
+    return value
+
+
 # ---------------------------------------------------------------- official dates (bundled data)
 def _date(value: Any, month_ok: bool = True) -> str | None:
     if not isinstance(value, str):
@@ -323,9 +348,18 @@ def _mark(raw: Any, values: tuple[str, ...] | None = None) -> dict[str, Any] | N
     return {"value": raw["value"], "date": day} if raw.get("value") in values else None
 
 
+def _call_mark(raw: Any) -> dict[str, Any] | None:
+    mark = _mark(raw)
+    if mark is None:
+        return None
+    interview = raw.get("interviewDate")
+    return {**mark, "interviewDate": interview if isinstance(interview, str) and DATE_RE.match(interview) else None}
+
+
 def _outcome(raw_entry: dict[str, Any]) -> dict[str, Any]:
     raw = raw_entry.get("outcome") if isinstance(raw_entry.get("outcome"), dict) else {}
     out = {stage: _mark(raw.get(stage)) for stage in STAGES}
+    out["shortlisted"] = _call_mark(raw.get("shortlisted"))
     out["result"] = _mark(raw.get("result"), ("admit", "waitlist", "reject"))
     out["decision"] = _mark(raw.get("decision"), ("accepted", "declined"))
     out["updatedAt"] = raw.get("updatedAt") if isinstance(raw.get("updatedAt"), str) else None
@@ -648,6 +682,9 @@ def _check_outcome(body: Outcome) -> None:
              if m is not None and m.date]
     if chain != sorted(chain):
         problems.append("stage dates must be in order")
+    call = body.shortlisted
+    if call and call.date and call.interviewDate and call.interviewDate < call.date:
+        problems.append("the interview date can't be before the call date")
     if problems:
         raise HTTPException(422, "Can't save: " + "; ".join(problems) + ".")
 

@@ -6,7 +6,7 @@ import pytest
 from api.mba import dashboard, notifications, phase, planner
 from api.mba.planner import PlanInputs, build_week_plan, interview_day
 
-from .conftest import USER, at
+from .conftest import at
 
 CAT = date(2026, 11, 29)  # data/mba/exams/cat.json
 PROFILE = {"targetExam": "cat", "currentLevel": "intermediate", "weeklyStudyHours": 10, "studyDays": [1, 2, 3, 4, 5, 6],
@@ -68,7 +68,7 @@ def test_dashboard_after_the_exam_is_not_stuck_on_zero(api, db, monkeypatch):
     assert out["phase"] == "awaiting_result"
     assert out["daysToExam"] is None and out["daysSinceExam"] == 2 and out["examDate"] == "2026-11-29"
     assert out["result"]["expectedText"] == "Likely by the first week of January 2027" and out["result"]["declared"] is False
-    assert [p["kind"] for p in out["priorities"]] == ["check_percentile", "explore_colleges", "interview_prep"]
+    assert [p["kind"] for p in out["priorities"]] == ["check_percentile", "explore_colleges", "tmay"]
     assert out["priorities"][0]["href"] == "/cat-percentile-predictor"
 
 

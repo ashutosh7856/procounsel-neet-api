@@ -1,9 +1,17 @@
 """Where a student is in the MBA admission season, derived from their data (no manual toggle).
 
 The exam date is the profile's ``examDate`` (any MBA exam the student set), else the official CAT date
-(``data/mba/exams/cat.json``). Before it the student is ``preparing``; on it, ``exam_day``; after it,
-``awaiting_result``. Result information is given only for the official CAT date, and only as the bulletin
-states it (``keyDates`` "Result" entry: text + tentative flag) — never as an invented day.
+(``data/mba/exams/cat.json``). Before it the student is ``preparing``; on it, ``exam_day``. After it the phase
+follows the student's own records — the CAT result in the profile and the admission outcomes on the shortlist
+(applications.py):
+
+* ``interviews``  a WAT / GD / PI call with no interview done and no result yet
+* ``decisions``   otherwise, an interview done or a result (admit / waitlist / reject) recorded
+* ``calls``       otherwise, the CAT result entered or a call recorded
+* ``awaiting_result`` otherwise
+
+Result information is given only for the official CAT date, and only as the bulletin states it (``keyDates``
+"Result" entry: text + tentative flag) — never as an invented day.
 
 Pure functions (no I/O, no clock) so every phase is unit-tested; dashboard.py, planner.py and
 notifications.py call them.
@@ -18,8 +26,8 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any, Literal
 
-Phase = Literal["preparing", "exam_day", "awaiting_result"]
-PHASES: tuple[str, ...] = ("preparing", "exam_day", "awaiting_result")
+Phase = Literal["preparing", "exam_day", "awaiting_result", "calls", "interviews", "decisions"]
+PHASES: tuple[str, ...] = ("preparing", "exam_day", "awaiting_result", "calls", "interviews", "decisions")
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -97,12 +105,60 @@ def exam_timeline(profile: dict[str, Any] | None, official: date | None = None) 
     return None
 
 
-def derive_phase(today: date, timeline: ExamTimeline | None) -> Phase:
-    if timeline is None or today < timeline.exam_date:
+@dataclass(frozen=True)
+class AppState:
+    """One shortlisted institute's admission progress, from its ``outcome`` (and the entry's own status)."""
+
+    slug: str
+    name: str
+    applied: bool = False
+    called: bool = False  # WAT / GD / PI call
+    interview_date: date | None = None
+    interview_done: bool = False
+    result: str | None = None  # admit | waitlist | reject
+    decision: str | None = None  # accepted | declined
+
+    @property
+    def interview_pending(self) -> bool:
+        return self.called and not self.interview_done and self.result is None
+
+
+def app_state(slug: str, name: str, outcome: dict[str, Any], status: str | None = None) -> AppState:
+    """From applications._outcome(entry). The shortlist status the student picked ("interview", "offer") counts too."""
+    call = outcome.get("shortlisted") or None
+    result = (outcome.get("result") or {}).get("value")
+    if result is None and status == "offer":
+        result = "admit"
+    return AppState(
+        slug=slug, name=name,
+        applied=outcome.get("applied") is not None or status in ("applied", "interview", "offer"),
+        called=call is not None or status in ("interview", "offer"),
+        interview_date=_day((call or {}).get("interviewDate")),
+        interview_done=outcome.get("interviewDone") is not None,
+        result=result,
+        decision=(outcome.get("decision") or {}).get("value"),
+    )
+
+
+def derive_phase(today: date, timeline: ExamTimeline | None, has_result: bool = False,
+                 apps: tuple[AppState, ...] | list[AppState] = ()) -> Phase:
+    if timeline is not None and today < timeline.exam_date:
         return "preparing"
-    if today == timeline.exam_date:
+    if timeline is not None and today == timeline.exam_date:
         return "exam_day"
-    return "awaiting_result"
+    if any(a.interview_pending for a in apps):
+        return "interviews"
+    if any(a.interview_done or a.result for a in apps):
+        return "decisions"
+    if has_result or any(a.called for a in apps):
+        return "calls"
+    return "awaiting_result" if timeline is not None else "preparing"
+
+
+def upcoming_interviews(today: date, apps: tuple[AppState, ...] | list[AppState]) -> list[AppState]:
+    """Pending interviews with a date today or later, soonest first."""
+    return sorted((a for a in apps if a.interview_pending and a.interview_date and a.interview_date >= today),
+                  key=lambda a: (a.interview_date, a.name))
 
 
 def days_to_exam(today: date, timeline: ExamTimeline | None) -> int | None:
