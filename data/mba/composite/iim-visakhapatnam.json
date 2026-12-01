@@ -1,0 +1,229 @@
+{
+  "slug": "iim-visakhapatnam",
+  "shortName": "IIM Visakhapatnam",
+  "policyBatch": "2026-28",
+  "catYear": 2025,
+  "stage": "shortlisting",
+  "stageLabel": "Phase-2 pre-PI rank list (second shortlist for Personal Interview)",
+  "status": "previous_policy",
+  "statusReason": "No PGP 2027-29 (CAT 2026) admission process was found on 2026-12-01: the official Admission Process / Criteria page (iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra), Important Dates, Admission Phases and Admissions FAQ pages all still describe PGP 2026-28 / CAT 2025; the only 2027-29 material on iimv.ac.in is for the separate PGPMCI programme. This file encodes the 2026-28 policy.",
+  "commonProcess": null,
+  "formulaSummary": "Phase-2 pre-PI score out of 100 = CAT 50 (VARC 18 + DILR 14 + QA 18) + Class 10 (10) + Class 12 (10) + bachelor's (10) + gender diversity (10, female and transgender) + work experience or professional course (10); each component is standardised against the Phase-1 shortlist as max[0, min{wt, wt/2 + ((val-mean)/sd) x wt/6}], so only the work-experience and gender points can be computed by a student; Phase 1 is a CAT 2025 sectional and overall percentile cut-off (General 70/70/70, overall 82).",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "CAT (sectional performance)",
+      "weight": 50,
+      "maxRaw": 50,
+      "poolNormalisation": "Standardised against the qualifying first shortlist: max[0, min{wt, wt/2 + ((val-mean)/sd) x wt/6}].",
+      "components": [
+        {
+          "id": "cat_varc",
+          "label": "CAT VARC",
+          "input": "catVarc",
+          "maxPoints": 18,
+          "rule": {
+            "type": "unknown",
+            "reason": "Points are derived from sectional 'performance' and standardised using the mean and SD of the Phase-1 shortlist; the policy does not say whether percentile or scaled score is used, and the pool statistics are not published."
+          },
+          "computable": false,
+          "note": "Input assumed to be the VARC section result; the policy only says 'performance in each of the three sections'."
+        },
+        {
+          "id": "cat_dilr",
+          "label": "CAT DILR",
+          "input": "catDilr",
+          "maxPoints": 14,
+          "rule": {
+            "type": "unknown",
+            "reason": "Standardised against the Phase-1 shortlist mean and SD (not published); raw measure not specified."
+          },
+          "computable": false,
+          "note": null
+        },
+        {
+          "id": "cat_qa",
+          "label": "CAT QA",
+          "input": "catQa",
+          "maxPoints": 18,
+          "rule": {
+            "type": "unknown",
+            "reason": "Standardised against the Phase-1 shortlist mean and SD (not published); raw measure not specified."
+          },
+          "computable": false,
+          "note": null
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "class10",
+      "label": "10th Board",
+      "weight": 10,
+      "maxRaw": 10,
+      "poolNormalisation": "Percentage divided by the 90th-percentile score of that Board (from two years of CAT applicants), then standardised against the first shortlist.",
+      "components": [
+        {
+          "id": "class10",
+          "label": "Class 10 % (board-adjusted)",
+          "input": "class10",
+          "maxPoints": 10,
+          "rule": {
+            "type": "unknown",
+            "reason": "Needs the board's 90th-percentile score and the shortlist mean and SD, none of which are published."
+          },
+          "computable": false,
+          "note": "If no 10th score exists due to COVID, its weight is redistributed proportionately to the other components."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "class12",
+      "label": "12th Board",
+      "weight": 10,
+      "maxRaw": 10,
+      "poolNormalisation": "Percentage divided by the 90th-percentile score of that Board (from two years of CAT applicants), then standardised against the first shortlist.",
+      "components": [
+        {
+          "id": "class12",
+          "label": "Class 12 % (board-adjusted)",
+          "input": "class12",
+          "maxPoints": 10,
+          "rule": {
+            "type": "unknown",
+            "reason": "Needs the board's 90th-percentile score and the shortlist mean and SD, none of which are published."
+          },
+          "computable": false,
+          "note": "If no 12th score exists due to COVID, its weight is redistributed proportionately to the other components."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "graduation",
+      "label": "Bachelor's",
+      "weight": 10,
+      "maxRaw": 10,
+      "poolNormalisation": "Graduation scores are adjusted within their respective streams, then standardised against the first shortlist.",
+      "components": [
+        {
+          "id": "graduation",
+          "label": "Bachelor's degree % (stream-adjusted)",
+          "input": "graduation",
+          "maxPoints": 10,
+          "rule": {
+            "type": "unknown",
+            "reason": "Stream-wise adjustment and shortlist mean/SD are not published."
+          },
+          "computable": false,
+          "note": "Final-year students: incomplete graduation score as at CAT registration."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "gender",
+      "label": "Diversity (gender)",
+      "weight": 10,
+      "maxRaw": 10,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "gender",
+          "label": "Gender diversity (female and transgender)",
+          "input": "gender",
+          "maxPoints": 10,
+          "rule": {
+            "type": "categorical",
+            "map": {
+              "male": 0,
+              "female": 10,
+              "transgender": 10
+            }
+          },
+          "computable": true,
+          "note": "Policy states 'Diversity = 10 {Gender (Female & Transgender)}'. The general standardisation clause ('normalization or standardization in any component') could in principle also apply; the policy gives no separate scoring, so full weight is assumed for female/transgender candidates."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "workex",
+      "label": "Work experience or professional course",
+      "weight": 10,
+      "maxRaw": 10,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "workex",
+          "label": "Full-time paid post-graduation work experience (months)",
+          "input": "workexMonths",
+          "maxPoints": 10,
+          "rule": {
+            "type": "bands",
+            "bands": [
+              {
+                "lt": 12,
+                "points": 0
+              },
+              {
+                "gte": 12,
+                "lte": 24,
+                "slope": 0.625,
+                "intercept": -5
+              },
+              {
+                "gt": 24,
+                "lte": 36,
+                "points": 10
+              },
+              {
+                "gt": 36,
+                "lte": 48,
+                "slope": -0.625,
+                "intercept": 32.5
+              },
+              {
+                "gt": 48,
+                "points": 2.5
+              }
+            ]
+          },
+          "computable": true,
+          "note": "10 - 0.625(24 - x) for 12-24 months and 10 - 0.625(x - 36) for 36-48 months, i.e. 2.5 at 12 m, 10 at 24-36 m, 2.5 above 48 m. Months up to 31 December 2025 in the 2026-28 policy. CA/ICWA/CS/FIAI holders get the higher of this and a standardised professional-course score (not computable)."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [
+    "The Phase-2 standardisation sentence is placed after the interview-consent step and refers to 'Phase-2 shortlisted candidates', while the pre-PI rank list is built from 'Qualified Confirmed Candidates'; the order in which standardisation and the pre-PI ranking happen is not explicit."
+  ],
+  "source": {
+    "kind": "official",
+    "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
+    "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+    "year": 2025,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "The first shortlist of candidates is based on candidates securing minimum section-wise and aggregate percentile scores in the CAT 2025. Candidates obtaining a positive (greater than zero) raw score in all sections of CAT 2025 will only be considered.",
+      "Category Sec 1 (VARC) Sec 2 (DILR) Sec 3 (QA) Overall General 70 70 70 82 EWS 63 63 63 72 NC-OBC 63 63 63 72 SC 40 40 40 50 ST 30 30 30 40 PwD 30 30 30 40",
+      "the candidates' percentage scores in the 10th and 12th Board exams are initially adjusted by dividing each such score by the 90th percentile score obtained in that Board. The database of 10th and 12th scores of all CAT applicants of the past two years is used for identifying the 90th percentile score for each 10th and 12th Board, for this purpose.",
+      "In cases where candidates lack a 10th and/or 12th board score due to COVID, the corresponding component(s) will not be assigned any weightage, and the weights of the remaining components will be proportionately re-allocated.",
+      "The Graduation scores are adjusted within their respective streams.",
+      "For candidates who have completed any of the above-mentioned professional courses and also possess work experience, the higher of the two—work experience score or professional course score—will be considered under the common parameter i.e., 'Work experience'.",
+      "Score for Work Experience = 0 , if x < 12 = 10 -0.625(24-x), if 12 ≤ x ≤24 = 10, if 24 < x ≤36 = 10-0.625 (x-36), if 36 < x ≤ 48 = 2.5 if x > 48",
+      "is the months of work experience up to December 31, 2025, as captured in the IIMV PGP application form.",
+      "For all Qualified Confirmed Candidates, the weights for the six components are fixed as: CAT = 50",
+      "Board = 10 12",
+      "Board = 10 Bachelors = 10 Diversity = 10 {Gender (Female & Transgender)} Work Experience = 10",
+      "The 50 points for CAT are derived from the performance in each of the three sections as follows: Verbal and Reading Comprehension (VARC) – 18 points, Data Interpretation and Logical Reasoning (DILR) – 14 points, and Quantitative Aptitude (QA) – 18 points.",
+      "is used to prepare a pre-PI rank list based on which a second shortlist of candidates is prepared, for an assessment through Personal Interview.",
+      "For all Phase-2 shortlisted candidates, normalization or standardization in any component stated above is carried out using the following formula. All standardization is done with reference to the qualifying first shortlist. The standardized score (truncated between 0 and the weight (wt)) is computed from the raw score (val) as follows: Max [0, min {wt, wt/2 + ((val-mean)/sd) * wt/6}]."
+    ]
+  },
+  "extraSources": []
+}

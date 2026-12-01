@@ -1,0 +1,171 @@
+{
+  "slug": "iim-indore",
+  "shortName": "IIM Indore",
+  "policyBatch": "2027-29",
+  "catYear": 2026,
+  "stage": "shortlisting",
+  "stageLabel": "Stage-II: Shortlist for Personal Interview (PI)",
+  "status": "published",
+  "statusReason": null,
+  "commonProcess": null,
+  "formulaSummary": "Composite Score (out of 100) = 10 x normalised Class 10 score + 25 x normalised Class 12 score [(Z candidate - Z min)/(Z max - Z min)] + 16 x (VARC score / highest VARC score) + 16 x (DILR score / highest DILR score) + 23 x (QA score / highest QA score) + Diversity Factor (7) + Work Experience (0-3); category-wise merit lists after the Table 1 percentile cut-offs.",
+  "parts": [
+    {
+      "id": "academics",
+      "label": "Class 10 and Class 12 scores (normalised)",
+      "weight": 35,
+      "maxRaw": 35,
+      "poolNormalisation": "Each of Class 10 and Class 12 is scored as weight x (Z candidate - Z min)/(Z max - Z min); Z candidate, Z min and Z max are 'computed using the normalisation process', which the policy does not describe further (board/pool-dependent).",
+      "components": [
+        {
+          "id": "class10",
+          "label": "10th Standard / SSC score",
+          "input": "class10",
+          "maxPoints": 10,
+          "rule": {
+            "type": "unknown",
+            "reason": "10 x (Z candidate - Z min)/(Z max - Z min); the Z normalisation process and the pool minimum/maximum are not published."
+          },
+          "computable": false,
+          "note": "Needs the normalised Z values of the applicant pool. All subjects on the marksheet count. If no Class 10 marks (COVID-19), its 10% is split pro rata between CAT sectional scores and Class 12."
+        },
+        {
+          "id": "class12",
+          "label": "12th Standard / HSC score",
+          "input": "class12",
+          "maxPoints": 25,
+          "rule": {
+            "type": "unknown",
+            "reason": "25 x (Z candidate - Z min)/(Z max - Z min); the Z normalisation process and the pool minimum/maximum are not published."
+          },
+          "computable": false,
+          "note": "Needs the normalised Z values of the applicant pool. All subjects on the marksheet count. If no Class 12 marks (COVID-19), its 25% is split pro rata between CAT sectional scores and Class 10."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "cat",
+      "label": "CAT 2026 sectional scores",
+      "weight": 55,
+      "maxRaw": 55,
+      "poolNormalisation": "Each section uses the candidate's score divided by the highest score in that section (Candidate's Score in VARC / Highest Score in VARC, etc.).",
+      "components": [
+        {
+          "id": "cat_varc",
+          "label": "CAT VARC score",
+          "input": "catScaledVarc",
+          "maxPoints": 16,
+          "rule": {
+            "type": "unknown",
+            "reason": "16 x (candidate's VARC score / highest score in VARC); the highest VARC score is not known to the student."
+          },
+          "computable": false,
+          "note": "The policy uses the sectional score, not the percentile."
+        },
+        {
+          "id": "cat_dilr",
+          "label": "CAT DILR score",
+          "input": "catScaledDilr",
+          "maxPoints": 16,
+          "rule": {
+            "type": "unknown",
+            "reason": "16 x (candidate's DILR score / highest score in DILR); the highest DILR score is not known to the student."
+          },
+          "computable": false,
+          "note": "The policy uses the sectional score, not the percentile."
+        },
+        {
+          "id": "cat_qa",
+          "label": "CAT QA score",
+          "input": "catScaledQa",
+          "maxPoints": 23,
+          "rule": {
+            "type": "unknown",
+            "reason": "23 x (candidate's QA score / highest score in QA); the highest QA score is not known to the student."
+          },
+          "computable": false,
+          "note": "The policy uses the sectional score, not the percentile."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "diversity",
+      "label": "Diversity Factor (DF)",
+      "weight": 7,
+      "maxRaw": 7,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "diversity_factor",
+          "label": "Diversity Factor (DF)",
+          "input": "other",
+          "maxPoints": 7,
+          "rule": {
+            "type": "unknown",
+            "reason": "Table 2 lists 'Diversity Factor (DF) 7' but does not say which diversity (gender, academic or other) earns the points or how they are awarded."
+          },
+          "computable": false,
+          "note": "Only the maximum of 7 is published."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "workex",
+      "label": "Work Experience (WE)",
+      "weight": 3,
+      "maxRaw": 3,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "workex",
+          "label": "Work Experience (WE)",
+          "input": "workexMonths",
+          "maxPoints": 3,
+          "rule": {
+            "type": "unknown",
+            "reason": "Table 2 gives 'Work Experience (WE) 0-3' with no month bands or formula."
+          },
+          "computable": false,
+          "note": "Only the 0-3 range is published."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [],
+  "source": {
+    "kind": "official",
+    "title": "IIM Indore - Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants",
+    "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+    "year": 2026,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "2027-29 Batch Admission Procedure for CAT 2026 Applicants",
+      "A sufficient number of candidates for PI for each category (General, EWS, NC-OBC, SC, ST and PwD) will be shortlisted using the merit list generated based on Composite Score (CS) as mentioned in Table 2.",
+      "10th Standard/ SSC Score** 10 * 𝑍𝑐𝑎𝑛𝑑𝑖𝑑𝑎𝑡𝑒−𝑍𝑚𝑖𝑛",
+      "12th Standard/ HSC Score*** 25 * 𝑍𝑐𝑎𝑛𝑑𝑖𝑑𝑎𝑡𝑒−𝑍𝑚𝑖𝑛",
+      "𝑍𝑚𝑎𝑥−𝑍𝑚𝑖𝑛",
+      "𝐶𝑎𝑛𝑑𝑖𝑑𝑎𝑡𝑒'𝑠 𝑆𝑐𝑜𝑟𝑒 𝑖𝑛 𝑉𝐴𝑅𝐶 VARC: 16 * 𝐻𝑖𝑔ℎ𝑒𝑠𝑡 𝑆𝑐𝑜𝑟𝑒 𝑖𝑛 𝑉𝐴𝑅𝐶",
+      "𝐶𝑎𝑛𝑑𝑖𝑑𝑎𝑡𝑒'𝑠 𝑆𝑐𝑜𝑟𝑒 𝑖𝑛 𝐷𝐼𝐿𝑅 CAT 2026 Sectional Scores DILR: 16 * 𝐻𝑖𝑔ℎ𝑒𝑠𝑡 𝑆𝑐𝑜𝑟𝑒 𝑖𝑛 𝐷𝐼𝐿𝑅",
+      "𝐶𝑎𝑛𝑑𝑖𝑑𝑎𝑡𝑒'𝑠 𝑆𝑐𝑜𝑟𝑒 𝑖𝑛 𝑄𝐴 QA: 23 * 𝐻𝑖𝑔ℎ𝑒𝑠𝑡 𝑆𝑐𝑜𝑟𝑒 𝑖𝑛 𝑄𝐴",
+      "Diversity Factor (DF) 7 Work Experience (WE) 0-3 Composite Score = Sum of the above Scores",
+      "Note: Z candidate, Z min, Z max for 10th Standard/ SSC Score and 12th Standard/ HSC Score are computed using the normalisation process.",
+      "the weightage allocated for this component (10%) shall be split between the CAT 2026 Sectional Scores and 12th Standard/ HSC Score on a pro rata basis.",
+      "the weightage allocated for this component (25%) shall be split between the CAT 2026 Sectional Scores and the 10th Standard/ SSC Score on a pro rata basis.",
+      "The percentage of marks obtained in Class X and Class XII would be the aggregate marks of all subjects that appear in the marks sheet or grade sheet, irrespective of whether the Board considers them for the calculation of the percentage.",
+      "Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+      "General 80.00 80.00 80.00 90.00",
+      "EWS 80.00 80.00 80.00 90.00",
+      "NC-OBC 70.00 70.00 70.00 80.00",
+      "SC 55.00 55.00 55.00 60.00",
+      "ST 40.00 40.00 40.00 45.00",
+      "PwD 40.00 40.00 40.00 45.00"
+    ]
+  },
+  "extraSources": []
+}

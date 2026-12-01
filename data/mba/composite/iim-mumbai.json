@@ -1,0 +1,55 @@
+{
+  "slug": "iim-mumbai",
+  "shortName": "IIM Mumbai",
+  "policyBatch": "2026-28",
+  "catYear": 2025,
+  "stage": "shortlisting",
+  "stageLabel": "Stage II: Shortlisting for Personal Interview (PI)",
+  "status": "previous_policy",
+  "statusReason": "No 2027-29 (CAT 2026) MBA admission policy found on 2026-12-01: the iimmumbai.ac.in/admissions page still links only admission-policy-2026-MBA.pdf (and older 2024/2025 files); guessed URLs admission-policy-2027-MBA.pdf under /admissions/assets/ and /admission-2027/assets/ return 404. Using the 2026-28 (CAT 2025) policy.",
+  "commonProcess": null,
+  "formulaSummary": "After the Stage I minimum sectional and overall CAT percentiles, PI calls are made on CAT score alone (100%), category-wise; academics and work experience (APWE) count only in final selection (CAT 60, PI 20, APWE 20).",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "CAT 2025 score",
+      "weight": 100,
+      "maxRaw": 100,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "cat_total",
+          "label": "CAT overall (score)",
+          "input": "catOverall",
+          "maxPoints": 100,
+          "rule": {
+            "type": "linear",
+            "factor": 1
+          },
+          "computable": true,
+          "note": "The policy says shortlisting is 'based on their CAT 2025 score' without saying scaled score or percentile. Overall percentile is a monotonic function of the overall scaled score, so ranking by percentile gives the same order; percentile is used here as the input. Ranking is within the reservation category, after the Table 1 sectional/overall minimums."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [],
+  "source": {
+    "kind": "official",
+    "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
+    "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+    "year": 2025,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "Admission Policy for the MBA Programme (Batch 2026-2028)",
+      "Candidates will be shortlisted based on CAT 2025 score and concerned reservation category.",
+      "In Stage I, candidates meeting the minimum requirements on both section-wise and overall percentiles in CAT 2025 as given in Table 1 will be shortlisted for consideration in Stage II:",
+      "From the candidates satisfying the criteria of Stage-I, shortlisted candidates will be called for Personal Interview (PI) based on their CAT 2025 score along with sectional cut offs considering their reservation category.",
+      "For the candidates who have appeared for the PI, a composite score for final selection will be derived using the parameters and the corresponding weights listed in Table 2, 3, 4, 5, 6, and 7.",
+      "CAT 2025 Score 60 Personal Interview (PI) 20 Academic Performance & Work Experience Score 20"
+    ]
+  },
+  "extraSources": []
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "iim-bangalore",
+  "shortName": "IIM Bangalore",
+  "policyBatch": "2027-29",
+  "catYear": 2026,
+  "stage": "shortlisting",
+  "stageLabel": "Pre-PI score for the shortlist for Personal Interview (PI) and Written Ability Test (WAT)",
+  "status": "published",
+  "statusReason": null,
+  "commonProcess": null,
+  "formulaSummary": "Pre-PI score (out of 100) = CAT 55 (VARC 19 + DILR 21 + QA 15) + Class 10 score 10 + Class 12 score 10 + bachelor's score 10 + work experience / professional course 10 + gender diversity 5; academic (and professional-course) scores are standardised against the applicant pool as max[0, min{wt, wt/2 + ((val - mean)/sd) x wt/6}]; work experience = 10x/36 for 0 < x < 36 months and 10 for 36+ months (higher of work experience and professional-course score). Only candidates who clear the sectional/overall CAT percentile minimums and have a positive raw score in every CAT 2026 section are scored.",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "CAT 2026 (section-wise)",
+      "weight": 55,
+      "maxRaw": 55,
+      "poolNormalisation": "The policy says the standardized score for 'all components mentioned above' is Max [0, min {wt, wt/2 + ((val-mean) / sd) * wt / 6}] (val = raw score, mean/sd over candidates); it does not say explicitly whether the CAT section scores are standardized this way or what CAT measure (raw/scaled/percentile) is used.",
+      "components": [
+        {
+          "id": "cat_varc",
+          "label": "CAT VARC",
+          "input": "catVarc",
+          "maxPoints": 19,
+          "rule": {
+            "type": "unknown",
+            "reason": "Policy gives the 19-point weight but not how a VARC score is converted to points (pool-based standardisation likely)."
+          },
+          "computable": false,
+          "note": "Points scale with the applicant pool (mean/sd), which students cannot know."
+        },
+        {
+          "id": "cat_dilr",
+          "label": "CAT DILR",
+          "input": "catDilr",
+          "maxPoints": 21,
+          "rule": {
+            "type": "unknown",
+            "reason": "Policy gives the 21-point weight but not how a DILR score is converted to points (pool-based standardisation likely)."
+          },
+          "computable": false,
+          "note": "Points scale with the applicant pool (mean/sd), which students cannot know."
+        },
+        {
+          "id": "cat_qa",
+          "label": "CAT QA",
+          "input": "catQa",
+          "maxPoints": 15,
+          "rule": {
+            "type": "unknown",
+            "reason": "Policy gives the 15-point weight but not how a QA score is converted to points (pool-based standardisation likely)."
+          },
+          "computable": false,
+          "note": "Points scale with the applicant pool (mean/sd), which students cannot know."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "academics",
+      "label": "Class 10, Class 12 and bachelor's scores",
+      "weight": 30,
+      "maxRaw": 30,
+      "poolNormalisation": "Each score is standardized: Max [0, min {wt, wt/2 + ((val-mean) / sd) * wt / 6}], where val is the raw score and mean/sd are over the candidate pool.",
+      "components": [
+        {
+          "id": "class10",
+          "label": "10th board score",
+          "input": "class10",
+          "maxPoints": 10,
+          "rule": {
+            "type": "unknown",
+            "reason": "Standardized: Max [0, min {wt, wt/2 + ((val-mean) / sd) * wt / 6}]; mean and sd not published."
+          },
+          "computable": false,
+          "note": "Standardized against the pool. If no Class 10 marks (COVID), the weight is redistributed to other components."
+        },
+        {
+          "id": "class12",
+          "label": "12th board score",
+          "input": "class12",
+          "maxPoints": 10,
+          "rule": {
+            "type": "unknown",
+            "reason": "Standardized: Max [0, min {wt, wt/2 + ((val-mean) / sd) * wt / 6}]; mean and sd not published."
+          },
+          "computable": false,
+          "note": "Standardized against the pool. If no Class 12 marks (COVID), the weight is redistributed to other components."
+        },
+        {
+          "id": "graduation",
+          "label": "Bachelor's score",
+          "input": "graduation",
+          "maxPoints": 10,
+          "rule": {
+            "type": "unknown",
+            "reason": "Standardized: Max [0, min {wt, wt/2 + ((val-mean) / sd) * wt / 6}]; mean and sd not published."
+          },
+          "computable": false,
+          "note": "Standardized against the pool. Intermediate scores used only if the final score is pending."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "workex",
+      "label": "Work experience / professional course",
+      "weight": 10,
+      "maxRaw": 10,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "workex",
+          "label": "Work experience (months up to July 2026)",
+          "input": "workexMonths",
+          "maxPoints": 10,
+          "rule": {
+            "type": "bands",
+            "bands": [
+              {
+                "gt": 0,
+                "lt": 36,
+                "slope": 0.2777777778,
+                "intercept": 0
+              },
+              {
+                "gte": 36,
+                "points": 10
+              }
+            ]
+          },
+          "computable": true,
+          "note": "Policy formula: 10x/36 if 0 < x < 36, 10 if x >= 36 (x = months up to July 2026; internships/articleship/unpaid work excluded). CA/ICWA/CS holders (final completed) get a standardized professional-course score instead if higher - the higher of the two counts, and that score is not computable. The policy does not state whether this work-experience score is itself standardized."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "gender",
+      "label": "Gender diversity",
+      "weight": 5,
+      "maxRaw": 5,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "gender",
+          "label": "Gender diversity",
+          "input": "gender",
+          "maxPoints": 5,
+          "rule": {
+            "type": "unknown",
+            "reason": "Policy gives 'Gender diversity = 5' but does not say which candidates receive the points."
+          },
+          "computable": false,
+          "note": "Used only in the pre-PI score, not in the final (post-PI) score."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": "Standardization against the applicant pool (see parts). In addition, the top ten candidates (within the first shortlist) by CAT total score, by adjusted bachelor's score in each of commerce, arts and science, and by professional (CA/ICWA/CS) score automatically qualify for PI. Shortlisting is category-wise on the pre-PI score.",
+  "workedExample": null,
+  "conflicts": [
+    "IIMB also hosts an earlier copy at https://www.iimb.ac.in/sites/default/files/inline-files/pgp-admissions-process-2027.pdf (PDF dated 3 Aug 2026) that says 'normalized' where the 27 Aug 2026 version used here says 'standardized'; weights and formulas are otherwise identical."
+  ],
+  "source": {
+    "kind": "official",
+    "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+    "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+    "year": 2026,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "Only candidates obtaining a minimum raw score that is positive in all sections of CAT",
+      "The weights for different components at the pre-PI stage are as follows : CAT = 55 , 10th board score = 10, 12th board score = 10, Bachelor's score = 10, Work experience / Professional course = 10, Gender diversity = 5.",
+      "The 55 points for CAT are derived from performance in each of the three sections as follows: Verbal and Reading Comprehension (VARC) - 19 points, Data Interpretation and Logical Reasoning (DILR) - 21 points, and Quantitative Aptitude (QA) - 15 points.",
+      "The gender diversity component is applicable only for computing the pre-PI score and is not used in the next stage.",
+      "The scores for 10th and 12th board exams are standardized.",
+      "The bachelors' degree scores are standardized.",
+      "The scores obtained in these professional courses (Final year completed only) are standardized and weightage is calculated.",
+      "The pre-PI score for work experience = 10x/36 if 0 < x < 36 = 10 if x >= 36 where x is the months of work experience up to July 2026.",
+      "the maximum of the work experience score and the professional course score is considered.",
+      "For all components mentioned above, the standardized score, truncated between 0 and weight (wt) is computed from the raw score (val) as: Max [0, min {wt, wt/2 + ((val-mean) / sd) * wt / 6}]",
+      "the top-ten candidates in each of the following category automatically qualify for the PI stage: total score in CAT, adjusted bachelor's degree score (commerce, arts, and science disciplines) and professional (CA / ICWA / CS) score.",
+      "Based on the pre-PI score, a certain number of candidates from each category are selected for the next stage in the admission process."
+    ]
+  },
+  "extraSources": []
+}

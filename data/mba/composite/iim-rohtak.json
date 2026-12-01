@@ -1,0 +1,54 @@
+{
+  "slug": "iim-rohtak",
+  "shortName": "IIM Rohtak",
+  "policyBatch": "2026-28",
+  "catYear": 2025,
+  "stage": "shortlisting",
+  "stageLabel": "Shortlist for the Personal Interview (PI)",
+  "status": "not_published",
+  "statusReason": "No 2027-29 (CAT 2026) PGP admission policy was found on 2026-12-01: iimrohtak.ac.in/pgp.php and the admission portal (admission.iimrohtak.ac.in/SignIn/pgp-2027-29, which still links only the 2025-27 and 2026-28 documents) list only pgpadmissionpolicy2026-28.pdf, and .../admission-policy/pgpadmissionpolicy2027-29.pdf returns 404. The latest (2026-28, CAT 2025) policy publishes no shortlisting composite: registration requires a minimum CAT 2025 aggregate percentile (General 97, EWS 93, NC-OBC 83, SC 60, ST 50, DAP-General 87, DAP-EWS 83, DAP-NC-OBC 73, DAP-SC 50, DAP-ST 40), meeting it 'does not ensure' a PI shortlist, and the 2026-28 timeline says only that shortlisted candidates are intimated 'on the basis of the CAT score'. The only weights published are for the final merit list after PI: CAT percentile 60%, PI 20%, academic and gender diversity 20% combined (no split or scoring given).",
+  "commonProcess": null,
+  "formulaSummary": "No PI-shortlisting formula is published: candidates above the CAT overall-percentile minimum (General 97) register and are shortlisted 'on the basis of the CAT score'; the final merit list (after PI) is 60% CAT percentile + 20% PI + 20% academic and gender diversity.",
+  "parts": [],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [
+    "The policy's Stage III lists only CAT, PI and academic/gender diversity, while the FAQ says relevant work experience carries weightage within the Personal Interview round; no work-experience scoring is published."
+  ],
+  "source": {
+    "kind": "official",
+    "title": "IIM Rohtak - Admission Process for PGP Batch 17 (Session 2026-28)",
+    "url": "https://www.iimrohtak.ac.in/panel/assets/images/admission-policy/pgpadmissionpolicy2026-28.pdf",
+    "year": 2025,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "Stage II Personal Interview (PI) for only shortlisted candidates.",
+      "1. Minimum eligibility criteria for the registration process are based on the aggregate percentile in the CAT 2025 as mentioned in Table 1 below:",
+      "*Meeting minimum eligibility criteria does not ensure that the candidate is shortlisted for the Personal Interview (PI) Process.",
+      "1. The weighted aggregate of the following components, namely (a) CAT Percentile, (b) Personal Interview, and (c) Diversity, will be used to prepare a merit/rank list.",
+      "2. A weight of 60% will be assigned to the CAT Percentile. A weight of 20% will be given to the Personal Interview Score. Further, a weightage of 20% will be given to Academic diversity and Gender diversity."
+    ]
+  },
+  "extraSources": [
+    {
+      "kind": "official",
+      "title": "IIM Rohtak - PGP Batch 17 (Session 2026-28) Important Timelines (Tentative)",
+      "url": "https://admission.iimrohtak.ac.in/public/Admission_Activities_Timeline_2026-28.pdf",
+      "year": 2025,
+      "retrievedAt": "2026-12-01",
+      "quotes": [
+        "Intimation to shortlisted candidates on the basis of the CAT score for the further selection process"
+      ]
+    },
+    {
+      "kind": "official",
+      "title": "IIM Rohtak - PGP Batch 17 (Session 2026-28) Frequently Asked Questions (FAQs)",
+      "url": "https://admission.iimrohtak.ac.in/public/FAQ_Admission_2026-28.pdf",
+      "year": 2025,
+      "retrievedAt": "2026-12-01",
+      "quotes": [
+        "Yes, there is a weightage for relevant work experience in the Personal Interview round of the selection process."
+      ]
+    }
+  ]
+}
