@@ -183,6 +183,19 @@ def test_outcome_accepts_an_upcoming_interview_date(api, db):
                    json={"applied": {"date": None}, "shortlisted": {"date": today, "interviewDate": past}}).status_code == 422
 
 
+def test_older_client_saving_an_outcome_keeps_the_interview_date(api, db):
+    db.data["mbaShortlists"] = {"u1": {"userId": "u1", "items": {"iim-zz-test": dict(ENTRY)}}}
+    future = date.fromordinal(date.today().toordinal() + 20).isoformat()
+    url = "/api/v1/mba/me/applications/iim-zz-test/outcome"
+    api.put(url, json={"applied": {"date": None}, "shortlisted": {"date": None, "interviewDate": future}})
+    # The live website before interview dates sends the call without the field: the date stays.
+    res = api.put(url, json={"applied": {"date": None}, "shortlisted": {"date": date.today().isoformat()}})
+    assert res.status_code == 200 and res.json()["outcome"]["shortlisted"]["interviewDate"] == future
+    # Sending it as null (the new website clearing it) does clear it.
+    res = api.put(url, json={"applied": {"date": None}, "shortlisted": {"date": None, "interviewDate": None}})
+    assert res.json()["outcome"]["shortlisted"]["interviewDate"] is None
+
+
 # ---------------------------------------------------------------- TMAY builder
 def test_length_check_and_coverage():
     assert ia.length_check("word " * 140) == {"words": 140, "estimatedSeconds": 60, "status": "ok"}
@@ -306,3 +319,23 @@ def test_counsellor_shared_profile_carries_profile_details():
                "weeklyStudyHours": 5, "targetPrograms": None, "catResult": {"overall": 98.1}, "workExMonths": 14}
     shared = SharedProfile.model_validate({k: profile.get(k) for k in SharedProfile.model_fields})
     assert shared.catResult.overall == 98.1 and shared.workExMonths == 14 and shared.category is None
+
+
+def test_counsellor_sees_category_gender_pwd_only_with_their_own_consent():
+    from api.mba.counsellor_requests import SharedProfile, shared_profile
+    base = {"targetExam": "cat", "examDate": None, "targetPercentile": None, "currentLevel": "beginner",
+            "weeklyStudyHours": 5, "targetPrograms": None, "catResult": {"overall": 98.1}, "category": "SC",
+            "gender": "Female", "pwd": True}
+    hidden = SharedProfile.model_validate(shared_profile(base))
+    assert hidden.category is None and hidden.gender is None and hidden.pwd is None
+    assert hidden.catResult.overall == 98.1  # the rest of the profile is shared as before
+    assert "shareCategoryWithCounsellor" not in SharedProfile.model_fields
+    shown = SharedProfile.model_validate(shared_profile({**base, "shareCategoryWithCounsellor": True}))
+    assert (shown.category, shown.gender, shown.pwd) == ("SC", "Female", True)
+
+
+def test_sensitive_consent_is_a_profile_detail_kept_by_put(api):
+    assert api.put("/api/v1/mba/me/profile", json={**BASE_INPUT, "category": "EWS", "shareCategoryWithCounsellor": True}).status_code == 200
+    res = api.put("/api/v1/mba/me/profile", json=BASE_INPUT)  # an older client: keeps both
+    assert res.json()["category"] == "EWS" and res.json()["shareCategoryWithCounsellor"] is True
+    assert api.patch("/api/v1/mba/me/profile", json={"shareCategoryWithCounsellor": False}).json()["shareCategoryWithCounsellor"] is False

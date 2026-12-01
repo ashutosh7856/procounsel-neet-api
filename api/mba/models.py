@@ -250,6 +250,9 @@ class MbaProfileDetails(BaseModel):
     category: Category | None = None  # CAT categories, as in the eligibility check
     gender: Gender | None = None
     pwd: bool | None = None
+    # Consent for the three sensitive fields above: a counsellor the student shares their profile with sees category,
+    # gender and PwD only when this is true. They are stored for the student's own eligibility checks either way.
+    shareCategoryWithCounsellor: bool | None = None
 
     _round = field_validator("class10Percent", "class12Percent", "graduationPercent")(
         classmethod(lambda cls, v: _two_decimals(v)))

@@ -202,6 +202,7 @@ class SharedProfile(BaseModel):
     weeklyStudyHours: float
     targetPrograms: list[str] | None
     # Profile 2.0 (only when the student shares): what a counsellor needs for shortlisting and interview prep.
+    # category / gender / pwd stay null unless the profile's shareCategoryWithCounsellor is also true.
     catResult: CatResult | None = None
     class10Percent: float | None = None
     class12Percent: float | None = None
@@ -492,6 +493,18 @@ def _num(value: Any) -> float | None:
     return float(value) if isinstance(value, (int, float)) and not isinstance(value, bool) else None
 
 
+SENSITIVE_FIELDS = ("category", "gender", "pwd")
+
+
+def shared_profile(profile: dict[str, Any]) -> dict[str, Any]:
+    """The profile as a counsellor sees it. Category, gender and PwD only with their own consent
+    (``shareCategoryWithCounsellor``), on top of the request-level ``shareWithCounsellor``."""
+    out = {k: profile.get(k) for k in SharedProfile.model_fields}
+    if profile.get("shareCategoryWithCounsellor") is not True:
+        out.update(dict.fromkeys(SENSITIVE_FIELDS))
+    return out
+
+
 def shared_data(db: SafeFirestore, user_id: str) -> dict[str, Any]:
     """What a student who opted in shares with their counsellor: profile, shortlist, mock summary (read-only)."""
     profile = load_profile(db, user_id)
@@ -515,7 +528,7 @@ def shared_data(db: SafeFirestore, user_id: str) -> dict[str, Any]:
         recent.append({"title": _str(att.get("title")) or "Mock", "submittedAt": _str(att.get("submittedAt")),
                        "score": _num(result.get("score")), "maxScore": _num(result.get("maxScore")), "sections": sections})
     return {
-        "profile": {k: profile.get(k) for k in SharedProfile.model_fields} if profile else None,
+        "profile": shared_profile(profile) if profile else None,
         "shortlist": shortlist,
         "mocksSubmitted": len(submitted),
         "recentMocks": recent,

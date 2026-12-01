@@ -124,7 +124,9 @@ interface MbaProfileDetails {
   graduationDiscipline?: "engineering" | "commerce" | "science" | "arts" | "management" | "medicine" | "law" | "other" | null;
   workExMonths?: number | null /* full-time, 0-240 */;
   category?: "General" | "EWS" | "NC-OBC" | "SC" | "ST" | null /* as EligibilityInput */;
-  gender?: "Male" | "Female" | "Transgender" | null; pwd?: boolean | null }
+  gender?: "Male" | "Female" | "Transgender" | null; pwd?: boolean | null;
+  shareCategoryWithCounsellor?: boolean | null /* consent: a counsellor the profile is shared with sees category,
+    gender and pwd only when true (they are null in SharedStudentData otherwise); never sent to the AI */ }
 // Same names and ranges as EligibilityInput's percentiles; overall required, sections optional; 2 decimals.
 interface CatResult { overall: number; varc?: number | null; dilr?: number | null; qa?: number | null; year?: number | null /* 2015-2100 */ }
 ```
@@ -615,7 +617,8 @@ interface AdminCounsellorRequest extends CounsellorRequest { userId: string; stu
   notes: { id: string; at: string; by: string /* admin email */; text: string }[] /* newest first, last 200 */;
   updatedBy: string | null; history: { at: string; by: string /* "student" or admin email */; summary: string }[] /* last 50 */ }
 interface SharedStudentData { profile: { targetExam: string; examDate: string | null; targetPercentile: number | null; currentLevel: string;
-    weeklyStudyHours: number; targetPrograms: string[] | null } & MbaProfileDetails /* Profile 2.0, null when not given */ | null;
+    weeklyStudyHours: number; targetPrograms: string[] | null } & Omit<MbaProfileDetails, "shareCategoryWithCounsellor">
+    /* Profile 2.0, null when not given; category / gender / pwd null unless shareCategoryWithCounsellor */ | null;
   shortlist: { slug: string; status: string; deadline: string | null }[] /* student's private notes are never shared */;
   mocksSubmitted: number; recentMocks: { title: string; submittedAt: string | null; score: number | null; maxScore: number | null;
     sections: { id: string; score: number | null; maxScore: number | null; accuracy: number | null }[] }[] /* newest 5 */ }

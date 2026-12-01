@@ -694,7 +694,8 @@ def put_outcome(slug: str, body: Outcome, user: CurrentUser = Depends(student), 
     _check_slug(slug)
     _check_outcome(body)
     now = iso(utcnow())
-    stored = {k: v for k, v in body.model_dump().items()} | {"updatedAt": now}
+    # A client that predates interview dates sends the call without ``interviewDate``: keep the stored one.
+    keep_interview = body.shortlisted is not None and "interviewDate" not in body.shortlisted.model_fields_set
 
     def mutate(current: dict[str, Any] | None) -> tuple[dict[str, Any] | None, dict[str, Any]]:
         items = dict(_items(current))
@@ -703,8 +704,13 @@ def put_outcome(slug: str, body: Outcome, user: CurrentUser = Depends(student), 
             raise HTTPException(404, "Not in your shortlist.")
         old = _outcome(entry)
         old.pop("updatedAt")
-        if old == body.model_dump():
+        new = body.model_dump()
+        kept = (old.get("shortlisted") or {}).get("interviewDate")
+        if keep_interview and kept and new["shortlisted"] is not None and kept >= (new["shortlisted"]["date"] or ""):
+            new["shortlisted"]["interviewDate"] = kept
+        if old == new:
             return None, entry
+        stored = new | {"updatedAt": now}
         entry = {**entry, "outcome": stored, "updatedAt": now}
         items[slug] = entry
         return {"items": items, "updatedAt": now}, entry

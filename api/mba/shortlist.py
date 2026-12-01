@@ -66,8 +66,10 @@ COLLEGES_DIR = Path(__file__).resolve().parents[2] / "data" / "mba" / "colleges"
 
 
 @lru_cache(maxsize=1)
+@lru_cache(maxsize=1)
 def _bundled_colleges() -> dict[str, Any]:
-    """Non-IIM institutes from the bundled official data files (IIMs live in mbaPrograms)."""
+    """Non-IIM institutes from the bundled official data files (IIMs live in mbaPrograms). Read once per process:
+    the dashboard and notifications now read it on every load, and the files only change with a deploy."""
     found: dict[str, Any] = {}
     for path in sorted(COLLEGES_DIR.glob("*.json")):
         try:
