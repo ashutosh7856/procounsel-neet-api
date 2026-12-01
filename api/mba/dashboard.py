@@ -1,4 +1,8 @@
-"""Student dashboard aggregated from mbaQuestionStats + mbaAttempts."""
+"""Student dashboard aggregated from mbaQuestionStats + mbaAttempts.
+
+After the exam date the dashboard reports the post-exam phase (phase.py) and its priorities switch from exam
+practice to what matters next: the percentile estimate, colleges and interview prep.
+"""
 
 from __future__ import annotations
 
@@ -10,8 +14,10 @@ from fastapi import APIRouter, Depends
 from api.auth import CurrentUser
 from api.db import SafeFirestore, get_db
 
+from . import phase as season
 from .attempts import summary, user_attempts
 from .deps import student
+from .exam_updates import cat_result_update
 from .models import SECTION_IDS, Dashboard
 from .profile import load_profile
 from .questions import daily_question_ids
@@ -23,6 +29,28 @@ router = APIRouter()
 WEAK_SECTION_MIN_ATTEMPTED = 5
 WEAK_SECTION_ACCURACY = 0.6
 SECTION_NAMES = {"VARC": "Verbal Ability & Reading Comprehension", "DILR": "Data Interpretation & Logical Reasoning", "QA": "Quantitative Ability"}
+
+
+def post_exam_priorities(phase: str, timeline: season.ExamTimeline | None, result: dict[str, Any] | None) -> list[dict[str, str]]:
+    """What to do once the exam is written (exam day included): no more practice drills."""
+    label = timeline.label if timeline else "your exam"
+    if phase == "exam_day":
+        return [{
+            "kind": "check_percentile", "title": "After the exam: estimate your percentile",
+            "detail": "Once your response sheet is out, the percentile predictor turns your score into an estimate.",
+            "href": "/cat-percentile-predictor",
+        }]
+    expected = f"Results: {result['expectedText'][0].lower()}{result['expectedText'][1:]} (tentative)." if result and not result["declared"] else ""
+    return [
+        {"kind": "check_percentile", "title": "Estimate your CAT percentile" if label == "CAT" else "Estimate your percentile",
+         "detail": " ".join(x for x in (expected, "Use your response-sheet score in the percentile predictor while you wait.") if x),
+         "href": "/cat-percentile-predictor"},
+        {"kind": "explore_colleges", "title": "See which colleges fit",
+         "detail": "Check IIMs' published CAT minimums against your percentile and shortlist where to apply.", "href": "/mba/colleges"},
+        {"kind": "interview_prep", "title": "Start interview prep",
+         "detail": "WAT and PI rounds follow the results. Begin with 'Tell me about yourself' and one WAT essay a week.",
+         "href": "/mba/gdpi"},
+    ]
 
 
 def streak(active_days: set[str], today: date) -> dict[str, Any]:
@@ -47,9 +75,10 @@ def dashboard(user: CurrentUser = Depends(student), db: SafeFirestore = Depends(
     stats = user_stats(db, user.user_id)
     attempts = user_attempts(db, bank, user)
 
-    days_to_exam = None
-    if profile and profile.get("examDate"):
-        days_to_exam = max(0, (date.fromisoformat(profile["examDate"]) - today).days)
+    # The profile's exam date, else the official CAT date; null days once it is over (no "0 days" after the exam).
+    timeline = season.exam_timeline(profile)
+    phase = season.derive_phase(today, timeline)
+    result = season.result_info(timeline, cat_result_update(db, timeline)) if phase != "preparing" else season.result_info(timeline)
 
     # Per section: distinct questions answered, and how many of those were last answered correctly.
     sections = []
@@ -107,7 +136,9 @@ def dashboard(user: CurrentUser = Depends(student), db: SafeFirestore = Depends(
             "detail": f"{SECTION_NAMES[worst['id']]} accuracy is {round((worst['accuracy'] or 0) * 100)}% over {worst['attempted']} questions.",
             "href": f"/mba/practice?section={worst['id']}",
         })
-    daily_ids = daily_question_ids(bank, today.isoformat())
+    if phase != "preparing":
+        priorities = [p for p in priorities if p["kind"] == "resume_mock"] + post_exam_priorities(phase, timeline, result)
+    daily_ids = daily_question_ids(bank, today.isoformat()) if phase == "preparing" else []
     daily_done = sum(1 for qid in daily_ids if today.isoformat() in ((stats.get(qid) or {}).get("answeredDates") or []))
     if daily_ids and daily_done < len(daily_ids):
         priorities.append({
@@ -117,7 +148,13 @@ def dashboard(user: CurrentUser = Depends(student), db: SafeFirestore = Depends(
 
     return {
         "profile": profile,
-        "daysToExam": days_to_exam,
+        "daysToExam": season.days_to_exam(today, timeline) if profile and profile.get("examDate") else None,
+        "phase": phase,
+        "examDate": timeline.exam_date.isoformat() if timeline else None,
+        "examDateSource": timeline.source if timeline else None,
+        "examLabel": timeline.label if timeline else None,
+        "daysSinceExam": season.days_since_exam(today, timeline),
+        "result": result,
         "sections": sections,
         "totals": totals,
         "recentAttempts": [summary(a) for a in attempts[:5]],

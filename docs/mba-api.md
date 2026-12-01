@@ -117,13 +117,29 @@ interface MbaProfile extends MbaProfileInput { userId: string; createdAt: string
 ### Dashboard
 - `GET /me/dashboard` →
 ```ts
-{ profile: MbaProfile | null; daysToExam: number | null;
+{ profile: MbaProfile | null;
+  daysToExam: number | null /* from profile.examDate: 0 on exam day, null once it is over or when unset */;
+  phase: "preparing" | "exam_day" | "awaiting_result";
+  examDate: string | null /* profile examDate, else the official CAT date */; examDateSource: "profile" | "official" | null;
+  examLabel: "CAT" | "your exam" | null /* "your exam" = a profile date that is not the official CAT date */;
+  daysSinceExam: number | null /* ≥ 1 after the exam, else null */;
+  result: ResultInfo | null /* CAT result line, only when the exam date is the official CAT date */;
   sections: { id: SectionId; attempted: number; correct: number; accuracy: number | null }[];
   totals: { questionsAttempted: number; correct: number; bookmarked: number; mistakesDue: number; mocksCompleted: number };
   recentAttempts: AttemptSummary[]; inProgressAttempt: AttemptSummary | null;
-  priorities: { kind: "resume_mock" | "review_mistakes" | "practice_weak_section" | "take_diagnostic" | "daily_challenge"; title: string; detail: string; href: string }[];  // max 3
+  priorities: { kind: "resume_mock" | "review_mistakes" | "practice_weak_section" | "take_diagnostic" | "daily_challenge"
+      | "check_percentile" | "explore_colleges" | "interview_prep"; title: string; detail: string; href: string }[];  // max 3
   streak: { current: number; lastActiveDate: string | null } }
+interface ResultInfo { expectedText: string /* verbatim from the bulletin, e.g. "Likely by the first week of January 2027" */;
+  tentative: boolean; sourceTitle: string | null; sourceUrl: string | null;
+  declared: boolean /* a published CAT exam update of kind "result" posted after the exam */; declaredSourceUrl: string | null }
 ```
+Phase (api/mba/phase.py, derived, no manual toggle): before the exam date `preparing`, on it `exam_day`, after it
+`awaiting_result`. The exam date is the profile's `examDate` (any MBA exam), else the official CAT date
+(`data/mba/exams/cat.json`). From exam day on, `priorities` stop suggesting practice: exam day → `check_percentile`;
+after it → `check_percentile` (href `/cat-percentile-predictor`, a public site path), `explore_colleges` (`/mba/colleges`),
+`interview_prep` (`/mba/gdpi`); an in-progress mock (`resume_mock`) still comes first. No result date is invented:
+`result.expectedText` is the bulletin's own wording and `declared` flips only on an admin-posted official update.
 ### Practice
 - `GET /questions?examId=cat&section=&topic=&year=&slot=&paperId=&source=all|pyq|original&filter=all|unsolved|incorrect|bookmarked&limit=20&cursor=` → `{ questions: QuestionPublic[]; nextCursor: string | null }`
   Each returned question also has `bookmarked: boolean`. `accuracy` fields everywhere are fractions 0–1.
@@ -706,7 +722,7 @@ report: { overall: number|null, scores|null, band: "ready"|"almost"|"needs_work"
 improvements: string[], fallback: boolean }|null, startedAt, completedAt|null }`.
 
 ## Study planner 🔒 (`mbaStudent`)
-Deterministic, rule-based weekly plan (`planner-v1`, no AI); the rules applied are returned in `basis.rules`.
+Deterministic, rule-based weekly plan (`planner-v2`, no AI); the rules applied are returned in `basis.rules`.
 Weeks run Monday–Sunday (India time); `week` is any date in the week (default: this week).
 Rules: weekly hours split evenly over `studyDays` (others = rest days); nothing on/after the exam date, light
 revision only the day before; mocks/week by weeks left: > 8 → 1, 5–8 → 2, final 4 → 3 (1 with no date), never on
@@ -716,12 +732,18 @@ section `1 + 2·max(0, 0.75 − accuracy)` (≥ 5 answered, else 1) and name the
 due mistakes → revision every third study day; daily challenge (10 min) on study days with ≥ 30 min; learn sessions
 (30 min) beginner 2 / intermediate 1 / advanced 0 a week, none in the final 4 weeks. Exam date = profile `examDate`,
 else the official CAT date from `data/mba/exams/cat.json`.
+After the exam date (v2): study days get interview prep instead, at most 60 min a day: a rotation of
+`pi_practice` "Rehearse 'Tell me about yourself' and 'Why MBA'" (20 min), `wat_practice` timed WAT essay (30),
+`pi_practice` AI PI practice (30, `/mba/gdpi/interview`) and `mock_interview` live AI mock (45, `/mba/gdpi/live`); a short
+rehearsal is added on alternate days when it fits. A week wholly after the exam has `mocksThisWeek: 0`. These tasks are
+not auto-completed (the student marks them done). Setting a later exam date in the profile switches back to practice.
 ```ts
-type PlanTaskType = "practice" | "sectional_mock" | "full_mock" | "revise_mistakes" | "daily_challenge" | "learn" | "custom";
+type PlanTaskType = "practice" | "sectional_mock" | "full_mock" | "revise_mistakes" | "daily_challenge" | "learn" | "custom"
+  | "wat_practice" | "pi_practice" | "mock_interview" /* interview prep, after the exam */;
 interface PlanTask { id: string; date: string /*YYYY-MM-DD*/; type: PlanTaskType; title: string; detail: string | null;
   section: SectionId | null; topic: string | null; questionCount: number | null; minutes: number;
   href: string | null /* /mba/practice?section=QA, /mba/mocks, /mba/mistakes?due=true, /mba/daily, /mba/learn */;
-  status: "pending" | "done" | "skipped"; source: "generated" | "custom"; generatedBy: string | null /* "planner-v1" */;
+  status: "pending" | "done" | "skipped"; source: "generated" | "custom"; generatedBy: string | null /* "planner-v2" (older tasks: "planner-v1") */;
   edited: boolean; autoCompleted: boolean; completedAt: string | null; createdAt: string; updatedAt: string }
 interface WeekPlan { weekStart: string; weekEnd: string; today: string; generated: boolean; canGenerate: boolean;
   days: { date: string; weekday: number /*0=Sun*/; rest: boolean; examDay: boolean; plannedMinutes: number; tasks: PlanTask[] }[]; // 7, Mon..Sun
@@ -810,7 +832,9 @@ interface SyllabusResponse { examId: "cat"; version: number;
 ## Notifications 🔒 (`mbaStudent`)
 Computed on each request from real state (no cron): `resume_mock` (in-progress attempt), `plan_today` (pending tasks
 today), `plan_overdue` (pending tasks from earlier this week), `mistakes_due`, `cat_countdown` (30/14/7/1 day
-milestones and exam day; profile date, else official), `shortlist_deadline` (shortlist deadline within 7 days, not
+milestones and exam day; profile date, else official; says "your exam" for a non-CAT profile date; stops after exam day),
+`exam_done` (ONE note, id `exam-done-{examDate}`, dated the day after the exam and listed for 45 days or until the CAT result
+is declared: the bulletin's result wording for CAT, and that the plan switched to interview prep), `shortlist_deadline` (shortlist deadline within 7 days, not
 declined/offer), `new_mock` (paper `publishedAt` within 14 days and not attempted), `counsellor_update` (the latest
 admin-made change on each of the student's counsellor requests — assignment or status — within 30 days; id changes
 with each update; href `/mba/shortlist#counsellor`), `doubt_reply` (newest visible reply by someone else on each thread the
@@ -820,7 +844,7 @@ update published in the last 30 days for one of the student's target exams; id `
 ```ts
 interface MbaNotification { id: string /* stable while the condition lasts; day-scoped ones change daily */;
   kind: "plan_today" | "plan_overdue" | "mistakes_due" | "resume_mock" | "cat_countdown" | "shortlist_deadline" | "new_mock"
-    | "counsellor_update" | "doubt_reply" | "support_reply" | "exam_update";
+    | "counsellor_update" | "doubt_reply" | "support_reply" | "exam_update" | "exam_done";
   title: string; detail: string; href: string /* in-app path */; at: string /* ISO */; unread: boolean }
 ```
 - `GET /me/notifications` → `{ items: MbaNotification[] /* unread first, newest first */; unreadCount: number; lastSeenAt: string | null }`
