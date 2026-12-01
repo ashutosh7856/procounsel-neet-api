@@ -793,7 +793,7 @@ due mistakes → revision every third study day; daily challenge (10 min) on stu
 (30 min) beginner 2 / intermediate 1 / advanced 0 a week, none in the final 4 weeks. Exam date = profile `examDate`,
 else the official CAT date from `data/mba/exams/cat.json`.
 After the exam date (v2): study days get interview prep instead, at most 60 min a day: a rotation of
-`pi_practice` "Rehearse 'Tell me about yourself' and 'Why MBA'" (20 min), `wat_practice` timed WAT essay (30),
+`pi_practice` "Rehearse 'Tell me about yourself' and 'Why MBA'" (20 min, `/mba/gdpi/tmay`), `wat_practice` timed WAT essay (30),
 `pi_practice` AI PI practice (30, `/mba/gdpi/interview`) and `mock_interview` live AI mock (45, `/mba/gdpi/live`); a short
 rehearsal is added on alternate days when it fits. A week wholly after the exam has `mocksThisWeek: 0`. These tasks are
 not auto-completed (the student marks them done). Setting a later exam date in the profile switches back to practice.
