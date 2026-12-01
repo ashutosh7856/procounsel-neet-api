@@ -25,7 +25,7 @@ from .admin_roles import require_mba
 from .deps import student
 from .models import EXAM_IDS
 from .profile import load_profile
-from .store import get_doc, iso, parse_iso, query_eq, stream_all, utcnow
+from .store import get_doc, iso, local_date, parse_iso, query_eq, stream_all, utcnow
 
 router = APIRouter()
 
@@ -193,6 +193,20 @@ def published_for(db: SafeFirestore, exams: list[str]) -> list[dict[str, Any]]:
             if _valid(data) and data["exam"] in exams and _str(data.get("publishedAt"))]
     rows.sort(key=lambda r: (r["publishedAt"], r["id"]), reverse=True)
     return rows
+
+
+def cat_result_update(db: SafeFirestore, timeline: Any) -> dict[str, Any] | None:
+    """The published CAT ``result`` update posted after this cycle's exam (``phase.ExamTimeline``), if any.
+
+    It is how the dashboard learns the result is out: from an admin-entered official notice, never a guessed date.
+    """
+    if timeline is None or not timeline.is_official_cat:
+        return None
+    for row in published_for(db, ["cat"]):
+        moment = parse_iso(row.get("publishedAt"))
+        if row.get("kind") == "result" and moment and local_date(moment) > timeline.exam_date:
+            return row
+    return None
 
 
 def student_notifications(db: SafeFirestore, profile: dict[str, Any] | None) -> list[dict[str, Any]]:
