@@ -119,8 +119,8 @@ def _exam_done(timeline: season.ExamTimeline, today: date, result: dict[str, Any
 def _result_entry(timeline: season.ExamTimeline, result: dict[str, Any] | None, profile: dict[str, Any] | None,
                   declared_at: datetime | None) -> dict[str, Any] | None:
     """Once the CAT result is officially out: one nudge to enter it, gone as soon as it is entered."""
-    if not result or not result["declared"] or isinstance((profile or {}).get("catResult"), dict):
-        return None
+    if not result or not result["declared"] or season.current_cat_result(profile, timeline) is not None:
+        return None  # a result from an earlier CAT (a retake) does not count: ask for this one
     return {"id": f"cat-result-entry-{timeline.exam_date.isoformat()}", "kind": "result_entry",
             "title": "CAT results are out: add your percentile",
             "detail": "Enter it once. Colleges, interview prep and your counsellor use it from then on.",
@@ -128,18 +128,26 @@ def _result_entry(timeline: season.ExamTimeline, result: dict[str, Any] | None, 
 
 
 def _interviews(apps: list[season.AppState], today: date) -> list[dict[str, Any]]:
-    """One note per upcoming interview in the next week (stable id per institute and date)."""
+    """One note per upcoming interview in the next week, raised again the day before and on the day.
+
+    Each stage has its own id (so it is unread again even if the week's note was read or dismissed), and its time is
+    when the stage began or, if later, when the date was saved: a date added after the bell was last opened is new.
+    """
     items = []
     for app in season.upcoming_interviews(today, apps):
         left = (app.interview_date - today).days
         if left > INTERVIEW_WINDOW_DAYS:
             break
+        stage = left if left <= 1 else INTERVIEW_WINDOW_DAYS
         when = "today" if left == 0 else ("tomorrow" if left == 1 else f"in {left} days")
-        items.append({"id": f"interview-{app.slug}-{app.interview_date.isoformat()}", "kind": "interview_upcoming",
+        suffix = "" if stage == INTERVIEW_WINDOW_DAYS else f"-{stage}"
+        at = _day_start(app.interview_date - timedelta(days=stage))
+        if app.updated_at and app.updated_at > at:
+            at = app.updated_at
+        items.append({"id": f"interview-{app.slug}-{app.interview_date.isoformat()}{suffix}", "kind": "interview_upcoming",
                       "title": f"{app.name} interview {when}",
                       "detail": "Rehearse 'Tell me about yourself' and take one live AI mock before the day.",
-                      "href": "/mba/gdpi/tmay",
-                      "at": _day_start(app.interview_date - timedelta(days=INTERVIEW_WINDOW_DAYS))})
+                      "href": "/mba/gdpi/tmay", "at": at})
     return items
 
 
@@ -192,7 +200,7 @@ def compute(db: SafeFirestore, user: CurrentUser) -> list[dict[str, Any]]:
                      _result_entry(timeline, result, profile, parse_iso((declared or {}).get("publishedAt")))):
             if item:
                 items.append(item)
-    items.extend(_interviews(application_states(db, user.user_id), today))
+    items.extend(_interviews(season.season_apps(timeline, application_states(db, user.user_id)), today))
 
     shortlist = (get_doc(db, SHORTLISTS, user.user_id) or {}).get("items")
     institutes = known_institutes(db) if isinstance(shortlist, dict) and shortlist else {}

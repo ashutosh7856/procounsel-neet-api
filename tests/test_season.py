@@ -90,7 +90,8 @@ def test_dashboard_interviews_with_upcoming_dates(api, db, monkeypatch):
     assert out["interviews"] == [{"slug": "iim-zz-test", "name": "Iim Zz Test", "date": "2027-02-01", "daysLeft": 12}]
     first = out["priorities"][0]
     assert first["kind"] == "next_interview" and "Iim Zz Test interview on 01 Feb (12 days)" == first["title"]
-    assert out["applications"] == {"shortlisted": 2, "applied": 2, "calls": 2, "interviewsDone": 0, "admits": 0, "waitlists": 0}
+    assert out["applications"] == {"shortlisted": 2, "applied": 2, "calls": 2, "interviewsDone": 0, "admits": 0, "waitlists": 0,
+                               "interviewsToMark": 0}
 
 
 def test_dashboard_decisions(api, db, monkeypatch):
@@ -117,6 +118,77 @@ def test_interview_and_result_notifications(api, db, monkeypatch):
     db.data["mbaProfiles"]["u1"]["catResult"] = {"overall": 90}
     kinds = [i["kind"] for i in api.get("/api/v1/mba/me/notifications").json()["items"]]
     assert "result_entry" not in kinds
+
+
+def test_season_year_and_stale_records_of_an_earlier_cat():
+    assert phase.cat_season_year(date(2026, 11, 29)) == 2026
+    assert phase.cat_season_year(date(2027, 1, 4)) == 2026  # XAT in January belongs to the CAT 2026 season
+    cat27 = phase.exam_timeline({"examDate": "2027-11-28"})
+    assert phase.current_cat_result({"catResult": {"overall": 95, "year": 2026}}, cat27) is None
+    assert phase.current_cat_result({"catResult": {"overall": 95, "year": 2027}}, cat27)["overall"] == 95
+    assert phase.current_cat_result({"catResult": {"overall": 95}}, cat27)["overall"] == 95  # no year: taken as current
+    xat = phase.exam_timeline({"examDate": "2027-01-04"})
+    assert phase.current_cat_result({"catResult": {"overall": 95, "year": 2026}}, xat)["overall"] == 95
+
+    old = app_state("iim-a", "IIM A", applications._outcome({"outcome": {
+        "applied": {"date": "2026-12-01"}, "shortlisted": {"date": "2027-01-15", "interviewDate": "2027-02-10"},
+        "interviewDone": {"date": "2027-02-10"}, "result": {"value": "admit", "date": "2027-04-01"}}}))
+    assert old.last_activity == date(2027, 4, 1)
+    retake_day_after = date(2027, 11, 29)
+    # The day after CAT 2027: last season's admit and result do not move the student past "awaiting result".
+    assert derive_phase(retake_day_after, cat27, False, [old]) == "awaiting_result"
+    fresh = app_state("iim-b", "IIM B", applications._outcome({"outcome": {"shortlisted": {"date": "2028-01-10"}}}))
+    assert derive_phase(date(2028, 1, 12), cat27, False, [old, fresh]) == "interviews"  # only the new call counts
+    undated = app_state("x", "X", applications._outcome({}), "interview")
+    assert phase.season_apps(cat27, [old, undated]) == [undated]
+
+
+def test_retake_asks_for_the_new_result(api, db, monkeypatch):
+    stale = {"catResult": {"overall": 91.0, "year": 2025}}
+    _seed(db, stale, updates={"r1": {"exam": "cat", "kind": "result", "title": "CAT 2026 result", "sourceUrl": "https://iimcat.ac.in/",
+                                     "status": "published", "publishedAt": "2027-01-05T10:00:00.000Z"}})
+    out = _dash(api, monkeypatch)
+    assert out["phase"] == "awaiting_result" and out["priorities"][0]["kind"] == "enter_result"
+    monkeypatch.setattr(notifications, "utcnow", lambda: at("2027-01-20"))
+    kinds = [i["kind"] for i in api.get("/api/v1/mba/me/notifications").json()["items"]]
+    assert "result_entry" in kinds
+
+
+def test_dashboard_interview_date_passed_asks_to_mark_it_done(api, db, monkeypatch):
+    _seed(db, {"catResult": {"overall": 99.1}}, {
+        "iim-zz-test": {**ENTRY, "outcome": {"applied": {"date": None},
+                                             "shortlisted": {"date": "2027-01-10", "interviewDate": "2027-01-18"}}},
+    })
+    out = _dash(api, monkeypatch)
+    assert out["phase"] == "interviews" and out["interviews"] == []
+    first = out["priorities"][0]
+    assert first["kind"] == "mark_interview_done" and first["title"] == "How did your Iim Zz Test interview go?"
+    assert out["applications"]["interviewsToMark"] == 1
+    # A call with no date at all still asks for the date, and counts only the undated calls.
+    db.data["mbaShortlists"]["u1"]["items"] = {
+        "iim-yy-test": {**ENTRY, "outcome": {"applied": {"date": None}, "shortlisted": {"date": None}}}}
+    out = _dash(api, monkeypatch)
+    assert out["priorities"][0]["kind"] == "add_interview_dates" and out["priorities"][0]["detail"].startswith("1 call ")
+    assert out["applications"]["interviewsToMark"] == 0
+
+
+def test_interview_date_saved_after_the_bell_was_opened_is_unread(api, db, monkeypatch):
+    saved = "2027-01-19T08:00:00.000Z"
+    _seed(db, {"catResult": {"overall": 99.1}}, {"iim-zz-test": {**ENTRY, "outcome": {
+        "applied": {"date": None}, "shortlisted": {"date": "2027-01-19", "interviewDate": "2027-01-22"}, "updatedAt": saved}}})
+    db.data["mbaNotificationState"] = {"u1": {"userId": "u1", "lastSeenAt": "2027-01-18T10:00:00.000Z", "dismissed": []}}
+    monkeypatch.setattr(notifications, "utcnow", lambda: at("2027-01-19", 10))
+    body = api.get("/api/v1/mba/me/notifications").json()
+    note = next(i for i in body["items"] if i["kind"] == "interview_upcoming")
+    assert note["title"] == "Iim Zz Test interview in 3 days" and note["unread"] is True
+    assert note["at"].startswith("2027-01-19T08:00") and body["unreadCount"] >= 1
+    # Read and dismissed; the day before, a new "tomorrow" note is unread again.
+    db.data["mbaNotificationState"]["u1"] = {"userId": "u1", "lastSeenAt": "2027-01-19T12:00:00.000Z",
+                                             "dismissed": [note["id"]]}
+    monkeypatch.setattr(notifications, "utcnow", lambda: at("2027-01-21"))
+    note = next(i for i in api.get("/api/v1/mba/me/notifications").json()["items"] if i["kind"] == "interview_upcoming")
+    assert note["title"] == "Iim Zz Test interview tomorrow" and note["unread"] is True
+    assert note["id"] == "interview-iim-zz-test-2027-01-22-1"
 
 
 # ---------------------------------------------------------------- Profile 2.0

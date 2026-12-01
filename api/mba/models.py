@@ -500,7 +500,7 @@ PriorityKind = Literal[
     # after the exam (phase.py): href may be a public site path (/cat-percentile-predictor) as well as /mba/...
     "check_percentile", "explore_colleges", "interview_prep", "enter_result", "check_eligibility", "tmay",
     "track_applications", "next_interview", "add_interview_dates", "live_mock", "wat_practice", "decide_offer",
-    "log_results", "compare_offers",
+    "log_results", "compare_offers", "mark_interview_done",
 ]
 Phase = Literal["preparing", "exam_day", "awaiting_result", "calls", "interviews", "decisions"]
 
@@ -542,6 +542,7 @@ class ApplicationCounts(BaseModel):
     interviewsDone: int
     admits: int
     waitlists: int
+    interviewsToMark: int = 0  # calls whose interview date has passed, not yet marked done or given a result
 
 
 class Dashboard(BaseModel):

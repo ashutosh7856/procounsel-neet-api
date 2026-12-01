@@ -65,7 +65,7 @@ def phase_priorities(phase: str, today: date, timeline: season.ExamTimeline | No
                      profile: dict[str, Any] | None, apps: list[season.AppState]) -> list[dict[str, str]]:
     """Three things that matter most in this phase of the season (exam day: one). No practice drills."""
     label = timeline.label if timeline else "CAT"
-    cat = (profile or {}).get("catResult") if isinstance((profile or {}).get("catResult"), dict) else None
+    cat = season.current_cat_result(profile, timeline)
     if phase == "exam_day":
         return [{
             "kind": "check_percentile", "title": "After the exam: estimate your percentile",
@@ -106,15 +106,21 @@ def phase_priorities(phase: str, today: date, timeline: season.ExamTimeline | No
 
     if phase == "interviews":
         upcoming = season.upcoming_interviews(today, apps)
-        pending = [a for a in apps if a.interview_pending]
+        past = season.interviews_to_mark(today, apps)
+        undated = [a for a in apps if a.interview_pending and a.interview_date is None]
         if upcoming:
             nxt = upcoming[0]
             first = {"kind": "next_interview", "title": f"{nxt.name} interview {_when(nxt.interview_date, today)}",
                      "detail": "Rehearse your 'Tell me about yourself' and 'Why MBA' answers, and read up on the institute.",
                      "href": TMAY_HREF}
+        elif past:
+            others = f" ({_plural(len(past) - 1, 'other interview')} too)" if len(past) > 1 else ""
+            first = {"kind": "mark_interview_done", "title": f"How did your {past[0].name} interview go?",
+                     "detail": f"Mark it done or log the result on your shortlist{others}, so your next steps stay current.",
+                     "href": "/mba/shortlist"}
         else:
             first = {"kind": "add_interview_dates", "title": "Add your interview dates",
-                     "detail": f"{_plural(len(pending), 'call')} without an interview date. Add them to see what is next.",
+                     "detail": f"{_plural(len(undated), 'call')} without an interview date. Add them to see what is next.",
                      "href": "/mba/shortlist"}
         return [first,
                 {"kind": "live_mock", "title": "Take a live AI mock interview",
@@ -171,8 +177,8 @@ def dashboard(user: CurrentUser = Depends(student), db: SafeFirestore = Depends(
 
     # The profile's exam date, else the official CAT date; null days once it is over (no "0 days" after the exam).
     timeline = season.exam_timeline(profile)
-    apps = application_states(db, user.user_id)
-    has_result = isinstance((profile or {}).get("catResult"), dict)
+    apps = season.season_apps(timeline, application_states(db, user.user_id))  # this season's outcomes only
+    has_result = season.current_cat_result(profile, timeline) is not None
     phase = season.derive_phase(today, timeline, has_result, apps)
     result = season.result_info(timeline, cat_result_update(db, timeline)) if phase != "preparing" else season.result_info(timeline)
 
@@ -256,7 +262,8 @@ def dashboard(user: CurrentUser = Depends(student), db: SafeFirestore = Depends(
                         "daysLeft": (a.interview_date - today).days} for a in season.upcoming_interviews(today, apps)[:5]],
         "applications": {"shortlisted": len(apps), "applied": sum(a.applied for a in apps),
                          "calls": sum(a.called for a in apps), "interviewsDone": sum(a.interview_done for a in apps),
-                         "admits": sum(a.result == "admit" for a in apps), "waitlists": sum(a.result == "waitlist" for a in apps)},
+                         "admits": sum(a.result == "admit" for a in apps), "waitlists": sum(a.result == "waitlist" for a in apps),
+                         "interviewsToMark": len(season.interviews_to_mark(today, apps))},
         "sections": sections,
         "totals": totals,
         "recentAttempts": [summary(a) for a in attempts[:5]],
