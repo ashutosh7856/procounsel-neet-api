@@ -346,7 +346,7 @@ interface ProgramKeyFacts { code: string; name: string; durationYears: number | 
 interface ProgramDetail extends ProgramKeyFacts { feeNote: string | null; feeSource: OfficialSource | null;
   intakeNote: string | null /* e.g. NIRF figure covers all 2-year PG programmes */; intakeSource: OfficialSource | null; salaryNote: string | null; salarySource: OfficialSource | null }
 interface Cutoff { policyBatch: string /* "2027-29" */; stage: "shortlisting"; programCode: string /* resolved, never null when the institute has programmes */;
-  category: Category; pwd: boolean; gender: "Male" | "Female" | "Transgender" | null /* null = all genders */; overall: number | null; varc: number | null; dilr: number | null; qa: number | null;
+  category: Category; pwd: boolean; gender: "Male" | "Female" | "Transgender" | null /* null = all genders */; minWorkExMonths?: number | null /* record applies only with this much relevant work-ex */; overall: number | null; varc: number | null; dilr: number | null; qa: number | null;
   notes: string | null /* e.g. Class X/XII minimums, positive raw score rule */; source: OfficialSource }
 interface InstituteSummary { slug: string; name: string; shortName: string; city: string | null; state: string | null;
   website: string | null; programs: ProgramKeyFacts[]; hasCutoffs: boolean; dataFreshness: DataFreshness }
@@ -372,7 +372,7 @@ interface InstituteDetail extends InstituteSummary { programs: ProgramDetail[]; 
     website: string | null; examsAccepted: string[]; programs: CollegeProgram[]; hasCutoffs: boolean /* IIM minimums for /eligibility */;
     applicationDeadline: string | null /* official, bundled only */; sourceUrl: string | null /* official admissions page, bundled only */ }
   ```
-- `POST /eligibility` body `{ category: Category; pwd?: boolean /*default false*/; gender?: "Male" | "Female" | "Transgender"; overall: number /*0-100*/; varc?: number; dilr?: number; qa?: number }` (422 on invalid) →
+- `POST /eligibility` body `{ category: Category; pwd?: boolean /*default false*/; gender?: "Male" | "Female" | "Transgender"; workExMonths?: number /*0-600, relevant full-time months*/; overall: number /*0-100*/; varc?: number; dilr?: number; qa?: number }` (422 on invalid) →
 ```ts
 { input: EligibilityInput;
   results: { slug; name; shortName; programCode: string | null; programName: string | null; policyBatch: string | null;
@@ -389,7 +389,10 @@ interface InstituteDetail extends InstituteSummary { programs: ProgramDetail[]; 
   `unknown` result per institute. Uses the institute's latest `policyBatch` and the record for exactly
   `(category, pwd)` — no fallback between categories. Some IIMs (e.g. Jammu, Sirmaur) publish gender-specific
   minimums: the record for the given `gender` is used, else a gender-neutral one; with no `gender` and only
-  gender-specific records the result is `unknown` (note asks for gender). A value **equal to** the minimum passes.
+  gender-specific records the result is `unknown` (note asks for gender). Where a record has `minWorkExMonths`
+  (IIM Sambalpur: General men with 12+ months of relevant work experience need 85, otherwise 90), it is used when
+  `workExMonths` reaches it; without `workExMonths` the result is `unknown` only when the two records would decide
+  differently. A value **equal to** the minimum passes.
   `below_minimum` if any given percentile is below its minimum; otherwise `unknown` if a minimum exists for a
   section the student left out, or no record exists for the category; otherwise `meets_minimum`.
   Sorted meets_minimum → unknown → below_minimum, then by `shortName`. **No admission-probability claims**:

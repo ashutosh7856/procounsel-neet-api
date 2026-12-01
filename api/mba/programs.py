@@ -140,7 +140,7 @@ def _detail(inst: InstituteRecord) -> dict[str, Any]:
     } for p in inst.programs]
     cutoffs = [{
         "policyBatch": c.policyBatch, "stage": c.stage, "programCode": c.programCode or _flagship(inst),
-        "category": c.category, "pwd": c.pwd, "gender": c.gender, "overall": c.overall, "varc": c.varc, "dilr": c.dilr, "qa": c.qa,
+        "category": c.category, "pwd": c.pwd, "gender": c.gender, "minWorkExMonths": c.minWorkExMonths, "overall": c.overall, "varc": c.varc, "dilr": c.dilr, "qa": c.qa,
         "notes": c.notes, "source": _source(c.source),
     } for c in inst.cutoffs]
     seen: dict[tuple[str, str], dict[str, Any]] = {}
@@ -172,21 +172,46 @@ _STATUS_ORDER = {"meets_minimum": 0, "unknown": 1, "below_minimum": 2}
 
 
 def _pick(records: list[Any], body: EligibilityInput) -> tuple[Any | None, str]:
-    """The record for the student's (category, pwd[, gender]); (None, reason) if there is none."""
+    """The record for the student's (category, pwd[, gender][, work experience]); (None, reason) if there is none."""
     label = f"{body.category}{' (PwD)' if body.pwd else ''}"
     rows = [r for r in records if r.category == body.category and r.pwd == body.pwd]
     if not rows:
         return None, f"The {{batch}} policy we hold publishes no minimum for {label}."
     if body.gender is not None:
-        exact = next((r for r in rows if r.gender == body.gender), None)
-        if exact is not None:
-            return exact, ""
-    generic = next((r for r in rows if r.gender is None), None)
-    if generic is not None:
-        return generic, ""
+        exact = [r for r in rows if r.gender == body.gender]
+        if exact:
+            return _by_work_ex(exact, body, f"{label} ({body.gender})")
+    generic = [r for r in rows if r.gender is None]
+    if generic:
+        return _by_work_ex(generic, body, label)
     if body.gender is None:
         return None, f"The {{batch}} policy sets gender-specific minimums for {label}; give your gender to check."
     return None, f"The {{batch}} policy publishes no minimum for {label} ({body.gender})."
+
+
+def _by_work_ex(rows: list[Any], body: EligibilityInput, label: str) -> tuple[Any | None, str]:
+    """Among one group's records, the one for the student's work experience. A record with
+    ``minWorkExMonths`` (e.g. IIM Sambalpur: 85 for men with 1+ year of relevant work experience)
+    applies when the student has that much; otherwise the unconditional one does. Without the
+    student's work experience the answer is unknown only when the two would decide differently."""
+    base = next((r for r in rows if r.minWorkExMonths is None), rows[0])
+    conditional = sorted((r for r in rows if r.minWorkExMonths is not None), key=lambda r: r.minWorkExMonths, reverse=True)
+    if not conditional:
+        return base, ""
+    if body.workExMonths is not None:
+        return next((r for r in conditional if body.workExMonths >= r.minWorkExMonths), base), ""
+    if all(_status(r, body) == _status(base, body) for r in conditional):
+        return base, ""
+    months = min(r.minWorkExMonths for r in conditional)
+    return None, (f"The {{batch}} policy lowers the minimum for {label} with at least {months} months of relevant "
+                  "work experience; give your work experience to check.")
+
+
+def _status(record: Any, body: EligibilityInput) -> str:
+    failed = any(getattr(record, a) is not None and getattr(body, a) is not None and getattr(body, a) < getattr(record, a)
+                 for a, _ in _SECTIONS)
+    missing = any(getattr(record, a) is not None and getattr(body, a) is None for a, _ in _SECTIONS)
+    return "below_minimum" if failed else ("unknown" if missing else "meets_minimum")
 
 
 def evaluate_institute(inst: InstituteRecord, body: EligibilityInput) -> list[dict[str, Any]]:
