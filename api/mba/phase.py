@@ -1,9 +1,20 @@
 """Where a student is in the MBA admission season, derived from their data (no manual toggle).
 
 The exam date is the profile's ``examDate`` (any MBA exam the student set), else the official CAT date
-(``data/mba/exams/cat.json``). Before it the student is ``preparing``; on it, ``exam_day``; after it,
-``awaiting_result``. Result information is given only for the official CAT date, and only as the bulletin
-states it (``keyDates`` "Result" entry: text + tentative flag) — never as an invented day.
+(``data/mba/exams/cat.json``). Before it the student is ``preparing``; on it, ``exam_day``. After it the phase
+follows the student's own records — the CAT result in the profile and the admission outcomes on the shortlist
+(applications.py):
+
+* ``interviews``  a WAT / GD / PI call with no interview done and no result yet
+* ``decisions``   otherwise, an interview done or a result (admit / waitlist / reject) recorded
+* ``calls``       otherwise, the CAT result entered or a call recorded
+* ``awaiting_result`` otherwise
+
+Only this season's records count: a CAT result whose ``year`` is older than the season's CAT, and shortlist
+outcomes last dated before the season began (1 July of that CAT's year), are a past attempt's and are ignored.
+
+Result information is given only for the official CAT date, and only as the bulletin states it (``keyDates``
+"Result" entry: text + tentative flag) — never as an invented day.
 
 Pure functions (no I/O, no clock) so every phase is unit-tested; dashboard.py, planner.py and
 notifications.py call them.
@@ -13,13 +24,13 @@ from __future__ import annotations
 
 import json
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, datetime, timezone
 from functools import lru_cache
 from pathlib import Path
 from typing import Any, Literal
 
-Phase = Literal["preparing", "exam_day", "awaiting_result"]
-PHASES: tuple[str, ...] = ("preparing", "exam_day", "awaiting_result")
+Phase = Literal["preparing", "exam_day", "awaiting_result", "calls", "interviews", "decisions"]
+PHASES: tuple[str, ...] = ("preparing", "exam_day", "awaiting_result", "calls", "interviews", "decisions")
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -86,6 +97,28 @@ class ExamTimeline:
         return "CAT" if self.is_official_cat else "your exam"
 
 
+def cat_season_year(day: date) -> int:
+    """The CAT year of the admission season an exam date belongs to. CAT is written in November or December;
+    the exams of January to June (XAT, CMAT, MAH-CET, ...) belong to the previous year's CAT season."""
+    return day.year if day.month >= 7 else day.year - 1
+
+
+def season_start(timeline: ExamTimeline) -> date:
+    return date(cat_season_year(timeline.exam_date), 7, 1)
+
+
+def current_cat_result(profile: dict[str, Any] | None, timeline: ExamTimeline | None) -> dict[str, Any] | None:
+    """The profile's CAT result, unless it is marked as an earlier CAT than this season's (a retake).
+    A result with no year (entered by an older client) is taken as current."""
+    cat = (profile or {}).get("catResult")
+    if not isinstance(cat, dict):
+        return None
+    year = cat.get("year")
+    if timeline is not None and isinstance(year, int) and year < cat_season_year(timeline.exam_date):
+        return None
+    return cat
+
+
 def exam_timeline(profile: dict[str, Any] | None, official: date | None = None) -> ExamTimeline | None:
     """The student's own exam date if set, else the official CAT date."""
     official = official if official is not None else official_cat_date()
@@ -97,12 +130,97 @@ def exam_timeline(profile: dict[str, Any] | None, official: date | None = None) 
     return None
 
 
-def derive_phase(today: date, timeline: ExamTimeline | None) -> Phase:
-    if timeline is None or today < timeline.exam_date:
+@dataclass(frozen=True)
+class AppState:
+    """One shortlisted institute's admission progress, from its ``outcome`` (and the entry's own status)."""
+
+    slug: str
+    name: str
+    applied: bool = False
+    called: bool = False  # WAT / GD / PI call
+    interview_date: date | None = None
+    interview_done: bool = False
+    result: str | None = None  # admit | waitlist | reject
+    decision: str | None = None  # accepted | declined
+    last_activity: date | None = None  # latest date on the outcome (marks, interview date; else when it was saved)
+    updated_at: datetime | None = None  # when the outcome was last saved
+
+    @property
+    def interview_pending(self) -> bool:
+        return self.called and not self.interview_done and self.result is None
+
+
+def _moment(value: Any) -> datetime | None:
+    if not isinstance(value, str) or not value:
+        return None
+    try:
+        moment = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return moment if moment.tzinfo else moment.replace(tzinfo=timezone.utc)
+
+
+def app_state(slug: str, name: str, outcome: dict[str, Any], status: str | None = None) -> AppState:
+    """From applications._outcome(entry). The shortlist status the student picked ("interview", "offer") counts too."""
+    call = outcome.get("shortlisted") or None
+    result = (outcome.get("result") or {}).get("value")
+    if result is None and status == "offer":
+        result = "admit"
+    updated_at = _moment(outcome.get("updatedAt"))
+    days = [d for d in (_day((outcome.get(k) or {}).get("date")) for k in ("applied", "shortlisted", "interviewDone",
+                                                                          "result", "decision")) if d]
+    interview = _day((call or {}).get("interviewDate"))
+    if interview:
+        days.append(interview)
+    if not days and updated_at:
+        days.append(updated_at.date())
+    return AppState(
+        slug=slug, name=name,
+        applied=outcome.get("applied") is not None or status in ("applied", "interview", "offer"),
+        called=call is not None or status in ("interview", "offer"),
+        interview_date=interview,
+        interview_done=outcome.get("interviewDone") is not None,
+        result=result,
+        decision=(outcome.get("decision") or {}).get("value"),
+        last_activity=max(days) if days else None,
+        updated_at=updated_at,
+    )
+
+
+def season_apps(timeline: ExamTimeline | None, apps: tuple[AppState, ...] | list[AppState]) -> list[AppState]:
+    """The outcomes of this season: drops those last dated before it began (a previous attempt's). Undated ones stay."""
+    if timeline is None:
+        return list(apps)
+    start = season_start(timeline)
+    return [a for a in apps if a.last_activity is None or a.last_activity >= start]
+
+
+def derive_phase(today: date, timeline: ExamTimeline | None, has_result: bool = False,
+                 apps: tuple[AppState, ...] | list[AppState] = ()) -> Phase:
+    if timeline is not None and today < timeline.exam_date:
         return "preparing"
-    if today == timeline.exam_date:
+    if timeline is not None and today == timeline.exam_date:
         return "exam_day"
-    return "awaiting_result"
+    apps = season_apps(timeline, apps)
+    if any(a.interview_pending for a in apps):
+        return "interviews"
+    if any(a.interview_done or a.result for a in apps):
+        return "decisions"
+    if has_result or any(a.called for a in apps):
+        return "calls"
+    return "awaiting_result" if timeline is not None else "preparing"
+
+
+def upcoming_interviews(today: date, apps: tuple[AppState, ...] | list[AppState]) -> list[AppState]:
+    """Pending interviews with a date today or later, soonest first."""
+    return sorted((a for a in apps if a.interview_pending and a.interview_date and a.interview_date >= today),
+                  key=lambda a: (a.interview_date, a.name))
+
+
+def interviews_to_mark(today: date, apps: tuple[AppState, ...] | list[AppState]) -> list[AppState]:
+    """Pending interviews whose date has passed (not yet marked done or given a result), most recent first."""
+    return sorted((a for a in apps if a.interview_pending and a.interview_date and a.interview_date < today),
+                  key=lambda a: (a.interview_date, a.name), reverse=True)
 
 
 def days_to_exam(today: date, timeline: ExamTimeline | None) -> int | None:

@@ -33,6 +33,14 @@ def test_panel_seat_follows_question_area():
     assert li._turn_out(turn("unknown-type"), 1)["askedBy"] == "chair"
 
 
+def test_panel_prompt_describes_the_three_seats_the_product_shows():
+    assert "three-member interview panel" in li.PANEL_SYSTEM
+    assert "two-member" not in li.PANEL_SYSTEM
+    assert set(li.PANELIST_FOR.values()) == {"chair", "academic", "industry"}
+    for seat in ("chair", "academic member", "industry member"):
+        assert seat in li.PANEL_SYSTEM
+
+
 def test_presence_is_validated_and_kept_on_the_turn():
     out = li._turn_out(turn(presence=CAM), 1)
     assert out["presence"] == CAM

@@ -84,7 +84,7 @@ MAX_CUSTOM_PER_WEEK = 50
 WEAK_MIN_ATTEMPTED = 5
 TOPIC_MIN_ATTEMPTED = 3
 INTERVIEW_DAY_MAX = 60       # minutes of interview prep a study day after the exam
-TMAY_HREF = "/mba/gdpi?tab=pi"
+TMAY_HREF = "/mba/gdpi/tmay"  # the TMAY / Why MBA builder
 # Interview-prep task kinds: (type, title, detail, minutes, href). Rotated over the study days after the exam.
 INTERVIEW_TASKS: dict[str, tuple[str, str, str, int, str]] = {
     "live_mock": ("mock_interview", "Live AI mock interview",
