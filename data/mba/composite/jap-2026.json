@@ -1,0 +1,80 @@
+{
+  "slug": "jap-2026",
+  "shortName": "JAP 2026 (IIM Kashipur, IIM Raipur, IIM Ranchi, IIM Tiruchirappalli)",
+  "policyBatch": "2026-28",
+  "catYear": 2025,
+  "stage": "shortlisting",
+  "stageLabel": "STEP 2: Shortlisting of registered candidates for the common Personal Interview (PI)",
+  "status": "previous_policy",
+  "statusReason": "JAP 2027 (2027-29 batch, CAT 2026) is coordinated by IIM Tiruchirappalli. Its portal https://jap2027.iimtrichy.ac.in/ (also served at https://www.iimtrichy.ac.in/jap2027) carries only a welcome note asking aspirants to keep visiting for the admission policy; no JAP 2027 policy was found there, on iimtrichy.ac.in/admissions, iimraipur.ac.in, iimranchi.ac.in or iimkashipur.ac.in on 2026-12-01. Using the JAP 2026 (2026-28, CAT 2025) common policy.",
+  "commonProcess": "JAP 2026",
+  "formulaSummary": "Candidates who meet the Table 1 registration minimums (Class 10, Class 12, graduation %, sectional and total CAT percentiles, positive scaled score in every section) and register on the JAP portal are shortlisted for the PI category-wise on CAT 2025 scores alone (100% CAT); no academic, work-experience or diversity weights are used at this stage.",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "CAT 2025 score (category-wise ranking)",
+      "weight": 100,
+      "maxRaw": 100,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "cat_total",
+          "label": "CAT 2025 overall percentile",
+          "input": "catOverall",
+          "maxPoints": 100,
+          "rule": {
+            "type": "linear",
+            "factor": 1
+          },
+          "computable": true,
+          "note": "The policy says only 'based on the CAT 2025 scores' and does not say whether the overall percentile or the overall scaled score is ranked; the two give the same order. Category-wise cut-offs are set later by the number of PI calls. Gates (registration minimums, Table 1): GEN 10th 60 / 12th 60 / grad 50 / VARC 75 / DILR 75 / QA 75 / total 90; EWS 60/60/50/60/60/60/75; NC-OBC 60/60/50/60/60/60/75; SC 55/55/45/45/45/45/50; ST 55/55/45/25/25/25/30; PwD 45/45/45/25/25/25/30 (Class 10/12 % = aggregate of all subjects on the marksheet)."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [
+    "Table 1 of the PDF is extracted column-scrambled; rows were read as GEN 60/60/50/75/75/75/90, EWS and NC-OBC 60/60/50/60/60/60/75, SC 55/55/45/45/45/45/50, ST 55/55/45/25/25/25/30, PwD 45/45/45/25/25/25/30. This matches our existing 2026-28 data; verify against the PDF before reuse.",
+    "The common policy says 'Table 5 shows the work experience scores' but contains no Table 5 (the table lives in IIM Raipur's own policy); work experience is not used for PI shortlisting."
+  ],
+  "source": {
+    "kind": "official",
+    "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (common MBA admission policy, v25.12.2025)",
+    "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+    "year": 2025,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "Based on the CAT 2025 scores, registered candidates will be selected from this pool to appear in the PI.",
+      "STEP 2: Shortlisting of candidates for the PI for JAP 2026",
+      "A shortlist of candidates in each category (GEN, EWS, NC-OBC, SC, ST, PwD) will be prepared based on the CAT 2025 scores for participation in the Personal Interview (PI) process. The cutoff percentiles for different categories will be decided later and will be published on the JAP 2026 portal.",
+      "Table 1. Minimum eligibility criteria for JAP 2026 Registration Process",
+      "Category* SSC/ HSC/ Graduation VARC DILR QA Scaled Total",
+      "GEN (%)** Percentile Percentile",
+      "EWS (%)** 50 75 90",
+      "NC-OBC 60 50 75 75 60 75",
+      "SC 60 60 50 60 60 60 75",
+      "ST 60 60 45 60 60 45 50",
+      "PwD 55 60 45 45 45 25 30",
+      "55 55 45 25 25 25 30",
+      "45 55 25 25",
+      "SSC/Class X and HSC/Class XII marks will be calculated based on the aggregate marks of all subjects appearing in the marks/grade sheet, irrespective of whether the Board considers them for the percentage calculation.",
+      "Candidates must obtain a positive (greater than zero) scaled score in all sections of CAT 2025",
+      "After the completion of STEP 2 (PI), a merit list for admissions will be prepared by individual IIMs."
+    ]
+  },
+  "extraSources": [
+    {
+      "kind": "official",
+      "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
+      "url": "https://jap2027.iimtrichy.ac.in/",
+      "year": 2026,
+      "retrievedAt": "2026-12-01",
+      "quotes": [
+        "Joint Admission Process (JAP) 2027",
+        "Please keep visiting the official website for the admission policy and important updates."
+      ]
+    }
+  ]
+}

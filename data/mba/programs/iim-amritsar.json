@@ -45,7 +45,7 @@
   ],
   "cutoffs": [
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "General",
@@ -55,18 +55,18 @@
       "varc": 80,
       "dilr": 75,
       "qa": 80,
-      "notes": "Stage 1 first shortlist for PI (CAT 2025). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2025 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated).",
+      "notes": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated).",
       "source": {
         "kind": "official",
-        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2026 (version dated 14-October-2025)",
+        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
         "url": "https://iimamritsar.ac.in/academics/mba/admission",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2026-2028 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | General | 80 | 75 | 80 | 90"
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
+        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2027-2029 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | General | 80 | 75 | 80 | 90 | EWS | 80 | 75 | 77 | 90 | Non Creamy Other Backward Classes (NC-OBC) | 65 | 60 | 65 | 80 | Scheduled Castes (SC) | 55 | 50 | 52 | 55 | Scheduled Tribes (ST) | 40 | 35 | 37 | 40 | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
       }
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "EWS",
@@ -76,18 +76,18 @@
       "varc": 77,
       "dilr": 75,
       "qa": 80,
-      "notes": "Stage 1 first shortlist for PI (CAT 2025). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2025 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated).",
+      "notes": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated).",
       "source": {
         "kind": "official",
-        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2026 (version dated 14-October-2025)",
+        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
         "url": "https://iimamritsar.ac.in/academics/mba/admission",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2026-2028 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | EWS | 80 | 75 | 77 | 90"
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
+        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2027-2029 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | General | 80 | 75 | 80 | 90 | EWS | 80 | 75 | 77 | 90 | Non Creamy Other Backward Classes (NC-OBC) | 65 | 60 | 65 | 80 | Scheduled Castes (SC) | 55 | 50 | 52 | 55 | Scheduled Tribes (ST) | 40 | 35 | 37 | 40 | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
       }
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "NC-OBC",
@@ -97,18 +97,18 @@
       "varc": 65,
       "dilr": 60,
       "qa": 65,
-      "notes": "Stage 1 first shortlist for PI (CAT 2025). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2025 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated).",
+      "notes": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated).",
       "source": {
         "kind": "official",
-        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2026 (version dated 14-October-2025)",
+        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
         "url": "https://iimamritsar.ac.in/academics/mba/admission",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2026-2028 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | Non Creamy Other Backward Classes (NC-OBC) | 65 | 60 | 65 | 80"
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
+        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2027-2029 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | General | 80 | 75 | 80 | 90 | EWS | 80 | 75 | 77 | 90 | Non Creamy Other Backward Classes (NC-OBC) | 65 | 60 | 65 | 80 | Scheduled Castes (SC) | 55 | 50 | 52 | 55 | Scheduled Tribes (ST) | 40 | 35 | 37 | 40 | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
       }
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "SC",
@@ -118,18 +118,18 @@
       "varc": 52,
       "dilr": 50,
       "qa": 55,
-      "notes": "Stage 1 first shortlist for PI (CAT 2025). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2025 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated).",
+      "notes": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated).",
       "source": {
         "kind": "official",
-        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2026 (version dated 14-October-2025)",
+        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
         "url": "https://iimamritsar.ac.in/academics/mba/admission",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2026-2028 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | Scheduled Castes (SC) | 55 | 50 | 52 | 55"
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
+        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2027-2029 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | General | 80 | 75 | 80 | 90 | EWS | 80 | 75 | 77 | 90 | Non Creamy Other Backward Classes (NC-OBC) | 65 | 60 | 65 | 80 | Scheduled Castes (SC) | 55 | 50 | 52 | 55 | Scheduled Tribes (ST) | 40 | 35 | 37 | 40 | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
       }
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "ST",
@@ -139,18 +139,18 @@
       "varc": 37,
       "dilr": 35,
       "qa": 40,
-      "notes": "Stage 1 first shortlist for PI (CAT 2025). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2025 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated).",
+      "notes": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated).",
       "source": {
         "kind": "official",
-        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2026 (version dated 14-October-2025)",
+        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
         "url": "https://iimamritsar.ac.in/academics/mba/admission",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2026-2028 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | Scheduled Tribes (ST) | 40 | 35 | 37 | 40"
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
+        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2027-2029 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | General | 80 | 75 | 80 | 90 | EWS | 80 | 75 | 77 | 90 | Non Creamy Other Backward Classes (NC-OBC) | 65 | 60 | 65 | 80 | Scheduled Castes (SC) | 55 | 50 | 52 | 55 | Scheduled Tribes (ST) | 40 | 35 | 37 | 40 | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
       }
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "General",
@@ -160,18 +160,18 @@
       "varc": 37,
       "dilr": 35,
       "qa": 40,
-      "notes": "Stage 1 first shortlist for PI (CAT 2025). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2025 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true.",
+      "notes": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true.",
       "source": {
         "kind": "official",
-        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2026 (version dated 14-October-2025)",
+        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
         "url": "https://iimamritsar.ac.in/academics/mba/admission",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2026-2028 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
+        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2027-2029 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | General | 80 | 75 | 80 | 90 | EWS | 80 | 75 | 77 | 90 | Non Creamy Other Backward Classes (NC-OBC) | 65 | 60 | 65 | 80 | Scheduled Castes (SC) | 55 | 50 | 52 | 55 | Scheduled Tribes (ST) | 40 | 35 | 37 | 40 | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
       }
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "EWS",
@@ -181,18 +181,18 @@
       "varc": 37,
       "dilr": 35,
       "qa": 40,
-      "notes": "Stage 1 first shortlist for PI (CAT 2025). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2025 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true.",
+      "notes": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true.",
       "source": {
         "kind": "official",
-        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2026 (version dated 14-October-2025)",
+        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
         "url": "https://iimamritsar.ac.in/academics/mba/admission",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2026-2028 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
+        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2027-2029 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | General | 80 | 75 | 80 | 90 | EWS | 80 | 75 | 77 | 90 | Non Creamy Other Backward Classes (NC-OBC) | 65 | 60 | 65 | 80 | Scheduled Castes (SC) | 55 | 50 | 52 | 55 | Scheduled Tribes (ST) | 40 | 35 | 37 | 40 | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
       }
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "NC-OBC",
@@ -202,18 +202,18 @@
       "varc": 37,
       "dilr": 35,
       "qa": 40,
-      "notes": "Stage 1 first shortlist for PI (CAT 2025). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2025 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true.",
+      "notes": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true.",
       "source": {
         "kind": "official",
-        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2026 (version dated 14-October-2025)",
+        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
         "url": "https://iimamritsar.ac.in/academics/mba/admission",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2026-2028 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
+        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2027-2029 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | General | 80 | 75 | 80 | 90 | EWS | 80 | 75 | 77 | 90 | Non Creamy Other Backward Classes (NC-OBC) | 65 | 60 | 65 | 80 | Scheduled Castes (SC) | 55 | 50 | 52 | 55 | Scheduled Tribes (ST) | 40 | 35 | 37 | 40 | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
       }
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "SC",
@@ -223,18 +223,18 @@
       "varc": 37,
       "dilr": 35,
       "qa": 40,
-      "notes": "Stage 1 first shortlist for PI (CAT 2025). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2025 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true.",
+      "notes": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true.",
       "source": {
         "kind": "official",
-        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2026 (version dated 14-October-2025)",
+        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
         "url": "https://iimamritsar.ac.in/academics/mba/admission",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2026-2028 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
+        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2027-2029 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | General | 80 | 75 | 80 | 90 | EWS | 80 | 75 | 77 | 90 | Non Creamy Other Backward Classes (NC-OBC) | 65 | 60 | 65 | 80 | Scheduled Castes (SC) | 55 | 50 | 52 | 55 | Scheduled Tribes (ST) | 40 | 35 | 37 | 40 | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
       }
     },
     {
-      "policyBatch": "2026-28",
+      "policyBatch": "2027-29",
       "stage": "shortlisting",
       "programCode": null,
       "category": "ST",
@@ -244,14 +244,14 @@
       "varc": 37,
       "dilr": 35,
       "qa": 40,
-      "notes": "Stage 1 first shortlist for PI (CAT 2025). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2025 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true.",
+      "notes": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true.",
       "source": {
         "kind": "official",
-        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2026 (version dated 14-October-2025)",
+        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
         "url": "https://iimamritsar.ac.in/academics/mba/admission",
-        "year": 2025,
-        "retrievedAt": "2026-11-11",
-        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2026-2028 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
+        "year": 2026,
+        "retrievedAt": "2026-12-01",
+        "quote": "Table 1: Minimum Eligibility requirements for the MBA batch of 2027-2029 | Category | Quantitative Aptitude (Percentile) | Data Interpretation & Logical Reasoning (Percentile) | Verbal & Reading Comprehension (Percentile) | Total (Overall Percentile) | General | 80 | 75 | 80 | 90 | EWS | 80 | 75 | 77 | 90 | Non Creamy Other Backward Classes (NC-OBC) | 65 | 60 | 65 | 80 | Scheduled Castes (SC) | 55 | 50 | 52 | 55 | Scheduled Tribes (ST) | 40 | 35 | 37 | 40 | Persons with Disabilities (PwD) | 40 | 35 | 37 | 40"
       }
     }
   ],

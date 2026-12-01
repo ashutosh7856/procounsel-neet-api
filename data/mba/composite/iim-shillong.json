@@ -1,0 +1,240 @@
+{
+  "slug": "iim-shillong",
+  "shortName": "IIM Shillong",
+  "policyBatch": "2026-28",
+  "catYear": 2025,
+  "stage": "shortlisting",
+  "stageLabel": "Phase 1: Shortlisting for Personal Interview (PI)",
+  "status": "previous_policy",
+  "statusReason": "No PGP 2027-29 (CAT 2026) admission process found on 2026-12-01: the official PGP admission-process page (iimshillong.ac.in/pgp/admission-process) links only PGP-2026-28-Admission-Process.pdf (2025/12 and 2026/01 uploads) and the 2026-28 overseas document; guessed 2027-29 upload URLs return 404. Using the 2026-28 (CAT 2025) document (2026/01 upload).",
+  "commonProcess": null,
+  "formulaSummary": "Composite Score = 65% x total CAT 2025 percentile + 35% x NARS, where NARS = ARS / average of the top 50 ARS among applicants and ARS = Class 10 (up to 10) + Class 12 (up to 10) + graduation (up to 10) + work experience (up to 14); candidates are then ranked within academic-discipline x category x gender quotas.",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "Total CAT 2025 percentile",
+      "weight": 65,
+      "maxRaw": 100,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "cat_total",
+          "label": "CAT total percentile",
+          "input": "catOverall",
+          "maxPoints": 100,
+          "rule": {
+            "type": "linear",
+            "factor": 1
+          },
+          "computable": true,
+          "note": "65% weightage on the total CAT percentile. The policy does not state whether the percentile is divided by 100 before weighting; ProCounsel's estimate scales it to 0-1 (as IIM Ahmedabad's policy does explicitly) so that it is comparable with NARS."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "nars",
+      "label": "Normalized Application Rating Score (NARS)",
+      "weight": 35,
+      "maxRaw": 44,
+      "poolNormalisation": "ARS is divided by the average of the top 50 ARS from the applicants' pool (candidates who appear for CAT 2025 and apply to IIM Shillong).",
+      "components": [
+        {
+          "id": "class10",
+          "label": "Class X percentage (A)",
+          "input": "class10",
+          "maxPoints": 10,
+          "rule": {
+            "type": "bands",
+            "bands": [
+              {
+                "gte": 95,
+                "lte": 100,
+                "points": 10
+              },
+              {
+                "gte": 90,
+                "lte": 94.99,
+                "points": 9
+              },
+              {
+                "gte": 85,
+                "lte": 89.99,
+                "points": 8
+              },
+              {
+                "gte": 80,
+                "lte": 84.99,
+                "points": 5
+              },
+              {
+                "gte": 75,
+                "lte": 79.99,
+                "points": 2
+              },
+              {
+                "lt": 74.99,
+                "points": 0
+              }
+            ]
+          },
+          "computable": true,
+          "note": "Bands as printed (95-100, 90-94.99, ..., <74.99). All subjects on the marksheet count."
+        },
+        {
+          "id": "class12",
+          "label": "Class XII percentage, all streams (B)",
+          "input": "class12",
+          "maxPoints": 10,
+          "rule": {
+            "type": "sameAs",
+            "component": "class10"
+          },
+          "computable": true,
+          "note": "Class XII (All Streams) table is identical to Class X."
+        },
+        {
+          "id": "graduation",
+          "label": "Graduation percentage, all streams (C)",
+          "input": "graduation",
+          "maxPoints": 10,
+          "rule": {
+            "type": "bands",
+            "bands": [
+              {
+                "gte": 95,
+                "lte": 100,
+                "points": 10
+              },
+              {
+                "gte": 90,
+                "lte": 94.99,
+                "points": 9
+              },
+              {
+                "gte": 85,
+                "lte": 89.99,
+                "points": 8
+              },
+              {
+                "gte": 80,
+                "lte": 84.99,
+                "points": 6
+              },
+              {
+                "gte": 75,
+                "lte": 79.99,
+                "points": 4
+              },
+              {
+                "gte": 70,
+                "lte": 74.99,
+                "points": 2
+              },
+              {
+                "lt": 69.99,
+                "points": 0
+              }
+            ]
+          },
+          "computable": true,
+          "note": "Bands as printed (95-100 ... 70-74.99, <69.99)."
+        },
+        {
+          "id": "workex",
+          "label": "Work experience in months (D)",
+          "input": "workexMonths",
+          "maxPoints": 14,
+          "rule": {
+            "type": "bands",
+            "bands": [
+              {
+                "lt": 7,
+                "points": 0
+              },
+              {
+                "gte": 7,
+                "lt": 12,
+                "points": 6
+              },
+              {
+                "gte": 12,
+                "lt": 18,
+                "points": 12
+              },
+              {
+                "gte": 18,
+                "lt": 24,
+                "points": 14
+              },
+              {
+                "gte": 24,
+                "lt": 30,
+                "points": 10
+              },
+              {
+                "gte": 30,
+                "lt": 36,
+                "points": 6
+              },
+              {
+                "gte": 36,
+                "lt": 42,
+                "points": 2
+              },
+              {
+                "gte": 42,
+                "points": 0
+              }
+            ]
+          },
+          "computable": true,
+          "note": "Peaks at 14 points for 18 to <24 months. Only documented (verifiable) employment periods count at final selection."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": "Not a single merit list: the PI shortlist (X candidates) is split by social category (EWS 10%, ST 7.5%, SC 15%, OT 67.5% of X, with 5% DA), then by academic discipline (AC1-AC6) in proportion to applicants per discipline, then by gender proportion in CAT 2025; within each cell candidates are ranked by Composite Score.",
+  "workedExample": null,
+  "conflicts": [],
+  "source": {
+    "kind": "official",
+    "title": "IIM Shillong - PGP (2026-28) Admissions Process",
+    "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+    "year": 2026,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "PGP (2026-28) Admissions Process",
+      "Post Step 1, Composite Scores will be calculated for eligible candidates. This score is based on the total CAT percentile and normalized application rating score (NARS), having a weightage of 65% and 35%, respectively.",
+      "NARS will be based on scores assigned to Class X, Class XII, and Graduation (Table 2) percentages and scores for months of experience (Table 3).",
+      "Percentage Score Percentage Score Percentage Score",
+      "95-100 10 95-100 10 95-100 10",
+      "90-94.99 9 90-94.99 9 90-94.99 9",
+      "85-89.99 8 85-89.99 8 85-89.99 8",
+      "80-84.99 5 80-84.99 5 80-84.99 6",
+      "75-79.99 2 75-79.99 2 75-79.99 4",
+      "<74.99 0 <74.99 0 70-74.99 2",
+      "<69.99 0",
+      "Less than 07 months 0",
+      "07 months to less than 12 months 6",
+      "12 months to less than 18 months 12",
+      "18 months to less than 24 months 14",
+      "24 months to less than 30 months 10",
+      "30 months to less than 36 months 6",
+      "36 months to less than 42 months 2",
+      "42 months or more 0",
+      "Application Rating Score (ARS) = A+B+C+D",
+      "To arrive at NARS, IIM Shillong will use the applicant's individual ARS divided by the average of the top 50 ARS from the applicants' pool (the applicants' pool in this case being defined as the group of candidates who appear for CAT-2025 and apply to IIM Shillong).",
+      "The candidates, post step 2, will be grouped as per their academic disciplines in graduation as reported in CAT-2025 (refer to Annexure 1).",
+      "E= 10% of X rounded to the higher nearest integer",
+      "= 7.5% of X rounded to the higher nearest integer",
+      "= 15.0% of X rounded to the higher nearest integer",
+      "= 67.5% of X rounded to the higher nearest integer",
+      "Each cell in Table 6 will be further divided into sub-groups on the basis of proportion of gender appearing in CAT-2025",
+      "The candidates in a given social category, academic discipline, and gender would be ranked based on the decreasing order of their Composite Score as calculated in Step 2.",
+      "For Class X and XII percentages, all the subjects appearing in the marksheet should be considered for computing the percentages."
+    ]
+  },
+  "extraSources": []
+}

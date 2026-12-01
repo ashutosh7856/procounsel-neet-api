@@ -205,7 +205,9 @@ a non-null `feeTotal` / `intake` / `medianSalary` needs `feeSource` / `intakeSou
 `category` ∈ General, EWS, NC-OBC, SC, ST; PwD rows use `pwd: true` (a single PwD row in a policy is
 expanded to all five categories); a single "sectional" minimum is written to each of varc/dilr/qa.
 Optional `gender` ("Male" | "Female" | "Transgender", default null = all) for gender-specific minimums.
-`programCode: null` = the first (flagship) programme. One record per (batch, programme, category, pwd, gender).
+Optional `minWorkExMonths` (integer): the record applies only to candidates with at least that many months of relevant
+work experience, and needs a sibling record without it for everyone else (IIM Sambalpur's General men: 85 / 90).
+`programCode: null` = the first (flagship) programme. One record per (batch, programme, category, pwd, gender, minWorkExMonths).
 Optional notes: `feeNote`, `intakeNote`, `salaryNote` (what a figure covers, e.g. NIRF intake = all 2-year PG programmes).
 `quote` is stored for audit but never returned by the API.
 

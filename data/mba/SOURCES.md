@@ -688,3 +688,50 @@ Retrieved **2026-11-12**. Same rules as section 7: official sources only (instit
   - AFMR's site is rendered with JavaScript. Its AFRC fee is ₹34,500 per semester, revised by appellate order.
   - The others were not researched in this pass.
 - **Not ranked:** none of the six Indore files is in NIRF 2025 Management ranks 1-100.
+
+## 9. IIM shortlisting composite formulas (`composite/*.json`)
+
+Retrieved **2026-12-01**. One file per IIM (plus the common `cap-2026` and `jap-2026` processes) holding the
+**first-stage (WAT/GD/PI shortlisting) composite formula** exactly as the official admission policy states it:
+parts and weights, point tables (`bands` with the policy's own `>`/`>=` bounds), linear rules, gender/discipline
+maps, and any applicant-pool normalisation in prose. Every file lists verbatim `quotes` that prove each encoded
+weight and band; each quote was checked mechanically against the full text extracted from the cited document
+(pdftotext / PyMuPDF / page text) before it was committed. Schema and checks: `api/mba/composite_models.py`;
+run `python -m scripts.mba.validate_composite`.
+
+- `status: published` = the 2027-29 (CAT 2026) policy; `previous_policy` = the 2027-29 policy was not on the
+  official site on 2026-12-01, so the 2026-28 (CAT 2025) formula is encoded and labelled; `not_published` = the
+  policy names the factors but gives no shortlisting weights (`parts: []`, `statusReason` quotes what it says).
+- `computable: false` marks components a student cannot work out: CAT scaled scores divided by a top or maximum
+  score the IIM does not publish, board-wise or stream-wise normalisation of Class 10/12, pool mean/SD
+  standardisation, or a weight published without any scoring rule.
+- CAP 2026 and JAP 2026 rank the PI shortlist on CAT alone; their institutes' weighted tables apply only after
+  the PI and are mentioned in `formulaSummary`, not encoded as shortlisting parts.
+- Same pass: `programs/iim-indore.json` and `programs/iim-amritsar.json` minimums now cite the 2027-29 policies
+  (values unchanged from 2026-28).
+
+| File | Status | Batch | Source |
+|---|---|---|---|
+| `cap-2026` | previous_policy | 2026-28 | https://drive.google.com/file/d/18yXx3AiYHVPpiwwSLIM0FBgOuWGFWL8g/view?usp=sharing |
+| `iim-ahmedabad` | published | 2027-29 | https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf |
+| `iim-amritsar` | published | 2027-29 | https://iimamritsar.ac.in/academics/mba/admission |
+| `iim-bangalore` | published | 2027-29 | https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf |
+| `iim-bodh-gaya` | previous_policy | 2026-28 | https://iimbg.ac.in/wp-content/uploads/2026/04/IIMBG_MBA_Admission-Policy_2026-28.pdf |
+| `iim-calcutta` | published | 2027-29 | https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates |
+| `iim-indore` | published | 2027-29 | https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf |
+| `iim-jammu` | previous_policy | 2026-28 | https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php |
+| `iim-kashipur` | previous_policy | 2026-28 | https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf |
+| `iim-kozhikode` | previous_policy | 2026-28 | https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf |
+| `iim-lucknow` | previous_policy | 2026-28 | https://www.iiml.ac.in/sites/default/files/2025-07/IIML%20Admission%20Policy%20Batch%202026-2028.pdf |
+| `iim-mumbai` | previous_policy | 2026-28 | https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf |
+| `iim-nagpur` | not_published | 2026-28 | https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/ |
+| `iim-raipur` | previous_policy | 2026-28 | https://iimraipur.ac.in/admission-policy-4/ |
+| `iim-ranchi` | previous_policy | 2026-28 | https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf |
+| `iim-rohtak` | not_published | 2026-28 | https://www.iimrohtak.ac.in/panel/assets/images/admission-policy/pgpadmissionpolicy2026-28.pdf |
+| `iim-sambalpur` | previous_policy | 2026-28 | https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf |
+| `iim-shillong` | previous_policy | 2026-28 | https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf |
+| `iim-sirmaur` | previous_policy | 2026-28 | https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026 |
+| `iim-tiruchirappalli` | previous_policy | 2026-28 | https://www.iimtrichy.ac.in/en/pgpm-admin-criteria |
+| `iim-udaipur` | not_published | 2026-28 | https://mba.iimu.ac.in/admissions/ |
+| `iim-visakhapatnam` | previous_policy | 2026-28 | https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra |
+| `jap-2026` | previous_policy | 2026-28 | https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf |

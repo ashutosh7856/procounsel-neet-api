@@ -1,0 +1,76 @@
+{
+  "slug": "iim-jammu",
+  "shortName": "IIM Jammu",
+  "policyBatch": "2026-28",
+  "catYear": 2025,
+  "stage": "shortlisting",
+  "stageLabel": "Shortlist for the common CAP Personal Interview (PI)",
+  "status": "previous_policy",
+  "statusReason": "No IIM Jammu MBA admission policy for 2027-29 found on 2026-12-01: https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php still describes the MBA Batch 2026-28 (CAT 2025), its sidebar links only 'CAP 2026 - PI shortlisting criteria', and cap2027.iimj.ac.in does not resolve. PI shortlisting uses no multi-factor composite: sectional + total CAT percentile cut-offs, then candidates are called 'strictly based on order of merit' (the CAP 2026 notice says on CAT 2025 percentile against intake slots). Academics, work experience and gender enter only the final merit list (CAT 42, PI 30, profile 28).",
+  "commonProcess": "CAP 2026",
+  "formulaSummary": "Shortlisting score = CAT 2025 percentile (100%) through CAP 2026: candidates must meet the category-wise VARC, DILR, QA and total percentile cut-offs (final CAP 2026 values: General 65/65/65/90, 85 total for female and transgender) and are then called in order of CAT percentile against intake slots; the final merit list (not this stage) is 0.42 x CAT percentile (42) + PI (30) + profile (28: academics 10, work experience 10, gender 8).",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "CAT 2025 percentile (CAP 2026 shortlist)",
+      "weight": 100,
+      "maxRaw": 100,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "cat_total",
+          "label": "CAT 2025 percentile",
+          "input": "catOverall",
+          "maxPoints": 100,
+          "rule": {
+            "type": "linear",
+            "factor": 1
+          },
+          "computable": true,
+          "note": "IIM Jammu's page says the PI list is decided 'strictly based on order of merit' among candidates clearing the cut-offs, without defining merit; the common CAP 2026 notice says shortlisting is 'Based on the CAT 2025 percentile and the number of intake slots'. The Admission Committee may raise or lower the overall and sectional minimums to get the desired number of candidates."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [
+    "IIM Jammu's page lists provisional cut-offs (General male 72/72/72/91, female and transgender 71/71/71/89, and similar per category) and a separate note saying General female candidates need total >= 85 with sectional 75; the final common CAP 2026 notice (20 Jan 2026) used General 65/65/65/90 and 65/65/65/85 for female and transgender. The page itself says cut-offs could change after the CAT 2025 result."
+  ],
+  "source": {
+    "kind": "official",
+    "title": "IIM Jammu - MBA Admission Policy (MBA Batch 2026-28)",
+    "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+    "year": 2026,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "This document summarizes the approach of IIM Jammu to prepare the admission list for its MBA Batch 2026-28.",
+      "The cut-off percentile marks for shortlisting for Personal Interview (PI) process in the three sections and the total CAT percentile for different categories of students are given below:",
+      "However, if the actual number of short-listed candidates were found to be less (more) than the required number of candidates to be called for PI category-wise, then the overall as well as section-wise minimum score would be reduced (increased) to get the desired number of candidates.",
+      "Within this pool of eligible candidates, the final list of candidates to be called for Personal Interview (PI) process will be decided strictly based on order of merit and as per the requirements of IIM Jammu.",
+      "General Male 72 72 72 91 Female 71 71 71 89 Transgender 71 71 71 89",
+      "In case of female candidates under the general category, the overall cut-off percentile marks for eligibility for Personal Interview (PI) process is greater or equal to 85 with sectional cut-offs of 75 percentile.",
+      "The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.",
+      "CAT Score: 0.42 × Absolute CAT Percentile = 42 marks",
+      "Personal Interview (PI): 30 Marks",
+      "Profile : 28 Marks"
+    ]
+  },
+  "extraSources": [
+    {
+      "kind": "official",
+      "title": "CAP 2026 - Cut-off percentile for PI of Common Admission Process 2026, CAP 2026 Coordinator, Admission Office, IIM Jammu, 20 Jan 2026 (linked as 'CAP 2026 - PI shortlisting criteria' from the page above)",
+      "url": "https://drive.google.com/file/d/18yXx3AiYHVPpiwwSLIM0FBgOuWGFWL8g/view?usp=sharing",
+      "year": 2026,
+      "retrievedAt": "2026-12-01",
+      "quotes": [
+        "Based on the CAT 2025 percentile and the number of intake slots, candidates will be shortlisted for Stage II.",
+        "General* 65 General (Female & Transgender) 65",
+        "DILR Percentile 65 65 50 50 45 45 40 40 30 30 30 30",
+        "QA Percentile 65 65 50 50 45 45 40 40 30 30 30 30",
+        "Total Percentile 90 85 75 70 75 70 60 55 38 35 38 35"
+      ]
+    }
+  ]
+}

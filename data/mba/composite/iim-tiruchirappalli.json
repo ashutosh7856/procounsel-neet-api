@@ -1,0 +1,79 @@
+{
+  "slug": "iim-tiruchirappalli",
+  "shortName": "IIM Tiruchirappalli",
+  "policyBatch": "2026-28",
+  "catYear": 2025,
+  "stage": "shortlisting",
+  "stageLabel": "Criteria for Shortlisting for PI & WAT (JAP 2026)",
+  "status": "previous_policy",
+  "statusReason": "IIM Tiruchirappalli coordinates JAP 2027, but its portal (https://jap2027.iimtrichy.ac.in/) carries only a welcome note and the PGPM admission-criteria page (https://www.iimtrichy.ac.in/en/pgpm-admin-criteria) still shows 'MBA Admission Policy: PGPM 2026-28 Batch'; no 2027-29 policy found on 2026-12-01.",
+  "commonProcess": "JAP 2026",
+  "formulaSummary": "IIM Tiruchirappalli shortlists for the PI on CAT percentile alone (100% CAT), subject to minimum sectional and overall percentiles by category; the 52% CAT / 20% PI / 10% work experience / 2% Class 10 / 3% Class 12 / 5% UG / 6% gender / 2% academic diversity composite is for final admission only.",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "CAT 2025 percentile",
+      "weight": 100,
+      "maxRaw": 100,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "cat_total",
+          "label": "CAT 2025 overall percentile",
+          "input": "catOverall",
+          "maxPoints": 100,
+          "rule": {
+            "type": "linear",
+            "factor": 1
+          },
+          "computable": true,
+          "note": "The page says 'CAT percentile'; meeting the cut-offs is 'necessary but not sufficient'. 2026-28 cut-offs (sectional / total): GEN 75/75/75, 95.25; EWS 60/60/60, 89; NC-OBC 60/60/60, 88.5; SC 45/45/45, 75; ST 25/25/25, 44; DAP (PwD) 25/25/25, 30."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [
+    "The cut-off table has two header rows in different column orders ('VARC DILR QA Total' and 'QA (Section 1), DILR (Section 2), VARC (Section 3), Total'); harmless for 2026-28 because all three sectional values are equal in every row."
+  ],
+  "source": {
+    "kind": "official",
+    "title": "IIM Tiruchirappalli - MBA Admission Policy: PGPM 2026-28 Batch",
+    "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+    "year": 2026,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "MBA Admission Policy: PGPM 2026-28 Batch",
+      "A. Criteria for Shortlisting for PI & WAT",
+      "IIM Tiruchirappalli will use the CAT percentile for shortlisting candidates for PI. The table below outlines the minimum performance required for candidates to be shortlisted for the PI. Please note that achieving the cut-off percentile in CAT is a necessary but not sufficient condition for being shortlisted.",
+      "GEN 75 75 75 95.25 EWS 60 60 60 89 NC-OBC 60 60 60 88.5 SC 45 45 45 75 ST 25 25 25 44",
+      "(PwD) 25 25 25 30",
+      "B. Criteria for Final Admissions",
+      "52% CAT Percentile 20% Personal Interview 10% Work Experience 2% Normalized Score in 10th Standard 3% Normalized Score in 12th Standard 5% UG Performance 6% Gender Diversity for female candidates 2% Academic Diversity"
+    ]
+  },
+  "extraSources": [
+    {
+      "kind": "official",
+      "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (common MBA admission policy, v25.12.2025)",
+      "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+      "year": 2025,
+      "retrievedAt": "2026-12-01",
+      "quotes": [
+        "A shortlist of candidates in each category (GEN, EWS, NC-OBC, SC, ST, PwD) will be prepared based on the CAT 2025 scores for participation in the Personal Interview (PI) process."
+      ]
+    },
+    {
+      "kind": "official",
+      "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
+      "url": "https://jap2027.iimtrichy.ac.in/",
+      "year": 2026,
+      "retrievedAt": "2026-12-01",
+      "quotes": [
+        "Please keep visiting the official website for the admission policy and important updates."
+      ]
+    }
+  ]
+}

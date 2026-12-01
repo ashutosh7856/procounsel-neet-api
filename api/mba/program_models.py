@@ -79,6 +79,10 @@ class CutoffRecord(BaseModel):
     category: Category
     pwd: bool = False
     gender: Gender | None = None  # None = applies to every gender (most IIMs)
+    # Applies only to candidates with at least this many months of relevant work experience (IIM Sambalpur's
+    # General minimum is 85 for men with 1+ year, 90 otherwise). A conditional record always has an
+    # unconditional sibling for the same category, PwD status and gender.
+    minWorkExMonths: int | None = Field(default=None, ge=1, le=600)
     overall: float | None = Percentile
     varc: float | None = Percentile
     dilr: float | None = Percentile
@@ -115,10 +119,14 @@ class InstituteRecord(BaseModel):
         for c in self.cutoffs:
             if c.programCode is not None and c.programCode not in codes:
                 raise ValueError(f"cutoff programCode {c.programCode!r} is not a programme of {self.slug}")
-            key = (c.policyBatch, c.stage, c.programCode or (codes[0] if codes else None), c.category, c.pwd, c.gender)
+            key = (c.policyBatch, c.stage, c.programCode or (codes[0] if codes else None), c.category, c.pwd, c.gender,
+                   c.minWorkExMonths)
             if key in seen:
                 raise ValueError(f"duplicate cutoff record {key}")
             seen.add(key)
+        for key in seen:
+            if key[-1] is not None and key[:-1] + (None,) not in seen:
+                raise ValueError(f"work-experience cutoff {key} has no record for candidates without that experience")
         return self
 
 
@@ -163,6 +171,7 @@ class CutoffOut(BaseModel):
     category: Category
     pwd: bool
     gender: Gender | None
+    minWorkExMonths: int | None = None
     overall: float | None
     varc: float | None
     dilr: float | None
@@ -199,6 +208,7 @@ class EligibilityInput(BaseModel):
     category: Category
     pwd: bool = False
     gender: Gender | None = None  # needed only where an IIM publishes gender-specific minimums
+    workExMonths: int | None = Field(default=None, ge=0, le=600)  # needed only where a minimum depends on it
     overall: float = Field(ge=0, le=100)
     varc: float | None = Percentile
     dilr: float | None = Percentile

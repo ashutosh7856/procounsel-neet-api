@@ -1,0 +1,178 @@
+{
+  "slug": "iim-lucknow",
+  "shortName": "IIM Lucknow",
+  "policyBatch": "2026-28",
+  "catYear": 2025,
+  "stage": "shortlisting",
+  "stageLabel": "Stage 1b: Composite score for shortlisting for the Writing Ability Test (WAT) - Personal Interview (PI) stage (MBA programme)",
+  "status": "previous_policy",
+  "statusReason": "No 2027-29 (CAT 2026) admission policy found on iiml.ac.in on 2026-12-01: the /admissions, /admissions-guidelines, /master-business-administration, MBA-ABM and MBA-SM pages still link only 'IIML Admission Policy Batch 2026-2028.pdf' (identical file to the URL used here), and a web search found no 2027-29 policy. Encoded for the MBA programme only; MBA-ABM and MBA-SM use different work-experience and diversity rules.",
+  "commonProcess": null,
+  "formulaSummary": "MBA composite (out of 100) = 60 x (candidate's CAT score / highest CAT 2025 score) + Class 12 score 10 x [max(P, 80) - 80]/20 (P = Class 12 percentile among CAT applicants of the same board and discipline over five years) + graduation score up to 10 (normalised within academic discipline using mean and SD) + work experience min{(x - 6) x 0.5, 10} for x > 6 months + 5 for a non-engineering bachelor's degree + 5 for female candidates; only candidates clearing the sectional and total percentile minimums are scored.",
+  "parts": [
+    {
+      "id": "cat",
+      "label": "Scaled CAT score (CS)",
+      "weight": 60,
+      "maxRaw": 60,
+      "poolNormalisation": "Candidate's CAT score divided by the highest CAT score of the year, times 60.",
+      "components": [
+        {
+          "id": "cat_scaled",
+          "label": "CAT score relative to highest CAT score",
+          "input": "catScaledOverall",
+          "maxPoints": 60,
+          "rule": {
+            "type": "unknown",
+            "reason": "CS = (Candidate's CAT score / Highest CAT score of 2025) x 60; the highest CAT score is not published."
+          },
+          "computable": false,
+          "note": "The component is called 'Scaled CAT score'; the formula says 'Candidate's CAT score' without specifying raw/scaled/percentile."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "class12",
+      "label": "HSC (Class 12) marks (12M)",
+      "weight": 10,
+      "maxRaw": 10,
+      "poolNormalisation": "P is the candidate's Class 12 percentile computed from five years of CAT applicants' data for the same board and discipline.",
+      "components": [
+        {
+          "id": "class12",
+          "label": "Class 12 (12M)",
+          "input": "class12",
+          "maxPoints": 10,
+          "rule": {
+            "type": "unknown",
+            "reason": "12M = [{Max (P, 80) - 80}/20] x 10, where P is the Class 12 percentile within the board and discipline among CAT applicants over the past five years (not the Class 12 percentage)."
+          },
+          "computable": false,
+          "note": "Students know their Class 12 %, not P. Aggregate % uses all subjects on the mark sheet."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "graduation",
+      "label": "Graduation marks (GM)",
+      "weight": 10,
+      "maxRaw": 10,
+      "poolNormalisation": "Normalised within academic discipline (Engineering, Science, Commerce, Arts, Others) using the discipline mean and standard deviation; clipped to 0-10.",
+      "components": [
+        {
+          "id": "graduation",
+          "label": "Graduation marks (GM)",
+          "input": "graduation",
+          "maxPoints": 10,
+          "rule": {
+            "type": "unknown",
+            "reason": "GM = [{((Candidate's Grad.% Score - mean)/SD) x (50/3)} + 50] x 10/100, clipped to 0-10, with mean and SD of the candidate's academic discipline (formula read from the rendered PDF; the equation does not extract as text)."
+          },
+          "computable": false,
+          "note": "Discipline mean and SD are not published. Final-year candidates: marks up to one year before the final examinations."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "workex",
+      "label": "Work experience (WE)",
+      "weight": 10,
+      "maxRaw": 10,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "workex",
+          "label": "Work experience (completed months as of 31 July 2025)",
+          "input": "workexMonths",
+          "maxPoints": 10,
+          "rule": {
+            "type": "bands",
+            "bands": [
+              {
+                "gt": 6,
+                "lte": 26,
+                "slope": 0.5,
+                "intercept": -3
+              },
+              {
+                "gt": 26,
+                "points": 10
+              }
+            ]
+          },
+          "computable": true,
+          "note": "MBA: IF x > 6, WE = min{(x - 6) x 0.50, 10}. The policy states no MBA formula for x <= 6 (presumably 0, but not stated). Full-time post-graduation experience only. MBA-ABM gets 0; MBA-SM uses min{(x - 24) x 0.50, 10} for x > 24."
+        }
+      ],
+      "combine": "sum"
+    },
+    {
+      "id": "diversity",
+      "label": "Diversity factors (DFa academic + DFb gender)",
+      "weight": 10,
+      "maxRaw": 10,
+      "poolNormalisation": null,
+      "components": [
+        {
+          "id": "academic_diversity",
+          "label": "DFa: academic discipline",
+          "input": "discipline",
+          "maxPoints": 5,
+          "rule": {
+            "type": "categorical",
+            "map": {
+              "engineering": 0,
+              "non-engineering": 5
+            }
+          },
+          "computable": true,
+          "note": "MBA/MBA-SM: 5 if the bachelor-level degree is non-engineering. (MBA-ABM: 20 for Table 3 disciplines, with DFa + DFb capped at 20.)"
+        },
+        {
+          "id": "gender",
+          "label": "DFb: gender",
+          "input": "gender",
+          "maxPoints": 5,
+          "rule": {
+            "type": "categorical",
+            "map": {
+              "male": 0,
+              "female": 5,
+              "transgender": 0
+            }
+          },
+          "computable": true,
+          "note": "Policy: 'Gender = Female' gets 5, ELSE 0; it does not mention transgender candidates, so they are mapped to 0 per the literal text."
+        }
+      ],
+      "combine": "sum"
+    }
+  ],
+  "poolNormalisation": null,
+  "workedExample": null,
+  "conflicts": [],
+  "source": {
+    "kind": "official",
+    "title": "IIM Lucknow - Admission Policy for the MBA, MBA-ABM, and MBA-SM, Academic Year 2026-28 (CAT-2025)",
+    "url": "https://www.iiml.ac.in/sites/default/files/2025-07/IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
+    "year": 2025,
+    "retrievedAt": "2026-12-01",
+    "quotes": [
+      "Academic Year 2026-28 (CAT-2025)",
+      "Only the candidates securing the above-mentioned minimum sectional and total percentiles for the respective category in CAT 2025 will be considered for Stage 1b.",
+      "Scaled CAT score (CS) 60 60 60 CS = ( Candidate's CAT score Highest CAT score of 2025) × 60",
+      "HSC marks (12M)^^ 10 10 10 12M = [{Max (P, 80) – 80}/20] x10, where P = Candidate's Class 12th percentile computed based on CAT applicants' pooled data of the past five years for the respective Boards and Disciplines.",
+      "Graduation^^ marks(GM)@ 10 10 10 To be normalized as per Academic Discipline: (i) Engineering; (ii) Science; (iii) Commerce; (iv) Arts; (v) Others.",
+      "Marks will be amended to take values between 0",
+      "= Standard Deviation of the respective Academic Discipline",
+      "Work Experience (WE)$ 10 0 10 IF (Prog = MBA & x > 6) WE = min{(x – 6)×0.50, 10}",
+      "Where, x = Number of completed months of work experience as of July 31, 2025.",
+      "5a Diversity Factor: (DFa): Academic Discipline (AD) 5 20* 5 IF (Prog = MBA/MBA-SM) & the bachelor-level degree is Non- Engineering DFa = 5",
+      "5b Diversity Factor (DFb): Gender 5 5* 5 IF (Prog = MBA/MBA-ABM/MBA- SM & Gender = Female) DFb = 5 ELSE DFb = 0 Composite Score 100 100 100"
+    ]
+  },
+  "extraSources": []
+}
