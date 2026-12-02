@@ -1,0 +1,238 @@
+{
+  "slug": "akemi-business-school-pune",
+  "name": "Akemi Business School, Pune",
+  "shortName": "Akemi Business School",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "type": "private (unaided)",
+  "website": "https://akemi.edu.in/businessschool/",
+  "approvals": [
+    "AICTE Extension of Approval 2025-26: MBA intake 180, affiliating body University of Pune (Savitribai Phule Pune University); society 'Akemi Education Society'",
+    "Affiliated to Savitribai Phule Pune University; recognised by DTE Maharashtra (CAP institute code 6773)",
+    "NAAC accredited per the institute; the institute's Fees Regulating Authority 2025-26 computation sheet records 'NAAC Grade - B'"
+  ],
+  "approvalFacts": [
+    {
+      "label": "AICTE approval",
+      "value": "MBA (180 seats) approved by AICTE for 2025-26; affiliated to Savitribai Phule Pune University",
+      "note": "The 2025-26 letter is the latest one on the institute's site.",
+      "source": "https://akemi.edu.in/businessschool/wp-content/uploads/2025/07/EOA-Report-2025-26.PDF.pdf"
+    },
+    {
+      "label": "NAAC grade",
+      "value": "B",
+      "note": "As recorded in the institute's Fees Regulating Authority 2025-26 fee computation sheet.",
+      "source": "https://akemi.edu.in/businessschool/wp-content/uploads/2025/04/FRA-fee-2025-26.pdf"
+    }
+  ],
+  "programs": [
+    {
+      "name": "Master of Business Administration (MBA)",
+      "durationYears": 2,
+      "examsAccepted": ["MAH-MBA/MMS-CET", "CAT", "CMAT", "GMAT", "ATMA", "MAT"],
+      "specialisations": [],
+      "feeTotal": 300000,
+      "feeYear": "not stated on the page (page retrieved 2026-12-02)",
+      "feeNote": "Programme comparison page: 'Program Fee (Rs.) - 3 Lakhs' for MBA, payable in two instalments (30 September and before 31 December); the page does not state the academic year. The institute's Fees Regulating Authority (Maharashtra) 2025-26 computation sheet for the MBA stream shows previously approved total fees per year of Rs 57,000 (2023-24 and 2024-25) and a proposed fee for 2025-26 of Rs 1,16,000 (computed total Rs 1,15,971); the final FRA-approved 2025-26 figure is not legible in the posted documents. Treat the 3-lakh figure as the institute's own programme fee statement.",
+      "intake": 180,
+      "intakeNote": "AICTE EoA 2025-26: MBA 180 (also 180 in 2024-25). About page: 'The institute offers 180 MBA seats'. State CET Cell vacancy list (AY 2025-26) shows 72 vacant CAP seats after the CAP rounds. No 2026-27 AICTE letter posted.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No batch-wise median or audited placement report found. The programme comparison page states for MBA 'Salary (Max) - ₹6.5 Lakhs', 'Salary (Avg) - ₹3.5–₹4.5 Lakhs', 'Salary (Min) - ₹2.5 Lakhs' (no batch/year). The placement statistics page states 'CTC ranging from Rs 4.5 LPA to 18 LPA' and a sector-wise total of 482* placements (no year).",
+      "sources": {
+        "fee": "https://akemi.edu.in/businessschool/program-comparison/",
+        "intake": "https://akemi.edu.in/businessschool/wp-content/uploads/2025/07/EOA-Report-2025-26.PDF.pdf",
+        "salary": null,
+        "admission": "https://akemi.edu.in/businessschool/eligibility-mba/"
+      }
+    },
+    {
+      "name": "MBA + Business Leadership Program (MBA+BLP)",
+      "durationYears": 2,
+      "examsAccepted": ["MAH-MBA/MMS-CET", "CAT", "CMAT", "GMAT", "ATMA", "MAT"],
+      "specialisations": [],
+      "feeTotal": 550000,
+      "feeYear": "not stated on the page (page retrieved 2026-12-02)",
+      "feeNote": "Programme comparison page: 'Program Fee (Rs.) - 5.5 Lakhs' for MBA+BLP (year not stated). BLP is described as an initiative of Akemi Group of Institutes delivered alongside the SPPU MBA; admission to the MBA itself is through the State CET Cell process.",
+      "intake": null,
+      "intakeNote": "No separate BLP intake published; the MBA's AICTE intake is 180.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "The institute states for BLP: 'Average Placement Package: ₹6 LPA | Minimum Package: ₹5 LPA' and, on the career outcomes page, highest package 15 LPA; the programme comparison page gives MBA+BLP 'Salary (Avg) - ₹7.5 Lakhs'. No batch/year or audit stated, so not used as figures.",
+      "sources": {
+        "fee": "https://akemi.edu.in/businessschool/program-comparison/",
+        "intake": null,
+        "salary": null,
+        "admission": "https://akemi.edu.in/businessschool/eligibility-mba-blp/"
+      }
+    },
+    {
+      "name": "MBA + Management Development Program (MBA+MDP)",
+      "durationYears": 2,
+      "examsAccepted": [],
+      "specialisations": [],
+      "feeTotal": 590000,
+      "feeYear": "not stated on the page (page retrieved 2026-12-02)",
+      "feeNote": "Programme comparison page: 'Program Fee (Rs.) - 5.9 Lakhs' for MBA+MDP (year not stated). The page lists specialisations HR, Finance, Marketing, BA, Pharma, OSCM. The expansion of 'MDP' is not spelled out on the page.",
+      "intake": null,
+      "intakeNote": "No separate intake published.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "The comparison page states 'Salary (Max) - 18 Lakhs', 'Salary (Avg) - 7.5 Lakhs', 'Salary (Min) - 4.5 Lakhs' for MBA+MDP (no batch/year); not used as figures.",
+      "sources": {
+        "fee": "https://akemi.edu.in/businessschool/program-comparison/",
+        "intake": null,
+        "salary": null,
+        "admission": "https://akemi.edu.in/businessschool/program-comparison/"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "MAH-MBA/MMS CET (State CET Cell, Maharashtra)",
+      "weightage": null,
+      "detail": "The institute states MBA admission 'is conducted and monitored by competent authorities, the CET Cell of the Government of Maharashtra'. Eligibility: 3-year bachelor's degree with at least 50% (45% for backward class/EWS/PwD candidates of Maharashtra). Candidates with MBA MH-CET/GMAT/CAT/CMAT/ATMA/MAT scores valid for the year are also eligible."
+    },
+    {
+      "stage": 2,
+      "name": "Maharashtra CAP rounds (institute code 6773)",
+      "weightage": null,
+      "detail": "Seats allotted through the State CET Cell Centralised Admission Process (choice code 0677310110 for M.B.A.)."
+    },
+    {
+      "stage": 3,
+      "name": "Institute-level admission to vacant seats after CAP",
+      "weightage": null,
+      "detail": "For AY 2025-26 the institute notified direct reporting for seats vacant after CAP (application 07-09/09/2025, merit list 10/09/2025, reporting 10-13/09/2025), following State CET Cell / DTE rules."
+    }
+  ],
+  "selectionWeightage": null,
+  "officialCutoffs": [
+    {
+      "exam": "Maharashtra MBA/MMS CAP (merit score)",
+      "year": 2026,
+      "batch": "2026-28",
+      "category": "OPEN (General) - Home University seats",
+      "overall": 0.779187,
+      "sectional": null,
+      "stage": "final",
+      "round": "CAP Round I",
+      "stateMeritNo": 51791,
+      "source": "https://mba2026.mahacet.org.in/mba_26/home",
+      "sourceFile": "PG_MBA_CAP1_Cutoff_All_Institutes_2025_26.pdf",
+      "note": "Closing merit score (percentile-based CAP merit score) and State General Merit No. for Maharashtra-candidature seats, published by State CET Cell, Maharashtra, AY 2026-27 (6773 - Akemi Business School, Mulsi, Pune; choice code 0677310110). Taken from the shared parse of the official CAP Round I PDF (retrieved 2026-11-11)."
+    },
+    {
+      "exam": "Maharashtra MBA/MMS CAP (merit score)",
+      "year": 2026,
+      "batch": "2026-28",
+      "category": "OPEN (General) - Other Than Home University seats",
+      "overall": 43.4227011,
+      "sectional": null,
+      "stage": "final",
+      "round": "CAP Round I",
+      "stateMeritNo": 30342,
+      "source": "https://mba2026.mahacet.org.in/mba_26/home",
+      "sourceFile": "PG_MBA_CAP1_Cutoff_All_Institutes_2025_26.pdf",
+      "note": "Closing merit score and State General Merit No., State CET Cell CAP Round I, AY 2026-27; choice code 0677310110."
+    },
+    {
+      "exam": "Maharashtra MBA/MMS CAP (merit score)",
+      "year": 2026,
+      "batch": "2026-28",
+      "category": "TFWS - State level",
+      "overall": 48.616943,
+      "sectional": null,
+      "stage": "final",
+      "round": "CAP Round I",
+      "stateMeritNo": 27305,
+      "source": "https://mba2026.mahacet.org.in/mba_26/home",
+      "sourceFile": "PG_MBA_CAP1_Cutoff_All_Institutes_2025_26.pdf",
+      "note": "Closing merit score and State General Merit No., State CET Cell CAP Round I, AY 2026-27; choice code 0677310110."
+    }
+  ],
+  "keyDates": {
+    "applicationOpens": null,
+    "applicationDeadline": null,
+    "examDate": null,
+    "notes": "Admission for 2027-29 will be through MAH-MBA/MMS CET 2027 and Maharashtra CAP 2027; the institute has not published 2027 dates.",
+    "source": null
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "Not in NIRF 2025 Management ranks 1-100; 101-125 band not checked",
+    "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"
+  },
+  "sources": [
+    {
+      "title": "Akemi Business School - Programme comparison (MBA, MBA+BLP, MBA+MDP)",
+      "url": "https://akemi.edu.in/businessschool/program-comparison/",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "programme fees (year not stated); institute-stated salary ranges",
+      "quote": "MBA+MDP ... Program Fee (Rs.) - 5.9 Lakhs ... MBA ... Program Fee (Rs.) - 3 Lakhs ... Salary (Max) - ₹6.5 Lakhs Salary (Avg) - ₹3.5–₹4.5 Lakhs Salary (Min) - ₹2.5 Lakhs ... Installments - 1st: 30th Sept, 2nd: before 31st Dec ... MBA+BLP ... Program Fee (Rs.) - 5.5 Lakhs"
+    },
+    {
+      "title": "AICTE Extension of Approval 2025-26 - Akemi Business School (F.No. Western/1-44641275095/2025/EOA)",
+      "url": "https://akemi.edu.in/businessschool/wp-content/uploads/2025/07/EOA-Report-2025-26.PDF.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "AICTE approval; intake 180; affiliation",
+      "quote": "Name of the Institution AKEMI BUSINESS SCHOOL Name of the Society/Trust AKEMI EDUCATION SOCIETY ... Institution Type Private-Self Financing ... Year of Establishment 2011 ... POST GRADUATE MANAGEMENT MBA University of Pune, Pune 180 180 No"
+    },
+    {
+      "title": "Akemi Business School - Eligibility MBA (MBA Admission 2026)",
+      "url": "https://akemi.edu.in/businessschool/eligibility-mba/",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "admission through State CET Cell; eligibility; accepted exams",
+      "quote": "The Admission process to the MBA program is conducted and monitored by competent authorities, the CET Cell of the Government of Maharashtra. ... 3. Students who have appeared for MBA MH-CET/GMAT/CAT/CMAT/ATMA/MAT examinations valid for the current year are also eligible for the admission process."
+    },
+    {
+      "title": "Akemi Business School - Eligibility MBA + BLP (MBA + BLP Admission 2026)",
+      "url": "https://akemi.edu.in/businessschool/eligibility-mba-blp/",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "MBA+BLP admission route",
+      "quote": "MBA + BLP Admission 2026 ... The Admission process to the MBA program is conducted and monitored by competent authorities, the CET Cell of the Government of Maharashtra."
+    },
+    {
+      "title": "Akemi Business School - About Us",
+      "url": "https://akemi.edu.in/businessschool/about-us/",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "seats; affiliation; approvals",
+      "quote": "Akemi Education Society, founded in 2006 ... established Akemi Business School in 2011 to provide quality management education. The institute offers 180 MBA seats, affiliated to SPPU, approved by AICTE, and accredited by NAAC."
+    },
+    {
+      "title": "Fees Regulating Authority 2025-26, Mumbai - approved format for computation of fees, MBA stream, Akemi Business School (scanned PDF; transcribed)",
+      "url": "https://akemi.edu.in/businessschool/wp-content/uploads/2025/04/FRA-fee-2025-26.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "earlier approved fees; proposed 2025-26 fee; NAAC grade",
+      "quote": "Name of the College/Institute: AKEMI BUSINESS SCHOOL Code: MB6773 Stream: MBA Year: 2025-26 ... Fee for Academic Year 2024-25 Approved 50666 6334 57000 ... Proposal Status Y and Proposed fee for 2025-26 Rs 116000 ... NAAC Grade - B(1546) ... 4.10.4 Total Fee (4.9.1 + 4.10.3) 115971"
+    },
+    {
+      "title": "Akemi Business School - Notice for admission to vacant seats after CAP, AY 2025-26 (with State CET Cell vacancy list)",
+      "url": "https://akemi.edu.in/businessschool/wp-content/uploads/2025/09/Notice-for-Acap-Admissions.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "DTE code 6773; institute-level round; CAP seats",
+      "quote": "Interested students should report directly to Akemi Business School, Marunji, Pune for MBA (DTE code 6773) first year for Vacant seats after CAP on 07/09/2025 to 10/09/2025. ... 6773 - Akemi Business School, Mulsi, Pune. Un-Aided CAP Seats: 72 ... 0677310110 M. B. A. 180 72"
+    },
+    {
+      "title": "Maharashtra State CET Cell MBA/MMS 2026 CAP portal - Cut Off Merit for Maharashtra & Minority Seats, CAP Round I, AY 2026-27",
+      "url": "https://mba2026.mahacet.org.in/mba_26/home",
+      "retrievedAt": "2026-11-11",
+      "kind": "official",
+      "supports": "CAP 2026 Round I closing merit scores (file PG_MBA_CAP1_Cutoff_All_Institutes_2025_26.pdf)",
+      "quote": "6773 - Akemi Business School, Mulsi, Pune. ... 0677310110 - M. B. A. ... GOPENH 51791 (0.779187) ... GOPENO 30342 (43.4227011) ... TFWS 27305 (48.616943)"
+    }
+  ]
+}

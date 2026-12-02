@@ -1,0 +1,225 @@
+{
+  "slug": "iims-pune",
+  "name": "International Institute of Management Studies (IIMS), Pune",
+  "shortName": "IIMS Pune",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "type": "private",
+  "website": "https://iimspune.edu.in/",
+  "approvals": [
+    "AICTE Extension of Approval for 2026-27 (F.No. Western/1-46228238854/2026/EOA, dated 02-Apr-2026); institution type Private-Self Financing, society Saibalaji Education Society, year of establishment 2008",
+    "The institute states its PGDM is NBA-accredited and granted equivalence to MBA by AIU, and that the institute is NAAC accredited (NBA and AIU letters are linked on its site as scanned images; grade/validity not stated in text)"
+  ],
+  "approvalFacts": [
+    {
+      "label": "AICTE approval",
+      "value": "PGDM approved by AICTE for 2026-27 (Extension of Approval dated 2 Apr 2026)",
+      "source": "https://iimspune.edu.in/wp-content/uploads/2026/05/IIMS-AICTE-EOA-Letter-26-27.pdf"
+    },
+    {
+      "label": "Accreditation (institute's statement)",
+      "value": "PGDM accredited by NBA and granted equivalence to an MBA by AIU",
+      "note": "The institute's own statement; not checked against the accrediting body's records.",
+      "source": "https://iimspune.edu.in/wp-content/uploads/2025/01/IIMS-PROSPECTUS-2026.pdf"
+    }
+  ],
+  "programs": [
+    {
+      "code": "PGDM",
+      "name": "Post Graduate Diploma in Management (PGDM)",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "XAT", "CMAT", "MAT", "GMAT", "ATMA", "MAH-MBA/MMS-CET"],
+      "specialisations": ["Marketing", "Finance", "Human Resource", "Supply Chain Management", "Business Analytics"],
+      "feeTotal": 972000,
+      "feeYear": "2026-28",
+      "feeNote": "Fees Structure: Batch 2026-28, PGDM (Equivalent to MBA) total 2 years fees Rs. 9,72,000 in five instalments (Rs. 99,000 at admission; Rs. 4,00,500 on 1 Jul 2026; Rs. 1,80,000 on 1 Feb 2027; Rs. 1,80,000 on 1 Jul 2027; Rs. 1,12,500 on 1 Jan 2028). Year-1 hostel Rs. 72,000 + mess Rs. 54,000 = Rs. 1,26,000, charged separately; the institute states first-year hostel stay is mandatory. 2027-29 fee not yet published (2025-27 batch: Rs. 9,63,000).",
+      "intake": 180,
+      "intakeNote": "AICTE EoA 2026-27: PGDM intake 180 (same as 2025-26). The How To Apply page also lists PGDM (NBA-AIU) 180.",
+      "medianSalary": 650000,
+      "averageSalary": null,
+      "salaryYear": "2023-25 batch (graduating year 2024-25)",
+      "placementNote": "Median from the institute's NIRF 2026 data submission (PG 2-year programmes combined, not PGDM alone): 2024-25 graduating year, 238 graduated in minimum time, 233 placed, median salary Rs. 6,50,000 (2023-24: Rs. 5,25,000). Separately, the institute's PGDM Placements 2024-26 page states highest package Rs. 26.10 LPA and average package Rs. 7.50 LPA for the 2024-26 cycle, with '300+ campus placements' (averageSalary left null because it is a different batch from the median; no audit stated).",
+      "sources": {
+        "fee": "https://iimspune.edu.in/fee-structure/",
+        "intake": "https://iimspune.edu.in/wp-content/uploads/2026/05/IIMS-AICTE-EOA-Letter-26-27.pdf",
+        "salary": "https://iimspune.edu.in/wp-content/uploads/2026/04/NIRF-Data-Year-2026.pdf",
+        "admission": "https://iimspune.edu.in/how-to-apply/"
+      }
+    },
+    {
+      "code": "PGDM-RETAIL",
+      "name": "PGDM (Retail & E-Commerce)",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "XAT", "CMAT", "MAT", "GMAT", "ATMA", "MAH-MBA/MMS-CET"],
+      "specialisations": ["Marketing", "Finance", "HR", "Supply Chain Management", "Business Analytics"],
+      "feeTotal": 909000,
+      "feeYear": "2026-28",
+      "feeNote": "Fees Structure: Batch 2026-28, PGDM (Retail & Ecommerce) Rs. 9,09,000 total for 2 years. Hostel and mess extra (Year 1 Rs. 1,26,000). The AICTE approval letter lists this course as 'PGDM (Retail Management)'. The prospectus describes a super specialisation in Retail & E-Commerce with majors in Marketing, Finance, HR, Supply Chain Management, Business Analytics.",
+      "intake": 60,
+      "intakeNote": "AICTE EoA 2026-27: PGDM (Retail Management) intake 60.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": "https://iimspune.edu.in/fee-structure/",
+        "intake": "https://iimspune.edu.in/wp-content/uploads/2026/05/IIMS-AICTE-EOA-Letter-26-27.pdf",
+        "salary": null,
+        "admission": "https://iimspune.edu.in/how-to-apply/"
+      }
+    },
+    {
+      "code": "PGDM-BFSI",
+      "name": "PGDM (Banking, Financial Services and Insurance)",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "XAT", "CMAT", "MAT", "GMAT", "ATMA", "MAH-MBA/MMS-CET"],
+      "specialisations": ["Banking, Financial Services and Insurance"],
+      "feeTotal": 909000,
+      "feeYear": "2026-28",
+      "feeNote": "Fees Structure: Batch 2026-28, PGDM (BFSI) Rs. 9,09,000 total for 2 years. Hostel and mess extra (Year 1 Rs. 1,26,000). The AICTE approval letter lists this course as 'PGDM (Banking and Financial Services)'.",
+      "intake": 60,
+      "intakeNote": "AICTE EoA 2026-27: PGDM (Banking and Financial Services) intake 60.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": "https://iimspune.edu.in/fee-structure/",
+        "intake": "https://iimspune.edu.in/wp-content/uploads/2026/05/IIMS-AICTE-EOA-Letter-26-27.pdf",
+        "salary": null,
+        "admission": "https://iimspune.edu.in/how-to-apply/"
+      }
+    },
+    {
+      "code": "PGDM-ABM",
+      "name": "PGDM (Agri Business Management)",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "XAT", "CMAT", "MAT", "GMAT", "ATMA", "MAH-MBA/MMS-CET"],
+      "specialisations": ["Agri Business Management"],
+      "feeTotal": 909000,
+      "feeYear": "2026-28",
+      "feeNote": "Fees Structure: Batch 2026-28, PGDM (ABM) Rs. 9,09,000 total for 2 years. Hostel and mess extra (Year 1 Rs. 1,26,000). The AICTE approval letter lists this course as 'PGDM (Agricultural Export and Business Management)'.",
+      "intake": 60,
+      "intakeNote": "AICTE EoA 2026-27: PGDM (Agricultural Export and Business Management) intake 60.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": "https://iimspune.edu.in/fee-structure/",
+        "intake": "https://iimspune.edu.in/wp-content/uploads/2026/05/IIMS-AICTE-EOA-Letter-26-27.pdf",
+        "salary": null,
+        "admission": "https://iimspune.edu.in/how-to-apply/"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "Online application and document verification",
+      "weightage": null,
+      "detail": "Bachelor's degree with at least 60% marks (or equivalent CGPA) in any discipline; must have appeared in XAT / CAT / CMAT / MAT / MHCET. Final-year students may apply."
+    },
+    {
+      "stage": 2,
+      "name": "Group Discussion / Personal Interview",
+      "weightage": "35%",
+      "detail": "Eligible applicants receive an e-mail for PI; two rounds of interviews with admission panel members. GD-PI held online and at listed city centres."
+    },
+    {
+      "stage": 3,
+      "name": "Composite merit and selection letter",
+      "weightage": null,
+      "detail": "Entrance test score 40%, GD/PI 35%, past academic record (10th, 12th, graduation) 15%, sports/cultural/NCC/NSS merit 10%. Selected candidates receive a selection letter and pay the admission confirmation amount."
+    }
+  ],
+  "selectionWeightage": {
+    "Entrance test (CAT / MAT / CMAT / GMAT / CET / XAT / ATMA) score": 40,
+    "GD/PI score": 35,
+    "Past academic record (10th, 12th, graduation)": 15,
+    "Sports / Cultural / NCC / NSS merit": 10,
+    "source": "https://iimspune.edu.in/how-to-apply/",
+    "note": "Listed as 'Weightage For Admission Process' on the How To Apply page; batch not stated on the page."
+  },
+  "officialCutoffs": [],
+  "keyDates": {
+    "applicationOpens": null,
+    "applicationDeadline": null,
+    "examDate": null,
+    "notes": "The site states admissions are open for the 2027-29 batch but publishes no 2027-29 deadline; the How To Apply page still shows the previous cycle's last date (31 Jan 2026).",
+    "source": "https://iimspune.edu.in/how-to-apply/"
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "Not in NIRF 2025 Management ranks 1-100; 101-125 band not checked. The institute submitted NIRF 2026 data as INTERNATIONAL INSTITUTE OF MANAGEMENT STUDIES [IR-M-S-216].",
+    "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"
+  },
+  "sources": [
+    {
+      "title": "IIMS Pune - Fee Structure (Batch 2026-28 and earlier batches)",
+      "url": "https://iimspune.edu.in/fee-structure/",
+      "retrievedAt": "2026-12-02",
+      "supports": "fee 2026-28 for PGDM, Retail, BFSI, ABM; instalments; hostel",
+      "quote": "Fees Structure : Batch 2026-28 PGDM (Equivalent to MBA) : Rs. 9,72,000/- PGDM (Retail & Ecommerce) : Rs. 9,09,000/- PGDM (BFSI) : Rs. 9,09,000/- PGDM (ABM) : Rs. 9,09,000/- ... First Installment At the time of admissions Rs. 99,000 /- Second Installment 01st July 2026 Rs. 4,00,500 /- Third Installment 1st Feb 2027 Rs. 1,80,000 /- Fourth Installment 1st July 2027 Rs. 1,80,000 /- Fifth Installment 1st Jan 2028 Rs. 1,12,500 /- ... Hostel Accommodation Charges Rs. 72,000 /- ... Mess Charges ( Available from the institute ) Rs. 54,000 /- ... Total Rs.1,26,000 /- ... Fees Structure: 2025- 27 ... Total 2 Years Fees Rs.9,63,000 /-",
+      "kind": "official"
+    },
+    {
+      "title": "IIMS Pune - How To Apply (intake, eligibility, weightage, admission steps)",
+      "url": "https://iimspune.edu.in/how-to-apply/",
+      "retrievedAt": "2026-12-02",
+      "supports": "intake per programme; eligibility; exams; selection steps; weightage; mandatory first-year hostel; 2027-29 admissions open",
+      "quote": "Intake PGDM (NBA- AIU) – 180 | PGDM (Retail) – 60 | PGDM (ABM) – 60 | PGDM (BFSI) – 60 ... Bachelor’s degree with at least 60% marks or equivalent CGPA in any discipline from a recognized university Must have appeared in XAT / CAT / CMAT / MAT / MHCET ... Step 3 - If your Application is complete and satisfies the eligibility criteria, you will receive an Email for PI. Step 4 - 2 rounds of interviews will be conducted with Admission Panel Members. ... Weightage For Admission Process Entrance Test ( CAT / MAT / CMAT / GMAT / CET / XAT / ATMA ) Score - 40 % GD/PI Score - 35 % Past Academic Record (10th & 12th level & Graduation) - 15 % Sports / Cultural / NCC / NSS Merit - 10 % ... Staying in the Institute's hostel for 1st years is mandatory ... Admissions Open Now for 2027–29 batch",
+      "kind": "official"
+    },
+    {
+      "title": "AICTE Extension of Approval 2026-27 - International Institute of Management Studies (PDF on iimspune.edu.in)",
+      "url": "https://iimspune.edu.in/wp-content/uploads/2026/05/IIMS-AICTE-EOA-Letter-26-27.pdf",
+      "retrievedAt": "2026-12-02",
+      "supports": "AICTE approval 2026-27; intake per course; society; year of establishment",
+      "quote": "F.No. Western/1-46228238854/2026/EOA Date of Approval: 02-Apr-2026 ... INTERNATIONAL INSTITUTE OF MANAGEMENT STUDIES ... SAIBALAJI EDUCATION SOCIETY ... Private-Self Financing ... 2008 ... PGDM NOT APPLICABLE 180 180 ... PGDM (AGRICULTURAL EXPORT AND BUSINESS MANAGEMENT) Self 60 60 ... PGDM (BANKING AND FINANCIAL SERVICES) Self 60 60 ... PGDM (RETAIL MANAGEMENT) NOT APPLICABLE 60 60",
+      "kind": "official"
+    },
+    {
+      "title": "IIMS Pune - NIRF 2026 submitted institute data (Management) (PDF)",
+      "url": "https://iimspune.edu.in/wp-content/uploads/2026/04/NIRF-Data-Year-2026.pdf",
+      "retrievedAt": "2026-12-02",
+      "supports": "median salary, graduates and placed for 2024-25 graduating year; NIRF institute ID",
+      "quote": "Institute Name: INTERNATIONAL INSTITUTE OF MANAGEMENT STUDIES [IR-M-S-216] ... 2022-23 180 240 2023-24 233 228 525000(Five Lakh Twenty Five Thousand) 0 2023-24 240 240 2024-25 238 233 650000(Six Lakh Fifty Thousand) 0",
+      "kind": "official"
+    },
+    {
+      "title": "IIMS Pune - PGDM Placements 2024-26",
+      "url": "https://iimspune.edu.in/pgdm-placements-2024-26/",
+      "retrievedAt": "2026-12-02",
+      "supports": "highest and average package 2024-26",
+      "quote": "For the 2024–26 placement cycle, 300+ campus placements were recorded across domains such as Marketing, Finance, HR, Business Analytics, and Operations. Highest Package : ₹26.10 LPA Average Package: ₹7.50 LPA",
+      "kind": "official"
+    },
+    {
+      "title": "IIMS Pune - PGDM (Equivalent to MBA) programme page",
+      "url": "https://iimspune.edu.in/pgdm/",
+      "retrievedAt": "2026-12-02",
+      "supports": "PGDM specialisations; AICTE approval; NBA and AIU statements",
+      "quote": "Post Graduate Diploma in Management (PGDM) is a two years, full time program, which is approved by AICTE, Ministry of HRD, Govt. of India. ... IIMS flagship PGDM course offers the following PGDM specializations: Marketing Finance Human resource Supply Chain Management Business Analytics ... The NBA Accredited, AIU Approved PGDM program (Equivalent to MBA) of IIMS",
+      "kind": "official"
+    },
+    {
+      "title": "IIMS Pune - Prospectus 2026 (PDF)",
+      "url": "https://iimspune.edu.in/wp-content/uploads/2025/01/IIMS-PROSPECTUS-2026.pdf",
+      "retrievedAt": "2026-12-02",
+      "supports": "programme descriptions and intake for Retail, BFSI, ABM; NAAC accredited statement",
+      "quote": "Accredited by NBA and Granted Equivalence to MBA by AIU. ... The Program Offers Super Specialization in Retail & ECommerce with Major in Marketing , Finance, HR, Supply Chain Management, Business Analytics ... Intake: 60",
+      "kind": "official"
+    },
+    {
+      "title": "NIRF India Rankings 2025: Management",
+      "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html",
+      "retrievedAt": "2026-12-02",
+      "supports": "not in NIRF 2025 Management top 100 (per the NIRF 2025 list held in nirf-management.json)",
+      "quote": "India Rankings 2025: Management",
+      "kind": "official"
+    }
+  ]
+}

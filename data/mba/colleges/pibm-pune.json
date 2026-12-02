@@ -1,0 +1,250 @@
+{
+  "slug": "pibm-pune",
+  "name": "Pune Institute of Business Management (PIBM), Pune",
+  "shortName": "PIBM Pune",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "type": "private",
+  "website": "https://www.pibm.in/",
+  "approvals": [
+    "The institute states it is AICTE approved (PGDM), affiliated to Savitribai Phule Pune University (MBA programmes), accredited by NBA and by NAAC with grade 'A', and that AIU has deemed its PGDM equivalent to an MBA. No AICTE approval letter or NBA/NAAC certificate text was found on the official site to confirm intake or validity."
+  ],
+  "approvalFacts": [
+    {
+      "label": "Approvals (institute's statement)",
+      "value": "AICTE-approved PGDM; MBA affiliated to Savitribai Phule Pune University; accredited by NBA and by NAAC ('A')",
+      "note": "The institute's own statement; no AICTE approval letter or NBA/NAAC certificate was found on its site.",
+      "source": "https://www.pibm.in/"
+    }
+  ],
+  "programs": [
+    {
+      "code": "PGDM",
+      "name": "Post Graduate Diploma in Management (PGDM)",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "XAT", "MAT", "CMAT", "ATMA", "PMAT (PIBM aptitude test)"],
+      "specialisations": ["Marketing", "Finance", "Human Resource", "Applied Business Analytics", "Operations (Minor)", "Analytics (Minor)"],
+      "feeTotal": 990000,
+      "feeYear": null,
+      "feeNote": "Fee structure for the AICTE-approved management programme (Indian students): registration fee Rs. 50,000 + tuition Rs. 4,70,000 (1st year) + Rs. 4,70,000 (2nd year) = total Rs. 9,90,000. Hostel Rs. 2,25,000 per year and security deposit Rs. 10,000 extra. International students: US$ 12,750 total. The page does not state the batch; retrieved 2 Dec 2026 while the site announces admissions open for Batch 2027-29.",
+      "intake": null,
+      "intakeNote": "No 2026-27 AICTE intake found on the official site. The institute's NIRF 2026 submission for 'Pune Institute of Business Management for PGDM (PIBM PGDM)' gives a sanctioned PG intake of 720 for 2024-25 (may cover more than one PGDM programme).",
+      "medianSalary": 800000,
+      "averageSalary": null,
+      "salaryYear": "2023-25 batch (graduating year 2024-25)",
+      "placementNote": "From the NIRF 2026 data submitted for PIBM PGDM [IR-M-S-241] (PG 2-year programmes): 2024-25 graduating year - 412 graduated in minimum time, 411 placed, median salary Rs. 8,00,000 (2023-24: Rs. 7,90,000; 2022-23: Rs. 6,53,000). The year-wise placement pages list students and employers but give no average or median.",
+      "sources": {
+        "fee": "https://www.pibm.in/best-pgdm-course-pune.html",
+        "intake": null,
+        "salary": "https://www.pibm.in/images/pdf-doc/Pune%20Institute%20of%20Business%20Management%20for%20PGDM%20(PIBM%20PGDM)Mgt%20Disc%20Sub_20260309-.pdf",
+        "admission": "https://www.pibm.in/mba-and-pgdm-admissions.html"
+      }
+    },
+    {
+      "code": "MBA",
+      "name": "Master of Business Administration (MBA), affiliated to Savitribai Phule Pune University",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "XAT", "MAT", "CMAT", "ATMA", "PMAT (PIBM aptitude test)"],
+      "specialisations": ["Marketing", "Finance", "Human Resource", "Agribusiness (Minor)", "Operations (Minor)", "Analytics (Minor)"],
+      "feeTotal": null,
+      "feeYear": "2025-26",
+      "feeNote": "PIBM's 'Fee structure for MBA Program 2025-2026' page lists Tuition Fees 136522, Development Fees 20478, Management Seat Fees 450000, caution money (refundable, one time) 10,000; NRI seat fees NA. The page does not state whether these are per-year amounts, and no 2-year total is given, so feeTotal is left null. No 2026-27 or 2027-28 MBA fee page found.",
+      "intake": null,
+      "intakeNote": "No current intake found on the official site. The institute's NIRF 2026 submission for 'Pune Institute of Business Management' [IR-M-C-41604] gives a sanctioned PG intake of 360 for 2024-25.",
+      "medianSalary": 800000,
+      "averageSalary": null,
+      "salaryYear": "2023-25 batch (graduating year 2024-25)",
+      "placementNote": "From the NIRF 2026 data submitted for Pune Institute of Business Management [IR-M-C-41604] (PG 2-year programmes, i.e. the SPPU MBA): 2024-25 graduating year - 346 graduated in minimum time, 345 placed, median salary Rs. 8,00,000 (2023-24: Rs. 8,00,000; 2022-23: Rs. 7,35,000).",
+      "sources": {
+        "fee": "https://www.pibm.in/fra-fee-structure.html",
+        "intake": null,
+        "salary": "https://www.pibm.in/images/pdf-doc/Pune%20Institute%20of%20Business%20Management%20MBA%20MGT%20Dis%20_20260307-.pdf",
+        "admission": "https://www.pibm.in/mba-and-pgdm-admissions.html"
+      }
+    },
+    {
+      "code": "MBA-FINTECH",
+      "name": "MBA in FinTech, affiliated to Savitribai Phule Pune University",
+      "durationYears": 2,
+      "examsAccepted": [],
+      "specialisations": [],
+      "feeTotal": null,
+      "feeYear": null,
+      "feeNote": "No separate fee published.",
+      "intake": null,
+      "intakeNote": "Not published on an official page.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": null,
+        "intake": null,
+        "salary": null,
+        "admission": "https://www.pibm.in/courses.html"
+      }
+    },
+    {
+      "code": "MBA-PM",
+      "name": "MBA in Project Management, affiliated to Savitribai Phule Pune University",
+      "durationYears": 2,
+      "examsAccepted": [],
+      "specialisations": [],
+      "feeTotal": null,
+      "feeYear": null,
+      "feeNote": "No separate fee published.",
+      "intake": null,
+      "intakeNote": "Not published on an official page.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": null,
+        "intake": null,
+        "salary": null,
+        "admission": "https://www.pibm.in/courses.html"
+      }
+    },
+    {
+      "code": "PGDM-PRIME",
+      "name": "PGDM PRIME Programme",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "XAT"],
+      "specialisations": [],
+      "feeTotal": null,
+      "feeYear": null,
+      "feeNote": "No separate fee published. Eligibility on the programme page: minimum 75 percentile in CAT 2024 or XAT 2025 and minimum 60% in 10th, 12th and graduation (the homepage states PGDM Prime admissions 2026 are closed).",
+      "intake": null,
+      "intakeNote": "Not published on an official page.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": null,
+        "intake": null,
+        "salary": null,
+        "admission": "https://www.pibm.in/pgdm-prime-programme.html"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "Eligibility and application",
+      "weightage": null,
+      "detail": "Indian 10+2+3 or 10+2+4 education with at least 50% aggregate in 10th, 12th and graduation. Apply online at pibm.net (application/prospectus fee Rs. 1,000)."
+    },
+    {
+      "stage": 2,
+      "name": "Aptitude test score",
+      "weightage": null,
+      "detail": "CAT / XAT / MAT / CMAT / ATMA / PMAT (PIBM's own aptitude test)."
+    },
+    {
+      "stage": 3,
+      "name": "Group Discussion, Personal Interview and Written Test",
+      "weightage": null,
+      "detail": "Additional weightage for applicants with work experience. Exact weightages are not published."
+    }
+  ],
+  "selectionWeightage": null,
+  "officialCutoffs": [],
+  "keyDates": {
+    "applicationOpens": null,
+    "applicationDeadline": null,
+    "examDate": null,
+    "notes": "Homepage states admissions for PIBM Pune's flagship management programmes are open for Batch 2027-29; no 2027 deadline published. The GD-PI dates page still lists the 2026 cycle.",
+    "source": "https://www.pibm.in/"
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "Not in NIRF 2025 Management ranks 1-100; 101-125 band not checked. PIBM submits NIRF data as two entities: 'Pune Institute of Business Management for PGDM (PIBM PGDM)' [IR-M-S-241] and 'Pune Institute of Business Management' [IR-M-C-41604].",
+    "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"
+  },
+  "sources": [
+    {
+      "title": "PIBM - PGDM programme page (specialisations, eligibility, selection, fee structure)",
+      "url": "https://www.pibm.in/best-pgdm-course-pune.html",
+      "retrievedAt": "2026-12-02",
+      "supports": "PGDM fee total 9,90,000; hostel; specialisations; eligibility; selection",
+      "quote": "PIBM’s flagship PGDM course offers the following PGDM specializations: Marketing Finance Human Resource Applied Business Analytics Operations (Minor) Analytics (Minor) ... PIBM’s PGDM Course Fees Structure ... Management Program (Approved by AICTE - Indian Students) In Rupees ... Registration Fee 50,000 750 Tuition Fee - 1st Year 4,70,000 6,000 Tuition Fee - 2nd Year 4,70,000 6,000 Total Fees 9,90,000 12,750 Hostel Fee - 1st Year 2,25,000 1,500 Hostel Fee - 2nd Year 2,25,000 1,500 Security Deposit 10,000 80",
+      "kind": "official"
+    },
+    {
+      "title": "PIBM - MBA and PGDM admissions (eligibility and selection)",
+      "url": "https://www.pibm.in/mba-and-pgdm-admissions.html",
+      "retrievedAt": "2026-12-02",
+      "supports": "eligibility; selection components; exams accepted; work-experience weightage; application fee",
+      "quote": "Applicants to PIBM must have undergone Indian formal education program under 10+2+3 or 10+2+4 system with minimum 50% aggregate marks in 10th, 12th, and Graduation course ● Selection into PIBM's management programs will be based on scores obtained in • Aptitude Test • Group Discussion • Personal Interview • Written Test ● We accept aptitude test scores of CAT / XAT / MAT / CMAT / ATMA / PMAT (PIBM's aptitude test) ● Additional weightage will be given to applicants with work experience ● Applicants need to send a DD of Rs.1000",
+      "kind": "official"
+    },
+    {
+      "title": "PIBM PGDM - NIRF 2026 submitted institute data (Management) (PDF)",
+      "url": "https://www.pibm.in/images/pdf-doc/Pune%20Institute%20of%20Business%20Management%20for%20PGDM%20(PIBM%20PGDM)Mgt%20Disc%20Sub_20260309-.pdf",
+      "retrievedAt": "2026-12-02",
+      "supports": "PGDM median salary 2024-25 graduating year; sanctioned intake 2024-25",
+      "quote": "Institute Name: Pune Institute of Business Management for PGDM (PIBM PGDM) [IR-M-S-241] ... PG [2 Year Program(s)] 720 420 ... 2022-23 180 170 2023-24 168 128 790000(Seven Lakh Ninety Thousand) 0 2023-24 420 413 2024-25 412 411 800000(Eight Lakhs Only) 1",
+      "kind": "official"
+    },
+    {
+      "title": "PIBM (MBA) - NIRF 2026 submitted institute data (Management) (PDF)",
+      "url": "https://www.pibm.in/images/pdf-doc/Pune%20Institute%20of%20Business%20Management%20MBA%20MGT%20Dis%20_20260307-.pdf",
+      "retrievedAt": "2026-12-02",
+      "supports": "MBA median salary 2024-25 graduating year; sanctioned intake 2024-25",
+      "quote": "Institute Name: Pune Institute of Business Management [IR-M-C-41604] ... PG [2 Year Program(s)] 360 360 ... 2022-23 300 290 2023-24 287 285 800000(Eight Lakhs Only) 2 2023-24 360 348 2024-25 346 345 800000(Eight Lakhs Only) 1",
+      "kind": "official"
+    },
+    {
+      "title": "PIBM - Fee structure for MBA Program 2025-2026",
+      "url": "https://www.pibm.in/fra-fee-structure.html",
+      "retrievedAt": "2026-12-02",
+      "supports": "SPPU MBA fee components 2025-26",
+      "quote": "Fee structure for MBA Program 2025-2026 ... 1 Tuition Fees 136522 2 Development Fees 20478 3 Management Seat Fees 450000 4 NRI Seat Fees NA 5 Against NRI Seat Fees NA 6 Caution Money- Refundable (1 Time) 10,000",
+      "kind": "official"
+    },
+    {
+      "title": "PIBM - MBA programme page",
+      "url": "https://www.pibm.in/best-mba-course-pune.html",
+      "retrievedAt": "2026-12-02",
+      "supports": "MBA affiliation to SPPU; MBA specialisations",
+      "quote": "MBA (Master of Business Administration) Affiliated to Savitribai Phule Pune University ... Specializations Offered Marketing Finance Human Resource Agribusiness (Minor) Operations (Minor) Analytics (Minor)",
+      "kind": "official"
+    },
+    {
+      "title": "PIBM - Courses page",
+      "url": "https://www.pibm.in/courses.html",
+      "retrievedAt": "2026-12-02",
+      "supports": "list of programmes: PGDM (AICTE), MBA, MBA in FinTech and MBA in Project Management (SPPU), PGDM Hybrid, Global Joint Degree",
+      "quote": "PIBM offers Post Graduate Diploma in Management (PGDM) Program, which is an AICTE-approved course. ... PIBM offers a Masters in Business Administration (MBA) Program in affiliation with Savitribai Phule Pune University. ... PIBM offers an MBA in FinTech Program in affiliation with Savitribai Phule Pune University ... PIBM offers an MBA Program in Project Management in affiliation with Savitribai Phule Pune University",
+      "kind": "official"
+    },
+    {
+      "title": "PIBM - PGDM PRIME Programme page",
+      "url": "https://www.pibm.in/pgdm-prime-programme.html",
+      "retrievedAt": "2026-12-02",
+      "supports": "PGDM PRIME eligibility",
+      "quote": "Duration: 2 Years (Full-Time Residential) Eligibility Criteria: Minimum 75 Percentile in CAT 2024 or XAT 2025 Minimum 60% marks in 10th, 12th, and Graduation",
+      "kind": "official"
+    },
+    {
+      "title": "PIBM - Homepage (approvals, accreditation statements, admissions announcements)",
+      "url": "https://www.pibm.in/",
+      "retrievedAt": "2026-12-02",
+      "supports": "AICTE/SPPU/NBA/NAAC/AIU statements; admissions open for batch 2027-29",
+      "quote": "An AICTE Approved Institute Affiliated to Savitribai Phule Pune University Accredited by NBA Accredited by NAAC 'A' PIBM’s PGDM has been accorded equivalent to MBA ... PGDM Prime - Admissions 2026 are Closed! ... Admissions for PIBM Pune's Flagship Management Programs are now open for Batch 2027-29 .",
+      "kind": "official"
+    },
+    {
+      "title": "NIRF India Rankings 2025: Management",
+      "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html",
+      "retrievedAt": "2026-12-02",
+      "supports": "not in NIRF 2025 Management top 100 (per the NIRF 2025 list held in nirf-management.json)",
+      "quote": "India Rankings 2025: Management",
+      "kind": "official"
+    }
+  ]
+}

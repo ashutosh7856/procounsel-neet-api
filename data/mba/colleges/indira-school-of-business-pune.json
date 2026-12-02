@@ -1,0 +1,187 @@
+{
+  "slug": "indira-school-of-business-pune",
+  "name": "School of Business, Indira University, Pune",
+  "shortName": "Indira University School of Business",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "type": "private university",
+  "website": "https://indirauniversity.edu.in/school/schoollisting/school-of-business",
+  "approvals": [
+    "State private university established under the Maharashtra Private Universities (Establishment and Regulation) Act, 2023 (per the university's Public Self-Disclosure)",
+    "The MBA page states the programme is 'NAAC A Grade-accredited' and '5-time NBA-accredited' with '33 years of legacy'; the university's own Public Self-Disclosure lists its accreditation/ranking status as -NA- (university established 2025). The MBA page does not say to which institution or programme those accreditations were granted; they were not verified on NAAC/NBA pages."
+  ],
+  "approvalFacts": [
+    {
+      "label": "University status",
+      "value": "State private university established in 2025 under the Maharashtra Private Universities (Establishment and Regulation) (Second Amendment) Act, 2023 (Mah. Act No. XV of 2025)",
+      "note": "The university's public self-disclosure lists its accreditation and ranking status as 'NA'.",
+      "source": "https://www.indirauniversity.edu.in/lp/UGC-Issued-letter-dated-05.06.2025-related-to-Indira-University-Pune.pdf"
+    }
+  ],
+  "programs": [
+    {
+      "code": "MBA",
+      "name": "Master of Business Administration (MBA)",
+      "durationYears": 2,
+      "examsAccepted": ["Indira CET (PG)", "CAT", "MAT", "XAT", "CMAT", "ATMA", "MAH-MBA/MMS-CET", "CUET PG"],
+      "specialisations": [
+        "Marketing Management",
+        "Financial Management",
+        "Human Resource Management",
+        "Operations & Supply Chain Management",
+        "IT & Analytics"
+      ],
+      "feeTotal": 1100000,
+      "feeYear": null,
+      "feeNote": "Total programme fee of INR 11,00,000 (2 years) for each of the five core specialisations, from the table headed 'MBA Fee Structure at Indira University, Pune (2026)' on the MBA page that advertises MBA Admissions 2027. The page does not state which batch the table applies to. Hostel and other charges are not listed on that page.",
+      "intake": null,
+      "intakeNote": "No MBA seat count found on an official Indira University page.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "The MBA page lists '650+ Recruiters Visited 2025 Campus Drive' and a highest placement package of 27 LPA (batch not stated). No median or average salary is published on the official site; the university placements page gives no figures.",
+      "sources": {
+        "fee": "https://indirauniversity.edu.in/course/mba-college-in-pune",
+        "intake": null,
+        "salary": "https://indirauniversity.edu.in/course/mba-college-in-pune",
+        "admission": "https://indirauniversity.edu.in/course/mba-college-in-pune"
+      }
+    },
+    {
+      "code": "MBA-GF",
+      "name": "MBA – Global Finance (Global Immersion Program)",
+      "durationYears": 2,
+      "examsAccepted": ["Indira CET (PG)", "CAT", "MAT", "XAT", "CMAT", "ATMA", "MAH-MBA/MMS-CET", "CUET PG"],
+      "specialisations": [],
+      "feeTotal": 1200000,
+      "feeYear": null,
+      "feeNote": "Total programme fee INR 12,00,000 (2 years), same 'MBA Fee Structure ... (2026)' table; batch not stated.",
+      "intake": null,
+      "intakeNote": "Not published on an official page.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": "https://indirauniversity.edu.in/course/mba-college-in-pune",
+        "intake": null,
+        "salary": null,
+        "admission": "https://indirauniversity.edu.in/course/mba-college-in-pune"
+      }
+    },
+    {
+      "code": "MBA-DMAI",
+      "name": "MBA – Digital Marketing & AI",
+      "durationYears": 2,
+      "examsAccepted": ["Indira CET (PG)", "CAT", "MAT", "XAT", "CMAT", "ATMA", "MAH-MBA/MMS-CET", "CUET PG"],
+      "specialisations": [],
+      "feeTotal": 1150000,
+      "feeYear": null,
+      "feeNote": "Total programme fee INR 11,50,000 (2 years), same 'MBA Fee Structure ... (2026)' table; batch not stated.",
+      "intake": null,
+      "intakeNote": "Not published on an official page.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": "https://indirauniversity.edu.in/course/mba-college-in-pune",
+        "intake": null,
+        "salary": null,
+        "admission": "https://indirauniversity.edu.in/course/mba-college-in-pune"
+      }
+    },
+    {
+      "code": "MBA-PHM",
+      "name": "MBA – Pharmaceuticals & Healthcare Management",
+      "durationYears": 2,
+      "examsAccepted": ["Indira CET (PG)", "CAT", "MAT", "XAT", "CMAT", "ATMA", "MAH-MBA/MMS-CET", "CUET PG"],
+      "specialisations": [],
+      "feeTotal": 1000000,
+      "feeYear": null,
+      "feeNote": "Total programme fee shown as INR 10,00,000* (2 years) in the same table; the asterisk is not explained on the page, and the batch is not stated. The university's UGC 2(f) proforma lists 'MBA Pharmaceutical and Healthcare Management' under the School of Pharmacy.",
+      "intake": null,
+      "intakeNote": "Not published on an official page.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": "https://indirauniversity.edu.in/course/mba-college-in-pune",
+        "intake": null,
+        "salary": null,
+        "admission": "https://indirauniversity.edu.in/course/mba-college-in-pune"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "Eligibility and application",
+      "weightage": null,
+      "detail": "Full-time bachelor's degree (3 or 4 years) with at least 50% aggregate from a UGC-approved university (45% for reserved-category candidates from Maharashtra), plus a valid non-zero score in Indira CET (PG), CAT, MAT, XAT, CMAT, ATMA, MAH MBA CET, CUET PG or any state-level CET. Fill the application form and pay the application fee."
+    },
+    {
+      "stage": 2,
+      "name": "Group Discussion and Personal Interview (GD/PI)",
+      "weightage": null,
+      "detail": "Weightages are not published."
+    },
+    {
+      "stage": 3,
+      "name": "Merit list, offer letter and confirmation",
+      "weightage": null,
+      "detail": "Merit list, admission offer letter, then acceptance and confirmation of admission. The 2027 merit list is scheduled for 20 May 2027."
+    }
+  ],
+  "selectionWeightage": null,
+  "officialCutoffs": [],
+  "keyDates": {
+    "applicationOpens": "2027-01-15",
+    "applicationDeadline": "2027-04-30",
+    "examDate": null,
+    "notes": "MBA page (MBA Admissions 2027): applications open 15 Jan 2027, last date to apply 30 Apr 2027, merit list published 20 May 2027.",
+    "source": "https://indirauniversity.edu.in/course/mba-college-in-pune"
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "Not in NIRF 2025 Management ranks 1-100. The university's Public Self-Disclosure states 'Indira University established in 2025' and lists accreditation/ranking status as -NA-.",
+    "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"
+  },
+  "sources": [
+    {
+      "title": "Indira University - Master of Business Administration (MBA) page (fees, eligibility, admission process, MBA Admissions 2027 dates)",
+      "url": "https://indirauniversity.edu.in/course/mba-college-in-pune",
+      "retrievedAt": "2026-12-02",
+      "supports": "fee table (2026); specialisations; exams accepted; eligibility; GD/PI admission steps; 2027 application dates; recruiters and highest package; accreditation claims",
+      "quote": "MBA Fee Structure at Indira University, Pune (2026) ... MBA Marketing Management 2 Years ₹11,00,000 ... MBA Financial Management 2 Years ₹11,00,000 ... MBA Human Resource Management 2 Years ₹11,00,000 ... MBA Operations & Supply Chain Management 2 Years ₹11,00,000 ... MBA IT & Analytics 2 Years ₹11,00,000 ... MBA – Global Finance – 2 Years ₹12,00,000 ... MBA – Digital Marketing & AI – 2 Years ₹11,50,000 ... MBA – Pharmaceuticals & Healthcare Management – 2 Years ₹10,00,000* | Applications open 15 Jan 2027 Last date to apply 30 Apr 2027 Merit list published 20 May 2027 | A valid, non-zero score in any recognized MBA entrance exam, such as Indira CET (PG), CAT, MAT, XAT, CMAT, ATMA, MAH MBA CET, CUET PG, or any state-level CET. | 5 Group Discussion and Personal Interview (GD/PI) 6 Check the Merit List 7 Receive the Admission Offer Letter | 650+ Recruiters Visited 2025 Campus Drive ... 27 LPA Highest Placement Package | Looking for Indira Institute of Management Pune MBA fees, Indira School of Management Studies MBA fees, or Indira College of Commerce and Science MBA? These management programmes are now offered under the Indira University School of Business. | Indira University in Pune is ranked among the top MBA colleges in Pune, offering a NAAC A Grade-accredited, 5-time NBA-accredited MBA program with 33 years of legacy in management education.",
+      "kind": "official"
+    },
+    {
+      "title": "Indira University - Public Self-Disclosure by Higher Education Institution (PDF)",
+      "url": "https://www.indirauniversity.edu.in/lp/UGC-Issued-letter-dated-05.06.2025-related-to-Indira-University-Pune.pdf",
+      "retrievedAt": "2026-12-02",
+      "supports": "establishing Act; university established 2025; accreditation/ranking status not applicable",
+      "quote": "Established under Maharashtra Private Universities (Establishment and regulation) (second Amendment), Act 2023, (Mah. Act No XV of 2025) ... Accreditation / Ranking Status -NA- Indira University established in 2025",
+      "kind": "official"
+    },
+    {
+      "title": "Indira University - Compliance under 2(f) of UGC: Proforma for Private Universities (PDF)",
+      "url": "https://indirauniversity.edu.in/lp/files/Compliance-Under-2F-of-UGC%20-Proforma-Private-Universities.pdf",
+      "retrievedAt": "2026-12-02",
+      "supports": "MBA run by the School of Business; MBA Pharmaceutical and Healthcare Management under School of Pharmacy",
+      "quote": "School of MBA Semester ... Business BBA ... MBA Pharmaceutical Semester and Healthcare Management",
+      "kind": "official"
+    },
+    {
+      "title": "NIRF India Rankings 2025: Management",
+      "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html",
+      "retrievedAt": "2026-12-02",
+      "supports": "not in NIRF 2025 Management top 100 (per the NIRF 2025 list held in nirf-management.json)",
+      "quote": "India Rankings 2025: Management",
+      "kind": "official"
+    }
+  ]
+}

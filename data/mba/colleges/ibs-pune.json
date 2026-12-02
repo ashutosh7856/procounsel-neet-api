@@ -1,0 +1,106 @@
+{
+  "slug": "ibs-pune",
+  "name": "ICFAI Business School (IBS), Pune",
+  "shortName": "IBS Pune",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "type": "private",
+  "website": "https://ibsindia.org/ibs-pune/",
+  "approvals": null,
+  "programs": [
+    {
+      "name": "Post Graduate Program in Management (PGPM)",
+      "durationYears": 2,
+      "examsAccepted": [
+        "IBSAT",
+        "CAT",
+        "NMAT",
+        "GMAT",
+        "XAT"
+      ],
+      "specialisations": [],
+      "feeTotal": 909000,
+      "feeYear": "2026-28",
+      "feeNote": "Campus group fee (same for IBS Ahmedabad, Gurgaon, Kolkata, Mumbai and Pune): IBS Fee Details page lists PGPM Program (2026-2028) fee for 2 years Rs 9,09,000. The admissions page for the 2027-29 cycle states the PGPM fee at these campuses is Rs 4.545 lakh per annum (the same 2-year total). Excludes the refundable caution deposit Rs 10,000 (paid with the 1st instalment) and living expenses.",
+      "intake": null,
+      "intakeNote": "Not published on the IBS pages used.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": "Class of 2026 final placements",
+      "placementNote": "Campus-specific. IBS Pune campus page and the IBS Final Placements page, Class of 2026: 99% students placed, highest salary Rs 17.22 lakh, average of top 10% Rs 10.82 lakh, average of top 25% Rs 9.78 lakh ('Rs. In lakhs'). Batch-wide average and median not published, so both are null.",
+      "sources": {
+        "fee": "https://ibsindia.org/fee-details/",
+        "intake": null,
+        "salary": null,
+        "admission": "https://ibsindia.org/admissions/"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "IBSAT 2026 / CAT / NMAT / GMAT / XAT score and common IBS application",
+      "weightage": null,
+      "detail": "Common application (fee Rs 1,800) for MBA/PGPM 2027-29 at all nine IBS campuses. Eligibility: graduation in any discipline with 50% and above, English medium of instruction (otherwise TOEFL/NELT/IELTS by 31 May 2027), minimum 15 years of education; final-year students eligible if graduation requirements are completed before 31 May 2027."
+    },
+    {
+      "stage": 2,
+      "name": "Micro Presentation and Personal Interview",
+      "weightage": null,
+      "detail": "Final selection on past academic record and performance in Micro Presentation and Personal Interview. The admissions page shows the selection process as 2nd-3rd week of February 2027 at IBS Hyderabad Campus (tentative) and also says selection process dates will be announced soon. Weights not published."
+    }
+  ],
+  "selectionWeightage": null,
+  "officialCutoffs": [],
+  "keyDates": {
+    "applicationOpens": "2026-07-01",
+    "applicationDeadline": "2026-12-22",
+    "examDate": "2026-12-05",
+    "notes": "Common to all IBS campuses: IBSAT 2026 applications 1 Jul - 22 Dec 2026 (deadline per test pair: 1, 8, 15 and 22 Dec 2026); eight remote-proctored IBSAT test dates on 5-6, 12-13, 19-20 and 26-27 Dec 2026 (examDate = first test date); selection briefings January 2027 (tentative); selection process 2nd-3rd week of February 2027 (tentative).",
+    "source": "https://ibsindia.org/admissions/"
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "No separate NIRF rank for IBS Pune. The NIRF 2025 Management rank 46 used on the IBS Hyderabad profile belongs to ICFAI Foundation for Higher Education, Hyderabad, and is not attributed to this campus.",
+    "source": null
+  },
+  "sources": [
+    {
+      "title": "IBS Pune campus page",
+      "url": "https://ibsindia.org/ibs-pune/",
+      "retrievedAt": "2026-12-02",
+      "quote": "Prof. Jyoti Tilak Sr. Director, ICFAI Business School (IBS), Pune ... PLACEMENT DETAILS OF CLASS OF 2026 ... Students Placed 99% Highest Salary* 17.22 Average Salary* (TOP 10%) 10.82 Average Salary* (TOP 25%) 9.78 * Rs. In lakhs ... Address IBS Pune Survey No: 174, 175, DSK Sunderban – Business Hub1, Opp. DSK Toyota Showroom, ( Pawar Public School) Behind Amanora Park Town, Hadapsar, Pune 411028",
+      "kind": "official"
+    },
+    {
+      "title": "IBS Fee Details (programme fee for 2 years, 2026-2028)",
+      "url": "https://ibsindia.org/fee-details/",
+      "retrievedAt": "2026-12-02",
+      "quote": "IBS Campus Fee for 2 Years * (Rs. in Lakhs) Program ... IBS Ahmedabad 9,09,000/- PGPM Program (2026 – 2028) IBS Gurgaon IBS Kolkata IBS Mumbai IBS Pune ... * In addition,students have to pay Rs 10,000 as refundable caution deposit along with the 1st installment of fee across all the campuses.Living expenses are extra.",
+      "kind": "official"
+    },
+    {
+      "title": "IBS admissions page (IBSAT 2026, MBA/PGPM 2027-29)",
+      "url": "https://ibsindia.org/admissions/",
+      "retrievedAt": "2026-12-02",
+      "quote": "ICFAI Business School takes admission through IBSAT, CAT, NMAT & GMAT ... The application form IBSAT 2026 is common for admission to MBA/PGPM programs (2027-2029) at IBS Ahmedabad, IBS Bengaluru, IBS Dehradun, IBS Gurgaon, IBS Hyderabad, IBS Jaipur, IBS Kolkata, IBS Mumbai and IBS Pune campuses ... payment of Rs 1800. ... Graduation (any discipline) with 50% and above marks with medium of instruction as English. All applicants should have completed a minimum of 15 years of education (on 10+2+3 or 10+2+4 basis) ... before May 31, 2027 . ... The final selection is based on past academic record and performance of the candidates in Micro Presentation and Personal Interview. ... Application Period 1st July - 22nd December 2026 ... Test 7 & 8: 22nd December 2026 ... Saturday 5th December, 2026 ... scholarships from CAT/NMAT by GMAC™/XAT/GMAT™ will be announced along with their results in the month of January, 2027 ... Selection Briefings January 2- 4th Week, 2027 (Tentative) Selection Process February 2nd-3rd Week, 2027, at IBS Hyderabad Campus. (Tentative) ... The fee for the PGPM program at IBS Ahmedabad, IBS Gurgaon, IBS Kolkata, IBS Mumbai and IBS Pune campuses is Rs. 4.545 lakhs per annum.",
+      "kind": "official"
+    },
+    {
+      "title": "IBS MBA/PGPM programme page",
+      "url": "https://ibsindia.org/mba/",
+      "retrievedAt": "2026-12-02",
+      "quote": "Two year MBA/PGPM Programme ... At the end of Semester II, students undergo SIP which is for duration of 14 weeks. ... The PGPM program is offered at Ahmedabad , Gurgaon , Kolkata , Mumbai and Pune .",
+      "kind": "official"
+    },
+    {
+      "title": "IBS Final Placements page - Class of 2026",
+      "url": "https://ibsindia.org/final-placements/",
+      "retrievedAt": "2026-12-02",
+      "quote": "PLACEMENT DETAILS CLASS OF 2026 IBS Campus Percentage of Students Placed 2026 Highest CTC Top 10% Top 25% ... Mumbai 95% 32.50 14.89 10.68 Pune 99% 17.22 10.82 9.78",
+      "kind": "official"
+    }
+  ]
+}

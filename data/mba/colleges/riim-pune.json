@@ -1,0 +1,178 @@
+{
+  "slug": "riim-pune",
+  "name": "Ramachandran International Institute of Management (RIIM), Pune",
+  "shortName": "RIIM Pune",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "type": "private",
+  "website": "https://riimpune.edu.in/",
+  "approvals": [
+    "AICTE Extension of Approval 2026-27: PGDM intake 360; institution and society/trust both named 'Ramachandran International Institute of Management', Bavdhan, Pune; year of establishment 2021",
+    "NBA: not accredited; Mandatory Disclosure 2025-26 states 'NBA - SAR Submitted'"
+  ],
+  "approvalFacts": [
+    {
+      "label": "AICTE approval",
+      "value": "PGDM (360 seats) approved by AICTE for 2026-27",
+      "source": "https://adm.riimpune.edu.in/uploads/EOA_2026_27_294821280b.PDF"
+    },
+    {
+      "label": "NBA accreditation",
+      "value": "Not yet accredited; Self-Assessment Report submitted (Mandatory Disclosure 2025-26)",
+      "source": "https://adm.riimpune.edu.in/uploads/Mandatory_Disclosure_RIIM_2025_26_Final_Dtd_05_06_2026_Revised_1_839ae2bd2a.pdf"
+    }
+  ],
+  "programs": [
+    {
+      "name": "Post Graduate Diploma in Management (PGDM)",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "XAT", "CMAT", "ATMA", "MAT", "GMAT", "MAH-MBA/MMS-CET"],
+      "specialisations": ["Human Resource Management", "Marketing Management", "Financial Management", "Business Analytics", "Agri Business Management", "Pharmaceutical Management"],
+      "feeTotal": 860000,
+      "feeYear": "2026-28",
+      "feeNote": "RIIM 'Fee Structure 2026-28' (admission page, fee tab): Year I tuition Rs 3,65,000 + development fee Rs 3,15,000 = Rs 6,80,000; Year II tuition Rs 1,80,000; total Rs 8,60,000. Payment: registration Rs 50,000 on offer letter, first instalment Rs 1,50,000 within 30 days, first-year balance Rs 4,80,000 at reporting, second-year Rs 1,80,000 before semester 3. Hostel fees are listed separately. The 2025-26 Mandatory Disclosure also gives 'Fee : 8,60,000 for 2 years'. Application fee Rs 1,000. A 2027-29 fee table was not found.",
+      "intake": 360,
+      "intakeNote": "AICTE EoA 2026-27: PGDM 360 (360 in 2025-26). Sanctioned intake history (Mandatory Disclosure): 120 (2021-22), 180 (2022-23), 240 (2023-24), 360 (2024-25), 360 (2025-26); actual admissions 84, 179, 240, 311, 360.",
+      "medianSalary": 750000,
+      "averageSalary": null,
+      "salaryYear": "2023-25 batch",
+      "placementNote": "Mandatory Disclosure 2025-26 (section 18.16): PGDM batch 2023-25 (240 students) highest Rs 18,00,000, median Rs 7,50,000; 2022-24 (179) highest Rs 12,00,000, median Rs 5,40,000; 2021-23 (84) highest Rs 11,74,577, median Rs 4,50,000. Number placed and average not stated; no audit stated. The site also posts student-wise placement lists by batch (placement-report page).",
+      "sources": {
+        "fee": "https://riimpune.edu.in/admission?tab=fee",
+        "intake": "https://adm.riimpune.edu.in/uploads/EOA_2026_27_294821280b.PDF",
+        "salary": "https://adm.riimpune.edu.in/uploads/Mandatory_Disclosure_RIIM_2025_26_Final_Dtd_05_06_2026_Revised_1_839ae2bd2a.pdf",
+        "admission": "https://riimpune.edu.in/admission?tab=programs"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "Online application with entrance score",
+      "weightage": "50% (CAT / CMAT performance)",
+      "detail": "Minimum 50% in a bachelor's degree in any discipline; score in CAT/XAT/MAT/CMAT/ATMA/GMAT or another AICTE-approved test (Mandatory Disclosure also lists MH-CET). Application fee Rs 1,000."
+    },
+    {
+      "stage": 2,
+      "name": "Written analysis, group discussion and personal interview",
+      "weightage": "35% (GD/PI)",
+      "detail": "'Coordinated Student Assessments: WA, GD & PI by the Admission Department'."
+    },
+    {
+      "stage": 3,
+      "name": "Selection letter, registration and fee payment",
+      "weightage": null,
+      "detail": "Admission Committee reviews assessments; selected candidates pay registration fee Rs 50,000 and then tuition per schedule. Past academic record carries 10% and work experience 5% in the final selection."
+    }
+  ],
+  "selectionWeightage": {
+    "Past academic record": 10,
+    "Performance in CAT / CMAT": 50,
+    "Performance in GD/PI": 35,
+    "Experience": 5,
+    "source": "https://adm.riimpune.edu.in/uploads/Mandatory_Disclosure_RIIM_2025_26_Final_Dtd_05_06_2026_Revised_1_839ae2bd2a.pdf",
+    "note": "Section 18.12 'Weightage of Selection Parameters for Final Selection', Mandatory Disclosure 2025-26 (dated 05-06-2026)."
+  },
+  "officialCutoffs": [
+    {
+      "exam": "CAT",
+      "year": 2025,
+      "batch": "2025-27",
+      "category": "General / EWS",
+      "overall": 0.55,
+      "sectional": null,
+      "stage": "final",
+      "notes": "Cut-off level (percentile) for General/EWS printed under 'Mention the cut-off Levels of percentage and percentile score of the candidates in the admission test for the current year 2025' in the 2025-26 Mandatory Disclosure.",
+      "source": "https://adm.riimpune.edu.in/uploads/Mandatory_Disclosure_RIIM_2025_26_Final_Dtd_05_06_2026_Revised_1_839ae2bd2a.pdf"
+    },
+    {
+      "exam": "MAT",
+      "year": 2025,
+      "batch": "2025-27",
+      "category": "General / EWS",
+      "overall": 1.71,
+      "sectional": null,
+      "stage": "final",
+      "note": "AIMA MAT cut-off level for General/EWS, admission year 2025, as printed in the 2025-26 Mandatory Disclosure.",
+      "source": "https://adm.riimpune.edu.in/uploads/Mandatory_Disclosure_RIIM_2025_26_Final_Dtd_05_06_2026_Revised_1_839ae2bd2a.pdf"
+    },
+    {
+      "exam": "CMAT",
+      "year": 2025,
+      "batch": "2025-27",
+      "category": "General / EWS",
+      "overall": 0.1116748,
+      "sectional": null,
+      "stage": "final",
+      "note": "CMAT cut-off level for General/EWS, admission year 2025, as printed in the 2025-26 Mandatory Disclosure.",
+      "source": "https://adm.riimpune.edu.in/uploads/Mandatory_Disclosure_RIIM_2025_26_Final_Dtd_05_06_2026_Revised_1_839ae2bd2a.pdf"
+    },
+    {
+      "exam": "MAH-MBA-CET 2025",
+      "year": 2025,
+      "batch": "2025-27",
+      "category": "General / EWS",
+      "overall": 1.71,
+      "sectional": null,
+      "stage": "final",
+      "note": "MAH-MBA-CET 2025 cut-off level for General/EWS as printed in RIIM's 2025-26 Mandatory Disclosure (institute-level PGDM admission, not a State CAP allotment).",
+      "source": "https://adm.riimpune.edu.in/uploads/Mandatory_Disclosure_RIIM_2025_26_Final_Dtd_05_06_2026_Revised_1_839ae2bd2a.pdf"
+    }
+  ],
+  "keyDates": {
+    "applicationOpens": null,
+    "applicationDeadline": null,
+    "examDate": null,
+    "notes": "Admission page is titled 'PGDM Admission 2027' but no 2027-29 dates are published. The 2025-26 Mandatory Disclosure listed 15 March 2025 as the last date for applications for the 2025 intake.",
+    "source": "https://riimpune.edu.in/admission?tab=programs"
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "Not in NIRF 2025 Management ranks 1-100; 101-125 band not checked",
+    "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"
+  },
+  "sources": [
+    {
+      "title": "RIIM - PGDM Admission page, 'Fee Structure 2026-28' tab",
+      "url": "https://riimpune.edu.in/admission?tab=fee",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "fee 2026-28 and payment schedule",
+      "quote": "Fee Structure 2026-28 ... PGDM Fee Structure | Description | Year-I | Year-II | Tuition Fee | INR 3,65,000 /- | INR 1,80,000 /- | Development Fee | INR 3,15,000 /- | - | Fee Year Wise | INR 6,80,000 /- | INR 1,80,000 /- | Total FEES | INR 8,60,000 /-"
+    },
+    {
+      "title": "RIIM - PGDM Admission page, 'Programs Offered' tab",
+      "url": "https://riimpune.edu.in/admission?tab=programs",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "programme, intake, specialisations, exams",
+      "quote": "Currently, RIIM offers a Two-Year Full-Time Post Graduate Diploma in Management (PGDM) program ... Intake: 360 Seats ... Admissions: As per AICTE guidelines ... HUMAN RESOURCE MANAGEMENT ... MARKETING MANAGEMENT ... FINANCIAL MANAGEMENT ... BUSINESS ANALYTICS ... AGRI BUSINESS MANAGEMENT ... PHARMACEUTICAL MANAGEMENT ... Students who appeared in either competitive exams CAT, XAT, CMAT, ATMA, MAT, GMAT or the common entrance examinations (if any) conducted by the respective State Governments / Central Government."
+    },
+    {
+      "title": "RIIM - PGDM Admission Procedure",
+      "url": "https://riimpune.edu.in/admission-procedure",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "admission steps; eligibility; fees at application/registration",
+      "quote": "Min. 50% in bachelor degree in any discipline CAT/XAT/MAT/CMAT/ATMA/GMAT or any other Competitive Exam approved by AICTE. ... Application Fee 1000/- INR (Non-Refundable) ... Coordinated Student Assessments: WA, GD & PI by the Admission Department ... Pay Registration Fees INR 50,000."
+    },
+    {
+      "title": "AICTE Extension of Approval 2026-27 - Ramachandran International Institute of Management (F.No. Western/1-46209467294/2026/EOA)",
+      "url": "https://adm.riimpune.edu.in/uploads/EOA_2026_27_294821280b.PDF",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "legal name; AICTE approval; intake 360",
+      "quote": "Name of the Institution RAMACHANDRAN INTERNATIONAL INSTITUTE OF MANAGEMENT Name of the Society/Trust RAMACHANDRAN INTERNATIONAL INSTITUTE OF MANAGEMENT ... Institution Type Private-Self Financing ... Year of Establishment 2021 ... POST GRADUATE DIPLOMA MANAGEMENT PGDM NOT APPLICABLE 360 360 No No"
+    },
+    {
+      "title": "RIIM Mandatory Disclosure 2025-26 (dated 05-06-2026, revised)",
+      "url": "https://adm.riimpune.edu.in/uploads/Mandatory_Disclosure_RIIM_2025_26_Final_Dtd_05_06_2026_Revised_1_839ae2bd2a.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "median salary by batch; selection weightage; 2025 cut-off levels; NBA status; intake history",
+      "quote": "iii Status of Accreditation of the Courses NBA - SAR Submitted ... vi Fee : 8,60,000 for 2 years ... i. Past Academic Record : 10% ii. Performance in CAT / CMAT: 50 % iii. Performance in GD/PI: 35% iv. Experience: 5% ... Examination Accepted General / EWS CAT 0.55 AIMA MAT 1.71 CMAT 0.1116748 MAH-MBA-CET 2025 1.71 ... PGDM Batch 2023-25 240 18,00,000/- 7,50,000/-"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "slug": "indira-isbs-pune",
+  "name": "Indira School of Business Studies PGDM (ISBS PGDM), Pune",
+  "shortName": "Indira ISBS",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "type": "private",
+  "website": "https://indiraisbs.ac.in/",
+  "approvals": [
+    "AICTE Extension of Approval 2024-25 (F.No. Western/1-43659440025/2024/EOA, date of approval 21-May-2024; permanent ID 1-7493609101): institution 'Indira School of Business Studies PGDM', society Shree Chanakya Education Society, Private-Self Financing, year of establishment 2006. Approved intake 2024-25: PGDM (General) 120, PGDM (Marketing) 60, PGDM (E-Business Management) 120, Post Graduate Diploma in Management 180, Fellowship in Management 20 (new), plus PGDM (E-Business Management) for working professionals 30. This compiled 2006-2024-25 file is the latest AICTE letter on the institute's site; no 2025-26 or 2026-27 EoA was found on the site.",
+    "NBA: PGDM (General) and PGDM (Marketing) accredited for academic years 2022-23 to 2024-25, i.e. up to 30-06-2025 (NBA letter F.No. 28-641-2021-NBA dated 06-09-2022, posted on the institute's NBA page). No renewal found on the site; the site still states the two programmes are 'accredited by NBA'.",
+    "AIU: equivalence of PGDM (General) with an MBA degree of an Indian university granted for 01.07.2022 to 30.06.2025, or until AICTE approval and NBA accreditation remain valid, whichever is earlier (AIU letter dated 14 Nov 2022 on the institute's site). No renewal found.",
+    "Status to check: the institute's own PGDM page carries the banner 'Indira School of Business Studies PGDM Is Now Indira School of Business' with the Indira University logo and 'Admissions Open-2025' pointing to indirauniversity.edu.in, and several ISBS PGDM course URLs now redirect to Indira University's MBA page. Indira University's School of Business has its own profile (indira-school-of-business-pune)."
+  ],
+  "approvalFacts": [
+    {
+      "label": "Institute notice",
+      "value": "The institute's PGDM page states: 'Indira School of Business Studies PGDM Is Now Indira School of Business'",
+      "note": "Several of its PGDM course pages now lead to Indira University's MBA page. Confirm which institute admits you before applying.",
+      "source": "https://indiraisbs.ac.in/pgdm-course-in-pune"
+    },
+    {
+      "label": "AICTE approval",
+      "value": "PGDM (480 seats) approved by AICTE for 2024-25 (Extension of Approval dated 21 May 2024)",
+      "note": "The latest approval letter on the institute's site; no 2025-26 or 2026-27 letter was found there.",
+      "source": "https://indiraisbs.ac.in/assets/images/pdf/Approval-Letter-2006-To-2024-2025.pdf"
+    },
+    {
+      "label": "NBA accreditation",
+      "value": "PGDM (General) and PGDM (Marketing) accredited for academic years 2022-23 to 2024-25",
+      "note": "No renewal was found on the institute's site.",
+      "source": "https://indiraisbs.ac.in/assets/images/NBA_certificate_2.jpg"
+    }
+  ],
+  "programs": [
+    {
+      "code": "PGDM-GEN",
+      "name": "Post Graduate Diploma in Management (PGDM General)",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "XAT", "MAT", "CMAT", "ATMA", "GMAT", "MAH-MBA/MMS-CET"],
+      "specialisations": ["Finance", "Marketing", "Human Resource Management", "Operations & Supply Chain Management"],
+      "feeTotal": 950000,
+      "feeYear": "2025-27",
+      "feeNote": "'ISBS PGDM Fee for Batch 2025 – 2027': Year 1 tuition Rs 5,00,000 + development fund Rs 50,000 = Rs 5,50,000; Year 2 tuition Rs 3,60,000 + development fund Rs 40,000 = Rs 4,00,000 (due by 30 June 2026); total Rs 9,50,000. The separate fee-structure page applies the same table to 'All Programs'. Year-1 schedule on the course page: Rs 1,50,000 on admission confirmation, then Rs 1,50,000 (31 Aug 2025), Rs 1,50,000 (30 Sep 2025), Rs 1,00,000 (31 Oct 2025); the fee-structure page instead shows Rs 1,00,000 on confirmation, which does not add up to Rs 5,50,000. Hostel not listed. No fee for a 2026-28 or 2027-29 batch is published on the ISBS site. ICAP application form charge Rs 1,000.",
+      "intake": 120,
+      "intakeNote": "AICTE EoA 2024-25 (latest on the site): PGDM (General) 120. The course page also says 'PGDM GENERAL (120 Seats)'. Intake for 2025-26 onward not found.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No batch-labelled median or average is published. The PGDM course page shows undated tiles (the institute states: highest CTC 16.3 LPA, average CTC 7.6 LPA, median CTC 6.78 LPA, 350+ recruiters) without naming the batch; median left null because the year is not stated. The final-placement page lists student-wise top placements for batch 2023-25 (highest listed Rs 21 lakh), which does not match the 16.3 LPA tile. The latest NIRF data on the site is the NIRF 2021 submission (graduating year 2019-20, median Rs 4,50,000 for all PG two-year programmes), which is too old to use.",
+      "sources": {
+        "fee": "https://indiraisbs.ac.in/pgdm-course-in-pune",
+        "intake": "https://indiraisbs.ac.in/assets/images/pdf/Approval-Letter-2006-To-2024-2025.pdf",
+        "salary": null,
+        "admission": "https://indiraisbs.ac.in/eligibility"
+      }
+    },
+    {
+      "code": "PGDM-MKT",
+      "name": "Post Graduate Diploma in Management (PGDM Marketing)",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "XAT", "MAT", "CMAT", "ATMA", "GMAT", "MAH-MBA/MMS-CET"],
+      "specialisations": ["Digital Marketing", "International Business Marketing"],
+      "feeTotal": 950000,
+      "feeYear": "2025-27",
+      "feeNote": "Same 'Fee for Batch 2025 – 2027' table (Rs 5,50,000 + Rs 4,00,000 = Rs 9,50,000), stated on the fee-structure page to apply to all PGDM programmes. Specialisations listed are the 'Super Specialization' options on the course page. No later batch fee published.",
+      "intake": 60,
+      "intakeNote": "AICTE EoA 2024-25: PGDM (Marketing) 60; course page: 'PGDM MARKETING (60 Seats)'.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific median or average published.",
+      "sources": {
+        "fee": "https://indiraisbs.ac.in/fee-structure",
+        "intake": "https://indiraisbs.ac.in/assets/images/pdf/Approval-Letter-2006-To-2024-2025.pdf",
+        "salary": null,
+        "admission": "https://indiraisbs.ac.in/eligibility"
+      }
+    },
+    {
+      "code": "PGDM-EBM",
+      "name": "Post Graduate Diploma in Management (PGDM E-Business Management)",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "XAT", "MAT", "CMAT", "ATMA", "GMAT", "MAH-MBA/MMS-CET"],
+      "specialisations": ["Finance", "Marketing", "Human Resource Management", "Operations & Supply Chain Management", "E-Business & Business Analytics"],
+      "feeTotal": 950000,
+      "feeYear": "2025-27",
+      "feeNote": "Same all-programme 'Fee for Batch 2025 – 2027' table (Rs 9,50,000 total). The course page lists majors Finance, Marketing, HRM and Operations & Supply Chain Management (operations only for engineering graduates or bachelor's in operations & SCM) with minor 'E-Business & Business Analytics'. No later batch fee published.",
+      "intake": 120,
+      "intakeNote": "AICTE EoA 2024-25: PGDM (E-Business Management) 120 (plus a separate 30-seat working-professional intake); course page: 'PGDM E-BUSINESS MANAGEMENT (120 Seats)'.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific median or average published.",
+      "sources": {
+        "fee": "https://indiraisbs.ac.in/fee-structure",
+        "intake": "https://indiraisbs.ac.in/assets/images/pdf/Approval-Letter-2006-To-2024-2025.pdf",
+        "salary": null,
+        "admission": "https://indiraisbs.ac.in/eligibility"
+      }
+    },
+    {
+      "code": "PGDM",
+      "name": "Post Graduate Diploma in Management (PGDM)",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "XAT", "MAT", "CMAT", "ATMA", "GMAT", "MAH-MBA/MMS-CET"],
+      "specialisations": ["Finance", "Marketing", "Human Resource Management", "Operations & Supply Chain Management"],
+      "feeTotal": 950000,
+      "feeYear": "2025-27",
+      "feeNote": "Same all-programme 'Fee for Batch 2025 – 2027' table (Rs 9,50,000 total). Major plus a different minor from Finance, Marketing, HRM, Operations & SCM. No later batch fee published.",
+      "intake": 180,
+      "intakeNote": "AICTE EoA 2024-25: Post Graduate Diploma in Management 180; course page: 'PGDM (180 Intake)'. The 2024-25 merit-list notice states a total sanctioned intake of 480 across programmes, 20% filled through management quota.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific median or average published.",
+      "sources": {
+        "fee": "https://indiraisbs.ac.in/fee-structure",
+        "intake": "https://indiraisbs.ac.in/assets/images/pdf/Approval-Letter-2006-To-2024-2025.pdf",
+        "salary": null,
+        "admission": "https://indiraisbs.ac.in/eligibility"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "Eligibility and ICAP registration",
+      "weightage": null,
+      "detail": "Bachelor's degree from a recognised university with at least 50% marks (45% for reserved categories); final-year students may apply with a certificate. A score in CAT, XAT, MAT, CMAT, ATMA, GMAT or MAH-CET. Register online for the Indira Common Admission Process (ICAP); form charge Rs 1,000. 20% of sanctioned seats are institute-level (management quota) seats."
+    },
+    {
+      "stage": 2,
+      "name": "GD / PI and counselling (ICAP)",
+      "weightage": "45% (GD & PI)",
+      "detail": "Group discussion, personal interview and counselling in the candidate's chosen ICAP city (Pune, Nagpur, Indore, Lucknow, Jaipur, Ahmedabad, Patna, Ranchi, Kolkata, Bhubaneswar and others listed by the institute)."
+    },
+    {
+      "stage": 3,
+      "name": "Merit list and admission confirmation",
+      "weightage": null,
+      "detail": "Composite merit (entrance 35%, academics 15%, GD & PI 45%, sports/extra-curricular/diversity 5%); merit and waiting lists posted on the website, then a vacant-seat round. In 2024 the first list was on 19 June, the second on 26 June and the vacant-seat process on 3 July 2024."
+    }
+  ],
+  "selectionWeightage": {
+    "Score in common entrance test (CAT/MAT/XAT/ATMA/CMAT/GMAT/MH-CET), normalised": 35,
+    "Academic performance (10th, 12th, bachelor's)": 15,
+    "GD & PI": 45,
+    "Sports, extra-curricular activities, academic and gender diversity": 5,
+    "source": "https://indiraisbs.ac.in/eligibility",
+    "note": "ICAP weightage table on the ISBS Eligibility page; 'The percentile scores of different entrance tests will be normalized by using a multiplier.' Year of applicability not stated on the page."
+  },
+  "officialCutoffs": [],
+  "keyDates": {
+    "applicationOpens": null,
+    "applicationDeadline": null,
+    "examDate": null,
+    "notes": "No 2026 or 2027 ICAP dates are published on the ISBS site. The latest dated admission notices are for 2024 (first merit list 19 Jun 2024, second 26 Jun 2024, vacant seats 3 Jul 2024); the ICAP portal is headed 'Indira Common Admission Process (PGDM) 2025-26' but gives no dates, and the site banner sends 2025 applicants to indirauniversity.edu.in.",
+    "source": null
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "Not in NIRF 2025 Management ranks 1-100 (per nirf-management.json). The institute states it was 'ranked in top 100 Institutes in NIRF 2019' (not verified here). The latest NIRF data file on its site is the NIRF 2021 submission (IR-M-S-207).",
+    "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"
+  },
+  "sources": [
+    {
+      "title": "ISBS PGDM - PGDM course page (programmes, seats, specialisations, eligibility, 'Fee for Batch 2025 – 2027', placement tiles)",
+      "url": "https://indiraisbs.ac.in/pgdm-course-in-pune",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "fee 2025-27 and payment schedule; seats per programme; specialisations; eligibility; undated placement claims; 'Is Now Indira School of Business' banner",
+      "quote": "Indira School of Business Studies PGDM Is Now Indira School of Business ... PGDM GENERAL (120 Seats) ... PGDM MARKETING (60 Seats) ... PGDM E-BUSINESS MANAGEMENT (120 Seats) ... PGDM (180 Intake) ... ISBS PGDM Fee for Batch 2025 – 2027: 1st Year Tuition Fee ₹ 5,00,000 Development Fund ₹ 50,000 Total ₹ 5,50,000 ... 1 st Year - On admission Confirmation: ₹ 1, 50, 000 /- 1st Installment: ₹ 1,50,000 on or before 31st Aug 2025 2nd Installment: ₹ 1,50,000 on or before 30th Sept 2025 3rd Installment: ₹ 1,00,000 on or before 31st Oct 2025 ... 2nd Year Tuition Fee ₹ 3,60,000 Development Fund ₹ 40,000 Total ₹ 4,00,000 ... ₹4,00,000 to be paid on or before 30th June 2026 ... 16.3 LPA HIGHEST CTC 7.6 LPA AVERAGE CTC ... 6.78 LPA MEDIAN CTC"
+    },
+    {
+      "title": "ISBS PGDM - Fee structure page",
+      "url": "https://indiraisbs.ac.in/fee-structure",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "fee applies to all PGDM programmes",
+      "quote": "FEES PAYMENT SCHEDULE FOR PGDM COURSE (All Programs): ... Tuition Fees INR 5,00,000 INR 3,60,000 Development Fees INR 50,000 INR 40,000 Total INR 5,50,000 INR 4,00,000 ... On Admission Confirmation: ₹1,00,000 1st Installment: ₹1,50,000 (due August 31st, 2025) ... Full payment (₹4,00,000) due by June 30th, 2026"
+    },
+    {
+      "title": "ISBS PGDM - Eligibility page (ICAP selection weightage)",
+      "url": "https://indiraisbs.ac.in/eligibility",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "eligibility; exams accepted; selection weightage; institute-level seats",
+      "quote": "passed the degree examination from a recognized university with a minimum of 50% marks and a minimum of 45% marks for reserved category ... 20% of the sanctioned seats are institute-level seats for the PGDM course. ... AICTE- CMAT/CAT/XAT/MAT/ATMA/G-MAT / State level Entrance Test (MH-CET) ... Score in Common Entrance tests (CAT /MAT/XAT/ATMA/CMAT/ GMAT/ (MH-CET) 35% ... Score in Academic Performance 15% ... GD & PI 45% ... Participation in Sports, extracurricular activities, Academic Diversity & Gender Diversity 05%"
+    },
+    {
+      "title": "ISBS PGDM - Admission process page (ICAP stages and cities)",
+      "url": "https://indiraisbs.ac.in/admission",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "admission stages; ICAP cities",
+      "quote": "Stage 1: Registration for PGDM course, candidates will fill up the ICAP online registration form for GD, PI, and Counseling ... Stage 2: GD/PI and Counseling Process Candidates must be present in their choice of city for the ICAP process ... Stage 3: Merit List for Admission The merit list for admission will be displayed on the institute’s website and campus."
+    },
+    {
+      "title": "ISBS PGDM - ICAP 2024-25 merit list notice",
+      "url": "https://indiraisbs.ac.in/merit-list-2024-26",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "total sanctioned intake 480; management quota; 2024 merit-list dates",
+      "quote": "INDIRA SCHOOL OF BUSINESS STUDIES PGDM offers AICTE approved PGDM Program with a sanctioned intake of 480 seats. Out of 480 seats, 20% seats will be filled through the Management Quota process. ... First merit list (along with waiting list) on 19th June 2024 Second Merit List on 26th June 2024 Notification for vacant seat process on 3rd July 2024"
+    },
+    {
+      "title": "ICAP portal - Indira Common Admission Process (PGDM) 2025-26",
+      "url": "https://icap.indiraisbs.ac.in/",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "ICAP form charge; marketing claims (attributed)",
+      "quote": "INDIRA COMMON ADMISSION PROCESS (PGDM) 2025-26 30+ YEARS OF EXCELLENCE 16.32 LPA HIGHEST PACKAGE 350+ PROMINENT RECRUITERS 28TH RANKING IN INDIA 16th C SR B-SCHOOLS SURVEY 2024 ... Registration for ICAP (Online Form Charges: ₹ 1000) GD /PI and Counselling Process Merit List for Admission"
+    },
+    {
+      "title": "AICTE approval letters 2006 to 2024-25 (compiled PDF on ISBS site), incl. EoA 2024-25 F.No. Western/1-43659440025/2024/EOA",
+      "url": "https://indiraisbs.ac.in/assets/images/pdf/Approval-Letter-2006-To-2024-2025.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "AICTE approval; legal name; society; establishment year; 2024-25 intake by course",
+      "quote": "F.No. Western/1-43659440025/2024/EOA Date of Approval: 21-May-2024 ... Permanent Id 1-7493609101 ... INDIRA SCHOOL OF BUSINESS STUDIES PGDM ... SHREE CHANAKYA EDUCATION SOCIETY ... Institution Type Private-Self Financing ... Year of Establishment 2006 ... PGDM (GENERAL) NOT APPLICABLE 120 120 ... PGDM (MARKETING) NOT APPLICABLE 60 60 ... PGDM(E- BUSINESS MANAGEMENT) NOT APPLICABLE 120 120 ... POST GRADUATE DIPLOMA IN MANAGEMENT NOT APPLICABLE 180 180 ... FELLOWSHIP MANAGEMENT NOT APPLICABLE 0 20##"
+    },
+    {
+      "title": "NBA accreditation letter F.No. 28-641-2021-NBA dated 06-09-2022 (image on ISBS NBA page)",
+      "url": "https://indiraisbs.ac.in/assets/images/NBA_certificate_2.jpg",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "NBA accreditation of PGDM (General) and PGDM (Marketing) up to 30-06-2025",
+      "quote": "Post Graduate Diploma in Management (General) ... Accredited ... Post Graduate Diploma in Management (Marketing) ... Accredited ... Academic Years 2022-2023 to 2024-2025 i.e., up to 30-06-2025"
+    },
+    {
+      "title": "AIU equivalence letter for PGDM (General), 14 Nov 2022 (PDF on ISBS site)",
+      "url": "https://indiraisbs.ac.in/assets/images/pdf/AIU_GEN_20221129_0001.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "AIU MBA equivalence 2022-2025",
+      "quote": "is being accorded equivalence with Master of Business Administration (MBA) Degree of an Indian University, for the purpose of admission to higher studies for a period of THREE Years i.e. from 01.07.2022 to 30.06.2025 or till such time the approval of the AICTE and NBA accreditation remains valid, whichever is earlier."
+    },
+    {
+      "title": "ISBS PGDM - Final placements page (student-wise lists by batch)",
+      "url": "https://indiraisbs.ac.in/final-placement",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "2023-25 top placements list (context only; no median/average)",
+      "quote": "TOP PLACEMENTS BATCH 2023-2025 ... Company: Juspay Stream: PGDM (Marketing) Package: 21 Lakh ... Final Placements Batch 2023-25"
+    },
+    {
+      "title": "NIRF India Rankings 2025: Management",
+      "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "not in NIRF 2025 Management top 100 (per the NIRF 2025 list held in nirf-management.json)",
+      "quote": "India Rankings 2025: Management"
+    }
+  ]
+}

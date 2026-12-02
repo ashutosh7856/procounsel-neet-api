@@ -1,0 +1,142 @@
+{
+  "slug": "bvdu-imed-pune",
+  "name": "Bharati Vidyapeeth (Deemed to be University) Institute of Management and Entrepreneurship Development (IMED), Pune",
+  "shortName": "BVDU IMED Pune",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "type": "deemed university (constituent institute)",
+  "website": "https://www.bvuniversity.edu.in/imed/",
+  "approvals": [
+    "AICTE Extension of Approval 2026-27: MBA intake 180 and MBA (Human Resource Management) intake 60, affiliating body Bharati Vidyapeeth University, Pune (institution name on the AICTE letter: 'Institute of Management & Entrepreneurship Development', society 'Bharati Vidyapeeth')",
+    "Constituent unit of Bharati Vidyapeeth (Deemed to be University), Pune"
+  ],
+  "approvalFacts": [
+    {
+      "label": "AICTE approval",
+      "value": "MBA (180 seats) and MBA-HR (60 seats) approved by AICTE for 2026-27; affiliated to Bharati Vidyapeeth (Deemed to be University), Pune",
+      "source": "https://www.bvuniversity.edu.in/Uploads/moduleimg/15471imguf_EOA_Report_2026_27_290426.pdf"
+    }
+  ],
+  "programs": [
+    {
+      "name": "Master of Business Administration (MBA)",
+      "durationYears": 2,
+      "examsAccepted": ["BMAT (Bharati Vidyapeeth Deemed University entrance test)"],
+      "specialisations": [],
+      "feeTotal": null,
+      "feeYear": "2026-27",
+      "feeNote": "BVDU MBA (BMAT 2026) information brochure, 'Fee structure only for 2026-27', IMED Pune: Rs 4,00,000 per annum (regular merit category); Rs 5,60,000 per annum (institutional quota); US $8,800 per annum (Foreign/NRI/PIO/OCI). The brochure adds that 'The fees shall be revised upwards @ 5% per annum' plus a dress code fee Rs 3,000 and alumni registration Rs 500 for IMED Pune; books, university examination fees, industrial visits etc. are extra. A whole-programme total is not published (and whether the 5% revision applies to a running batch's second year is not stated), so feeTotal is left null. 2027-28 fees not yet published.",
+      "intake": 180,
+      "intakeNote": "AICTE EoA 2026-27 and BMAT 2026 brochure: MBA 180 (plus MBA (HR) 60, listed separately). Brochure: 15% of seats are under the Foreign/NRI/PIO/OCI/Institutional Quota Merit category.",
+      "medianSalary": 765000,
+      "averageSalary": null,
+      "salaryYear": "2022-24 batch (graduated 2023-24), NIRF 2025 data",
+      "placementNote": "IMED's NIRF 2025 submitted data (all 2-year PG programmes, i.e. MBA and MBA-HR together): graduating 2023-24: 231 students, 230 placed, median Rs 7,65,000; 2022-23: 236 graduating, 115 placed, median Rs 5,50,000; 2021-22: 232 graduating, 227 placed, median Rs 7,40,000. The IMED placement page separately states 'Placement Highlights 2023-24 ... Average Salary Rs.7.4 LPA' (highest domestic Rs 13 LPA, international Rs 12 LPA) and, under 'Placement Highlights (Last 3 years)', an average of Rs 7.60 LPA and a median of Rs 8.50 LPA without naming the batches; those undated figures are not used.",
+      "sources": {
+        "fee": "https://www.bvuniversity.edu.in/Uploads/moduleimg/14591imguf_Information_Brochure_BVDU_MBA_BMAT_2026_New_FINAL_100226.pdf",
+        "intake": "https://www.bvuniversity.edu.in/Uploads/moduleimg/15471imguf_EOA_Report_2026_27_290426.pdf",
+        "salary": "https://www.bvuniversity.edu.in/Uploads/moduleimg/11709imguf_NIRF2025_BVDU_IMED.pdf",
+        "admission": "https://www.bvuniversity.edu.in/Uploads/moduleimg/14591imguf_Information_Brochure_BVDU_MBA_BMAT_2026_New_FINAL_100226.pdf"
+      }
+    },
+    {
+      "name": "Master of Business Administration - Human Resource (MBA-HR)",
+      "durationYears": 2,
+      "examsAccepted": ["BMAT (Bharati Vidyapeeth Deemed University entrance test)"],
+      "specialisations": [],
+      "feeTotal": null,
+      "feeYear": "2026-27",
+      "feeNote": "The BMAT 2026 brochure fee table gives one per-annum fee for 'the MBA Programme' at IMED Pune (Rs 4,00,000 regular merit); it does not list MBA (HR) separately.",
+      "intake": 60,
+      "intakeNote": "AICTE EoA 2026-27: MBA (Human Resource Management) intake 60 (also 60 in 2025-26). BMAT 2026 brochure lists 'MBA(HR) 60' at IMED Pune.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No separate MBA-HR placement figures published; NIRF data combines all 2-year PG programmes.",
+      "sources": {
+        "fee": null,
+        "intake": "https://www.bvuniversity.edu.in/Uploads/moduleimg/15471imguf_EOA_Report_2026_27_290426.pdf",
+        "salary": null,
+        "admission": "https://www.bvuniversity.edu.in/Uploads/moduleimg/14591imguf_Information_Brochure_BVDU_MBA_BMAT_2026_New_FINAL_100226.pdf"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "BMAT entrance test (Bharati Vidyapeeth Deemed University)",
+      "weightage": null,
+      "detail": "Compulsory university entrance test: 200 multiple-choice questions, 200 marks, 180 minutes, no negative marking (Numerical Ability, Logical Reasoning, English & Comprehension, Management Skills - 50 each). Test fee Rs 2,000. Eligibility: 3-year bachelor's degree with at least 50% (45% SC/ST)."
+    },
+    {
+      "stage": 2,
+      "name": "Merit list, counselling and on-the-spot admission",
+      "weightage": null,
+      "detail": "Admission by rank in the BMAT merit list and seat availability at the chosen institute at counselling; original documents and full fee payment on the admission day. Ties broken by HSC %, then SSC %, then random number."
+    },
+    {
+      "stage": 3,
+      "name": "Foreign/NRI/PIO/OCI/Institutional Quota (15% of seats)",
+      "weightage": null,
+      "detail": "Separate application to the Registrar (form fee Rs 1,000); separate merit list on BMAT marks."
+    }
+  ],
+  "selectionWeightage": null,
+  "officialCutoffs": [],
+  "keyDates": {
+    "applicationOpens": null,
+    "applicationDeadline": "2027-04-12",
+    "examDate": "2027-04-18",
+    "notes": "BVDU PG Common Entrance Test Schedule 2027-28 (27 Oct 2026), BMAT-2027 for MBA/MCA/MBA (Healthcare & Hospital Mgt.): last date to apply 12 April 2027, exam 18 April 2027, result 24 April 2027, admission and counselling 3 May 2027.",
+    "source": "https://www.bvuniversity.edu.in/Uploads/moduleimg/17577imguf_PGCETSchedule2027-28_27Oct2026_Latest.pdf"
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "Not in NIRF 2025 Management ranks 1-100; 101-125 band not checked. IMED submitted NIRF 2025 data as 'Bharati Vidyapeeth's Institute of Management and Entrepreneurship Development [IR-M-I-1156]'.",
+    "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"
+  },
+  "sources": [
+    {
+      "title": "BVDU BMAT (MBA) 2026 Information Brochure - entrance test, eligibility and fees 2026-27 (linked from IMED 'Information Brochure' page)",
+      "url": "https://www.bvuniversity.edu.in/Uploads/moduleimg/14591imguf_Information_Brochure_BVDU_MBA_BMAT_2026_New_FINAL_100226.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "fee 2026-27; intake; eligibility; BMAT pattern; selection and counselling",
+      "quote": "1 Institute of Management and Entrepreneurship Development, Pune MBA MBA(HR) 180 60 ... 13. FEE STRUCTURE ONLY FOR 2026-27 ... IMED, Pune 4,00,000/- per annum 5,60,000/- per annum US $ 8,800 per annum ... The above fees are per annum. The fees shall be revised upwards @ 5% per annum. In addition, Dress Code fee (Rs. 3000/ -), Alumni Association Registration Fees (Rs. 500/ -) only for IMED, Pune has to be paid by candidate at the time of counselling and admission."
+    },
+    {
+      "title": "AICTE Extension of Approval 2026-27 - Institute of Management & Entrepreneurship Development (F.No. Western/1-46268544511/2026/EOA)",
+      "url": "https://www.bvuniversity.edu.in/Uploads/moduleimg/15471imguf_EOA_Report_2026_27_290426.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "AICTE approval; intake MBA 180, MBA (HRM) 60",
+      "quote": "Name of the Institution INSTITUTE OF MANAGEMENT & ENTREPRENEURSHIP DEVELOPMENT Name of the Society/Trust BHARATI VIDYAPEETH ... Year of Establishment 1994 ... MBA Bharati Vidyapeeth University, Pune 180 180 No No ... MBA(HUMAN RESOURCE MANAGEMENT) Bharati Vidyapeeth University, Pune 60 60 No No"
+    },
+    {
+      "title": "IMED NIRF 2025 submitted data (Management)",
+      "url": "https://www.bvuniversity.edu.in/Uploads/moduleimg/11709imguf_NIRF2025_BVDU_IMED.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "median salary and students placed by graduating year",
+      "quote": "Institute Name: Bharati Vidyapeeth’s Institute of Management and Entrepreneurship Development [IR-M-I-1156] ... 2022-23 240 240 2023-24 231 230 765000(Seven Lakh Sixty Five Thousand) 1"
+    },
+    {
+      "title": "IMED Pune - Placement Overview",
+      "url": "https://www.bvuniversity.edu.in/imed/placement/overview",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "2023-24 average salary and highest (institute-stated)",
+      "quote": "Placement Highlights 2023-24 Highest Salary (Domestic)-Rs.13 LPA Highest Salary (International)-Rs.12 LPA Average Salary Rs.7.4 LPA"
+    },
+    {
+      "title": "BVDU Post Graduate Programmes Common Entrance Test Schedule 2027-28 (27 Oct 2026)",
+      "url": "https://www.bvuniversity.edu.in/Uploads/moduleimg/17577imguf_PGCETSchedule2027-28_27Oct2026_Latest.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "BMAT-2027 dates",
+      "quote": "2 MBA 3 MCA BMAT-2027 12th April 2027 18th April 2027 24th April 2027 3rd May 2027 4 MBA(Healthcare&Hospital Mgt.)"
+    }
+  ]
+}
