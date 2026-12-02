@@ -9,6 +9,14 @@
   "approvals": [
     "The institute states it is AICTE approved (PGDM), affiliated to Savitribai Phule Pune University (MBA programmes), accredited by NBA and by NAAC with grade 'A', and that AIU has deemed its PGDM equivalent to an MBA. No AICTE approval letter or NBA/NAAC certificate text was found on the official site to confirm intake or validity."
   ],
+  "approvalFacts": [
+    {
+      "label": "Approvals (institute's statement)",
+      "value": "AICTE-approved PGDM; MBA affiliated to Savitribai Phule Pune University; accredited by NBA and by NAAC ('A')",
+      "note": "The institute's own statement; no AICTE approval letter or NBA/NAAC certificate was found on its site.",
+      "source": "https://www.pibm.in/"
+    }
+  ],
   "programs": [
     {
       "code": "PGDM",

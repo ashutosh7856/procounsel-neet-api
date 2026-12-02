@@ -10,6 +10,19 @@
     "AICTE-approved PGDM (Extension of Approval 2025-26; AICTE lists the institution as 'Indus Business School' under the 'Indus Institute of Entrepreneurial Business Management' trust; intake 360)",
     "NBA accreditation: 'In Process' per the institute's Mandatory Disclosure"
   ],
+  "approvalFacts": [
+    {
+      "label": "AICTE approval",
+      "value": "PGDM approved by AICTE for 2025-26, under the institution name 'Indus Business School'",
+      "note": "The 2025-26 letter is the latest one on the institute's site.",
+      "source": "https://iiebm.com/wp-content/uploads/2026/03/EOA-Report-2025-26.pdf"
+    },
+    {
+      "label": "NBA accreditation",
+      "value": "In process (institute's Mandatory Disclosure, March 2026)",
+      "source": "https://iiebm.com/wp-content/uploads/2026/03/IIEBM-Mandatory-Disclosure.pdf"
+    }
+  ],
   "programs": [
     {
       "name": "Post Graduate Diploma in Management (PGDM)",

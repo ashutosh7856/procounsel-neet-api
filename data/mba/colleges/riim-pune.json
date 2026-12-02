@@ -10,6 +10,18 @@
     "AICTE Extension of Approval 2026-27: PGDM intake 360; institution and society/trust both named 'Ramachandran International Institute of Management', Bavdhan, Pune; year of establishment 2021",
     "NBA: not accredited; Mandatory Disclosure 2025-26 states 'NBA - SAR Submitted'"
   ],
+  "approvalFacts": [
+    {
+      "label": "AICTE approval",
+      "value": "PGDM (360 seats) approved by AICTE for 2026-27",
+      "source": "https://adm.riimpune.edu.in/uploads/EOA_2026_27_294821280b.PDF"
+    },
+    {
+      "label": "NBA accreditation",
+      "value": "Not yet accredited; Self-Assessment Report submitted (Mandatory Disclosure 2025-26)",
+      "source": "https://adm.riimpune.edu.in/uploads/Mandatory_Disclosure_RIIM_2025_26_Final_Dtd_05_06_2026_Revised_1_839ae2bd2a.pdf"
+    }
+  ],
   "programs": [
     {
       "name": "Post Graduate Diploma in Management (PGDM)",

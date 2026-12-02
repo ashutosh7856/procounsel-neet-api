@@ -11,6 +11,20 @@
     "Permanently affiliated to Savitribai Phule Pune University (institute statement)",
     "NAAC 'A' (institute statement; its mandatory disclosure gives the accreditation status as 'Accredited (A.Y. 2019 to 2024)', so current validity was not confirmed)"
   ],
+  "approvalFacts": [
+    {
+      "label": "Approvals (institute's statement)",
+      "value": "Approved by AICTE; permanently affiliated to Savitribai Phule Pune University",
+      "note": "The institute's own statement; not checked against the accrediting body's records.",
+      "source": "https://sbiims.edu.in/"
+    },
+    {
+      "label": "NAAC accreditation",
+      "value": "Accredited for A.Y. 2019 to 2024",
+      "note": "The home page states 'NAAC A'; the Mandatory Disclosure gives the validity as 2019 to 2024, and current status was not confirmed.",
+      "source": "https://sbiims.edu.in/wp-content/uploads/2026/08/mandatory_disclosure.pdf"
+    }
+  ],
   "programs": [
     {
       "name": "Master of Business Administration (MBA), Savitribai Phule Pune University",

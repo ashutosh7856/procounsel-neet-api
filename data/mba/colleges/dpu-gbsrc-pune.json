@@ -11,6 +11,19 @@
     "Dr. D. Y. Patil Vidyapeeth is accredited (3rd cycle) by NAAC with a CGPA of 3.64 at 'A++' grade and is a deemed-to-be university under section 12B of the UGC Act (as stated by the Vidyapeeth); this is the university's accreditation, not a separate GBSRC accreditation",
     "The MBA information brochure 2026-27 states 'MBA is accredited by NBA' (validity not stated)"
   ],
+  "approvalFacts": [
+    {
+      "label": "AICTE approval",
+      "value": "MBA (240 seats) approved by AICTE for 2026-27 under Dr. D. Y. Patil Vidyapeeth, Pune (Extension of Approval dated 3 Apr 2026)",
+      "source": "https://gbsrc.dpu.edu.in/document/aicte-letter/aicte-approval2026-2027.pdf"
+    },
+    {
+      "label": "University accreditation",
+      "value": "Dr. D. Y. Patil Vidyapeeth is accredited by NAAC (3rd cycle) at 'A++' grade with a CGPA of 3.64",
+      "note": "The university's accreditation as it states it, not a separate accreditation of GBSRC.",
+      "source": "https://gbsrc.dpu.edu.in/accreditation.aspx"
+    }
+  ],
   "programs": [
     {
       "code": "MBA",

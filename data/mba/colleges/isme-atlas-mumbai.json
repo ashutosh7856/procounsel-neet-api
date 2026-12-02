@@ -10,6 +10,13 @@
     "ATLAS SkillTech University is listed in the UGC 'State-wise List of State (Private) Universities as on 17.01.2024' (Maharashtra, S.No. 268; date of notification 04.08.2021)",
     "The school's MBA admissions page states the university 'was established by an Act of the Maharashtra State Legislature and is recognised under Section 2(f) of the UGC Act, 1956' and is a member of the Association of Indian Universities (AIU)"
   ],
+  "approvalFacts": [
+    {
+      "label": "University status",
+      "value": "ATLAS SkillTech University is in UGC's list of state private universities (Maharashtra, notified 4 Aug 2021)",
+      "source": "https://www.ugc.gov.in/oldpdf/Consolidated_List_Private_Universities.pdf"
+    }
+  ],
   "programs": [
     {
       "code": "MBA",

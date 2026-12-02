@@ -11,6 +11,20 @@
     "Affiliated to Savitribai Phule Pune University; recognised by DTE Maharashtra (CAP institute code 6773)",
     "NAAC accredited per the institute; the institute's Fees Regulating Authority 2025-26 computation sheet records 'NAAC Grade - B'"
   ],
+  "approvalFacts": [
+    {
+      "label": "AICTE approval",
+      "value": "MBA (180 seats) approved by AICTE for 2025-26; affiliated to Savitribai Phule Pune University",
+      "note": "The 2025-26 letter is the latest one on the institute's site.",
+      "source": "https://akemi.edu.in/businessschool/wp-content/uploads/2025/07/EOA-Report-2025-26.PDF.pdf"
+    },
+    {
+      "label": "NAAC grade",
+      "value": "B",
+      "note": "As recorded in the institute's Fees Regulating Authority 2025-26 fee computation sheet.",
+      "source": "https://akemi.edu.in/businessschool/wp-content/uploads/2025/04/FRA-fee-2025-26.pdf"
+    }
+  ],
   "programs": [
     {
       "name": "Master of Business Administration (MBA)",

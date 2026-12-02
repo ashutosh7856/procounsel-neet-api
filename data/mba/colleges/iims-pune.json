@@ -10,6 +10,19 @@
     "AICTE Extension of Approval for 2026-27 (F.No. Western/1-46228238854/2026/EOA, dated 02-Apr-2026); institution type Private-Self Financing, society Saibalaji Education Society, year of establishment 2008",
     "The institute states its PGDM is NBA-accredited and granted equivalence to MBA by AIU, and that the institute is NAAC accredited (NBA and AIU letters are linked on its site as scanned images; grade/validity not stated in text)"
   ],
+  "approvalFacts": [
+    {
+      "label": "AICTE approval",
+      "value": "PGDM approved by AICTE for 2026-27 (Extension of Approval dated 2 Apr 2026)",
+      "source": "https://iimspune.edu.in/wp-content/uploads/2026/05/IIMS-AICTE-EOA-Letter-26-27.pdf"
+    },
+    {
+      "label": "Accreditation (institute's statement)",
+      "value": "PGDM accredited by NBA and granted equivalence to an MBA by AIU",
+      "note": "The institute's own statement; not checked against the accrediting body's records.",
+      "source": "https://iimspune.edu.in/wp-content/uploads/2025/01/IIMS-PROSPECTUS-2026.pdf"
+    }
+  ],
   "programs": [
     {
       "code": "PGDM",

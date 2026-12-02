@@ -10,6 +10,14 @@
     "State private university established under the Maharashtra Private Universities (Establishment and Regulation) Act, 2023 (per the university's Public Self-Disclosure)",
     "The MBA page states the programme is 'NAAC A Grade-accredited' and '5-time NBA-accredited' with '33 years of legacy'; the university's own Public Self-Disclosure lists its accreditation/ranking status as -NA- (university established 2025). The MBA page does not say to which institution or programme those accreditations were granted; they were not verified on NAAC/NBA pages."
   ],
+  "approvalFacts": [
+    {
+      "label": "University status",
+      "value": "State private university established in 2025 under the Maharashtra Private Universities (Establishment and Regulation) (Second Amendment) Act, 2023 (Mah. Act No. XV of 2025)",
+      "note": "The university's public self-disclosure lists its accreditation and ranking status as 'NA'.",
+      "source": "https://www.indirauniversity.edu.in/lp/UGC-Issued-letter-dated-05.06.2025-related-to-Indira-University-Pune.pdf"
+    }
+  ],
   "programs": [
     {
       "code": "MBA",

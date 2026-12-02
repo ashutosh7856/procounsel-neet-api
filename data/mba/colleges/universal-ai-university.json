@@ -10,6 +10,13 @@
     "Listed in the UGC 'State-wise List of State (Private) Universities as on 17.01.2024' as 'Universal Ai University', Taluka Karjat, District Raigad - 410021, Maharashtra (S.No. 290; date of notification 25.01.2023)",
     "The university's site footer carries a 'UGC 2F' link; the MBA page states 'All MBA programs are accepted by AACSB (USA) and are AIU Equivalent' and 'There is NBA Accreditation for MBA/PGDM (BM) & PGDM (G)' (the university's own claims, not verified against AACSB/NBA/AIU records)"
   ],
+  "approvalFacts": [
+    {
+      "label": "University status",
+      "value": "Universal Ai University is in UGC's list of state private universities (Maharashtra, notified 25 Jan 2023)",
+      "source": "https://www.ugc.gov.in/oldpdf/Consolidated_List_Private_Universities.pdf"
+    }
+  ],
   "programs": [
     {
       "code": "MBA-SINGLE",

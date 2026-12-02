@@ -10,6 +10,13 @@
     "AICTE Extension of Approval 2026-27: MBA intake 180 and MBA (Human Resource Management) intake 60, affiliating body Bharati Vidyapeeth University, Pune (institution name on the AICTE letter: 'Institute of Management & Entrepreneurship Development', society 'Bharati Vidyapeeth')",
     "Constituent unit of Bharati Vidyapeeth (Deemed to be University), Pune"
   ],
+  "approvalFacts": [
+    {
+      "label": "AICTE approval",
+      "value": "MBA (180 seats) and MBA-HR (60 seats) approved by AICTE for 2026-27; affiliated to Bharati Vidyapeeth (Deemed to be University), Pune",
+      "source": "https://www.bvuniversity.edu.in/Uploads/moduleimg/15471imguf_EOA_Report_2026_27_290426.pdf"
+    }
+  ],
   "programs": [
     {
       "name": "Master of Business Administration (MBA)",

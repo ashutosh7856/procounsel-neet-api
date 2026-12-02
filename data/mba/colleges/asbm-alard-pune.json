@@ -10,6 +10,18 @@
     "ALARD University, Pune: established by the Government of Maharashtra as a State (Private) University w.e.f. 15.02.2024 under the Maharashtra Private Universities Act (Mah. Act No. VIII of 2024); per the UGC letter of 18 September 2024 its name has been included in the UGC list of universities under Section 2(f) of the UGC Act, 1956",
     "University self-disclosure: Accreditation/Ranking Status (NAAC, NBA, NIRF) 'Not Applicable'"
   ],
+  "approvalFacts": [
+    {
+      "label": "University status",
+      "value": "ALARD University is a state private university (Maharashtra, from 15 Feb 2024), included in UGC's list of universities under Section 2(f) of the UGC Act",
+      "source": "https://alarduniversity.edu.in/wp-content/uploads/2026/03/UGC-Letter-of-Establishment.pdf"
+    },
+    {
+      "label": "NAAC / NBA / NIRF status",
+      "value": "Not applicable, per the university's own disclosure",
+      "source": "https://alarduniversity.edu.in/wp-content/uploads/2026/03/Mandatory-Self-Disclosure.pdf"
+    }
+  ],
   "programs": [
     {
       "name": "Master of Business Administration (MBA) - Human Resource / Finance / International Business / Operational Management",
