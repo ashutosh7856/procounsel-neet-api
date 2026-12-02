@@ -1,0 +1,258 @@
+{
+  "slug": "isme-atlas-mumbai",
+  "name": "ISME School of Management & Entrepreneurship, ATLAS SkillTech University, Mumbai",
+  "shortName": "ATLAS ISME",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "type": "private university",
+  "website": "https://atlasuniversity.edu.in/schools/isme",
+  "approvals": [
+    "ATLAS SkillTech University is listed in the UGC 'State-wise List of State (Private) Universities as on 17.01.2024' (Maharashtra, S.No. 268; date of notification 04.08.2021)",
+    "The school's MBA admissions page states the university 'was established by an Act of the Maharashtra State Legislature and is recognised under Section 2(f) of the UGC Act, 1956' and is a member of the Association of Indian Universities (AIU)"
+  ],
+  "programs": [
+    {
+      "code": "MBA",
+      "name": "Master of Business Administration (MBA)",
+      "durationYears": 2,
+      "examsAccepted": [
+        "GMAT",
+        "CAT",
+        "NMAT",
+        "XAT",
+        "MAT",
+        "CMAT",
+        "ATMA",
+        "State CETs"
+      ],
+      "specialisations": [
+        "Marketing",
+        "Finance",
+        "Entrepreneurship",
+        "Business Analytics",
+        "Digital Marketing & Advertising",
+        "FinTech",
+        "Investment Banking"
+      ],
+      "feeTotal": 1262800,
+      "feeYear": "2027-29",
+      "feeNote": "Official MBA fee structure ('Postgraduate Degree Program 2027-2029', embedded at atlasuniversity.edu.in/fee-structure/mba/): one-time fee at enrolment INR 50,000 + annual tuition INR 6,06,400 in Year I and INR 6,06,400 in Year II; total shown = 50,000 + 2 x 6,06,400. Excludes the non-refundable application fee of INR 1,500 and housing. The admissions page marks fees '*Indicative & subject to change'. The degree is awarded by ATLAS SkillTech University (a university MBA, not an AICTE PGDM). The programme page markets it as 'MBA for an AI World' with hyper or dual specialisation.",
+      "intake": null,
+      "intakeNote": "Seat count not published on the official MBA pages. Next intake July 2027; the programme page states 'Session begins from 17th July 2027'.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No MBA-specific placement figures (median/average CTC) published on the official site. The school's placements page gives only school-wide counts (e.g. 'Internship & Placement Offered 1500+'), not split by programme or batch.",
+      "sources": {
+        "fee": "https://atlasuniversity.edu.in/fee-structure/mba/",
+        "intake": null,
+        "salary": null,
+        "admission": "https://atlasuniversity.edu.in/schools/isme/admissions/postgraduate/admissions-mba-master-of-business-administration"
+      }
+    },
+    {
+      "code": "MBA-FINTECH",
+      "name": "MBA in FinTech",
+      "durationYears": 2,
+      "examsAccepted": [
+        "GMAT",
+        "CAT",
+        "NMAT",
+        "XAT",
+        "MAT",
+        "CMAT",
+        "ATMA",
+        "State CETs"
+      ],
+      "specialisations": [
+        "FinTech"
+      ],
+      "feeTotal": null,
+      "feeYear": null,
+      "feeNote": "The MBA in FinTech page's 'Fee Structure' link points to the same general MBA fee document (2027-2029: INR 50,000 at enrolment + INR 6,06,400 per year); no separate FinTech fee is published, so no total is recorded here.",
+      "intake": null,
+      "intakeNote": "Seat count not published. Page: 'Next Intake July 2027'; eligibility '50% and above (Graduate from any discipline)'.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": null,
+        "intake": null,
+        "salary": null,
+        "admission": "https://atlasuniversity.edu.in/schools/isme/programs/postgraduate/program-mba-in-fintech"
+      }
+    },
+    {
+      "code": "MBA-IB",
+      "name": "MBA in Investment Banking",
+      "durationYears": 2,
+      "examsAccepted": [
+        "GMAT",
+        "CAT",
+        "NMAT",
+        "XAT",
+        "MAT",
+        "CMAT",
+        "ATMA",
+        "State CETs"
+      ],
+      "specialisations": [
+        "Investment Banking"
+      ],
+      "feeTotal": null,
+      "feeYear": null,
+      "feeNote": "The MBA in Investment Banking page's 'Fee Structure' link points to the same general MBA fee document (2027-2029: INR 50,000 at enrolment + INR 6,06,400 per year); no separate fee is published, so no total is recorded here. The page's description of the programme as 'India's first industry-endorsed program' is the school's own claim.",
+      "intake": null,
+      "intakeNote": "Seat count not published. Page: 'Next Intake July 2027'; eligibility '50% and above (Graduate from any discipline)'.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": null,
+        "intake": null,
+        "salary": null,
+        "admission": "https://atlasuniversity.edu.in/schools/isme/programs/postgraduate/program-mba-in-investment-banking"
+      }
+    },
+    {
+      "code": "MBA-FPAF",
+      "name": "MBA – Financial Planning & Applied Finance (integrated with CFP certification)",
+      "durationYears": 2,
+      "examsAccepted": [
+        "GMAT",
+        "CAT",
+        "NMAT",
+        "XAT",
+        "MAT",
+        "CMAT",
+        "ATMA",
+        "State CETs"
+      ],
+      "specialisations": [],
+      "feeTotal": null,
+      "feeYear": null,
+      "feeNote": "The page's 'Fee Structure' link points to the same general MBA fee document (2027-2029: INR 50,000 at enrolment + INR 6,06,400 per year); no separate fee is published, and the page does not say whether CFP (FPSB) certification/exam costs are included. The school states the programme is 'fully integrated with the CFP® Global Certification'.",
+      "intake": null,
+      "intakeNote": "Seat count not published. Page: '2-Year Full Time', 'Next Intake July 2027'.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": null,
+        "intake": null,
+        "salary": null,
+        "admission": "https://atlasuniversity.edu.in/schools/isme/programs/postgraduate/mba-financial-planning-applied-finance"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "Application form",
+      "weightage": null,
+      "detail": "Online application for the July 2027 intake; one-time non-refundable application fee INR 1,500. Eligibility: pursuing or completed a minimum three-year graduate programme in any discipline with at least 50% aggregate from an AIU-recognised university; final-year students may apply if they have no live backlogs (ATKTs)."
+    },
+    {
+      "stage": 2,
+      "name": "ATLAS Aptitude Test (AAT)",
+      "weightage": null,
+      "detail": "School's own aptitude test (sample paper on the admissions page). Preference is given to candidates who have appeared for GMAT, CAT, NMAT, XAT, MAT, CMAT, ATMA or state CETs; suggested cut-offs: CAT/XAT minimum 70 percentile, NMAT minimum 200 marks, CET minimum 80 percentile. An entrance score is stated as a preference, not a requirement."
+    },
+    {
+      "stage": 3,
+      "name": "Group Discussion",
+      "weightage": null,
+      "detail": "Sample GD topics are published on the admissions page."
+    },
+    {
+      "stage": 4,
+      "name": "Personal Interview",
+      "weightage": null,
+      "detail": "Final stage; stage weightages are not published."
+    }
+  ],
+  "selectionWeightage": null,
+  "officialCutoffs": [],
+  "keyDates": {
+    "applicationOpens": "2026-09",
+    "applicationDeadline": "2026-12",
+    "examDate": null,
+    "notes": "MBA July 2027 intake, as shown on the admissions page (month only): Applications Start Sep 2026; Application Deadline Dec 2026; Group Discussion and Personal Interview Dec 2026; Result Announcement Dec 2026; Acceptance Deadline Dec 2026; Annual Fee Payment Deadline Jan 2027.",
+    "source": "https://atlasuniversity.edu.in/schools/isme/admissions/postgraduate/admissions-mba-master-of-business-administration"
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "Not in NIRF 2025 Management ranks 1-100; 101-125 band not checked.",
+    "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"
+  },
+  "sources": [
+    {
+      "title": "ATLAS ISME MBA Admissions page",
+      "url": "https://atlasuniversity.edu.in/schools/isme/admissions/postgraduate/admissions-mba-master-of-business-administration",
+      "retrievedAt": "2026-12-02",
+      "quote": "Masters of Business Administration | 2-year (Full-time) Marketing | Finance | Entrepreneurship | Business Analytics | Digital Marketing & Advertising | FinTech | Investment Banking Apply for July 2027 Intake ... Submit the Application Form ... Complete the ATLAS Aptitude Test (AAT) ... Appear for the Group Discussion ... Attend the Personal Interview ... MBA Applications Start Sep 2026 Application Deadline Dec 2026 Group Discussion and Personal Interview Dec 2026 Result Announcement Dec 2026 Acceptance Deadline Dec 2026 Annual Fee Payment Deadline Jan 2027 ... Must be pursuing or have completed a minimum three-year graduate program in any discipline. Should have secured or be expected to secure at least 50% aggregate marks. The degree must be from a university recognized by the Association of Indian Universities (AIU). ... Preference given to candidates who have appeared for MBA entrance exams, such as: GMAT, CAT, NMAT, XAT, MAT, CMAT, ATMA, or State CETs Suggested cut-offs for preferred scores: CAT/XAT: Minimum 70 percentile NMAT: Minimum 200 marks CET: Minimum 80 percentile ... Total Duration 2 Years *Indicative & subject to change Application Fee INR 1,500 Enrollment Fee INR 50,000 Year 1 INR 6,06,400 ... ATLAS SkillTech University is recognised by the University Grants Commission (UGC). It was established by an Act of the Maharashtra State Legislature and is recognised under Section 2(f) of the UGC Act, 1956. Furthermore, it is also a member of the Association of Indian Universities (AIU).",
+      "kind": "official"
+    },
+    {
+      "title": "ATLAS SkillTech University MBA fee structure, Postgraduate Degree Program 2027-2029 (flipbook embedded on atlasuniversity.edu.in)",
+      "url": "https://atlasuniversity.edu.in/fee-structure/mba/",
+      "retrievedAt": "2026-12-02",
+      "quote": "Master of Business Administration (MBA) Postgraduate Degree Program 2027-2029 APPLICATION FEES (NON REFUNDABLE) 1,500 TOTAL ONE-TIME FEE PAYABLE AT THE TIME OF ENROLMENT 50,000 ANNUAL TUITION FEES YEAR I 6,06,400 YEAR II 6,06,400 ... The Year-Wise Tuition Fee is payable at the beginning of every year as per the notified date.",
+      "kind": "official"
+    },
+    {
+      "title": "ATLAS ISME MBA programme page (MBA for an AI World)",
+      "url": "https://atlasuniversity.edu.in/schools/isme/programs/postgraduate/mba-hyper/mba-with-specialisation",
+      "retrievedAt": "2026-12-02",
+      "quote": "MBA for an AI World (With Dual Specialisation) ... Duration 2-Year Eligibility Criteria 50% in any bachelor's degree (Any Stream) or equivalent IB / A-Levels Next Intake July 2027 Session begins from 17th July 2027 ... Choose Your Specialisation Hyper Specialisation Dual Specialisation Finance ... Marketing ... Entrepreneurship & Family Business ... Business Analytics",
+      "kind": "official"
+    },
+    {
+      "title": "ATLAS ISME MBA in FinTech page",
+      "url": "https://atlasuniversity.edu.in/schools/isme/programs/postgraduate/program-mba-in-fintech",
+      "retrievedAt": "2026-12-02",
+      "quote": "MBA in FinTech Apply for 2027 Intake Download Brochure Duration 2-Year Eligibility Criteria 50% and above (Graduate from any discipline) Next Intake July 2027 Session begins from 17th July 2027",
+      "kind": "official"
+    },
+    {
+      "title": "ATLAS ISME MBA in Investment Banking page",
+      "url": "https://atlasuniversity.edu.in/schools/isme/programs/postgraduate/program-mba-in-investment-banking",
+      "retrievedAt": "2026-12-02",
+      "quote": "MBA in Investment Banking Specialisation in Investment Banking Apply for 2027 Intake Download Brochure Duration 2-Year Eligibility Criteria 50% and above (Graduate from any discipline) Next Intake July 2027 Session begins from 17th July 2027",
+      "kind": "official"
+    },
+    {
+      "title": "ATLAS ISME MBA – Financial Planning & Applied Finance page",
+      "url": "https://atlasuniversity.edu.in/schools/isme/programs/postgraduate/mba-financial-planning-applied-finance",
+      "retrievedAt": "2026-12-02",
+      "quote": "MBA – Financial Planning & Applied Finance (Integrated with CFP® Global Certification) Apply for 2027 Intake Duration 2-Year Full Time Eligibility Criteria 50% and above (Graduate from any discipline) Next Intake July 2027 Session begins from 17th July 2027 ... The MBA in Financial Planning & Applied Finance at ATLAS is a two-year, full-time PG program fully integrated with the CFP® Global Certification.",
+      "kind": "official"
+    },
+    {
+      "title": "UGC: State-wise List of State (Private) Universities as on 17.01.2024",
+      "url": "https://www.ugc.gov.in/oldpdf/Consolidated_List_Private_Universities.pdf",
+      "retrievedAt": "2026-12-02",
+      "quote": "MAHARASHTRA ... 268. ATLAS SKILLTECH UNIVERSITY Building A, CTS No.83, 83/1 to 19 of village Kurla, Taluka Kurla, LBS Marg, Kurla West, Mumbai – 400 070, Maharashtra 04.08.2021",
+      "kind": "official"
+    },
+    {
+      "title": "ATLAS ISME Internships & Placements page",
+      "url": "https://atlasuniversity.edu.in/schools/isme/success-stories/placements-and-internships-opportunities",
+      "retrievedAt": "2026-12-02",
+      "quote": "Internships & Placements Students Mentored 3100+ Internship & Placement Offered 1500+ Companies Visited 500+",
+      "kind": "official"
+    },
+    {
+      "title": "NIRF India Rankings 2025: Management",
+      "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html",
+      "retrievedAt": "2026-11-11",
+      "quote": "India Rankings 2025: Management",
+      "kind": "official"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "slug": "iiebm-pune",
+  "name": "IIEBM, Indus Business School, Pune",
+  "shortName": "IIEBM Pune",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "type": "private",
+  "website": "https://iiebm.com/",
+  "approvals": [
+    "AICTE-approved PGDM (Extension of Approval 2025-26; AICTE lists the institution as 'Indus Business School' under the 'Indus Institute of Entrepreneurial Business Management' trust; intake 360)",
+    "NBA accreditation: 'In Process' per the institute's Mandatory Disclosure"
+  ],
+  "programs": [
+    {
+      "name": "Post Graduate Diploma in Management (PGDM)",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "XAT", "MAT", "CMAT", "MAH-MBA/MMS-CET", "GMAT", "ATMA"],
+      "specialisations": ["Marketing", "Human Resource Management", "Finance", "Supply Chain Management", "Business Analytics"],
+      "feeTotal": 1190000,
+      "feeYear": "2027-29",
+      "feeNote": "IIEBM admission portal (PGDM Batch 2027-29): 'Program Fee Rs 11,90,000/- Academic tuition and comprehensive training fee.' Hostel is extra (admission FAQ: 'Hostel Fees are additional'). Earlier batches per the institute's Mandatory Disclosure (fees for two years): 2023-25 Rs 8,05,000; 2024-26 Rs 8,05,000; 2025-2027 Rs 9,05,000. Application fee Rs 1,800 (admission calendar).",
+      "intake": 360,
+      "intakeNote": "AICTE Extension of Approval 2025-26: PGDM intake 300 approved for 2024-25 and 360 for 2025-26. Mandatory Disclosure: 'Number of seats : 360'; admitted 300 (2023-25), 300 (2024-26), 360 (2025-27). No 2026-27 AICTE letter found on the site.",
+      "medianSalary": 1000000,
+      "averageSalary": null,
+      "salaryYear": "2023-25 batch (graduated 2024-25), NIRF 2026 data",
+      "placementNote": "NIRF 2026 data submitted by the institute (PDF on iiebm.com): 2024-25 graduating batch 300, placed 300, median salary Rs 10,00,000; 2023-24: 300 placed, median Rs 10,00,000; 2022-23: 300 placed, median Rs 8,00,000. The admission FAQ states 'The average package offered is 7.50 Lakh PA and highest up to 30 LPA' (no batch stated), so the average is not used as a figure here. No audited placement report found.",
+      "sources": {
+        "fee": "https://admission.iiebm.com/",
+        "intake": "https://iiebm.com/wp-content/uploads/2026/03/EOA-Report-2025-26.pdf",
+        "salary": "https://iiebm.com/wp-content/uploads/2026/05/NIRF-IIEBM-Indus-Business-School.pdf",
+        "admission": "https://admission.iiebm.com/"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "Entrance test score and application",
+      "weightage": "35%",
+      "detail": "Any one of CAT / XAT / MAT / CMAT / MH-CET / GMAT (or another AICTE-approved test; the FAQ also lists ATMA). Bachelor's degree in any discipline with minimum 60% marks. Online application at admission.iiebm.com (application fee Rs 1,800)."
+    },
+    {
+      "stage": 2,
+      "name": "Online aptitude test, written analysis, GD and PI",
+      "weightage": "50%",
+      "detail": "Admission portal: '10th/12th/Graduation + Online Aptitude + WA + GD + PI.' Mandatory Disclosure describes an institute aptitude test and GD-PI (AI-based PI and one-on-one faculty/industry expert PI)."
+    },
+    {
+      "stage": 3,
+      "name": "Merit on overall score",
+      "weightage": null,
+      "detail": "Academic performance carries 15%. The institute states admission is 'not given simply on Cut Off percentile but on overall score and performance of the student.'"
+    }
+  ],
+  "selectionWeightage": {
+    "Entrance exam": 35,
+    "Academic performance": 15,
+    "GDPI (extra-curricular, co-curricular, written communication, verbal communication, soft skills)": 50,
+    "source": "https://iiebm.com/wp-content/uploads/2026/03/IIEBM-Mandatory-Disclosure.pdf",
+    "note": "From section 18.12 'Criteria and Weightages for Admission' of the Mandatory Disclosure (uploaded March 2026). The same document lists cut-off levels of 50 (2023-25), 50 (2024-26) and 60 (2025-27) in both percentage and percentile columns without naming an exam, so they are not shown as cut-offs."
+  },
+  "officialCutoffs": [],
+  "keyDates": {
+    "applicationOpens": "2026-09-14",
+    "applicationDeadline": "2027-01-30",
+    "examDate": null,
+    "notes": "Site-wide banner: 'APPLICATIONS ARE OPEN FOR THE ACADEMIC YEAR 2027-29 | Application Deadline is 30th January 2027'. The admission calendar on the same page lists 'Application Forms Close: NA'. Programme commencement June 2027.",
+    "source": "https://iiebm.com/admission-calendar/"
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "Not in NIRF 2025 Management ranks 1-100; 101-125 band not checked. The institute submitted NIRF 2026 data as 'IIEBM, Indus Business School [IR-M-S-19642]'.",
+    "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"
+  },
+  "sources": [
+    {
+      "title": "IIEBM admission portal - PGDM Batch 2027-29 (fee, eligibility, exams, process, specialisations)",
+      "url": "https://admission.iiebm.com/",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "fee 2027-29; exams; eligibility; admission process; specialisations",
+      "quote": "Program Fee ₹ 11,90,000/- Academic tuition and comprehensive training fee. ... Exams Required CAT / XAT / MAT / CMAT /MH-CET / GMAT or any other Competitive Exam approved by AICTE. ... Admission Process 10th/12th/Graduation + Online Aptitude + WA + GD + PI. ... Batch 2027–29 Program Commencement Date June 2027 ... Students can build their expertise through major specialisations in Marketing, Human Resource Management, Finance, Supply Chain Management, and Business Analytics, along with Entrepreneurship as a minor specialisation."
+    },
+    {
+      "title": "AICTE Extension of Approval 2025-26 - Indus Business School (F.No. Western/1-44638795336/2025/EOA)",
+      "url": "https://iiebm.com/wp-content/uploads/2026/03/EOA-Report-2025-26.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "AICTE approval; legal name; intake 360",
+      "quote": "Name of the Institution INDUS BUSINESS SCHOOL Name of the Society/Trust INDUS INSTITUTE OF ENTREPRENEURIAL BUSINESS MANAGEMENT ... Institution Type Private-Self Financing ... Year of Establishment 2010 ... POST GRADUATE DIPLOMA MANAGEMENT PGDM NOT APPLICABLE 300 360"
+    },
+    {
+      "title": "IIEBM NIRF 2026 submitted data (Management)",
+      "url": "https://iiebm.com/wp-content/uploads/2026/05/NIRF-IIEBM-Indus-Business-School.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "median salary by graduating year; students placed",
+      "quote": "Institute Name: IIEBM, Indus Business School [IR-M-S-19642] ... 2023-24 300 300 2024-25 300 300 1000000(Ten lakhs only) 0"
+    },
+    {
+      "title": "IIEBM Mandatory Disclosure (uploaded March 2026)",
+      "url": "https://iiebm.com/wp-content/uploads/2026/03/IIEBM-Mandatory-Disclosure.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "seats; earlier-batch fees; admission procedure; selection weightage; NBA status",
+      "quote": "ii. Name of Programme Accredited by NBA – In Process ... 2. Number of seats : 360 ... Sr. No. Particulars 2023-25 2024-26 2025-2027 1 Fees in rupees 8,05,000/- 8,05,000/- 9,05,000/- ... Sr. No. Criterion Weightage 1 Entrance Exam 35% 2 Academic Performance 15% 3 GDPI (Extra-Curricular, Co-curricular, Written Communication, Verbal Communication, Soft Skills) 50%"
+    },
+    {
+      "title": "IIEBM Admission FAQ",
+      "url": "https://iiebm.com/admission-faq/",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "accepted exams incl. ATMA; hostel extra; institute's placement claim (attributed)",
+      "quote": "All India Entrance Exam – MAT/CAT/XAT/CMAT/GMAT, MH -CET / ATMA – any one test is required. ... No, Hostel Fees are additional. ... The average package offered is 7.50 Lakh PA and highest up to 30 LPA"
+    },
+    {
+      "title": "IIEBM Admission Calendar",
+      "url": "https://iiebm.com/admission-calendar/",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "application dates 2027-29",
+      "quote": "APPLICATIONS ARE OPEN FOR THE ACADEMIC YEAR 2027–29 | Application Deadline is 30th January 2027 ... Application Forms Open 14th September 2026 Application Fee Rs. 1800 Application Forms Close NA Programme Commencement Date June 2027"
+    }
+  ]
+}

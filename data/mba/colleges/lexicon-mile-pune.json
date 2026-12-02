@@ -1,0 +1,117 @@
+{
+  "slug": "lexicon-mile-pune",
+  "name": "Lexicon Management Institute of Leadership and Excellence (Lexicon MILE), Pune",
+  "shortName": "Lexicon MILE",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "type": "private",
+  "website": "https://www.lexiconmile.com/",
+  "approvals": [
+    "AICTE Extension of Approval for AY 2026-27 (Permanent Id 1-4259511), dated 4 May 2026: PGDM (Business Management) 180, PGDM (Marketing and Finance) 180, PGDM (Research and Business Analytics) 60",
+    "NBA accredited (institute statement on its mandatory-disclosure page; programme and validity not stated)",
+    "AIU equivalence to MBA (institute statement; not verified on aiu.ac.in)"
+  ],
+  "programs": [
+    {
+      "name": "Post Graduate Diploma in Management (PGDM)",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "XAT", "CMAT", "MAT", "GMAT", "MAH-MBA/MMS-CET", "ATMA"],
+      "specialisations": ["Business Management", "Marketing & Finance", "Research and Business Analytics"],
+      "feeTotal": 695000,
+      "feeYear": "2027-29",
+      "feeNote": "PGDM fee page, batch 2027-29: Part A registration Rs 50,000 + first-year tuition Rs 2,00,000 + second-year tuition Rs 2,00,000; Part B development fees Rs 2,45,000; total Rs 6,95,000 + taxes as applicable. Excludes hostel and mess. The page does not say whether the fee differs between the three PGDM tracks.",
+      "intake": 420,
+      "intakeNote": "Sum of the three AICTE-approved PGDM courses for AY 2026-27 in the AICTE Extension of Approval: PGDM (Business Management) 180 + PGDM (Marketing and Finance) 180 + PGDM (Research and Business Analytics) 60. The same letter also approves a new BBA (SPPU) with 60 seats.",
+      "medianSalary": 700000,
+      "averageSalary": 825000,
+      "salaryYear": "2026 (year as labelled on the placement page; batch not stated)",
+      "placementNote": "Placement page 'Packages, year by year' table, row 2026: highest 18 LPA, average 8.25 LPA, median 7 LPA (2025: highest 16, average 7.8, median 7 LPA). The page also states a 100% placement rate 'for five consecutive years', 200+ recruiting companies, a highest international package of Rs 49 LPA (Apple, batch 2023-25) and a highest domestic package of Rs 18 LPA. The table does not name the batch or programme, and no audited report is cited.",
+      "sources": {
+        "fee": "https://www.lexiconmile.com/fee/pgdm/",
+        "intake": "https://www.lexiconmile.com/assets/EOA-Report-2026-2027.pdf",
+        "salary": "https://www.lexiconmile.com/placement/",
+        "admission": "https://www.lexiconmile.com/admission/"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "Online application (3 phases)",
+      "weightage": null,
+      "detail": "Common online application for PGDM and MBA Global: register, pay the non-refundable Rs 1,000 admission-process fee, then submit academic details and an entrance scorecard (CAT, XAT, CMAT, MAT, GMAT, MH-CET or ATMA). Eligibility: bachelor's degree from a UGC/AIU-recognised university with minimum 50% aggregate; final-year students graduating by June 2027 may apply provisionally."
+    },
+    {
+      "stage": 2,
+      "name": "Personal Interview and Case Study",
+      "weightage": "30%",
+      "detail": "Interview details are sent by email after the application is complete."
+    },
+    {
+      "stage": 3,
+      "name": "Final evaluation",
+      "weightage": null,
+      "detail": "National entrance score 35%, personal interview and case study 30%, past academic consistency 20%, work experience and leadership 15%."
+    }
+  ],
+  "selectionWeightage": {
+    "National entrance score": 35,
+    "Personal interview & case study": 30,
+    "Past academic consistency": 20,
+    "Work experience & leadership": 15,
+    "source": "https://www.lexiconmile.com/admission/",
+    "note": "Published as the 'Candidate Evaluation Framework · Selection Weightage' on the admissions page for the 2027-29 batch."
+  },
+  "officialCutoffs": [],
+  "keyDates": {
+    "applicationOpens": null,
+    "applicationDeadline": null,
+    "examDate": null,
+    "notes": "Admissions page states 2027-29 applications are open; no application deadline published. Final-year applicants must complete exams by 30 June 2027 and submit proof of graduation by 1 October 2027.",
+    "source": "https://www.lexiconmile.com/admission/"
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "The placement page says 'RANKED IN NIRF 2025' without giving a rank or band; not verified because nirfindia.org returned HTTP 403 on 2026-12-02.",
+    "source": null
+  },
+  "sources": [
+    {
+      "title": "Lexicon MILE - PGDM fee structure, batch 2027-29",
+      "url": "https://www.lexiconmile.com/fee/pgdm/",
+      "retrievedAt": "2026-12-02",
+      "quote": "PGDM Batch 2027–29 · AICTE Approved PGDM Course Fee Structure 2027–29 ... 1 Part A - Registration Fees Rs. 50,000/- ... 2 Part A - First Year Tuition Fees Rs. 2,00,000/- ... 3 Part A - Second Year Tuition Fees Rs. 2,00,000/- ... 4 Part B - Development Fees Rs. 2,45,000/- ... Total Fees Rs. 6,95,000/- (Six Lakh Ninety-Five Thousand Only) + Taxes as applicable ... Note: Fees mentioned above does not include Hostel and Mess fees",
+      "kind": "official"
+    },
+    {
+      "title": "AICTE Extension of Approval 2026-27 - Lexicon Management Institute of Leadership and Excellence (on institute site)",
+      "url": "https://www.lexiconmile.com/assets/EOA-Report-2026-2027.pdf",
+      "retrievedAt": "2026-12-02",
+      "quote": "F.No. Western/1-46215386672/2026/EOA Date of Approval: 04-May-2026 ... Permanent Id 1-4259511 ... LEXICON MANAGEMENT INSTITUTE OF LEADERSHIP AND EXCELLENCE ... SUKHDEV AND KAMAL SHARMA EDUCATIONAL TRUST ... PGDM (BUSINESS MANAGEMENT) NOT APPLICABLE 180 180 ... PGDM (MARKETING AND FINANCE) NOT APPLICABLE 180 180 ... PGDM (RESEARCH AND BUSINESS ANALYTICS) NOT APPLICABLE 60 60",
+      "kind": "official"
+    },
+    {
+      "title": "Lexicon MILE - Placements page",
+      "url": "https://www.lexiconmile.com/placement/",
+      "retrievedAt": "2026-12-02",
+      "quote": "Packages, year by year Year Highest Package (LPA) Average (LPA) Median (LPA) 2021 13 LPA 6.6 LPA 5.75 LPA 2022 18 LPA 7.1 LPA 6 LPA 2023 18 LPA 7.2 LPA 6.25 LPA 2024 15 LPA 7.25 LPA 6.5 LPA 2025 16 LPA 7.8 LPA 7 LPA 2026 18 LPA 8.25 LPA 7 LPA ... 100% Placement rate Recorded at 100% for five consecutive years. 200+ Recruiting companies ... ₹49 LPA Highest international package Offered by Apple. ₹18 LPA Highest domestic package",
+      "kind": "official"
+    },
+    {
+      "title": "Lexicon MILE - Admissions (batch 2027-29)",
+      "url": "https://www.lexiconmile.com/admission/",
+      "retrievedAt": "2026-12-02",
+      "quote": "PGDM (Marketing & Finance / Research & Business Analytics / Business Management) ... Applicants must hold a Bachelor’s degree from a university recognised by UGC / AIU with a minimum aggregate of 50% marks . Final-year students graduating by June 2027 may apply on a provisional basis. ... CAT XAT CMAT MAT GMAT MH-CET ATMA Candidate Evaluation Framework · Selection Weightage National Entrance Score 35% Personal Interview & Case Study 30% Past Academic Consistency 20% Work Experience & Leadership 15% ... non-refundable payment of INR 1000 towards the admission process entrance fee",
+      "kind": "official"
+    },
+    {
+      "title": "Lexicon MILE - Mandatory Disclosure page",
+      "url": "https://www.lexiconmile.com/mandatory-disclosure-lexicon-mile/",
+      "retrievedAt": "2026-12-02",
+      "quote": "Name of Institution Lexicon Management Institute of Leadership & Excellence (Lexicon MILE) AICTE Permanent Institute ID 1-5936741 Approved Programmes Post Graduate Diploma in Management (PGDM) · Full Time Accreditations & Recognition Approved by AICTE · NBA Accredited · AIU Equivalence to MBA",
+      "kind": "official"
+    }
+  ]
+}

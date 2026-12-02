@@ -1,0 +1,152 @@
+{
+  "slug": "dpu-gbsrc-pune",
+  "name": "Global Business School & Research Centre (GBSRC), Dr. D. Y. Patil Vidyapeeth, Pune",
+  "shortName": "DPU GBSRC",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "type": "deemed university (private) - constituent school",
+  "website": "https://gbsrc.dpu.edu.in/",
+  "approvals": [
+    "AICTE Extension of Approval for 2026-27 issued to Dr. D. Y. Patil Vidyapeeth, Pune (Institution Deemed to be University (Pvt)), F.No. Western/1-46209550413/2026/EOA dated 03-Apr-2026: MBA intake 240",
+    "Dr. D. Y. Patil Vidyapeeth is accredited (3rd cycle) by NAAC with a CGPA of 3.64 at 'A++' grade and is a deemed-to-be university under section 12B of the UGC Act (as stated by the Vidyapeeth); this is the university's accreditation, not a separate GBSRC accreditation",
+    "The MBA information brochure 2026-27 states 'MBA is accredited by NBA' (validity not stated)"
+  ],
+  "programs": [
+    {
+      "code": "MBA",
+      "name": "Master of Business Administration (MBA)",
+      "durationYears": 2,
+      "examsAccepted": ["DPU AIET", "CAT", "CMAT", "MAT", "ATMA", "XAT", "MAH-MBA/MMS-CET"],
+      "specialisations": [
+        "Marketing Management",
+        "Financial Management",
+        "Human Resources Management",
+        "Hospital and Healthcare Management",
+        "Agribusiness Management",
+        "Operations & Supply Chain Management",
+        "Business Analytics"
+      ],
+      "feeTotal": 1050000,
+      "feeYear": "2027-29",
+      "feeNote": "Admissions 2027 page (programme offerings for Batch 2027): MBA programme fee Rs. 10,50,000 for 2 years. The MBA information brochure 2026-27 (2026-28 batch) gives the same total as 1st year Rs. 6,00,000* + 2nd year Rs. 4,50,000* (NRI/PIO/FN: US$ 6,620 + US$ 4,950), plus a one-time, non-refundable University Eligibility & Registration Fee of 15% of the first-year fee, paid separately. Hostel fees are notified separately on dpu.edu.in. Application fee Rs. 1,000.",
+      "intake": 240,
+      "intakeNote": "AICTE EoA 2026-27: MBA intake 240. The 2026-27 brochure splits 240 seats into 204 General (85%) and 36 NRI/PIO/FN (15%).",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "The GBSRC placements page states highest CTC 21 LPA and average CTC 7 LPA, and '120+ Recruiters', without naming the batch or year, so no salary figure is recorded here. No median or audited placement report found on the official site.",
+      "sources": {
+        "fee": "https://gbsrc.dpu.edu.in/admissions.aspx",
+        "intake": "https://gbsrc.dpu.edu.in/document/aicte-letter/aicte-approval2026-2027.pdf",
+        "salary": "https://gbsrc.dpu.edu.in/placements.aspx",
+        "admission": "https://gbsrc.dpu.edu.in/admissions.aspx"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "Online application",
+      "weightage": null,
+      "detail": "Online registration on the admission portal (application fee Rs. 1,000). The Admissions 2027 page gives PG eligibility as 10+2+3 with at least 45% (open) / 40% (other categories); the MBA page and the 2026-27 brochure state a minimum of 50% (45% reserved). Extra subject eligibility applies to the Hospital & Healthcare and Agribusiness specialisations."
+    },
+    {
+      "stage": 2,
+      "name": "Aptitude test score",
+      "weightage": null,
+      "detail": "DPU All India Entrance Test (online proctored aptitude test), or a valid CAT / CMAT / MAT / ATMA / XAT / other state or national entrance score."
+    },
+    {
+      "stage": 3,
+      "name": "Group Discussion (GD)",
+      "weightage": null,
+      "detail": null
+    },
+    {
+      "stage": 4,
+      "name": "Personal Interview (PI)",
+      "weightage": null,
+      "detail": "Interview with panellists."
+    },
+    {
+      "stage": 5,
+      "name": "Letter of Intent for provisional admission",
+      "weightage": null,
+      "detail": "Offer letter to selected candidates. The 2026-27 brochure states general-category admission is on inter-se merit based on entrance test score; a provisional admission (registration) amount of Rs. 1,00,000 is adjusted against the annual fee. Weightages are not published."
+    }
+  ],
+  "selectionWeightage": null,
+  "officialCutoffs": [],
+  "keyDates": {
+    "applicationOpens": null,
+    "applicationDeadline": "2027-02-28",
+    "examDate": "2027-04-11",
+    "notes": "Admissions 2027: DPU All India Entrance Test 2027 (online proctored aptitude test) - last date to apply 28 Feb 2027; test date 11 Apr 2027.",
+    "source": "https://gbsrc.dpu.edu.in/admissions.aspx"
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "GBSRC not in NIRF 2025 Management ranks 1-100; 101-125 band not checked. The Vidyapeeth's brochure states Dr. D. Y. Patil Vidyapeeth ranked 41st in the NIRF 2025 University category (a university-level rank, not a management rank).",
+    "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"
+  },
+  "sources": [
+    {
+      "title": "DPU GBSRC - Admissions 2027 (programme fee, eligibility, entrance test dates, admission process)",
+      "url": "https://gbsrc.dpu.edu.in/admissions.aspx",
+      "retrievedAt": "2026-12-02",
+      "supports": "fee 2027 batch; entrance test 2027 dates; admission process stages; eligibility; specialisations",
+      "quote": "Entrance Examination 2027 DPU All India Entrance Test (Online Proctored Aptitude Test) conducted by Dr. D. Y. Patil Vidyapeeth Pune | India Last Date to Apply 28th Feb, 2027 Test Date 11th April, 2027 ... Postgraduate (PG) & Undergraduate (UG) Academic Offerings for Batch 2027 ... PG — MBA & Executive MBA A candidate who has successfully completed 10 + 2 + 3 with minimum 45% for open and 40% for other categories from recognised university is eligible to apply. ... Application Fee Online applications process only ₹ 1,000/- ... PG Programmes MBA ₹ 10,50,000 for 2 years ... 1 Complete Application Online registration on admission portal 2 Aptitude Test Score DPU Online Proctored Aptitude Test 3 Group Discussion Interactive Group Discussion (GD) 4 Personal Interview Personal Interview (PI) with panellists 5 Letter of Intent for Provisional Admission Offer letter issued to confirmed candidates",
+      "kind": "official"
+    },
+    {
+      "title": "DPU GBSRC - MBA programme page",
+      "url": "https://gbsrc.dpu.edu.in/mba.aspx",
+      "retrievedAt": "2026-12-02",
+      "supports": "specialisations; duration; eligibility; intake 240; AICTE statement",
+      "quote": "Duration 2 years Eligibility Bachelor’s degree with minimum 50% marks Intake 240 seats ... Students can specialize in Marketing Management, Financial Management, Human Resources Management, Hospital and Healthcare Management, Agribusiness Management, and Operations & Supply Chain Management with Business Analytics ... Yes, the MBA program at Global Business School and Research Centre is AICTE approved and offered under Dr. D. Y. Patil Vidyapeeth, Pune.",
+      "kind": "official"
+    },
+    {
+      "title": "Dr. D. Y. Patil Vidyapeeth - MBA Information Brochure 2026-27 (PDF)",
+      "url": "https://dpu.edu.in/documents/2026/information-brochure/mba-2026-27-ver1.pdf?v=12345",
+      "retrievedAt": "2026-12-02",
+      "supports": "fee 2026-27 year-wise; seat distribution; entrance exams; NBA and NAAC statements; registration fee; selection basis",
+      "quote": "9 Fee Structure- General Category NRI / PIO / FN Category MBA (All Specialisations) 1st year 6,00,000/-* US $ 6,620 2nd year 4,50,000/-* US $ 4950 ... 15% (Fifteen Percent) of the fee payable for the first year only, shall be paid by the student separately ... as University Eligibility & Registration Fee ... MBA 240 204 36 ... Entrance Exam requirement - DPU - AIET/ CAT / CMAT / MAT / ATMA / XAT / any other state or national level entrance exam with valid score. ... Admissions to these category candidates shall be made on the basis of the inter-se merit of the candidates based on Entrance Test score. ... MBAis accredited by NBA. ... Dr. D. Y. Patil Vidyapeeth, Pune is Included in the list of Institutions Deemed to be Universities under section 12B of the UGC Act, 1956 by UGC. ... In NIRF Rankings 2025 conducted by Ministry of Education, New Delhi, the Vidyapeeth has ranked 41st in University",
+      "kind": "official"
+    },
+    {
+      "title": "AICTE Extension of Approval 2026-27 - Dr. D. Y. Patil Vidyapeeth, Pune (PDF on gbsrc.dpu.edu.in)",
+      "url": "https://gbsrc.dpu.edu.in/document/aicte-letter/aicte-approval2026-2027.pdf",
+      "retrievedAt": "2026-12-02",
+      "supports": "AICTE approval 2026-27; MBA intake 240",
+      "quote": "F.No. Western/1-46209550413/2026/EOA Date of Approval: 03-Apr-2026 ... Name of the Institution DR D Y PATIL VIDYAPEETH PUNE ... Institution Deemed to be University (Pvt) ... POST MANAGEM MBA NOT APPLICABLE 240 240",
+      "kind": "official"
+    },
+    {
+      "title": "DPU GBSRC - Placements page",
+      "url": "https://gbsrc.dpu.edu.in/placements.aspx",
+      "retrievedAt": "2026-12-02",
+      "supports": "highest and average CTC (year not stated); recruiters",
+      "quote": "21 LPA Highest CTC 7 LPA Average CTC ₹30,000 Highest Stipend per month (Internship) ... 120+ Recruiters",
+      "kind": "official"
+    },
+    {
+      "title": "DPU GBSRC - site footer (Vidyapeeth NAAC accreditation)",
+      "url": "https://gbsrc.dpu.edu.in/accreditation.aspx",
+      "retrievedAt": "2026-12-02",
+      "supports": "NAAC A++ of Dr. D. Y. Patil Vidyapeeth",
+      "quote": "Dr. D. Y. Patil Vidyapeeth, Pimpri, Pune Global Business School and Research Centre Accredited (3rd Cycle) by NAAC with a CGPA of 3.64 on four point scale at 'A++' Grade",
+      "kind": "official"
+    },
+    {
+      "title": "NIRF India Rankings 2025: Management",
+      "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html",
+      "retrievedAt": "2026-12-02",
+      "supports": "not in NIRF 2025 Management top 100 (per the NIRF 2025 list held in nirf-management.json)",
+      "quote": "India Rankings 2025: Management",
+      "kind": "official"
+    }
+  ]
+}

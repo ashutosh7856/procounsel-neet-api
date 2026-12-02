@@ -1,0 +1,163 @@
+{
+  "slug": "universal-ai-university",
+  "name": "Universal AI University, Karjat (Raigad), Maharashtra",
+  "shortName": "Universal AI University",
+  "city": "Karjat",
+  "state": "Maharashtra",
+  "type": "private university",
+  "website": "https://www.universalai.in/",
+  "approvals": [
+    "Listed in the UGC 'State-wise List of State (Private) Universities as on 17.01.2024' as 'Universal Ai University', Taluka Karjat, District Raigad - 410021, Maharashtra (S.No. 290; date of notification 25.01.2023)",
+    "The university's site footer carries a 'UGC 2F' link; the MBA page states 'All MBA programs are accepted by AACSB (USA) and are AIU Equivalent' and 'There is NBA Accreditation for MBA/PGDM (BM) & PGDM (G)' (the university's own claims, not verified against AACSB/NBA/AIU records)"
+  ],
+  "programs": [
+    {
+      "code": "MBA-SINGLE",
+      "name": "MBA Single Specialisation (Marketing / Finance / HR)",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "GMAT", "CMAT", "CET"],
+      "specialisations": ["Marketing", "Finance", "Human Resources"],
+      "feeTotal": 1098000,
+      "feeYear": null,
+      "feeNote": "Fees & Scholarship page, 'Postgraduate Programs: Total Tuition Fees': MBA Single Specialisation, 24 months, INR 10,98,000 (total tuition). The page does not state the batch; the site banner reads 'Applications Open for academic session 2027-28 for all programs'. Excludes the INR 1,500 application fee, hostel and other charges. Hostel/boarding (per year, not included): AC dual sharing INR 2,20,000; AC triple sharing INR 1,95,000; boys' dorm (non-AC) INR 1,50,000; off-campus meals + bus + infra INR 1,05,000. 'Other Charges (All Students)': the fees page lists a refundable security deposit of INR 20,000 and non-refundable project/visit/cultural/alumni charges of INR 60,000, while the MBA programme page lists the same items as INR 60,000 in total (INR 20,000 deposit + INR 40,000) — confirm with the university. MBA scholarships are capped at INR 50,000 per the MBA page.",
+      "intake": null,
+      "intakeNote": "Seat count not published on the official MBA pages.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "The official placements page publishes two inconsistent sets of MBA figures (a statistics panel labelled 'Batch 2024-26' and a text section labelled 'MBA Batch 2025-26' with different average and median salaries), so no salary figure is recorded here; confirm with the university.",
+      "sources": {
+        "fee": "https://www.universalai.in/fees-scholarship/",
+        "intake": null,
+        "salary": null,
+        "admission": "https://www.universalai.in/mba-single-eu-cert/"
+      }
+    },
+    {
+      "code": "MBA-DUAL-AI",
+      "name": "MBA Dual Specialisation with AI (Major + Minor)",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "GMAT", "CMAT", "CET"],
+      "specialisations": ["Business Analytics & AI", "Marketing", "Finance", "Operations & Supply Chain"],
+      "feeTotal": 1298000,
+      "feeYear": null,
+      "feeNote": "Fees & Scholarship page: MBA Dual Specialisation with Ai (Major + Minor), 24 months, INR 12,98,000 (total tuition); batch not stated (site banner: applications open for academic session 2027-28). Majors: Business Analytics & AI / Marketing / Finance; Minors: Marketing / Finance / Operations & Supply Chain / Business Analytics & AI. Excludes application fee, hostel (see MBA Single Specialisation note) and other charges.",
+      "intake": null,
+      "intakeNote": "Seat count not published.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "See MBA Single Specialisation note: official placement figures are internally inconsistent and are not recorded.",
+      "sources": {
+        "fee": "https://www.universalai.in/fees-scholarship/",
+        "intake": null,
+        "salary": null,
+        "admission": "https://www.universalai.in/mba-dual-specialisation-with-ai/"
+      }
+    },
+    {
+      "code": "MBA-GMP",
+      "name": "MBA (International Management) + Global Management Programme (GMP) – University of Economics, Bulgaria option",
+      "durationYears": 2,
+      "examsAccepted": ["CAT", "GMAT", "CMAT", "CET"],
+      "specialisations": ["International Business"],
+      "feeTotal": 1348000,
+      "feeYear": null,
+      "feeNote": "Listed under 'MBA Global with International Immersion'. Total shown is the University of Economics, Bulgaria option (3 months in Europe), 24 months, INR 13,48,000 tuition. Other options (part-paid in foreign currency, so no INR total recorded): Northeastern Illinois University, USA (1 year in Chicago) INR 10,48,000 + USD 13,221; INSEEC Business School, France (1 year in Paris) INR 10,48,000 + EUR 11,500; ESCE International Business School, France (1 year in Paris) INR 9,98,000 + EUR 9,000. The university states Global MBA fees are estimates, the final fee is updated on the partner university website, and travel, visa and living costs abroad are paid by the student. The GMP page states a separate non-refundable 'GMP Confirmation Fee of INR 50,000'. Credential: the GMP page says eligible students 'will earn an internationally accredited GMP Certification'; the same page also refers to a 'Globally Recognised Degree' from partner universities — what the partner awards is not specified; confirm with the university.",
+      "intake": null,
+      "intakeNote": "Seat count not published. Additional requirements: Statement of Purpose and two Letters of Recommendation.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": "https://www.universalai.in/fees-scholarship/",
+        "intake": null,
+        "salary": null,
+        "admission": "https://www.universalai.in/mba-international-managementgmp/"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {"stage": 1, "name": "Online application", "weightage": null, "detail": "Online application form; application fee INR 1,500 / USD 21 / GBP 15 / EUR 18. Attach 10th, 12th and graduation mark sheets and a CAT/GMAT/CMAT/CET scorecard (documents not available at application can be emailed later)."},
+    {"stage": 2, "name": "UAiT – Universal Ai Aptitude Test (90 minutes)", "weightage": null, "detail": "Online test: Quant 25 min, Verbal 20 min, Logical Reasoning 20 min, General Awareness 15 min, Universal Ai section 10 min."},
+    {"stage": 3, "name": "Board Room Interview (BRI)", "weightage": null, "detail": "Candidate speaks on a given topic for a few minutes in a boardroom-style setup with 10-30 candidates."},
+    {"stage": 4, "name": "Personal Interview (online via Zoom)", "weightage": null, "detail": "Assesses attitude, motivation, communication and academic curiosity; past academic, co-curricular and extra-curricular record is the main basis."},
+    {"stage": 5, "name": "Provisional offer and confirmation", "weightage": null, "detail": "Selected candidates receive a provisional offer letter (unconditional or conditional) and confirm admission if conditions are met. Final evaluation weightage: academics 20%, entrance exam 20%, extra-curricular 15%, communication skills & general knowledge 30%, work experience/leadership 15%."}
+  ],
+  "selectionWeightage": {
+    "Academics (10th, 12th & Graduation)": 20,
+    "Entrance Exam (CAT/GMAT/CMAT/CET)": 20,
+    "Extra Curricular Activities": 15,
+    "Communication Skills & General Knowledge": 30,
+    "Work Experience/Leadership": 15,
+    "source": "https://www.universalai.in/mba-single-eu-cert/",
+    "note": "Published under 'Eligibility Criteria' on the MBA Single Specialisation page; the same table appears on the GMP page. Batch year not stated."
+  },
+  "officialCutoffs": [],
+  "keyDates": {
+    "applicationOpens": null,
+    "applicationDeadline": null,
+    "examDate": null,
+    "notes": "The site banner states 'Applications Open for academic session 2027-28 for all programs'; no MBA application deadline is published. The MBA page's refund clause refers to requests 'received prior to June 30, 2027'.",
+    "source": "https://www.universalai.in/fees-scholarship/"
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "Not in NIRF 2025 Management ranks 1-100; 101-125 band not checked.",
+    "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"
+  },
+  "sources": [
+    {
+      "title": "Universal AI University – Fees & Scholarships",
+      "url": "https://www.universalai.in/fees-scholarship/",
+      "retrievedAt": "2026-12-02",
+      "quote": "Applications Open for academic session 2027-28 for all programs ... Postgraduate Programs: Total Tuition Fees Program Duration Total Fees MBA Programs MBA Single Specialisation (Marketing / Finance / HR) 24 Months INR 10,98,000 MBA Dual Specialisation with Ai (Major + Minor) 24 Months INR 12,98,000 MBA Global with International Immersion MBA + GMP – University of Economics, Bulgaria (3 Months in Europe) 24 Months INR 13,48,000 MBA + GMP – Northeastern Illinois University, USA (1 Year in Chicago) 24 Months INR 10,48,000 + USD 13,221 MBA + GMP – INSEEC Business School, France (1 Year in Paris) 24 Months INR 10,48,000 + EUR 11,500 MBA + GMP – ESCE International Business School, France (1 Year in Paris) 24 Months INR 9,98,000 + EUR 9,000 Good to know Global MBA fees are estimates; the final fee is updated on the partner university website. For Global MBA programs, travel, visa and living costs abroad are paid by the student. Application fee INR 1,500 / USD 21 / GBP 15 / EUR 18 Hostel & Living on Campus Option Fees (Per Year) On Campus Dual Sharing Room (AC) INR 2,20,000 Triple Sharing Room (AC) INR 1,95,000 Boys Dorm (Non-AC, Limited Seats) INR 1,50,000 Off Campus (Day Scholars) 3 Meals + Bus from Karjat + Infra Charges INR 1,05,000 ... Other Charges (All Students) Amount Security Deposit (Refundable) INR 20,000 Green Project, SMART Project, Industrial Visit, Cultural Programs, Alumni Fees (Non-Refundable) INR 60,000",
+      "kind": "official"
+    },
+    {
+      "title": "Universal AI University – MBA Single Specialisation / MBA with AI page",
+      "url": "https://www.universalai.in/mba-single-eu-cert/",
+      "retrievedAt": "2026-12-02",
+      "quote": "All MBA programs are accepted by AACSB (USA) and are AIU Equivalent. There is NBA Accreditation for MBA/PGDM (BM) & PGDM (G). ... MBA Single Specialisations – Marketing, Finance, HR MBA with AI – Dual Specialisations (any combination from below – Major & Minor) Major Specialisations – Business Analytics & AI/ Marketing/ Finance Minor Specialisations – Marketing/ Finance/ Operations & Supply Chain/ Business Analytics & AI ... Eligibility Criteria Criteria Weightage Academics (10th, 12th & Graduation) 20% Entrance Exam (CAT/GMAT/CMAT/CET) 20% Extra Curricular Activities 15% Communication Skills & General Knowledge 30% Work Experience/Leadership 15% TOTAL 100% Admissions Process The entire admissions process is Online. ... STEP 1: Application Process Fill the Online Application Form. The application fee is INR 1500 / USD 21 / GBP 15 / EUR 18. STEP 2: Attach required documents Academic Mark Sheets (10th,12th, Graduation, if available) CAT/GMAT/C-MAT/CET Scorecard ... STEP 3: UAiT Universal Ai Aptitude Test - 90 mins UAiT Sections: Quant Section – 25 mins Verbal Section – 20 mins Logical Reasoning Section – 20 min General Awareness Section – 15 mins Universal Ai Section – 10 mins ... STEP 4: Board Room Interview (BRI) A topic is given to a candidate to speak for a few minutes in a boardroom style setup with between 10-30 candidates. ... STEP 5: Personal Interview (PI) ... All PI's will happen online via Zoom. STEP 6 : Selected Candidates will get a Provisional Offer Letter (Unconditional or Conditional) STEP 7: Confirm your Admission, if conditions met ... MBA Single Specialization (Marketing, Finance & HR) 24 Months INR 10.98 Lacs MBA Dual Specialization with Ai (Major & Minor – any combination from below) ... 24 Months INR 12.98 Lacs ... For All Students - Other Charges – INR 60,000 This comprises: Security Deposit (Refundable) – INR 20,000 GREEN Project, SMART Project, INDUSTRIAL Visit, Cultural Programs, Alumni Fees (Non-Refundable) – INR 40,000 ... As per UGC norms you will get a Refund of your MBA Confirmation fee of INR 50,000/- after deducting INR 1,000/- if your request is received prior to June 30, 2027, or date specified by UGC. ... MBA students can avail a maximum scholarship of INR 50,000 across all categories including Economic Scholarships.",
+      "kind": "official"
+    },
+    {
+      "title": "Universal AI University – MBA Dual Specialisation with AI page",
+      "url": "https://www.universalai.in/mba-dual-specialisation-with-ai/",
+      "retrievedAt": "2026-12-02",
+      "quote": "Recognised as one of the top MBA colleges in Mumbai, Universal Ai University offers globally benchmarked MBA programs accredited by AACSB (USA).",
+      "kind": "official"
+    },
+    {
+      "title": "Universal AI University – Global Management Programs (GMP) page",
+      "url": "https://www.universalai.in/mba-international-managementgmp/",
+      "retrievedAt": "2026-12-02",
+      "quote": "Universal Ai University proudly offers its Dual Continent Global Management Programs (GMP) in collaboration with top-tier universities across the USA, Bulgaria, Italy, and France. Students who meet the eligibility criteria will earn an internationally accredited GMP Certification ... Globally Recognised Degree Earn your Global Passport with a French, Italian, or American Degree ... Additional Requirement: Statement of Purpose (SOP) Letter of Recommendations (2 sets) ... The GMP Confirmation Fee of INR 50,000/- is non-refundable. ... MBA + GMP – University of Economics, Bulgaria (3 Months in Europe) (International Business) 24 Months INR 13.48 Lacs ... Note: Estimated Tuition Fee. The actual fee applicable will be updated on the partner university website. * International Travel: Cost of travel, visa and stay (with food) is borne by the students.",
+      "kind": "official"
+    },
+    {
+      "title": "Universal AI University – Placements page",
+      "url": "https://www.universalai.in/placements/",
+      "retrievedAt": "2026-12-02",
+      "quote": "Average Salary Rs. 16.81 Lacs Average Salary (Top 50%) Students Rs. 10.8 Lacs Median Salary Rs. 9.49 Lacs Overall Average Salary Batch 2024-26 ... For the MBA Batch 2025-26, the highest salary was Rs 24 Lakh in India and USD 61,000 internationally. The average salary was Rs 15.56 Lakh, the median salary was Rs 10.80 Lakh and the overall average was Rs 9.09 Lakh. The top 50% of the batch averaged Rs 21 Lakh.",
+      "kind": "official"
+    },
+    {
+      "title": "UGC: State-wise List of State (Private) Universities as on 17.01.2024",
+      "url": "https://www.ugc.gov.in/oldpdf/Consolidated_List_Private_Universities.pdf",
+      "retrievedAt": "2026-12-02",
+      "quote": "290. Universal Ai University, Karsat, S.No. 54/1 to 54/27, 55/0, 57/0, 58/0, 7/3, Village Kushival, Kushivili, Taluka Karjat, District Raigad- 410021, Maharashtra 25.01.2023",
+      "kind": "official"
+    },
+    {
+      "title": "NIRF India Rankings 2025: Management",
+      "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html",
+      "retrievedAt": "2026-11-11",
+      "quote": "India Rankings 2025: Management",
+      "kind": "official"
+    }
+  ]
+}

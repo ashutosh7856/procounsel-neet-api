@@ -1,0 +1,147 @@
+{
+  "slug": "asbm-alard-pune",
+  "name": "ALARD School of Business Management (ASBM), ALARD University, Pune",
+  "shortName": "ASBM, ALARD University",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "type": "private university (state private university)",
+  "website": "https://alarduniversity.edu.in/alard-school-of-business-management/",
+  "approvals": [
+    "ALARD University, Pune: established by the Government of Maharashtra as a State (Private) University w.e.f. 15.02.2024 under the Maharashtra Private Universities Act (Mah. Act No. VIII of 2024); per the UGC letter of 18 September 2024 its name has been included in the UGC list of universities under Section 2(f) of the UGC Act, 1956",
+    "University self-disclosure: Accreditation/Ranking Status (NAAC, NBA, NIRF) 'Not Applicable'"
+  ],
+  "programs": [
+    {
+      "name": "Master of Business Administration (MBA) - Human Resource / Finance / International Business / Operational Management",
+      "code": "MBA",
+      "durationYears": 2,
+      "examsAccepted": [],
+      "specialisations": [
+        "Human Resource Management",
+        "Finance",
+        "International Business",
+        "Operations Management"
+      ],
+      "feeTotal": 810000,
+      "feeYear": "2027-29 (admissions for AY 2027-28)",
+      "feeNote": "ALARD University admissions page ('Admissions Opened For Academic Year 2027-28') lists this MBA at Rs 4,05,000 'Fees Per Year' for 2 years; feeTotal is 2 x the per-year figure (a separate second-year amount is not published). The university's earlier fee notification for students admitted in AY 2026-27 (Notification No. AUP/RO/Fees Structure/2025/123, 08/12/2025) listed tuition Rs 1,75,000 + other fees Rs 75,000 = academic fees Rs 2,50,000 (examination fees excluded); that notice does not say 'per annum' explicitly.",
+      "intake": 60,
+      "intakeNote": "Intake 60 per the university's 'Programwise Intake, Fees Structure For the A.Y. 2026-27' (Annexure A). No AY 2027-28 intake published; the MBA page says 'INTAKE As announced by the university'.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No MBA- or ASBM-specific placement figures found on official pages. University placement page and 2026-27 brochure give group-level claims ('10,000+ Students Placed*', '50 LPA Highest Package*', brochure footnote '*Data from AGI', i.e. ALARD Group of Institutes); these are not MBA batch figures and are not used.",
+      "sources": {
+        "fee": "https://alarduniversity.edu.in/admissions/",
+        "intake": "https://alarduniversity.edu.in/wp-content/uploads/2026/03/Fee-Structure-2026-27.pdf",
+        "salary": null,
+        "admission": "https://alarduniversity.edu.in/mba/"
+      }
+    },
+    {
+      "name": "Master of Business Administration (MBA) - Digital Marketing / Business Analytics",
+      "code": "MBA-DM-BA",
+      "durationYears": 2,
+      "examsAccepted": [],
+      "specialisations": [
+        "Digital Marketing",
+        "Business Analytics"
+      ],
+      "feeTotal": null,
+      "feeYear": "2027-28 (conflicting official figures)",
+      "feeNote": "Official pages conflict: the admissions page (AY 2027-28) lists Rs 4,05,000 'Fees Per Year', while the programme page (mba-digital-marketing) shows 'INR 2,50,000 per year'. The AY 2026-27 fee notification lists academic fees Rs 2,50,000 (tuition 1,75,000 + other 75,000). Left null until the university confirms.",
+      "intake": 60,
+      "intakeNote": "Intake 60 per the AY 2026-27 'Programwise Intake, Fees Structure' (Annexure A).",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": null,
+        "intake": "https://alarduniversity.edu.in/wp-content/uploads/2026/03/Fee-Structure-2026-27.pdf",
+        "salary": null,
+        "admission": "https://alarduniversity.edu.in/mba-digital-marketing/"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "Eligibility and entrance score",
+      "weightage": null,
+      "detail": "Indian citizen; minimum 3-year bachelor's degree in any discipline from a UGC/AIU-recognised university with 50% (45% for Reserved/EWS/PwD, Maharashtra State only); 'Obtained non-zero score in CET conducted by the Competent Authority' (Maharashtra State, All India and J&K/Ladakh migrant candidature). The official pages do not name the specific test or describe GD/PI rounds."
+    },
+    {
+      "stage": 2,
+      "name": "Application through the university admissions portal",
+      "weightage": null,
+      "detail": "Applications via admissions.alarduniversity.edu.in for AY 2027-28. Lateral entry to MBA second year is offered to holders of 4-year B.E./B.Tech./BBA/BMS degrees."
+    }
+  ],
+  "selectionWeightage": null,
+  "officialCutoffs": [],
+  "keyDates": {
+    "applicationOpens": null,
+    "applicationDeadline": null,
+    "examDate": null,
+    "notes": "Admissions page states 'Admissions Opened For Academic Year 2027-28'; no MBA deadlines published.",
+    "source": "https://alarduniversity.edu.in/admissions/"
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "Not in NIRF 2025 Management ranks 1-100; the university's self-disclosure lists NIRF/NAAC/NBA status as 'Not Applicable'.",
+    "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"
+  },
+  "sources": [
+    {
+      "title": "ALARD University - Admissions (Academic Year 2027-28), PG programme fee table",
+      "url": "https://alarduniversity.edu.in/admissions/",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "MBA fee per year for AY 2027-28",
+      "quote": "Admissions Opened For Academic Year 2027-28 ... Course Name Duration Fees Per Year ... Master of Business Administration (Human Resource/ Finance / International Business / Operational Management) 2 Years ₹4,05,000 ... Master of Business Administration (Digital Marketing / Business Analytics) 2 Years ₹4,05,000"
+    },
+    {
+      "title": "ALARD University fee notification AY 2026-27 with Annexure A 'Programwise Intake, Fees Structure For the A.Y. 2026-27' (scanned PDF; transcribed)",
+      "url": "https://alarduniversity.edu.in/wp-content/uploads/2026/03/Fee-Structure-2026-27.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "MBA intake 60 + 60; AY 2026-27 academic fees",
+      "quote": "Notification No. AUP/RO/Fees Structure/2025/123 Date – 08/12/2025 ... Programwise Intake, Fees Structure For the A.Y. 2026-27 ... School of Business Management ... Master of Business Administration (Human Resource/ Finance / International Business / Operational Management) 2 60 ₹ 1,75,000 ₹ 75,000 ₹ 2,50,000 ... Master of Business Administration (Digital Marketing / Business Analytics) 2 60 ₹ 1,75,000 ₹ 75,000 ₹ 2,50,000 ... *Other Fees include - Development Fees, Student Welfare, Library Fees, Gymkhana Fees, Certification Fees, Alumni Fees etc. Excluding Examination Fees"
+    },
+    {
+      "title": "ALARD University - MBA programme page",
+      "url": "https://alarduniversity.edu.in/mba/",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "eligibility; duration; specialisations; fee per year",
+      "quote": "Maharashtra State Candidature Candidates, Must be an Indian citizen. Passed a minimum 3-year Bachelor’s Degree in any discipline from a UGC / AIU recognised University or equivalent. Minimum Marks: 50% – General Category 45% – Reserved / EWS / PwD (Maharashtra State only) Obtained non-zero score in CET conducted by the Competent Authority. ... Master of Business Administration (Human Resource/ Finance / International Business / Operational Management) INR 4,05,000 per year"
+    },
+    {
+      "title": "ALARD University - MBA (Digital Marketing / Business Analytics) programme page",
+      "url": "https://alarduniversity.edu.in/mba-digital-marketing/",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "conflicting fee for MBA (DM/BA)",
+      "quote": "Fee Structure Indian Nationals/NRI Master of Business Administration (Digital Marketing / Business Analytics) INR 2,50,000 per year"
+    },
+    {
+      "title": "UGC letter on establishment of ALARD University, Pune (18 Sep 2024; scanned PDF, transcribed)",
+      "url": "https://alarduniversity.edu.in/wp-content/uploads/2026/03/UGC-Letter-of-Establishment.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "university status (state private university, Maharashtra Act VIII of 2024; UGC Section 2(f) list)",
+      "quote": "Alard University, Pune ... established by the State Government of Maharashtra as a State (Private) University with effect from 15.02.2024 ... the name of the university has been included in the list of universities maintained by UGC under Section 2(f) of UGC Act 1956"
+    },
+    {
+      "title": "ALARD University - Mandatory Self Disclosure (UGC format)",
+      "url": "https://alarduniversity.edu.in/wp-content/uploads/2026/03/Mandatory-Self-Disclosure.pdf",
+      "retrievedAt": "2026-12-02",
+      "kind": "official",
+      "supports": "constituent schools; NAAC/NBA/NIRF status not applicable",
+      "quote": "2. Alard school of Business Management ... Accreditation/ Ranking Status (NAAC, NBA, NIRF) Not Applicable"
+    }
+  ]
+}

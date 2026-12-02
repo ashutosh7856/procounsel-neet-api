@@ -1,0 +1,405 @@
+{
+  "slug": "masters-union-gurugram",
+  "name": "Masters' Union, Gurugram",
+  "shortName": "Masters' Union",
+  "city": "Gurugram",
+  "state": "Haryana",
+  "type": "private",
+  "website": "https://mastersunion.org/",
+  "approvals": [
+    "Site footer: 'Affiliated with NSDC as a Training Partner'; fee pages state GST is not charged 'as we are registered with the National Skill Development Corporation (NSDC)'",
+    "Programme pages refer to 'Masters' Union University'; MasterCamp pages state 'Diploma awarded by Masters' Union University'",
+    "Haryana Vidhan Sabha Bill No. 17-HLA of 2026 (Haryana Private Universities (Amendment) Bill, 2026, dated 26 Aug 2026) adds '29. Masters' Union University, District Gurugram' to the Schedule of the Haryana Private Universities Act, 2006. Notification of the Act and inclusion in the UGC list of private universities were not verified on an official page (not in the UGC list as on 17.01.2024)",
+    "None of the programmes below is described on the official pages as AICTE-approved or as a university degree; each page carries the disclaimer 'The award of the degree/diploma is subject to applicable academic requirements and regulatory norms'"
+  ],
+  "programmeLinks": [
+    {
+      "programName": "PG Diploma - Rise General Management",
+      "officialUrl": "https://mastersunion.org/pgd-rise-general-management-apply-now"
+    },
+    {
+      "programName": "PG Diploma - Strategic Business Management (MasterCamp)",
+      "officialUrl": "https://mastercamp.org/strategic-business-management"
+    },
+    {
+      "programName": "PG Diploma - Capital Markets & Trading",
+      "officialUrl": "https://mastersunion.org/trading-landing"
+    },
+    {
+      "programName": "PG Programme (PGC) - Entrepreneurship & Business Acceleration",
+      "officialUrl": "https://mastersunion.org/pgc-in-entrepreneurship-business-acceleration-apply-now"
+    },
+    {
+      "programName": "PG Diploma - Owners & Promoters Management (PGP Rise: OPM)",
+      "officialUrl": "https://mastersunion.org/pgp-rise-opm-apply-now"
+    },
+    {
+      "programName": "PG Certificate Bharat",
+      "officialUrl": "https://mastersunion.org/pgc-bharat-apply-now"
+    },
+    {
+      "programName": "PG Diploma - HR and Organisation Strategy",
+      "officialUrl": "https://mastersunion.org/pgd-human-resources-organisation-strategy"
+    },
+    {
+      "programName": "PG Diploma - Four Nations",
+      "officialUrl": "https://fournationsmba.mastersunion.org/"
+    },
+    {
+      "programName": "PG Diploma - Sports Management and Gaming",
+      "officialUrl": "https://mastersunion.org/pgd-sports-management-gaming-immersions"
+    }
+  ],
+  "programs": [
+    {
+      "code": "PGD-HROS",
+      "name": "PG Diploma - HR and Organisation Strategy (16 months)",
+      "durationYears": 1.33,
+      "examsAccepted": [
+        "CAT",
+        "GMAT",
+        "MU-BAAT"
+      ],
+      "specialisations": [
+        "Human Resources & Organisation Strategy"
+      ],
+      "feeTotal": 3365384,
+      "feeYear": "Commencement June 2027",
+      "feeNote": "Credential: PG Diploma ('A 16-month full-time PGD'). Full time, on campus (opt-in residential); commencement June 2027. Fees & financial support section: admission fee INR 90,000 + tuition INR 32,75,384 = total programme fee INR 33,65,384 (before scholarship; GST not charged, NSDC-registered). Early-bird benefit of 10% on post-scholarship tuition (deadline 18 November 2026). Hostel is optional and not included: single occupancy INR 5,25,000 and twin/double INR 3,35,000 per 12 months + INR 50,000 refundable deposit (food not included). Note: the page's round-wise fee table carries column headings ('All 4 Years in India', '3 years in India + 1 year in US') that do not match a 16-month programme; the amounts match the summary above.",
+      "intake": null,
+      "intakeNote": "Cohort size not published. Eligibility: undergraduate degree (any); fresh graduates (0-11 months) and early professionals (1-5 years).",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "The placement figures shown on this page are for the PGP TBM programme (Placement Report '25), not this diploma; no HR-programme placement data published.",
+      "sources": {
+        "fee": "https://mastersunion.org/pgd-human-resources-organisation-strategy-admission-and-fees",
+        "intake": null,
+        "salary": null,
+        "admission": "https://mastersunion.org/pgd-human-resources-organisation-strategy-admission-and-fees"
+      }
+    },
+    {
+      "code": "PGD-SMG",
+      "name": "PG Diploma - Sports Management and Gaming (16 months)",
+      "durationYears": 1.33,
+      "examsAccepted": [
+        "CAT",
+        "GMAT",
+        "MU-BAAT"
+      ],
+      "specialisations": [],
+      "feeTotal": null,
+      "feeYear": null,
+      "feeNote": "Credential: PG Diploma ('A 16-month full-time PGD that blends business strategy and growth with sports & gaming'); full time, on campus (opt-in residential); commencement June 2027. Fee not recorded because the official admissions & fees page shows two different totals: a round-wise fee table (admission INR 50,000 + tuition INR 18,50,000 = INR 19,00,000, also shown on the apply page) and a 'Fees and Financial Support' summary (admission ₹50,000 + tuition ₹25,00,000 = total programme fee ₹25,50,000). Confirm the current fee with Masters' Union. Hostel optional and extra (single ₹5,25,000 / double ₹3,35,000 per 12 months + ₹50,000 refundable deposit).",
+      "intake": null,
+      "intakeNote": "Cohort size not published. Eligibility: undergraduate degree (any); freshers & early-career professionals (0-5 years), athletes, sports-tech and e-sports entrepreneurs. The page shows 'Application Closed' / 'Join Waitlist' with a Round 2 deadline of 13th Dec '26.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme-specific placement figures published.",
+      "sources": {
+        "fee": null,
+        "intake": null,
+        "salary": null,
+        "admission": "https://mastersunion.org/pgd-sports-management-gaming-admissions-and-fees"
+      }
+    },
+    {
+      "code": "PGD-RGM",
+      "name": "PG Diploma - Rise General Management",
+      "durationYears": 1,
+      "examsAccepted": [],
+      "specialisations": [],
+      "feeTotal": 2800000,
+      "feeYear": null,
+      "feeNote": "Credential: PG Diploma (the page calls it 'PGD Rise: General Management'); described as a 'Career Reset Programme for Mid-Career Professionals', blended (online/in-person weekend classes), 12 months incl. 2 immersions, eligibility 'Working Professionals'. Fee structure on the admissions & fees page: non-refundable admission fee INR 75,000 + tuition INR 27,25,000 = total fee payable INR 28,00,000 (stated as GST-exempt). Cohort/batch year is not stated (commencement 'To Be Announced (Tentative)'); the fee table sits beside application rounds with deadlines 31 Aug '26, 15 Oct '26 and 20 Nov '26. Application fee INR 500. The page states: 'This is a non-placement programme'.",
+      "intake": null,
+      "intakeNote": "Cohort size not published.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "Official page: 'This is a non-placement programme designed to equip you with the skills and capabilities to thrive over the next five years of your career'.",
+      "sources": {
+        "fee": "https://mastersunion.org/pgd-rise-general-management-admissions-and-fees",
+        "intake": null,
+        "salary": null,
+        "admission": "https://mastersunion.org/pgd-rise-general-management-admissions-and-fees"
+      }
+    },
+    {
+      "code": "PGD-SBM",
+      "name": "PG Diploma - Strategic Business Management (MasterCamp)",
+      "durationYears": 1,
+      "examsAccepted": [],
+      "specialisations": [],
+      "feeTotal": 2100000,
+      "feeYear": null,
+      "feeNote": "Offered under the MasterCamp brand (mastercamp.org); tracks listed: Core, Sales & Marketing, Finance, Human Resource & Organization Strategy, Agentic AI, Product & Digital Innovation, Operations & Supply Chain Management. Credential: 'Post Graduate Diploma' (page footer: 'Diploma awarded by Masters' Union University'). 12 months, blended (online/in-person weekend classes) with 4 on-campus immersions. Admission & fees page: Total Programme Fee (Non-Refundable) INR 21,00,000 = admission fee INR 50,000 + tuition fee INR 20,50,000 (GST-exempt 'as we are an NSDC-approved training partner'); up to 15% merit scholarship on tuition. Batch year not stated; current application rounds run Aug-Dec 2026 (Round 4 deadline 20 December 2026). Application fee INR 500.",
+      "intake": null,
+      "intakeNote": "Cohort size not published. Who should apply (official): working professionals with 0-5 years of work experience; fresh graduates & final-year graduation students.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "The page makes marketing claims ('roles averaging a package of ₹12 LPA', '800+ Placements') with no batch, audit or report; not recorded as salary data.",
+      "sources": {
+        "fee": "https://mastercamp.org/strategic-business-management-admission",
+        "intake": null,
+        "salary": null,
+        "admission": "https://mastercamp.org/strategic-business-management-admission"
+      }
+    },
+    {
+      "code": "PGD-CMT",
+      "name": "PG Diploma - Capital Markets & Trading",
+      "durationYears": 1,
+      "examsAccepted": [],
+      "specialisations": [],
+      "feeTotal": 2100000,
+      "feeYear": "Cohort 4 (commencing 4 Dec 2026)",
+      "feeNote": "Credential: PG Diploma. Blended (online/in-person weekend classes), 12 months; designed for investors, traders, brokers, analysts & asset managers. Admissions & fees page (application timeline labelled 'Cohort 4'; commencement date 4th Dec 2026): non-refundable admission fee INR 50,000 + tuition INR 20,50,000 = total fee payable INR 21,00,000 (GST-exempt). Application fee INR 500. The page's description '12-month hybrid programme (MBA Equivalent)' is Masters' Union's own wording; it is a diploma, not an MBA degree.",
+      "intake": null,
+      "intakeNote": "Cohort size not published.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No programme placement figures published.",
+      "sources": {
+        "fee": "https://mastersunion.org/pgd-in-capital-markets-and-trading-admissions-and-fees",
+        "intake": null,
+        "salary": null,
+        "admission": "https://mastersunion.org/pgd-in-capital-markets-and-trading-admissions-and-fees"
+      }
+    },
+    {
+      "code": "PGC-EBAP",
+      "name": "PG Programme (PGC) - Entrepreneurship & Business Acceleration (6 months)",
+      "durationYears": 0.5,
+      "examsAccepted": [],
+      "specialisations": [],
+      "feeTotal": 1800000,
+      "feeYear": null,
+      "feeNote": "Named 'PG Programme - Entrepreneurship & Business Acceleration' (EBAP) on the programme page and 'PGC in Entrepreneurship & Business Acceleration' on the apply page; the page cites 'Industry recognition through Masters' Union University certificate' (a certificate, not a degree or diploma). For SMEs, MSMEs, entrepreneurs and family business owners; blended, 6 months of classes + optional global immersion; next cohort Feb '27 (tentative). Program fee INR 18,00,000 (GST-exempt); batch year not stated. Application fee INR 500; Round 1 deadline 30 Nov '26.",
+      "intake": null,
+      "intakeNote": "The page states a 'Small batch size of <60'; no exact intake published.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "Business-owner programme; no placement figures published.",
+      "sources": {
+        "fee": "https://mastersunion.org/pgc-in-entrepreneurship-business-acceleration-admissions-and-fees",
+        "intake": null,
+        "salary": null,
+        "admission": "https://mastersunion.org/pgc-in-entrepreneurship-business-acceleration-admissions-and-fees"
+      }
+    },
+    {
+      "code": "PGD-OPM",
+      "name": "PG Diploma - Owners & Promoters Management",
+      "durationYears": 1,
+      "examsAccepted": [],
+      "specialisations": [],
+      "feeTotal": null,
+      "feeYear": null,
+      "feeNote": "Programme fee not published on the official admissions & fees page (only the application fee, 'Fee 5000/-', and 'GST does not apply to this programme'). Credential: PG Diploma per the page heading; the same page also calls it 'PGP Rise: Owners and Promoters Management'. Exclusive programme for family business owners & successors; blended, 12 months incl. 2 global & 10 domestic residencies; commencement Mar '27 (tentative).",
+      "intake": null,
+      "intakeNote": "Cohort size not published.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "Family-business programme; no placement figures published.",
+      "sources": {
+        "fee": null,
+        "intake": null,
+        "salary": null,
+        "admission": "https://mastersunion.org/pgp-rise-owners-and-promoters-management-admissions-and-fees"
+      }
+    },
+    {
+      "code": "PGC-BHARAT",
+      "name": "PG Certificate Bharat (28 weeks)",
+      "durationYears": 0.54,
+      "examsAccepted": [],
+      "specialisations": [],
+      "feeTotal": 2100000,
+      "feeYear": "Cohort 3 (begins Oct 2026)",
+      "feeNote": "Credential: PG Certificate. Travel-based programme across 20+ Indian cities: 28 weeks (weekend classes 20 weeks + travel 8 weeks). Fee structure: non-refundable admission fee INR 50,000 + tuition, travel and immersions INR 20,50,000 = total INR 21,00,000 (GST-exempt); international applicants USD 29,999. The page states the fee covers immersion travel, accommodation, company immersions, learning resources and most meals; personal expenses are separate. The page shows both a 'Cohort 3 (Begins Oct '26)' timeline (deadline 22 October '26) and a Round 1 'TBD' waitlist for the next cohort; the fee table does not state which cohort it applies to.",
+      "intake": null,
+      "intakeNote": "Cohort size not published.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No placement figures published.",
+      "sources": {
+        "fee": "https://mastersunion.org/pgc-bharat-immersion-driven-programme-admissions-and-fees",
+        "intake": null,
+        "salary": null,
+        "admission": "https://mastersunion.org/pgc-bharat-immersion-driven-programme-admissions-and-fees"
+      }
+    },
+    {
+      "code": "PGD-4N",
+      "name": "PG Diploma - Four Nations (12 months)",
+      "durationYears": 1,
+      "examsAccepted": [],
+      "specialisations": [],
+      "feeTotal": 6499999,
+      "feeYear": null,
+      "feeNote": "Marketed at fournationsmba.mastersunion.org, but the official programme name is 'PG Diploma - Four Nations'; its FAQ states it 'is not a traditional Executive MBA'. 12 months across India, London, Hong Kong (optional Dubai finale at extra cost); the page lists 'Certificates from Masters' Union, Imperial College London & CUHK' (the Masters' Union certificate is 'Issued by Masters' Union for the PG Diploma - Four Nations'). Fees (India, INR): admission fee ₹100,000 + tuition fee ₹6,399,999 = ₹6,499,999 recorded here; the page's 'Total Programme Fee' of ₹6,504,999 also includes the ₹5,000 application fee. International: total $71,050. Flights, accommodation, visas and local logistics are not included. Batch year not stated; Round 3 deadline 5th December, 2026. The FAQ calls it a full-time programme, while a term description reads 'December – March · India · Hybrid · Weekends Only · 4 Months'.",
+      "intake": 65,
+      "intakeNote": "FAQ: 'The program is limited to 65 participants only'. Designed for professionals with 3-8 years of work experience.",
+      "medianSalary": null,
+      "averageSalary": null,
+      "salaryYear": null,
+      "placementNote": "No placement figures published.",
+      "sources": {
+        "fee": "https://fournationsmba.mastersunion.org/",
+        "intake": "https://fournationsmba.mastersunion.org/",
+        "salary": null,
+        "admission": "https://fournationsmba.mastersunion.org/"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "Online application",
+      "weightage": null,
+      "detail": "Personal and professional details, resume, and (for some programmes) an essay/video essay or optional SOP. Application fee INR 500 for most programmes (per each programme page); INR 5,000 for PG Diploma - Owners & Promoters Management and PG Diploma - Four Nations."
+    },
+    {
+      "stage": 2,
+      "name": "Test score or MU-BAAT (PG Diploma - HR and Organisation Strategy; PG Diploma - Sports Management and Gaming only)",
+      "weightage": null,
+      "detail": "A CAT (2023/2024/2025) or GMAT/GMAT Focus (2024/2025/2026) score waives the MU-BAAT; GRE, XAT, NMAT, CMAT or SNAP scores are reviewed by the Admissions Committee, which confirms within 48 hours whether MU-BAAT is still required. Others take MU-BAAT (Masters' Union University Business Aptitude & Admissions Test): online, video-based, 45-60 minutes, 9 questions in 5 sections, no extra fee. The executive programmes and Four Nations do not require entrance test scores."
+    },
+    {
+      "stage": 3,
+      "name": "Online / virtual interview",
+      "weightage": null,
+      "detail": "Shortlisted applicants are interviewed online by a panel of faculty, industry 'Masters' and core-team members."
+    },
+    {
+      "stage": 4,
+      "name": "Admissions Committee decision",
+      "weightage": null,
+      "detail": "Applicants are informed by email (offer, waitlist or rejection; a rejected applicant cannot reapply in the same academic year). For the executive programmes, their pages state the process takes up to 4 weeks from the application deadline. Stage weightages are not published."
+    }
+  ],
+  "selectionWeightage": null,
+  "officialCutoffs": [],
+  "keyDates": {
+    "applicationOpens": null,
+    "applicationDeadline": null,
+    "examDate": null,
+    "notes": "Deadlines differ by programme (as shown on the official pages on 2 Dec 2026): Four Nations Round 3 – 5 Dec 2026; OPM Round 1 – 14 Dec '26; Sports Management Round 2 – 13 Dec '26; Strategic Business Management Round 4 – 20 Dec 2026; HR and Organisation Strategy Round 3 – 10 Jan '27; EBAP Round 1 – 30 Nov '26; PGD Rise General Management Round 3 – 20 Nov '26; Capital Markets & Trading Round 3 – 20 Nov '26.",
+    "source": "https://mastersunion.org/pgd-human-resources-organisation-strategy-admission-and-fees"
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "Not in NIRF 2025 Management ranks 1-100; 101-125 band not checked.",
+    "source": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html"
+  },
+  "sources": [
+    {
+      "title": "Masters' Union – PGD Rise General Management: Admissions & Fees",
+      "url": "https://mastersunion.org/pgd-rise-general-management-admissions-and-fees",
+      "retrievedAt": "2026-12-02",
+      "quote": "PG Diploma - Rise General Management Career Reset Programme for Mid-Career Professionals ... Format Blended Online/In-Person Weekend Classes Commencement Date To Be Announced (Tentative) Eligibility Working Professionals Duration 12 Months Incl. 2 Immersions ... Round 3 20th Nov '26 Oct/Nov '26 INR 500/- Active ... Round 2 15th Oct '26 ... Round 1 31st Aug '26 ... Fee Structure Non-Refundable Admission Fee Tuition Fee Total Fee Payable INR 75,000/- INR 27,25,000/- INR 28,00,000/- ** The fee mentioned above is GST-exempt ... This is a non-placement programme designed to equip you with the skills and capabilities to thrive over the next five years of your career",
+      "kind": "official"
+    },
+    {
+      "title": "MasterCamp – Strategic Business Management: Admission & Fees",
+      "url": "https://mastercamp.org/strategic-business-management-admission",
+      "retrievedAt": "2026-12-02",
+      "quote": "Fees and Financing Total Programme Fee (Non-Refundable) INR 21,00,000 /- Admission Fee (All Inclusive) INR 50,000/- Tuition Fee (All Inclusive) INR 20,50,000/- *The fee mentioned above is GST-exempt as we are an NSDC-approved training partner Upto 15% Merit-Based Scholarship Available On Tuition Fee ... Round 4 December 20, 2026 Dec, 2026 INR 500/- ... Step 1 Online Application ... Step 2 Attend Interview Shortlisted candidates will be required to go through an online interview Step 3 Admission Decision ... Who should apply for the programme? Working professionals with 0-5 years of work experience Fresh graduates & final-year graduation students looking to upskill ... Disclaimer: *Diploma awarded by Masters' Union University.",
+      "kind": "official"
+    },
+    {
+      "title": "MasterCamp – Strategic Business Management programme page",
+      "url": "https://mastercamp.org/strategic-business-management",
+      "retrievedAt": "2026-12-02",
+      "quote": "PG Diploma - Strategic Business Management Core A transformative programme for early-stage professionals ... DURATION 12 months 4 on-campus immersions MODE Blended Online/In-Person weekend classes CAREER ACCELERATOR Post Graduate Diploma DEADLINE 20th December 2026 Round 4",
+      "kind": "official"
+    },
+    {
+      "title": "Masters' Union – PGD in Capital Markets & Trading: Admissions & Fees",
+      "url": "https://mastersunion.org/pgd-in-capital-markets-and-trading-admissions-and-fees",
+      "retrievedAt": "2026-12-02",
+      "quote": "12-month hybrid programme (MBA Equivalent) ... PG Diploma - Capital Markets & Trading Format Blended Online/In-Person Weekend Classes Commencement Date 4th Dec 2026 Designed For Investors Traders, Brokers, Analysts & Asset Managers Duration 12 Months ... Application Timeline & Process - Cohort 4 ... Fee Structure Non-Refundable Admission Fee Tuition Fee Total Fee Payable INR 50,000/- INR 20,50,000/- INR 21,00,000/- The fee mentioned above is GST-exempt",
+      "kind": "official"
+    },
+    {
+      "title": "Masters' Union – PG Programme Entrepreneurship & Business Acceleration: Admissions & Fees",
+      "url": "https://mastersunion.org/pgc-in-entrepreneurship-business-acceleration-admissions-and-fees",
+      "retrievedAt": "2026-12-02",
+      "quote": "PG Programme - Entrepreneurship & Business Acceleration Format Blended Online + In-Person Sessions Next Cohort Feb '27 (Tentative) Designed For Business Owners SMEs, MSMEs, Entrepreneurs, Family Business Owners Duration 6 Months 6 Months of Classes + Optional Global Immersion ... Small batch size of <60 enables deeper mentoring. ... Industry recognition through Masters' Union University certificate. ... Program Fee ... INR 18,00,000/- ... The program fee is GST-exempt. ... Round 1 30th Nov '26 Oct/Nov '26 INR 500/- Active",
+      "kind": "official"
+    },
+    {
+      "title": "Masters' Union – PGC in Entrepreneurship & Business Acceleration apply page",
+      "url": "https://mastersunion.org/pgc-in-entrepreneurship-business-acceleration-apply-now",
+      "retrievedAt": "2026-12-02",
+      "quote": "PGC in Entrepreneurship & Business Acceleration Hands On Learning For Real Business Acceleration",
+      "kind": "official"
+    },
+    {
+      "title": "Masters' Union – PG Diploma Owners & Promoters Management: Admissions & Fees",
+      "url": "https://mastersunion.org/pgp-rise-owners-and-promoters-management-admissions-and-fees",
+      "retrievedAt": "2026-12-02",
+      "quote": "PG Diploma - Owners & Promoters Management Exclusive management programme for family business owners & successors ... Format Blended Online/In-Person Weekend Classes Commencement Date Mar '27 (Tentative) Designed For Owners & Successors ... Duration 12 Months Includes 2 Global & 10 Domestic Residencies ... Round 1 14th Dec '26 Nov/Dec '26 Fee 5000/- Open ... NOTE - GST does not apply to this programme ... Applicants will need to fill out and submit an online application to be considered for the Masters' Union University PGP Rise: Owners and Promoters Management.",
+      "kind": "official"
+    },
+    {
+      "title": "Masters' Union – PG Certificate Bharat: Admissions & Fees",
+      "url": "https://mastersunion.org/pgc-bharat-immersion-driven-programme-admissions-and-fees",
+      "retrievedAt": "2026-12-02",
+      "quote": "PG Certificate Bharat ... Format Travel Based Travel + Hybrid Weekend Classes Duration 28 Weeks Weekend Classes - 20 Weeks Travel - 8 Weeks ... Application Timeline & Process- Cohort 3 (Begins Oct '26) Application Deadline Interviews Status Action 22nd October '26 Sep/Oct '26 Open ... Fee Structure S.No. NON Refundable Admission Fee Tuition + Travel + Immersions Program Fee Total INR 50,000/- INR 20,50,000/- INR 21,00,000/- ... USD 500 USD 29,499 USD 29,999 The fee mentioned above is GST-exempt The fee covers all programme essentials including immersion travel, accommodation, company immersions, learning resources and most meals, with personal expenses managed separately by students.",
+      "kind": "official"
+    },
+    {
+      "title": "Masters' Union – PGD HR and Organisation Strategy: Admission & Fees",
+      "url": "https://mastersunion.org/pgd-human-resources-organisation-strategy-admission-and-fees",
+      "retrievedAt": "2026-12-02",
+      "quote": "A 16-month full-time PGD that blends core business foundations with advanced learning in human resources, culture, and organisational strategy. ... Format Full Time On Campus (Opt-in residential) Commencement Date June 2027 Round 3 Deadline: 10th Jan' 27 Eligibility Undergraduate Degree (Any) Fresh Graduates (0–11 Months) Early Professionals (1-5 Years) Duration 16 Months ... Scores in the Masters' Union University MU-BAAT test, or submit CAT/GMAT scores from the last three years (2023/2024/2025). ... CAT: 2023, 2024 or 2025 GMAT / GMAT Focus: 2024, 2025 or 2026 2. GRE • XAT • NMAT • CMAT • SNAP ... The Admissions Committee will review your score. ... PROGRAMME FEE ₹33,65,384 Admission + tuition ... APPLICATION FEE ₹500 ADMISSION FEE ₹90,000 TUITION FEE ₹32,75,384 Before scholarship and benefit TOTAL PROGRAMME FEE ₹33,65,384 ... The 10% Early-Bird Tuition Benefit is calculated on the tuition fee remaining after scholarship. The deadline is 18 November 2026. ... SINGLE OCCUPANCY ₹5,25,000 For 12 months · Approx. 160 sq. ft. TWIN SHARING ₹3,35,000 ... Hostel is non-mandatory & not included in the tuition fees. ... GST will not be applicable on tuition and admission fees, as we are registered with the National Skill Development Corporation (NSDC).",
+      "kind": "official"
+    },
+    {
+      "title": "Masters' Union – PG Diploma Four Nations (fournationsmba.mastersunion.org)",
+      "url": "https://fournationsmba.mastersunion.org/",
+      "retrievedAt": "2026-12-02",
+      "quote": "PG Diploma - Four Nations ... India (in INR) Application Fee ₹5,000 One-time, non-refundable Admission Fee ₹100,000 Payable on offer acceptance Tuition Fee ₹6,399,999 *All inclusive Total Programme Fee ₹6,504,999 Application + Admission + Tuition ... International (in USD) ... Total Programme Fee $71,050 ... Round 3 Deadline 5th December, 2026 Applications close at 11:59 PM IST ... Is the PG Diploma - Four Nations comparable to an Executive MBA in India? The PG Diploma - Four Nations is not a traditional Executive MBA. It is a 12-month, full-time global program ... The program is limited to 65 participants only ... Flights, accommodation, visas and local logistics are not included. ... The program is designed for professionals with 3–8 years of work experience ... Are entrance exams like GMAT, GRE, or CAT required? No. Standardized test scores are not required. ... Certificates from Masters' Union, Imperial College London & CUHK ... Issued by Masters' Union for the PG Diploma - Four Nations. ... December – March · India · Hybrid · Weekends Only · 4 Months",
+      "kind": "official"
+    },
+    {
+      "title": "Masters' Union – PGD Sports Management and Gaming: Admissions & Fees",
+      "url": "https://mastersunion.org/pgd-sports-management-gaming-admissions-and-fees",
+      "retrievedAt": "2026-12-02",
+      "quote": "A 16-month full-time PGD that blends business strategy and growth with sports & gaming. ... Commencement Date June 2027 Eligibility Undergraduate Degree (Any) ... Duration 16 Months ... Round 2 13th Dec '26 -- -- INR 500/- June 2027 Active ... Round 1 INR 50,000/- INR 18,50,000/- INR 19,00,000/- ... PROGRAMME FEE ₹25,50,000 Admission + tuition ... ADMISSION FEE ₹50,000 TUITION FEE ₹25,00,000 Before scholarship and benefit TOTAL PROGRAMME FEE ₹25,50,000",
+      "kind": "official"
+    },
+    {
+      "title": "Masters' Union – Awards, Rankings and Accreditations",
+      "url": "https://mastersunion.org/awards-rankings-and-accreditations",
+      "retrievedAt": "2026-12-02",
+      "quote": "Accreditations/Memberships Globally benchmarked standards in action. Business School Impact System ... Association to Advance Collegiate Schools of Business ... European Foundation for Management Development ... Masters' Union University holds BGA Institutional Membership ... Affiliated with NSDC as a Training Partner",
+      "kind": "official"
+    },
+    {
+      "title": "Haryana Vidhan Sabha – Bill No. 17-HLA of 2026, The Haryana Private Universities (Amendment) Bill, 2026 (scanned PDF)",
+      "url": "https://haryanaassembly.gov.in/wp-content/uploads/2026/08/Bill-No.17-of-2026.pdf",
+      "retrievedAt": "2026-12-02",
+      "quote": "In the Schedule to the Haryana Private Universities Act, 2006, after serial number 27 and entries thereagainst, the following serial numbers and entries thereagainst shall be added, namely:- \"28. Kusum International University District Rewari 29. Masters' Union University District Gurugram\" ... Chandigarh: The 26th August, 2026.",
+      "kind": "official"
+    },
+    {
+      "title": "NIRF India Rankings 2025: Management",
+      "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html",
+      "retrievedAt": "2026-11-11",
+      "quote": "India Rankings 2025: Management",
+      "kind": "official"
+    }
+  ]
+}

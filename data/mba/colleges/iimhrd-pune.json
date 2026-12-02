@@ -1,0 +1,104 @@
+{
+  "slug": "iimhrd-pune",
+  "name": "International Institute of Management & Human Resource Development (IIMHRD) for Women, Pune",
+  "shortName": "IIMHRD Pune",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "type": "private",
+  "website": "https://iimhrd.edu.in/",
+  "approvals": [
+    "AICTE-approved MBA (institute statement)",
+    "Affiliated to Savitribai Phule Pune University (institute statement)",
+    "NAAC accredited (institute statement; grade and validity not stated on the pages used)"
+  ],
+  "programs": [
+    {
+      "name": "Master of Business Administration (MBA), Savitribai Phule Pune University - women only",
+      "durationYears": 2,
+      "examsAccepted": ["MAH-MBA/MMS-CET", "CAT", "MAT", "CMAT", "XAT"],
+      "specialisations": [],
+      "feeTotal": 216000,
+      "feeYear": "2026-28",
+      "feeNote": "Maharashtra Fees Regulation Authority (FRA) minutes of 28 April 2026 (copy published on the institute's site): MBA fee approved for AY 2026-27 of Rs 1,08,000 per student per year (code MB6366). FRA note 4 says the fee approved for students admitted in 2026-27 applies throughout the course duration, so the 2-year total for the 2026-28 batch is 2 x Rs 1,08,000. FRA note 1: the approved fee includes tuition, development and all other fees. For comparison, the FRA-approved fee for AY 2025-26 was Rs 98,000 (tuition Rs 87,501 + development Rs 10,499). Hostel and mess charges not stated on the pages used. Fee for the 2027-29 batch not yet published by FRA.",
+      "intake": 120,
+      "intakeNote": "PG Program page: 'MBA Intake 120'. DTE code 6366, CAP choice code 63660150. The same page lists five major specialisations as per the SPPU syllabus: Marketing Management, Financial Management, Human Resource Management, Business Analytics, Operations & Supply Chain Management.",
+      "medianSalary": null,
+      "averageSalary": 650000,
+      "salaryYear": null,
+      "placementNote": "The PG Program page states 'Highest Package (Domestic) ₹14.5 LPA' and 'Average Package ₹6.5 LPA' and, citing the Placement Director, a 100% placement record for the past three years; no batch or year is given and no median is published. The placement-records page lists named placements by batch (2020-22 to 2025-27) without package statistics. No audited placement report found.",
+      "sources": {
+        "fee": "https://iimhrd.edu.in/wp-content/uploads/2026/06/IIMHRD-FRA-MB6366.pdf",
+        "intake": "https://iimhrd.edu.in/academics/full-time-mba/",
+        "salary": null,
+        "admission": "https://iimhrd.edu.in/admissions/how-to-apply/"
+      }
+    }
+  ],
+  "selectionProcess": [
+    {
+      "stage": 1,
+      "name": "Maharashtra CAP (DTE / State CET Cell list)",
+      "weightage": null,
+      "detail": "Eligibility: graduation with minimum 50% aggregate (45% for reserved-category candidates from Maharashtra). The institute states admissions are primarily based on the list provided by DTE, with reservation as per university rules."
+    },
+    {
+      "stage": 2,
+      "name": "Remaining seats: entrance score plus GD/PI",
+      "weightage": null,
+      "detail": "Remaining seats are filled from candidates who qualified in CET or attempted CAT, MAT, XAT etc. and qualified a GD/PI. Weightages not published."
+    }
+  ],
+  "selectionWeightage": null,
+  "officialCutoffs": [],
+  "keyDates": {
+    "applicationOpens": null,
+    "applicationDeadline": null,
+    "examDate": null,
+    "notes": "No dates published on the institute's site. Admission to the 2027-29 batch will run through MAH-MBA/MMS-CET 2027 and Maharashtra CAP; 2027 dates not found on the institute's site.",
+    "source": "https://iimhrd.edu.in/admissions/how-to-apply/"
+  },
+  "nirf": {
+    "year": 2025,
+    "managementRank": null,
+    "score": null,
+    "note": "No NIRF rank found. The institute publishes a NIRF data PDF, which is not a rank; nirfindia.org returned HTTP 403 on 2026-12-02 so the ranking lists were not checked.",
+    "source": null
+  },
+  "sources": [
+    {
+      "title": "Maharashtra Fees Regulation Authority - minutes of meeting 28 April 2026 (fees approved for AY 2026-27), copy on IIMHRD site",
+      "url": "https://iimhrd.edu.in/wp-content/uploads/2026/06/IIMHRD-FRA-MB6366.pdf",
+      "retrievedAt": "2026-12-02",
+      "quote": "75 | MB6366 | Saibalaji Education Society, International Institute Of Management & Human Resource Development(W), Nere Marunje, Pune ,Taluka- Mulshi | M.B.A | 1,08,000/- ... 4. The fees as approved for the batch of students admitted during the academic year 2026-2027 shall be applicable throughout the course duration.",
+      "kind": "official"
+    },
+    {
+      "title": "IIMHRD - FRA-approved fees for AY 2025-26",
+      "url": "https://iimhrd.edu.in/wp-content/uploads/2025/12/FRA-Fees-structure.pdf",
+      "retrievedAt": "2026-12-02",
+      "quote": "INTERNATIONAL INSTITUTE OF MANAGEMENT & HUMAN RESOURCE DEVELOPMENT IIMHRD For Women (Affiliated to University of Pune & Approved by AICTE, Ministry of HRD, Govt. of India) NAAC Accredited ... FEES APPROVED BY FEES REGULATION AUTHORITY ON 04/07/2025 FOR ACADEMIC YEAR 2025-26 ... TUITION FEES 87501 DEVELOPMENT FEES 10499 TOTAL FEES 98000",
+      "kind": "official"
+    },
+    {
+      "title": "IIMHRD PG Program (MBA) page",
+      "url": "https://iimhrd.edu.in/academics/full-time-mba/",
+      "retrievedAt": "2026-12-02",
+      "quote": "Major Specializations are offered in the following Areas as per Savitribai Phule Pune University's new syllabus. Marketing Management Financial Management Human Resource Management Business Analytics Operations & Supply Chain Management ... we’ve maintained a 100% placement record for the past three years ... Highest Package (Domestic) ₹14.5 LPA Average Package ₹6.5 LPA MBA Intake 120 ... IIMHRD is one of the top MBA institutes in Pune exclusively for women. It provides a two-year, full-time, AICTE-approved MBA program",
+      "kind": "official"
+    },
+    {
+      "title": "IIMHRD How to apply (MBA)",
+      "url": "https://iimhrd.edu.in/admissions/how-to-apply/",
+      "retrievedAt": "2026-12-02",
+      "quote": "Graduation with minimum 50% aggregate (45% for reserved category students within Maharashtra) from a recognized Institute/University. Candidates must appear in MHCET/CAT/MAT/CMAT/XAT. ... Admissions are primarily based on the list provided by DTE. Remaining seats are filled by considering candidates who have qualified for the CET or attempted CAT, MAT, XAT, etc., and qualified GD/PI.",
+      "kind": "official"
+    },
+    {
+      "title": "IIMHRD home page",
+      "url": "https://iimhrd.edu.in/",
+      "retrievedAt": "2026-12-02",
+      "quote": "As a premier women’s college ... Our AICTE-approved MBA program, affiliated with S.P. Pune University and accredited by NAAC ... DTE CODE: 6366 | CHOICE CODE : 63660150",
+      "kind": "official"
+    }
+  ]
+}
