@@ -51,3 +51,5 @@ router.include_router(applications.admin_router)  # anonymous admission-outcome 
 from . import coach, syllabus  # noqa: E402 - AI section coaches + "explain my plan", CAT syllabus with lesson progress
 for module in (coach, syllabus):
     router.include_router(module.router)
+from . import response_sheet  # noqa: E402 - CAT score from the official response sheet link (public)
+router.include_router(response_sheet.router)
