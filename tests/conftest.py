@@ -17,6 +17,12 @@ from .fakes import fake_db
 USER = CurrentUser(user_id="u1", phone_number="7000000001", role="mbaStudent")
 
 
+@pytest.fixture(autouse=True)
+def _no_live_lead_capture(monkeypatch):
+    """Tests never post to the real Leads endpoint (api/mba/lead_capture.py)."""
+    monkeypatch.setenv("LEADS_CAPTURE_URL", "")
+
+
 @pytest.fixture
 def db():
     safe, client = fake_db()

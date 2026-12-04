@@ -33,7 +33,7 @@ from api.auth import CurrentAdmin, CurrentUser
 from api.db import SafeFirestore, get_db
 from api.db.firebase import DB_TIMEOUT
 
-from . import doc_store
+from . import doc_store, lead_capture
 from .admin_roles import support_admin as content_admin  # MBA "support" capability (admin_roles.py)
 from .deps import student
 from .models import CatResult
@@ -609,6 +609,11 @@ def create_request(body: CounsellorRequestInput, user: CurrentUser = Depends(stu
                      "studentText": "You asked for a mock interview" if body.topic == "mock_interview" else "You asked for a call"}],
     }
     db.collection(REQUESTS).document(doc_id).create(data, timeout=DB_TIMEOUT)
+    # Lead audit B8: the callers' Leads list gets it too (best effort, never fails the request).
+    lead_capture.send_to_leads(lead_capture.lead_payload(
+        phone=data["phoneNumber"], name=data["studentName"], email=data["email"],
+        topic_label=TOPIC_LABEL.get(body.topic, "Something else"), preferred_time=body.preferredTime,
+        note=body.note, slug=body.slug))
     return _public(doc_id, data)
 
 
