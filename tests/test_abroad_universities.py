@@ -101,6 +101,10 @@ def test_admin_needs_allowed_role(api, seeded, monkeypatch):
     as_admin(SUPER)
     res = api.get("/api/v1/abroad/admin/universities", params={"active": "inactive"})
     assert [u["slug"] for u in res.json()["items"]] == ["hidden"] and res.headers["cache-control"] == "no-store"
+    assert res.json()["items"][0]["active"] is False
+    every = api.get("/api/v1/abroad/admin/universities", params={"limit": 200}).json()["items"]
+    assert {u["slug"]: u["active"] for u in every}["kent"] is True
+    assert "active" not in api.get("/api/v1/abroad/universities").json()["items"][0]  # public list stays lean
 
 
 # ---------------------------------------------------------------- admin writes

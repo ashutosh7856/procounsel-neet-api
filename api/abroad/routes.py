@@ -21,8 +21,8 @@ from . import media, store
 from .admin_roles import abroad_admin
 from .models import (
     COUNTRY_NAMES, GALLERY_MAX, SLUG_MAX, SLUG_RE, Country, CountryList, DeleteOut, Image, ImageKind,
-    ImageSource, ImageUploadOut, Level, RouteType, UniversityAdmin, UniversityDetail, UniversityList,
-    UniversitySummary, UniversityWrite,
+    ImageSource, ImageUploadOut, Level, RouteType, UniversityAdmin, UniversityAdminList, UniversityAdminSummary,
+    UniversityDetail, UniversityList, UniversitySummary, UniversityWrite,
 )
 
 router = APIRouter(prefix="/api/v1/abroad", tags=["abroad"])
@@ -32,6 +32,7 @@ NO_STORE = "no-store"
 SUMMARY_KEYS = tuple(UniversitySummary.model_fields)
 DETAIL_KEYS = tuple(UniversityDetail.model_fields)
 ADMIN_KEYS = tuple(UniversityAdmin.model_fields)
+ADMIN_SUMMARY_KEYS = tuple(UniversityAdminSummary.model_fields)
 
 
 def _public_rows(db: SafeFirestore) -> list[dict[str, Any]]:
@@ -175,7 +176,7 @@ def _stamp(doc: dict[str, Any], admin: CurrentAdmin, edited: set[str]) -> dict[s
     return doc
 
 
-@router.get("/admin/universities", response_model=UniversityList)
+@router.get("/admin/universities", response_model=UniversityAdminList)
 def admin_list_universities(
     response: Response,
     country: Country | None = None,
@@ -193,7 +194,7 @@ def admin_list_universities(
     rows = [row for row in store.all_universities(db)
             if active == "all" or row["active"] == (active == "active")]
     response.headers["Cache-Control"] = NO_STORE
-    return _page(_filtered(rows, country, q, level, route, sort), limit, cursor, SUMMARY_KEYS)
+    return _page(_filtered(rows, country, q, level, route, sort), limit, cursor, ADMIN_SUMMARY_KEYS)
 
 
 @router.get("/admin/universities/{slug}", response_model=UniversityAdmin)

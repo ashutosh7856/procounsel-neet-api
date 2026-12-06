@@ -391,7 +391,7 @@ GET /api/v1/abroad/universities/{slug}?country=uk
 GET /api/v1/abroad/countries
 ```
 
-- List: `{items: UniversitySummary[], total, nextCursor}`. `sort=featured` (default) puts ranked universities
+- List: `{items: UniversitySummary[], total, nextCursor}` (admin list items also carry `active`). `sort=featured` (default) puts ranked universities
   first (best rank first), then those with a cover photo, then by name; `sort=name` is alphabetical. `q` matches
   every word against name, city and campuses. Pass `nextCursor` back as `cursor` for the next page.
 - Summary: `slug, seedSlug, name, country, countryName, city, campuses[], levels[], routeTypes[], ranking,

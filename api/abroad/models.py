@@ -178,6 +178,16 @@ class UniversityList(BaseModel):
     nextCursor: str | None = None
 
 
+class UniversityAdminSummary(UniversitySummary):
+    active: bool = True
+
+
+class UniversityAdminList(BaseModel):
+    items: list[UniversityAdminSummary]
+    total: int
+    nextCursor: str | None = None
+
+
 class UniversityDetail(UniversitySummary):
     routes: list[Route] = []
     description: str | None = None
