@@ -200,6 +200,15 @@ class Rehoster:
         self.uploaded += 1
         return self.media.put_public(path, data, "image/webp")
 
+    def put_logo_bytes(self, slug: str, key: str, raw: bytes) -> tuple[str, int, int]:
+        """Re-host an already downloaded logo (e.g. from the official website): (url, width, height)."""
+        from PIL import Image
+
+        data = self._webp(raw, LOGO_MAX, True)
+        with Image.open(io.BytesIO(data)) as img:
+            width, height = img.size
+        return self._put(slug, key + "#logo", data), width, height
+
     def rehost(self, slug: str, image: dict[str, Any], kind: str) -> dict[str, Any]:
         raw = self._download(image["url"])
         if kind == "logo":
