@@ -27,6 +27,7 @@ def uni(name: str, country: str = "uk", **extra):
 def _fresh_cache(monkeypatch):
     monkeypatch.setenv("ABROAD_CACHE_SECONDS", "0")
     monkeypatch.delenv("ABROAD_ADMIN_ROLES", raising=False)
+    monkeypatch.setattr(store, "_last_good", None)
     store.invalidate()
     yield
     store.invalidate()
@@ -200,3 +201,35 @@ def test_upload_without_storage_config_is_503(api, seeded, monkeypatch):
     res = api.post("/api/v1/abroad/admin/universities/kent/images", data={"kind": "logo"},
                    files={"file": ("a.jpg", JPEG, "image/jpeg")})
     assert res.status_code == 503
+
+
+def test_read_failure_retries_then_serves_last_good_copy(api, seeded, monkeypatch):
+    assert api.get("/api/v1/abroad/countries").json()["total"] == 6  # a good read is remembered
+    store.invalidate()
+    calls = {"n": 0}
+    real = store._read_all
+
+    def flaky(db):
+        calls["n"] += 1
+        raise AttributeError("'_UnaryStreamMultiCallable' object has no attribute '_retry'")
+
+    monkeypatch.setattr(store, "_read_all", flaky)
+    res = api.get("/api/v1/abroad/countries")
+    assert res.status_code == 200 and res.json()["total"] == 6 and calls["n"] == 2
+
+    def once_then_ok(db):
+        calls["n"] += 1
+        if calls["n"] == 3:
+            raise RuntimeError("blip")
+        return real(db)
+
+    monkeypatch.setattr(store, "_read_all", once_then_ok)
+    store.invalidate()
+    assert api.get("/api/v1/abroad/countries").status_code == 200 and calls["n"] == 4
+
+
+def test_read_failure_without_any_good_copy_is_an_error(api, seeded, monkeypatch):
+    monkeypatch.setattr(store, "_last_good", None)
+    monkeypatch.setattr(store, "_read_all", lambda db: (_ for _ in ()).throw(RuntimeError("down")))
+    with pytest.raises(RuntimeError):
+        api.get("/api/v1/abroad/countries")

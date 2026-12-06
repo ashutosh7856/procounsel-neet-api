@@ -8,6 +8,7 @@ version, so anything missing or of the wrong type falls back to an empty value i
 
 from __future__ import annotations
 
+import logging
 import os
 import threading
 import time
@@ -20,6 +21,7 @@ from api.db.firebase import DB_TIMEOUT
 from .models import COUNTRY_NAMES, GALLERY_MAX
 
 COLLECTION = "abroadUniversities"
+log = logging.getLogger(__name__)
 
 
 def utcnow_iso() -> str:
@@ -135,6 +137,7 @@ def normalize(slug: str, data: dict[str, Any]) -> dict[str, Any]:
 # ---------------------------------------------------------------- cached collection
 _lock = threading.Lock()
 _cache: tuple[float, list[dict[str, Any]]] | None = None
+_last_good: list[dict[str, Any]] | None = None  # survives invalidate(); used only when a read fails
 
 
 def _ttl() -> float:
@@ -144,19 +147,41 @@ def _ttl() -> float:
         return 300.0
 
 
-def all_universities(db: SafeFirestore) -> list[dict[str, Any]]:
-    """Every document, normalized (active and inactive). Cached per instance."""
-    global _cache
-    with _lock:
-        if _cache is not None and time.monotonic() - _cache[0] < _ttl():
-            return _cache[1]
+def _read_all(db: SafeFirestore) -> list[dict[str, Any]]:
     rows = []
     for snap in db.collection(COLLECTION).stream(timeout=DB_TIMEOUT):
         data = snap.to_dict() if hasattr(snap, "to_dict") else None
         if isinstance(data, dict):
             rows.append(normalize(snap.id, data))
+    return rows
+
+
+def all_universities(db: SafeFirestore) -> list[dict[str, Any]]:
+    """Every document, normalized (active and inactive). Cached per instance.
+
+    A Firestore stream can fail mid-read (network blips; some google-cloud-firestore versions also crash in
+    their own retry path). Read once more, then fall back to the last good copy so the public pages keep
+    working; only when this instance has never read the collection does the error reach the caller.
+    """
+    global _cache, _last_good
+    with _lock:
+        if _cache is not None and time.monotonic() - _cache[0] < _ttl():
+            return _cache[1]
+    try:
+        rows = _read_all(db)
+    except Exception as first:  # noqa: BLE001 - any read failure gets one retry
+        log.warning("abroadUniversities read failed (%s: %s); retrying once", type(first).__name__, first)
+        try:
+            rows = _read_all(db)
+        except Exception:
+            with _lock:
+                if _last_good is not None:
+                    log.exception("abroadUniversities read failed twice; serving the last good copy")
+                    return _last_good
+            raise
     with _lock:
         _cache = (time.monotonic(), rows)
+        _last_good = rows
     return rows
 
 
