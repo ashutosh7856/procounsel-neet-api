@@ -375,3 +375,57 @@ Base path `/api/v1/mba`. The full contract (request/response schemas, errors) is
 Environment: `OPENAI_API_KEY` (AI tutor; 503 without it), `OPENAI_MODEL` (default `gpt-4o-mini`),
 `MBA_AI_DAILY_LIMIT` (default 30), `MBA_BANK_TTL_SECONDS` (content cache, default 300),
 `MBA_CONTENT_ADMIN_ROLES` (admin roles allowed to review content, default `superAdmin,COURSE`; `*` = any admin).
+
+## Abroad universities
+
+Base path `/api/v1/abroad`. Data lives in the `abroadUniversities` collection (doc id = slug), seeded from the
+website's university list by `scripts/abroad/seed_universities.py` with facts and openly licensed campus photos
+from Wikidata / Wikipedia / Wikimedia Commons (`scripts/abroad/collect_images.py`), then edited by admins.
+Countries: `usa`, `uk`, `australia`, `ireland`.
+
+Public (edge-cached, `s-maxage=300`; only `active` universities in a known country):
+
+```http
+GET /api/v1/abroad/universities?country=uk&q=london&level=Postgraduate&route=direct&sort=featured&limit=24&cursor=
+GET /api/v1/abroad/universities/{slug}?country=uk
+GET /api/v1/abroad/countries
+```
+
+- List: `{items: UniversitySummary[], total, nextCursor}` (admin list items also carry `active`). `sort=featured` (default) puts ranked universities
+  first (best rank first), then those with a cover photo, then by name; `sort=name` is alphabetical. `q` matches
+  every word against name, city and campuses. Pass `nextCursor` back as `cursor` for the next page.
+- Summary: `slug, seedSlug, name, country, countryName, city, campuses[], levels[], routeTypes[], ranking,
+  coverImage, logoUrl`. Detail adds `routes[], description, descriptionSource, website, founded,
+  tuitionUsdApprox, gallery[] (≤8), logo, dataSources[], updatedAt`.
+- `{slug}` also accepts the website's own slug (`seedSlug`); if that slug exists in two countries the answer is
+  `409` until `?country=` is given. Unknown or hidden: `404`.
+- Image: `url, thumbUrl, source (wikimedia|upload|other), credit, license, licenseUrl, sourceUrl, caption,
+  width, height`. **Show `credit` + `license` (linked to `sourceUrl`) under every image whose source is not
+  `upload`** - that is the licence condition for Wikimedia photos. Text from Wikipedia comes with
+  `descriptionSource` (CC BY-SA 4.0), which must be credited the same way.
+
+Admin (`Authorization: Bearer <jwtToken>` from the Admin panel; caller's `admins` role must be in
+`ABROAD_ADMIN_ROLES`, default `superAdmin`, `*` = any admin; responses are `no-store`):
+
+```http
+GET    /api/v1/abroad/admin/universities?active=all|active|inactive&country=&q=&sort=name&limit=50&cursor=
+GET    /api/v1/abroad/admin/universities/{slug}
+PUT    /api/v1/abroad/admin/universities/{slug}
+DELETE /api/v1/abroad/admin/universities/{slug}?hard=false
+POST   /api/v1/abroad/admin/universities/{slug}/images   (multipart)
+```
+
+- `PUT` changes only the fields sent (`null` clears an optional one); unknown stored fields are kept. Creating a
+  new slug needs `name` + `country` (`201`). Editable: `name, country, campuses, levels, routes, city,
+  description, descriptionSource, website, founded, ranking, tuitionUsdApprox, coverImage, gallery, logo,
+  active, dataSources`. Every changed field is added to `adminEdited`, and a re-seed never overwrites those.
+  Third-party images without `credit`, `license` and `sourceUrl` are refused (`422`); image URLs must be https.
+- `DELETE` hides the university (`active: false`); `?hard=true` removes the document and its uploaded images.
+- Image upload: form fields `file` (JPEG/PNG/WebP by content, ≤3 MB), `kind` (`cover|gallery|logo`), optional
+  `source, credit, license, licenseUrl, sourceUrl, caption`, and `attach=true` to set it as the cover/logo or
+  append it to the gallery (`409` when the gallery already has 8). Stored publicly in the Java media bucket at
+  `abroad/universities/{slug}/{uuid}.{ext}`. Errors: `400` empty, `413` too big, `415` not an image, `503`
+  storage not configured.
+
+Environment: `ABROAD_ADMIN_ROLES`, `ABROAD_CACHE_SECONDS` (per-instance cache of the collection, default 300),
+`ABROAD_MEDIA_BUCKET` (defaults to `BUCKET_NAME`).
