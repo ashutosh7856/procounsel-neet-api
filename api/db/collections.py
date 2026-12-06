@@ -32,6 +32,8 @@ WRITABLE_COLLECTIONS: frozenset[str] = frozenset({
     "mbaSupportTickets", "mbaEvents",  # MBA help-centre tickets + admin-managed doubt hours / webinars
     "mbaCoachChats",  # MBA AI section coaches: last turns per student per coach (+ cached plan explanation)
     "mbaSyllabusProgress",  # MBA syllabus: per student per subtopic completed mark, bookmark, private note
+    # Study abroad (docs/api-reference.md -> "Abroad universities")
+    "abroadUniversities",  # abroad universities: seed list + Wikidata facts + campus images, admin-editable
 })
 
 # Top-level collections used by the Java backend (snapshot taken 2026-11-11 from

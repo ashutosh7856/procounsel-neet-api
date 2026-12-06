@@ -18,6 +18,7 @@ from .db import DatabaseConfigError
 from .db.routes import router as db_router
 from .mht_cet import router as mht_cet_router
 from .mba import router as mba_router
+from .abroad import router as abroad_router
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -85,6 +86,7 @@ app.include_router(mht_cet_router)
 app.include_router(db_router)
 app.include_router(auth_router)
 app.include_router(mba_router)
+app.include_router(abroad_router)
 
 
 # Public MBA reference data (exams, papers, colleges, programs) is the same for
