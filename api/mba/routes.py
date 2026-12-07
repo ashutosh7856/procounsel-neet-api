@@ -53,3 +53,5 @@ for module in (coach, syllabus):
     router.include_router(module.router)
 from . import response_sheet  # noqa: E402 - CAT score from the official response sheet link (public)
 router.include_router(response_sheet.router)
+from . import answer_keys  # noqa: E402 - answers + solutions of the public answer-key pages (any logged-in account)
+router.include_router(answer_keys.router)

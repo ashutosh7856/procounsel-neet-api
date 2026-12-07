@@ -57,6 +57,7 @@ file first, then the code. Base path: `/api/v1/mba`. JSON, camelCase.
 | `mbaExamUpdates` | uuid hex | Admin-posted exam updates (admit card, answer key, result...) with a required official source URL (see "Exam updates") |
 | `mbaCoachChats` | `{userId}_{varc\|dilr\|quant}`, `{userId}_plan` | AI section coach chats (last 20 turns, 7-day TTL) and the cached "explain my plan" text (see "AI section coaches") |
 | `mbaSyllabusProgress` | `{userId}_{subtopicId}` | Syllabus lesson progress per student per subtopic: completed mark, bookmark, private note (see "Syllabus") |
+| `mbaAnswerKeys` | key id (`cat-2026`) | Answers + worked solutions of the website's public answer-key pages, by the website's question id; login only (see "Answer keys") |
 
 ## Shared types
 ```ts
@@ -1196,6 +1197,18 @@ interface AdminExamUpdate extends ExamUpdate { status: "draft" | "published"; cr
 - 🛡 `PATCH /admin/exam-updates/{id}` (any subset of the create fields) → `AdminExamUpdate`. Publishing (draft → published)
   sets `publishedAt` = now (so it notifies again); back to draft clears it. 422 empty body or nulling a required field.
 - 🛡 `DELETE /admin/exam-updates/{id}` → `{ deleted: true }`.
+
+## Answer keys 🔒 (any logged-in account)
+The website's answer-key pages (e.g. /cat-2026-answer-key/) show the recalled questions to everyone, but the answers and
+solutions only after a free login. Both repositories are public, so the answers live only in `mbaAnswerKeys/{id}`,
+written by `scripts/mba/seed_answer_key.py --file <json outside git>` (validated, idempotent; `--dry-run` first).
+```ts
+interface AnswerKey { id: string /* "cat-2026" */; exam: string; updated: string | null /* YYYY-MM-DD */;
+  answers: Record<string /* website question id, e.g. "s1-qa-07" */, { answer: string; solution: string }> }
+```
+- 🔒 `GET /answer-keys/{id}` → `AnswerKey`. Any role (the website's login gate accepts every account): 401 without a
+  valid login JWT, 404 for an unknown id. `Cache-Control: private, no-store`; the server keeps each key in memory for
+  5 minutes, so a re-seed shows within 5 minutes.
 
 ## Delete my MBA data 🔒 (`mbaStudent`)
 - `POST /me/data/delete` body `{ confirm: "DELETE" }` → `{ deleted: Record<collection, number>; anonymised: { mbaQuestionReports: number; mbaDoubts: number }; completedAt }`.
