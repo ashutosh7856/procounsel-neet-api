@@ -1,0 +1,1580 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "ZOO-01",
+      "section": "ZOO",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Animal Kingdom",
+      "subtopic": "Annelida - closed circulatory system",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which one of the following animals has a <strong>closed</strong> type of circulatory system?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "<em>Ascaris</em>"
+        },
+        {
+          "id": "B",
+          "textHtml": "<em>Periplaneta</em>"
+        },
+        {
+          "id": "C",
+          "textHtml": "<em>Nereis</em>"
+        },
+        {
+          "id": "D",
+          "textHtml": "<em>Locusta</em>"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><em>Nereis</em> is an annelid. NCERT notes that in phylum Annelida the circulatory system is of the closed type. <em>Periplaneta</em> (cockroach) and <em>Locusta</em> (locust) are arthropods, which have an open circulatory system. <em>Ascaris</em> (Aschelminthes) has no such closed blood vascular system.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-02",
+      "section": "ZOO",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Animal Kingdom",
+      "subtopic": "Chordata - notochord in subphyla and classes",
+      "difficulty": "medium",
+      "stemHtml": "<p>Read the following statements about chordates:</p><p><strong>I.</strong> All vertebrates are chordates but all chordates are not vertebrates.<br><strong>II.</strong> In Urochordata, the notochord extends from head to tail and persists throughout life.<br><strong>III.</strong> In members of class Chondrichthyes, the notochord is persistent throughout life.<br><strong>IV.</strong> Cyclostomes possess jaws and paired fins.</p><p>Which of the statements given above are correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I and III only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, III and IV only"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>I – correct:</strong> vertebrates have a notochord during the embryonic period that is replaced by a vertebral column in adults, so all vertebrates are chordates but not vice versa.<br><strong>II – incorrect:</strong> in Urochordata the notochord is present only in the larval tail; it extends from head to tail and persists throughout life in Cephalochordata.<br><strong>III – correct:</strong> NCERT states that in cartilaginous fishes the notochord is persistent throughout life.<br><strong>IV – incorrect:</strong> cyclostomes have a sucking, circular mouth <em>without jaws</em> and their body is devoid of scales and paired fins.</p><p>Hence only I and III are correct.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-03",
+      "section": "ZOO",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Animal Kingdom",
+      "subtopic": "Vertebrate classes - examples",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I (animal) with List II (class):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>a. <em>Chelone</em></td><td>i. Osteichthyes</td></tr><tr><td>b. <em>Hippocampus</em></td><td>ii. Reptilia</td></tr><tr><td>c. <em>Ichthyophis</em></td><td>iii. Cyclostomata</td></tr><tr><td>d. <em>Petromyzon</em></td><td>iv. Amphibia</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iv, b-i, c-ii, d-iii"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-ii, b-iii, c-iv, d-i"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-i, b-ii, c-iii, d-iv"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-ii, b-i, c-iv, d-iii"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><em>Chelone</em> (turtle) is a reptile (a-ii); <em>Hippocampus</em> (sea horse) is a bony fish, Osteichthyes (b-i); <em>Ichthyophis</em> (limbless amphibian) belongs to Amphibia (c-iv); <em>Petromyzon</em> (lamprey) is a cyclostome (d-iii). These are the examples listed in NCERT for each class.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-04",
+      "section": "ZOO",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Animal Kingdom",
+      "subtopic": "Reptilia, Aves and Mammalia - features",
+      "difficulty": "hard",
+      "stemHtml": "<p>How many of the following statements are correct?</p><p><strong>I.</strong> In birds, air sacs connected to the lungs supplement respiration.<br><strong>II.</strong> The heart is four-chambered in crocodiles.<br><strong>III.</strong> Reptiles are poikilotherms.<br><strong>IV.</strong> All mammals are viviparous without exception.<br><strong>V.</strong> Long bones of birds are hollow with air cavities (pneumatic).</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Two"
+        },
+        {
+          "id": "B",
+          "textHtml": "Three"
+        },
+        {
+          "id": "C",
+          "textHtml": "Four"
+        },
+        {
+          "id": "D",
+          "textHtml": "Five"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>I – correct:</strong> NCERT (Aves): respiration is by lungs, and air sacs connected to the lungs supplement respiration.<br><strong>II – correct:</strong> the reptilian heart is usually three-chambered but four-chambered in crocodiles.<br><strong>III – correct:</strong> reptiles are cold-blooded (poikilotherms).<br><strong>IV – incorrect:</strong> mammals are viviparous <em>with few exceptions</em>; e.g., <em>Ornithorhynchus</em> (platypus) is oviparous.<br><strong>V – correct:</strong> long bones of birds are hollow with air cavities (pneumatic).</p><p>Four statements (I, II, III, V) are correct.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-05",
+      "section": "ZOO",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Structural Organisation in Animals",
+      "subtopic": "Epithelial tissue - cuboidal epithelium",
+      "difficulty": "easy",
+      "stemHtml": "<p>The epithelium lining the proximal convoluted tubule (PCT) of the nephron is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Cuboidal epithelium bearing microvilli"
+        },
+        {
+          "id": "B",
+          "textHtml": "Simple squamous epithelium"
+        },
+        {
+          "id": "C",
+          "textHtml": "Ciliated columnar epithelium"
+        },
+        {
+          "id": "D",
+          "textHtml": "Compound (stratified) epithelium"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>NCERT: cuboidal epithelium is found in ducts of glands and tubular parts of nephrons, where its main functions are secretion and absorption. The epithelium of the PCT has microvilli (brush border), which increase the absorptive surface. Squamous epithelium lines blood vessel walls and air sacs; ciliated columnar lines bronchioles and fallopian tubes; compound epithelium covers the dry surface of skin, buccal cavity, etc.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-06",
+      "section": "ZOO",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Structural Organisation in Animals",
+      "subtopic": "Cockroach - digestive, excretory, respiratory and circulatory systems",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements about the cockroach (<em>Periplaneta americana</em>):</p><p><strong>I.</strong> Malpighian tubules are present at the junction of the midgut and hindgut and help in removal of excretory products.<br><strong>II.</strong> A ring of 6–8 blind tubules called hepatic or gastric caeca is present at the junction of the foregut and midgut.<br><strong>III.</strong> The respiratory system consists of a network of tracheae that open through 10 pairs of spiracles on the lateral side of the body.<br><strong>IV.</strong> The blood vascular system is of the closed type.</p><p>Choose the correct option:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I, II and III only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>I – correct:</strong> 100–150 yellow, filamentous Malpighian tubules lie at the midgut–hindgut junction and remove nitrogenous wastes.<br><strong>II – correct:</strong> 6–8 hepatic (gastric) caeca at the foregut–midgut junction secrete digestive juice.<br><strong>III – correct:</strong> tracheae open through 10 pairs of spiracles on the lateral side of the body.<br><strong>IV – incorrect:</strong> the blood vascular system of cockroach is of the <em>open</em> type; visceral organs are bathed in haemolymph in the haemocoel.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-07",
+      "section": "ZOO",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Biomolecules",
+      "subtopic": "Enzymes - classification",
+      "difficulty": "easy",
+      "stemHtml": "<p>Enzymes that catalyse removal of groups from substrates by mechanisms other than hydrolysis, leaving double bonds, are called:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Ligases"
+        },
+        {
+          "id": "B",
+          "textHtml": "Lyases"
+        },
+        {
+          "id": "C",
+          "textHtml": "Hydrolases"
+        },
+        {
+          "id": "D",
+          "textHtml": "Transferases"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>This is the NCERT definition of <strong>lyases</strong>. Ligases catalyse linking together of two compounds (e.g., joining C–O, C–S, C–N, P–O bonds); hydrolases catalyse hydrolysis of ester, ether, peptide, glycosidic and other bonds; transferases transfer a group (other than hydrogen) between a pair of substrates.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-08",
+      "section": "ZOO",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Biomolecules",
+      "subtopic": "Enzymes - competitive inhibition",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Assertion (A):</strong> Malonate inhibits the activity of the enzyme succinic dehydrogenase.</p><p><strong>Reason (R):</strong> Malonate closely resembles the substrate succinate in structure and competes with it for the substrate-binding site of the enzyme.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Assertion (A) and Reason (R) are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Assertion (A) and Reason (R) are true but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "textHtml": "Assertion (A) is true but Reason (R) is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "Assertion (A) is false but Reason (R) is true"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Both statements are true. NCERT gives inhibition of succinic dehydrogenase by malonate as the example of <strong>competitive inhibition</strong>: because the inhibitor closely resembles the substrate in molecular structure, it competes for the substrate-binding site, so the substrate cannot bind and enzyme action declines. Hence R correctly explains A.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-09",
+      "section": "ZOO",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Breathing and Exchange of Gases",
+      "subtopic": "Respiratory volumes and capacities",
+      "difficulty": "easy",
+      "stemHtml": "<p>Vital capacity (VC) of human lungs is equal to:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "TV + IRV"
+        },
+        {
+          "id": "B",
+          "textHtml": "ERV + RV"
+        },
+        {
+          "id": "C",
+          "textHtml": "TV + ERV + RV"
+        },
+        {
+          "id": "D",
+          "textHtml": "ERV + TV + IRV"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Vital capacity is the maximum volume of air a person can breathe in after a forced expiration (or breathe out after a forced inspiration) = ERV + TV + IRV. TV + IRV is inspiratory capacity; ERV + RV is functional residual capacity; total lung capacity = VC + RV.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-10",
+      "section": "ZOO",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Breathing and Exchange of Gases",
+      "subtopic": "Transport of oxygen - oxygen dissociation",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following conditions in the tissues favour dissociation of oxygen from oxyhaemoglobin?</p><p><strong>I.</strong> Low pO<sub>2</sub><br><strong>II.</strong> High pCO<sub>2</sub><br><strong>III.</strong> High H<sup>+</sup> concentration<br><strong>IV.</strong> Lower temperature</p><p>Choose the correct option:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, II and III only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>NCERT: in the tissues, where <strong>low pO<sub>2</sub>, high pCO<sub>2</sub>, high H<sup>+</sup> concentration and higher temperature</strong> exist, conditions are favourable for dissociation of oxygen from oxyhaemoglobin. Hence I, II and III favour dissociation, but <em>lower</em> temperature (IV) does not – it favours formation of oxyhaemoglobin, as in the alveoli.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-11",
+      "section": "ZOO",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Breathing and Exchange of Gases",
+      "subtopic": "Transport of gases - quantitative facts",
+      "difficulty": "hard",
+      "stemHtml": "<p>Read the following statements regarding transport of gases in blood:</p><p><strong>I.</strong> About 97 per cent of O<sub>2</sub> is transported by RBCs in the blood.<br><strong>II.</strong> Nearly 20–25 per cent of CO<sub>2</sub> is transported by RBCs as carbamino-haemoglobin.<br><strong>III.</strong> About 7 per cent of CO<sub>2</sub> is carried in a dissolved state through plasma.<br><strong>IV.</strong> Every 100 mL of deoxygenated blood delivers approximately 5 mL of CO<sub>2</sub> to the alveoli.</p><p>Choose the correct option:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I, II and III only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>I – correct:</strong> about 97% of O<sub>2</sub> is carried by RBCs; the remaining 3% is dissolved in plasma.<br><strong>II – correct:</strong> 20–25% of CO<sub>2</sub> is carried as carbamino-haemoglobin.<br><strong>III – correct:</strong> about 7% of CO<sub>2</sub> is carried dissolved in plasma (about 70% as bicarbonate).<br><strong>IV – incorrect:</strong> every 100 mL of deoxygenated blood delivers about <strong>4 mL</strong> of CO<sub>2</sub> to the alveoli; it is 100 mL of <em>oxygenated</em> blood that delivers about 5 mL of O<sub>2</sub> to the tissues.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-12",
+      "section": "ZOO",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Body Fluids and Circulation",
+      "subtopic": "Formed elements - leucocytes",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following is the most abundant type of white blood cell in human blood?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Neutrophils"
+        },
+        {
+          "id": "B",
+          "textHtml": "Lymphocytes"
+        },
+        {
+          "id": "C",
+          "textHtml": "Monocytes"
+        },
+        {
+          "id": "D",
+          "textHtml": "Eosinophils"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>NCERT: neutrophils are the most abundant leucocytes (60–65% of total WBCs), and basophils are the least (0.5–1%). Lymphocytes form 20–25%, monocytes 6–8% and eosinophils 2–3%.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-13",
+      "section": "ZOO",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Body Fluids and Circulation",
+      "subtopic": "Electrocardiograph (ECG)",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I (component of a standard ECG) with List II (event it represents):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>a. P-wave</td><td>i. Depolarisation of the ventricles</td></tr><tr><td>b. QRS complex</td><td>ii. End of systole</td></tr><tr><td>c. T-wave</td><td>iii. Excitation (depolarisation) of the atria</td></tr><tr><td>d. End of the T-wave</td><td>iv. Repolarisation of the ventricles</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-i, b-iii, c-ii, d-iv"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-iii, b-iv, c-i, d-ii"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-ii, b-i, c-iv, d-iii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-iii, b-i, c-iv, d-ii"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>NCERT: the P-wave represents electrical excitation (depolarisation) of the atria (a-iii); the QRS complex represents depolarisation of the ventricles, which initiates ventricular contraction (b-i); the T-wave represents return of the ventricles from excited to normal state, i.e., repolarisation (c-iv); the end of the T-wave marks the end of systole (d-ii).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-14",
+      "section": "ZOO",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Body Fluids and Circulation",
+      "subtopic": "Cardiac cycle",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which one of the following statements about the human cardiac cycle is <strong>incorrect</strong>?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The duration of one cardiac cycle is 0.8 s when the heart beats 72 times per minute."
+        },
+        {
+          "id": "B",
+          "textHtml": "The SA node can generate the maximum number of action potentials, i.e., 70–75 per minute."
+        },
+        {
+          "id": "C",
+          "textHtml": "Closure of the tricuspid and bicuspid valves at the beginning of ventricular systole produces the second heart sound, 'dub'."
+        },
+        {
+          "id": "D",
+          "textHtml": "Atrial systole increases the flow of blood into the ventricles by about 30 per cent."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The first heart sound, <strong>'lub'</strong>, is associated with closure of the tricuspid and bicuspid (AV) valves at the start of ventricular systole; the second sound, 'dub', is associated with closure of the semilunar valves. The other statements match NCERT: cardiac cycle = 0.8 s at 72 beats/min (A); SAN generates 70–75 action potentials per minute and is the pacemaker (B); atrial systole increases ventricular filling by about 30% (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-15",
+      "section": "ZOO",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Body Fluids and Circulation",
+      "subtopic": "Blood groups and Rh factor",
+      "difficulty": "hard",
+      "stemHtml": "<p>Read the following statements:</p><p><strong>I.</strong> A person with blood group O has both anti-A and anti-B antibodies in the plasma.<br><strong>II.</strong> A person with blood group AB can donate blood only to persons of blood group AB.<br><strong>III.</strong> Anti-Rh antibodies are naturally present in the plasma of every Rh-negative person.<br><strong>IV.</strong> Erythroblastosis foetalis can be avoided by administering anti-Rh antibodies to the mother immediately after the delivery of the first child.</p><p>Choose the correct option:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and III only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I, II and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>I – correct:</strong> group O has no A or B antigens and has both anti-A and anti-B antibodies.<br><strong>II – correct:</strong> per the NCERT donor compatibility table, AB blood can be given only to AB recipients (AB is the universal recipient, O the universal donor).<br><strong>III – incorrect:</strong> an Rh-negative person forms specific antibodies against Rh antigens only after being exposed to Rh-positive blood; they are not naturally present.<br><strong>IV – correct:</strong> NCERT states that erythroblastosis foetalis can be avoided by giving anti-Rh antibodies to the mother immediately after delivery of the first child.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-16",
+      "section": "ZOO",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Excretory Products and their Elimination",
+      "subtopic": "Loop of Henle - permeability",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which part of the human nephron is impermeable to water but allows transport of electrolytes actively or passively?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Descending limb of loop of Henle"
+        },
+        {
+          "id": "B",
+          "textHtml": "Ascending limb of loop of Henle"
+        },
+        {
+          "id": "C",
+          "textHtml": "Proximal convoluted tubule"
+        },
+        {
+          "id": "D",
+          "textHtml": "Collecting duct"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>NCERT: the ascending limb of Henle's loop is impermeable to water but allows transport of electrolytes, so the filtrate gets diluted as it moves up. The descending limb is permeable to water but almost impermeable to electrolytes; the PCT reabsorbs nearly all nutrients and 70–80% of electrolytes and water; the collecting duct reabsorbs large amounts of water to concentrate urine.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-17",
+      "section": "ZOO",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Excretory Products and their Elimination",
+      "subtopic": "Urine formation - GFR, JGA and urine composition",
+      "difficulty": "medium",
+      "stemHtml": "<p>Read the following statements about urine formation in a healthy adult human:</p><p><strong>I.</strong> The glomerular filtration rate is approximately 125 mL per minute.<br><strong>II.</strong> The juxtaglomerular apparatus is formed by cellular modifications in the proximal convoluted tubule and the afferent arteriole at their location of contact.<br><strong>III.</strong> Nearly 99 per cent of the glomerular filtrate is reabsorbed by the renal tubules.<br><strong>IV.</strong> On average, 25–30 g of urea is excreted out per day.</p><p>Choose the correct option:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II and III only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, II and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, III and IV only"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>I – correct:</strong> GFR is about 125 mL/min, i.e., about 180 L/day.<br><strong>II – incorrect:</strong> the JGA is formed by cellular modifications in the <em>distal</em> convoluted tubule and the afferent arteriole at the location of their contact.<br><strong>III – correct:</strong> since only about 1.5 L of urine is formed from 180 L of filtrate, nearly 99% is reabsorbed.<br><strong>IV – correct:</strong> NCERT: on average 25–30 g of urea is excreted per day.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-18",
+      "section": "ZOO",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Excretory Products and their Elimination",
+      "subtopic": "Regulation of kidney function - ADH, RAAS and ANF",
+      "difficulty": "hard",
+      "stemHtml": "<p>Consider the following statements on regulation of kidney function:</p><p><strong>I.</strong> ADH facilitates water reabsorption from the latter parts of the renal tubule.<br><strong>II.</strong> ADH can also affect kidney function by its constrictory effect on blood vessels, increasing blood pressure.<br><strong>III.</strong> Angiotensin II activates the adrenal medulla to release aldosterone.<br><strong>IV.</strong> ANF causes vasodilation and acts as a check on the renin–angiotensin mechanism.</p><p>Choose the correct option:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I, II and IV only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I and III only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>I and II – correct:</strong> ADH (vasopressin) increases water reabsorption from the latter parts of the tubule and, by constricting blood vessels, raises blood pressure, which can increase glomerular blood flow and GFR.<br><strong>III – incorrect:</strong> angiotensin II activates the adrenal <em>cortex</em> to release aldosterone; the adrenal medulla secretes catecholamines.<br><strong>IV – correct:</strong> atrial natriuretic factor causes vasodilation, decreasing blood pressure, and therefore acts as a check on the renin–angiotensin mechanism.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-19",
+      "section": "ZOO",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Locomotion and Movement",
+      "subtopic": "Mechanism of muscle contraction - sliding filament theory",
+      "difficulty": "easy",
+      "stemHtml": "<p>During contraction of a skeletal muscle fibre, which of the following happens?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The length of the A-band decreases"
+        },
+        {
+          "id": "B",
+          "textHtml": "The Z-lines move away from each other"
+        },
+        {
+          "id": "C",
+          "textHtml": "The I-bands get reduced while the A-band retains its length"
+        },
+        {
+          "id": "D",
+          "textHtml": "The thick (myosin) filaments shorten"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>According to the sliding filament theory, thin filaments slide over thick filaments. The Z-lines attached to actin are pulled inwards, shortening the sarcomere. NCERT: the I-bands get reduced, whereas the A-bands retain their length. Neither the actin nor the myosin filaments themselves shorten.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-20",
+      "section": "ZOO",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Locomotion and Movement",
+      "subtopic": "Synovial joints - types and examples",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I (type of synovial joint) with List II (example):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>a. Ball and socket joint</td><td>i. Between atlas and axis</td></tr><tr><td>b. Hinge joint</td><td>ii. Between carpal and metacarpal of thumb</td></tr><tr><td>c. Pivot joint</td><td>iii. Between humerus and pectoral girdle</td></tr><tr><td>d. Saddle joint</td><td>iv. Knee joint</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iii, b-i, c-iv, d-ii"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-iii, b-iv, c-i, d-ii"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-ii, b-iv, c-i, d-iii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-iv, b-iii, c-ii, d-i"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>NCERT examples of synovial joints: ball and socket – between humerus and pectoral girdle (a-iii); hinge – knee joint (b-iv); pivot – between atlas and axis (c-i); saddle – between carpal and metacarpal of thumb (d-ii). Gliding joints occur between the carpals.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-21",
+      "section": "ZOO",
+      "number": 21,
+      "type": "MCQ",
+      "topic": "Neural Control and Coordination",
+      "subtopic": "Generation of nerve impulse - resting potential",
+      "difficulty": "easy",
+      "stemHtml": "<p>The ionic gradients across the resting axonal membrane are maintained by the sodium–potassium pump, which transports:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3 Na<sup>+</sup> outwards for 2 K<sup>+</sup> into the cell"
+        },
+        {
+          "id": "B",
+          "textHtml": "2 Na<sup>+</sup> outwards for 3 K<sup>+</sup> into the cell"
+        },
+        {
+          "id": "C",
+          "textHtml": "3 K<sup>+</sup> outwards for 2 Na<sup>+</sup> into the cell"
+        },
+        {
+          "id": "D",
+          "textHtml": "3 Na<sup>+</sup> into the cell for 2 K<sup>+</sup> outwards"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>NCERT: the ionic gradients across the resting membrane are maintained by active transport of ions by the sodium–potassium pump, which transports <strong>3 Na<sup>+</sup> outwards for 2 K<sup>+</sup> into the cell</strong>. As a result the outer surface becomes positively charged relative to the inner surface (resting potential).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-22",
+      "section": "ZOO",
+      "number": 22,
+      "type": "MCQ",
+      "topic": "Neural Control and Coordination",
+      "subtopic": "Human brain - parts and functions",
+      "difficulty": "medium",
+      "stemHtml": "<p>Read the following statements about the human brain:</p><p><strong>I.</strong> The hypothalamus contains centres that control body temperature and the urge for eating and drinking.<br><strong>II.</strong> The medulla contains centres that control respiration, cardiovascular reflexes and gastric secretions.<br><strong>III.</strong> The corpus callosum is a tract of nerve fibres that connects the two cerebral hemispheres.<br><strong>IV.</strong> The cerebellum is a part of the forebrain.</p><p>Choose the correct option:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and IV only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, II, III and IV"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II and III only"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>I, II, III – correct</strong> as stated in NCERT: the hypothalamus has centres for body temperature, eating and drinking (and secretes hypothalamic hormones); the medulla has centres for respiration, cardiovascular reflexes and gastric secretions; the corpus callosum connects the left and right cerebral hemispheres.<br><strong>IV – incorrect:</strong> the cerebellum, along with the pons and medulla, forms the <em>hindbrain</em>; the forebrain consists of the cerebrum, thalamus and hypothalamus.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-23",
+      "section": "ZOO",
+      "number": 23,
+      "type": "MCQ",
+      "topic": "Chemical Coordination and Integration",
+      "subtopic": "Pituitary gland - pars intermedia",
+      "difficulty": "easy",
+      "stemHtml": "<p>The only hormone secreted by the pars intermedia of the pituitary gland is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Adrenocorticotrophic hormone (ACTH)"
+        },
+        {
+          "id": "B",
+          "textHtml": "Prolactin"
+        },
+        {
+          "id": "C",
+          "textHtml": "Melanocyte stimulating hormone (MSH)"
+        },
+        {
+          "id": "D",
+          "textHtml": "Oxytocin"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>NCERT: the pars intermedia secretes only one hormone, MSH, which acts on melanocytes and regulates skin pigmentation (in humans the pars intermedia is almost merged with the pars distalis). ACTH and prolactin come from the pars distalis; oxytocin is synthesised by the hypothalamus and released from the neurohypophysis.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-24",
+      "section": "ZOO",
+      "number": 24,
+      "type": "MCQ",
+      "topic": "Chemical Coordination and Integration",
+      "subtopic": "Hormonal disorders",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I (disorder) with List II (cause):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>a. Acromegaly</td><td>i. Impaired synthesis or release of ADH</td></tr><tr><td>b. Cretinism</td><td>ii. Hypothyroidism during pregnancy</td></tr><tr><td>c. Diabetes insipidus</td><td>iii. Excess secretion of growth hormone in adults</td></tr><tr><td>d. Exophthalmic goitre</td><td>iv. A form of hyperthyroidism (Graves' disease)</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iii, b-ii, c-i, d-iv"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-ii, b-iii, c-iv, d-i"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-iii, b-iv, c-i, d-ii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-i, b-ii, c-iii, d-iv"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Excess GH in adults, especially in middle age, causes acromegaly (a-iii). Hypothyroidism during pregnancy causes defective development of the growing baby, leading to stunted growth (cretinism) and mental retardation (b-ii). Impaired synthesis or release of ADH reduces the kidney's ability to conserve water – diabetes insipidus (c-i). Exophthalmic goitre (Graves' disease) is a form of hyperthyroidism with enlarged thyroid and protruding eyeballs (d-iv).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-25",
+      "section": "ZOO",
+      "number": 25,
+      "type": "MCQ",
+      "topic": "Chemical Coordination and Integration",
+      "subtopic": "Mechanism of hormone action",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following pairs of hormones interact with <strong>intracellular</strong> receptors and mostly regulate gene expression?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Insulin and glucagon"
+        },
+        {
+          "id": "B",
+          "textHtml": "Estradiol and thyroxine"
+        },
+        {
+          "id": "C",
+          "textHtml": "FSH and adrenaline"
+        },
+        {
+          "id": "D",
+          "textHtml": "Cortisol and insulin"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>NCERT: hormones that interact with intracellular receptors include steroid hormones (e.g., estradiol, cortisol, testosterone, progesterone) and iodothyronines (thyroid hormones such as thyroxine); they mostly regulate gene expression or chromosome function. Insulin, glucagon and FSH (peptide/protein hormones) and adrenaline (an amino-acid derivative catecholamine) act through membrane-bound receptors and second messengers. Each other option contains at least one such hormone.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-26",
+      "section": "ZOO",
+      "number": 26,
+      "type": "MCQ",
+      "topic": "Chemical Coordination and Integration",
+      "subtopic": "Adrenal gland and pancreas",
+      "difficulty": "hard",
+      "stemHtml": "<p>How many of the following statements are correct?</p><p><strong>I.</strong> Glucocorticoids stimulate gluconeogenesis, lipolysis and proteolysis, and inhibit cellular uptake and utilisation of amino acids.<br><strong>II.</strong> Aldosterone acts mainly at the renal tubules and stimulates reabsorption of Na<sup>+</sup> and water and excretion of K<sup>+</sup> and phosphate ions.<br><strong>III.</strong> Adrenaline and noradrenaline are secreted by the adrenal cortex in response to stress of any kind.<br><strong>IV.</strong> Glucagon is a hyperglycemic hormone that acts mainly on hepatocytes.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "One"
+        },
+        {
+          "id": "B",
+          "textHtml": "Two"
+        },
+        {
+          "id": "C",
+          "textHtml": "Three"
+        },
+        {
+          "id": "D",
+          "textHtml": "Four"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>I – correct</strong> and <strong>II – correct</strong>: these are the NCERT descriptions of glucocorticoid and aldosterone action.<br><strong>III – incorrect:</strong> adrenaline and noradrenaline (catecholamines, 'emergency hormones') are secreted by the adrenal <em>medulla</em>, not the cortex.<br><strong>IV – correct:</strong> glucagon acts mainly on liver cells, stimulating glycogenolysis and gluconeogenesis, and raises blood glucose (hyperglycemic hormone).</p><p>Three statements are correct.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-27",
+      "section": "ZOO",
+      "number": 27,
+      "type": "MCQ",
+      "topic": "Human Reproduction",
+      "subtopic": "Male reproductive system - testis",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which cells of the human testis synthesise and secrete androgens?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Sertoli cells"
+        },
+        {
+          "id": "B",
+          "textHtml": "Leydig (interstitial) cells"
+        },
+        {
+          "id": "C",
+          "textHtml": "Spermatogonia"
+        },
+        {
+          "id": "D",
+          "textHtml": "Primary spermatocytes"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>NCERT: the regions outside the seminiferous tubules (interstitial spaces) contain Leydig cells or interstitial cells, which synthesise and secrete testicular hormones called androgens. Sertoli cells provide nutrition to germ cells; spermatogonia and spermatocytes are stages of the male germ-cell line.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-28",
+      "section": "ZOO",
+      "number": 28,
+      "type": "MCQ",
+      "topic": "Human Reproduction",
+      "subtopic": "Gametogenesis",
+      "difficulty": "medium",
+      "stemHtml": "<p>Read the following statements about gametogenesis in humans:</p><p><strong>I.</strong> Primary spermatocytes complete the first meiotic division to form two equal, haploid secondary spermatocytes.<br><strong>II.</strong> Spermiogenesis is the process by which sperms are released from the seminiferous tubules.<br><strong>III.</strong> Primary oocytes enter prophase-I of meiotic division and get temporarily arrested at that stage.<br><strong>IV.</strong> The secondary oocyte completes its second meiotic division before ovulation.</p><p>Choose the correct option:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I and III only"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>I – correct</strong> (reduction division of primary spermatocytes).<br><strong>II – incorrect:</strong> spermiogenesis is the transformation of spermatids into spermatozoa; release of sperms from the seminiferous tubules is called <em>spermiation</em>.<br><strong>III – correct:</strong> oogonia start division, enter prophase-I and get temporarily arrested as primary oocytes.<br><strong>IV – incorrect:</strong> the ovum is released (ovulation) at the secondary oocyte stage; the second meiotic division is completed only after a sperm enters it during fertilisation.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-29",
+      "section": "ZOO",
+      "number": 29,
+      "type": "MCQ",
+      "topic": "Human Reproduction",
+      "subtopic": "Menstrual cycle",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Assertion (A):</strong> Menstruation occurs if the ovum released in that cycle is not fertilised.</p><p><strong>Reason (R):</strong> In the absence of fertilisation, the corpus luteum degenerates, which causes disintegration of the endometrium.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Assertion (A) and Reason (R) are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Assertion (A) and Reason (R) are true but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "textHtml": "Assertion (A) is true but Reason (R) is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "Assertion (A) is false but Reason (R) is true"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Both statements are true. In the luteal phase the corpus luteum secretes large amounts of progesterone, which is essential for maintenance of the endometrium. NCERT: in the absence of fertilisation, the corpus luteum degenerates, and this causes disintegration of the endometrium, leading to menstruation, marking a new cycle. R therefore correctly explains A.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-30",
+      "section": "ZOO",
+      "number": 30,
+      "type": "MCQ",
+      "topic": "Human Reproduction",
+      "subtopic": "Pregnancy and embryonic development",
+      "difficulty": "hard",
+      "stemHtml": "<p>Match List I (stage of human pregnancy) with List II (developmental event):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>a. After one month of pregnancy</td><td>i. First movements of the foetus and appearance of hair on the head</td></tr><tr><td>b. By the end of the second month</td><td>ii. The embryo's heart is formed</td></tr><tr><td>c. By the end of 12 weeks (first trimester)</td><td>iii. Most of the major organ systems are formed; limbs and external genital organs are well developed</td></tr><tr><td>d. During the fifth month</td><td>iv. The foetus develops limbs and digits</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iv, b-ii, c-iii, d-i"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-ii, b-iii, c-iv, d-i"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-ii, b-iv, c-iii, d-i"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-i, b-iv, c-iii, d-ii"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>NCERT sequence of human foetal development: after one month the embryo's heart is formed (a-ii); by the end of the second month the foetus develops limbs and digits (b-iv); by the end of 12 weeks most major organ systems are formed and limbs and external genital organs are well developed (c-iii); during the fifth month the first movements of the foetus and appearance of hair on the head are usually observed (d-i). By the end of 24 weeks the body is covered with fine hair, eyelids separate and eyelashes form.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-31",
+      "section": "ZOO",
+      "number": 31,
+      "type": "MCQ",
+      "topic": "Reproductive Health",
+      "subtopic": "Contraception - intra uterine devices",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following is a <strong>hormone-releasing</strong> intra uterine device?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Multiload 375"
+        },
+        {
+          "id": "B",
+          "textHtml": "Lippes loop"
+        },
+        {
+          "id": "C",
+          "textHtml": "LNG-20"
+        },
+        {
+          "id": "D",
+          "textHtml": "CuT"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>NCERT classifies IUDs as non-medicated (e.g., Lippes loop), copper-releasing (CuT, Cu7, Multiload 375) and hormone-releasing (Progestasert, <strong>LNG-20</strong>). Hormone-releasing IUDs make the uterus unsuitable for implantation and the cervix hostile to sperms.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-32",
+      "section": "ZOO",
+      "number": 32,
+      "type": "MCQ",
+      "topic": "Reproductive Health",
+      "subtopic": "Assisted reproductive technologies",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I (technique) with List II (description):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>a. ZIFT</td><td>i. A sperm is directly injected into the ovum in the laboratory</td></tr><tr><td>b. IUT</td><td>ii. Transfer of an embryo with more than 8 blastomeres into the uterus</td></tr><tr><td>c. GIFT</td><td>iii. Transfer of an ovum collected from a donor into the fallopian tube of another female</td></tr><tr><td>d. ICSI</td><td>iv. Transfer of a zygote or early embryo (up to 8 blastomeres) into the fallopian tube</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iii, b-ii, c-iv, d-i"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-iv, b-ii, c-iii, d-i"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-iv, b-i, c-iii, d-ii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-ii, b-iv, c-i, d-iii"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>NCERT: ZIFT – zygote or early embryos with up to 8 blastomeres transferred into the fallopian tube (a-iv); IUT – embryos with more than 8 blastomeres transferred into the uterus (b-ii); GIFT – transfer of an ovum collected from a donor into the fallopian tube of another female who cannot produce one but can provide a suitable environment for fertilisation and development (c-iii); ICSI – a sperm is directly injected into the ovum to form an embryo in the laboratory (d-i).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-33",
+      "section": "ZOO",
+      "number": 33,
+      "type": "MCQ",
+      "topic": "Reproductive Health",
+      "subtopic": "Sexually transmitted infections",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which one of the following sexually transmitted infections is <strong>not</strong> completely curable even if detected early and treated properly?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Gonorrhoea"
+        },
+        {
+          "id": "B",
+          "textHtml": "Syphilis"
+        },
+        {
+          "id": "C",
+          "textHtml": "Chlamydiasis"
+        },
+        {
+          "id": "D",
+          "textHtml": "Genital herpes"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>NCERT: except for hepatitis-B, genital herpes and HIV infections, the other STIs (such as gonorrhoea, syphilis, chlamydiasis, genital warts and trichomoniasis) are completely curable if detected early and treated properly.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-34",
+      "section": "ZOO",
+      "number": 34,
+      "type": "MCQ",
+      "topic": "Evolution",
+      "subtopic": "Evidences of evolution - analogous organs",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following is an example of analogous structures, resulting from convergent evolution?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Forelimbs of whale and bat"
+        },
+        {
+          "id": "B",
+          "textHtml": "Thorn of <em>Bougainvillea</em> and tendril of <em>Cucurbita</em>"
+        },
+        {
+          "id": "C",
+          "textHtml": "Eye of octopus and eye of mammals"
+        },
+        {
+          "id": "D",
+          "textHtml": "Hearts of different vertebrates"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Analogous organs perform similar functions but are not anatomically similar or of common origin; NCERT gives the eye of octopus and of mammals as an example (others: wings of butterfly and birds, flippers of penguins and dolphins). Forelimbs of whale and bat, thorns and tendrils of <em>Bougainvillea</em> and <em>Cucurbita</em>, and vertebrate hearts are homologous organs (divergent evolution).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-35",
+      "section": "ZOO",
+      "number": 35,
+      "type": "MCQ",
+      "topic": "Evolution",
+      "subtopic": "Hardy-Weinberg principle",
+      "difficulty": "hard",
+      "stemHtml": "<p>In a randomly mating population of 1000 individuals that is in Hardy–Weinberg equilibrium, 160 individuals show a recessive phenotype controlled by a single autosomal gene with two alleles. The expected number of heterozygous individuals in this population is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "480"
+        },
+        {
+          "id": "B",
+          "textHtml": "320"
+        },
+        {
+          "id": "C",
+          "textHtml": "360"
+        },
+        {
+          "id": "D",
+          "textHtml": "160"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Using p<sup>2</sup> + 2pq + q<sup>2</sup> = 1: frequency of homozygous recessives q<sup>2</sup> = 160/1000 = 0.16, so q = 0.4 and p = 1 − 0.4 = 0.6. Frequency of heterozygotes = 2pq = 2 × 0.6 × 0.4 = 0.48. Expected heterozygotes = 0.48 × 1000 = <strong>480</strong>. (360 is the number of homozygous dominants, p<sup>2</sup> × 1000.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-36",
+      "section": "ZOO",
+      "number": 36,
+      "type": "MCQ",
+      "topic": "Evolution",
+      "subtopic": "Origin and evolution of man",
+      "difficulty": "medium",
+      "stemHtml": "<p>Read the following statements about human evolution:</p><p><strong>I.</strong> <em>Ramapithecus</em> was more man-like while <em>Dryopithecus</em> was more ape-like.<br><strong>II.</strong> <em>Homo habilis</em> had a brain capacity of 650–800 cc and probably ate meat.<br><strong>III.</strong> <em>Homo erectus</em> had a large brain of around 900 cc.<br><strong>IV.</strong> Neanderthal man used hides to protect the body and buried the dead.</p><p>Choose the correct option:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II and III only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, II, III and IV"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, III and IV only"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>I – correct</strong> (NCERT, about 15 mya). <strong>II – incorrect:</strong> <em>Homo habilis</em> had a brain capacity of 650–800 cc but probably did <em>not</em> eat meat; <em>Homo erectus</em> probably ate meat. <strong>III – correct:</strong> <em>Homo erectus</em> (about 1.5 mya) had a brain of around 900 cc. <strong>IV – correct:</strong> Neanderthal man (brain about 1400 cc) used hides to protect the body and buried the dead.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-37",
+      "section": "ZOO",
+      "number": 37,
+      "type": "MCQ",
+      "topic": "Human Health and Disease",
+      "subtopic": "Common diseases in humans - bacterial diseases",
+      "difficulty": "easy",
+      "stemHtml": "<p><em>Streptococcus pneumoniae</em> and <em>Haemophilus influenzae</em> are responsible for which human disease?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Typhoid"
+        },
+        {
+          "id": "B",
+          "textHtml": "Pneumonia"
+        },
+        {
+          "id": "C",
+          "textHtml": "Common cold"
+        },
+        {
+          "id": "D",
+          "textHtml": "Amoebiasis"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>NCERT: <em>Streptococcus pneumoniae</em> and <em>Haemophilus influenzae</em> cause pneumonia, which infects the alveoli of the lungs. Typhoid is caused by <em>Salmonella typhi</em>, common cold by rhino viruses and amoebiasis by <em>Entamoeba histolytica</em>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-38",
+      "section": "ZOO",
+      "number": 38,
+      "type": "MCQ",
+      "topic": "Human Health and Disease",
+      "subtopic": "Malaria - life cycle of Plasmodium",
+      "difficulty": "medium",
+      "stemHtml": "<p>Read the following statements about malaria:</p><p><strong>I.</strong> <em>Plasmodium</em> enters the human body as sporozoites through the bite of an infected female <em>Anopheles</em> mosquito.<br><strong>II.</strong> The parasites initially multiply within red blood cells and then attack liver cells.<br><strong>III.</strong> Rupture of RBCs releases haemozoin, which is responsible for the chill and high fever recurring every three to four days.<br><strong>IV.</strong> Fertilisation and development of the parasite take place in the mosquito's stomach.</p><p>Choose the correct option:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I, III and IV only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>I – correct:</strong> sporozoites (infectious form) enter through the bite of an infected female <em>Anopheles</em>.<br><strong>II – incorrect:</strong> the parasites first multiply asexually in <em>liver cells</em> and then attack RBCs.<br><strong>III – correct:</strong> haemozoin released on RBC rupture causes recurring chill and high fever every 3–4 days.<br><strong>IV – correct:</strong> gametocytes taken up by the mosquito fuse; fertilisation and development occur in the mosquito's stomach, and sporozoites are stored in its salivary glands.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-39",
+      "section": "ZOO",
+      "number": 39,
+      "type": "MCQ",
+      "topic": "Human Health and Disease",
+      "subtopic": "Immunity - innate immunity barriers",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I (barrier of innate immunity) with List II (example):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>a. Physical barrier</td><td>i. Interferons secreted by virus-infected cells</td></tr><tr><td>b. Physiological barrier</td><td>ii. Acid in the stomach</td></tr><tr><td>c. Cellular barrier</td><td>iii. Mucus coating of the epithelium lining the respiratory tract</td></tr><tr><td>d. Cytokine barrier</td><td>iv. Natural killer lymphocytes</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iii, b-iv, c-ii, d-i"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-ii, b-iii, c-iv, d-i"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-iii, b-ii, c-iv, d-i"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-iv, b-ii, c-i, d-iii"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>NCERT lists four types of innate barriers: physical – skin and mucus coating of epithelium of respiratory, gastrointestinal and urogenital tracts (a-iii); physiological – acid in stomach, saliva in mouth, tears (b-ii); cellular – PMNL-neutrophils, monocytes, natural killer lymphocytes and macrophages (c-iv); cytokine – interferons secreted by virus-infected cells that protect non-infected cells (d-i).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-40",
+      "section": "ZOO",
+      "number": 40,
+      "type": "MCQ",
+      "topic": "Human Health and Disease",
+      "subtopic": "AIDS, cancer and drugs",
+      "difficulty": "hard",
+      "stemHtml": "<p>How many of the following statements are correct?</p><p><strong>I.</strong> After entering the human body, HIV enters macrophages, where its RNA genome replicates to form viral DNA with the help of reverse transcriptase.<br><strong>II.</strong> In a person infected with HIV, the number of helper T-lymphocytes progressively decreases.<br><strong>III.</strong> Cancer patients are given biological response modifiers such as &alpha;-interferon, which activate their immune system and help in destroying the tumour.<br><strong>IV.</strong> Cocaine interferes with the transport of the neurotransmitter dopamine.<br><strong>V.</strong> Morphine is extracted from the latex of <em>Cannabis sativa</em>.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "One"
+        },
+        {
+          "id": "B",
+          "textHtml": "Two"
+        },
+        {
+          "id": "C",
+          "textHtml": "Three"
+        },
+        {
+          "id": "D",
+          "textHtml": "Four"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>I – correct:</strong> macrophages act like an HIV factory; reverse transcriptase makes viral DNA from viral RNA.<br><strong>II – correct:</strong> HIV then enters helper T-lymphocytes (T<sub>H</sub>) and their number progressively falls, causing immunodeficiency.<br><strong>III – correct:</strong> NCERT mentions &alpha;-interferon as a biological response modifier used in cancer therapy.<br><strong>IV – correct:</strong> cocaine (from <em>Erythroxylum coca</em>) interferes with dopamine transport and has a potent stimulating action.<br><strong>V – incorrect:</strong> opioids such as morphine come from the latex of the poppy plant <em>Papaver somniferum</em>; <em>Cannabis sativa</em> is the source of cannabinoids.</p><p>Four statements are correct.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-41",
+      "section": "ZOO",
+      "number": 41,
+      "type": "MCQ",
+      "topic": "Biotechnology: Principles and Processes",
+      "subtopic": "Restriction enzymes - palindromic sequences",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which one of the following double-stranded DNA sequences (only the 5′→3′ strand is shown) is a palindrome of the kind recognised by restriction endonucleases?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5′-GAATTC-3′"
+        },
+        {
+          "id": "B",
+          "textHtml": "5′-GATCAG-3′"
+        },
+        {
+          "id": "C",
+          "textHtml": "5′-AAGGTT-3′"
+        },
+        {
+          "id": "D",
+          "textHtml": "5′-CTGCAA-3′"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>A palindromic sequence in DNA reads the same on the two strands when both are read in the same orientation (5′→3′), i.e., the sequence equals its reverse complement. For 5′-GAATTC-3′ the complementary strand read 5′→3′ is also GAATTC – this is the EcoRI recognition site given in NCERT. The reverse complements of the others are CTGATC, AACCTT and TTGCAG respectively, which differ from the original sequence.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-42",
+      "section": "ZOO",
+      "number": 42,
+      "type": "MCQ",
+      "topic": "Biotechnology: Principles and Processes",
+      "subtopic": "Cloning vectors - pBR322 and insertional inactivation",
+      "difficulty": "medium",
+      "stemHtml": "<p>A foreign gene is ligated at the <em>Bam</em>H I site of the tetracycline resistance gene of the vector pBR322, and the recombinant plasmid is used to transform <em>E. coli</em>. The transformed cells carrying the <strong>recombinant</strong> plasmid will:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "grow on medium containing ampicillin as well as on medium containing tetracycline"
+        },
+        {
+          "id": "B",
+          "textHtml": "grow on medium containing tetracycline but not on medium containing ampicillin"
+        },
+        {
+          "id": "C",
+          "textHtml": "grow on neither medium"
+        },
+        {
+          "id": "D",
+          "textHtml": "grow on medium containing ampicillin but not on medium containing tetracycline"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Insertion of foreign DNA into the <em>Bam</em>H I site inactivates the tetracycline resistance gene (<em>tet</em><sup>R</sup>), but the ampicillin resistance gene (<em>amp</em><sup>R</sup>) remains intact. NCERT: recombinants lose tetracycline resistance but can still be selected on ampicillin-containing medium, so they grow on ampicillin and not on tetracycline. Non-recombinant transformants grow on both.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-43",
+      "section": "ZOO",
+      "number": 43,
+      "type": "MCQ",
+      "topic": "Biotechnology: Principles and Processes",
+      "subtopic": "Tools and processes of recombinant DNA technology",
+      "difficulty": "medium",
+      "stemHtml": "<p>Read the following statements:</p><p><strong>I.</strong> During agarose gel electrophoresis, DNA fragments move towards the anode.<br><strong>II.</strong> Separated DNA fragments can be visualised after staining with ethidium bromide followed by exposure to UV radiation, as bright orange coloured bands.<br><strong>III.</strong> Selectable markers help in selectively permitting the growth of non-transformants.<br><strong>IV.</strong> In agarose gel electrophoresis, smaller DNA fragments move farther.</p><p>Choose the correct option:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and III only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I, II and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>I – correct:</strong> DNA is negatively charged and moves towards the anode (positive electrode).<br><strong>II – correct:</strong> pure DNA cannot be seen in visible light; after ethidium bromide staining and UV exposure it appears as bright orange bands.<br><strong>III – incorrect:</strong> selectable markers help in identifying and <em>eliminating non-transformants</em> and selectively permitting the growth of transformants.<br><strong>IV – correct:</strong> fragments separate according to size by the sieving effect of the agarose gel, so smaller fragments move farther.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-44",
+      "section": "ZOO",
+      "number": 44,
+      "type": "MCQ",
+      "topic": "Biotechnology and its Applications",
+      "subtopic": "Bt cotton - cry genes",
+      "difficulty": "medium",
+      "stemHtml": "<p>The <em>cry</em> gene whose protein product controls corn borer is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "<em>cryIAc</em>"
+        },
+        {
+          "id": "B",
+          "textHtml": "<em>cryIIAb</em>"
+        },
+        {
+          "id": "C",
+          "textHtml": "<em>cryIAb</em>"
+        },
+        {
+          "id": "D",
+          "textHtml": "both <em>cryIAc</em> and <em>cryIIAb</em>"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>NCERT: the toxin is coded by genes named <em>cry</em>; the proteins encoded by the genes <em>cryIAc</em> and <em>cryIIAb</em> control the cotton bollworms, whereas that of <em>cryIAb</em> controls corn borer.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "ZOO-45",
+      "section": "ZOO",
+      "number": 45,
+      "type": "MCQ",
+      "topic": "Biotechnology and its Applications",
+      "subtopic": "Applications in medicine and agriculture",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which one of the following statements is <strong>incorrect</strong>?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The first clinical gene therapy was given in 1990 to a 4-year-old girl with adenosine deaminase (ADA) deficiency."
+        },
+        {
+          "id": "B",
+          "textHtml": "In RNA interference used against <em>Meloidogyne incognita</em>, the introduced DNA produces both sense and anti-sense RNA, which form dsRNA that silences a specific mRNA of the nematode."
+        },
+        {
+          "id": "C",
+          "textHtml": "Bt toxin protein exists as an inactive protoxin that is converted to an active form by the alkaline pH of the insect gut."
+        },
+        {
+          "id": "D",
+          "textHtml": "Mature human insulin retains the C-peptide that joins its A and B chains."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>NCERT: insulin is synthesised as a pro-hormone (pro-insulin) containing an extra stretch called the C-peptide; this C-peptide is <strong>not present</strong> in mature insulin and is removed during maturation. Eli Lilly (1983) produced the A and B chains separately in <em>E. coli</em> and combined them by disulphide bonds. Statements A, B and C are correct as given in NCERT.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    }
+  ]
+}

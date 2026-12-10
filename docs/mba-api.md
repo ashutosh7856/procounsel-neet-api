@@ -19,6 +19,9 @@ file first, then the code. Base path: `/api/v1/mba`. JSON, camelCase.
 - **Auth:** endpoints marked 🔒 need `Authorization: Bearer <jwtToken>` (Java login JWT) and
   role `mbaStudent`. Public endpoints need nothing. 🛡 admin endpoints (Admin repo) need the
   Admin panel's login JWT (see "Admin content review").
+- **Free JEE Main / NEET mocks:** `GET /tests` and the `/attempts` endpoints (create, get, save, submit,
+  result, `/me/attempts`) also accept role `user` (any logged-in student), for the exams in
+  `api/mba/deps.py` `OPEN_EXAM_IDS` (`jee-main`, `neet-ug`) only; any other exam or a drill is 403.
 - **Errors:** `{ "detail": string }` with 400/401/403/404/409/422/429/503 (429 = AI tutor daily quota).
 
 ## Collections (Firestore, all new, all `mba*`)

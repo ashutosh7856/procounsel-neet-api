@@ -1,0 +1,72 @@
+{
+  "id": "jee-main",
+  "name": "JEE Main (Paper 1: B.E./B.Tech.)",
+  "conductingBody": "National Testing Agency (NTA)",
+  "officialUrl": "https://jeemain.nta.nic.in/",
+  "adaptive": false,
+  "versions": [
+    {
+      "year": 2026,
+      "sections": [
+        {
+          "id": "PHY",
+          "name": "Physics",
+          "questionCount": 25,
+          "durationMinutes": null,
+          "practiceMinutes": 60
+        },
+        {
+          "id": "CHEM",
+          "name": "Chemistry",
+          "questionCount": 25,
+          "durationMinutes": null,
+          "practiceMinutes": 60
+        },
+        {
+          "id": "MATH",
+          "name": "Mathematics",
+          "questionCount": 25,
+          "durationMinutes": null,
+          "practiceMinutes": 60
+        }
+      ],
+      "timerBlocks": [
+        {
+          "id": "PAPER",
+          "name": "Paper 1",
+          "sectionIds": [
+            "PHY",
+            "CHEM",
+            "MATH"
+          ],
+          "durationMinutes": 180
+        }
+      ],
+      "marking": [
+        {
+          "type": "MCQ",
+          "correct": 4,
+          "incorrect": -1,
+          "unanswered": 0
+        },
+        {
+          "type": "TITA",
+          "correct": 4,
+          "incorrect": -1,
+          "unanswered": 0
+        }
+      ],
+      "totalDurationMinutes": 180,
+      "sectionOrderLocked": false,
+      "scoring": "official",
+      "scoringNote": "75 compulsory questions in 3 hours: 25 each in Physics, Chemistry and Mathematics (20 multiple choice and 5 numerical answers per subject). +4 for a correct answer and -1 for a wrong one, for numerical answers too; 0 if you leave it. You can move freely between subjects. Subject tests (one subject, 60 minutes) are ProCounsel practice timing, not an official format.",
+      "source": {
+        "kind": "official",
+        "title": "JEE (Main) Information Bulletin",
+        "url": "https://jeemain.nta.nic.in/",
+        "year": 2026,
+        "retrievedAt": "2026-12-10"
+      }
+    }
+  ]
+}

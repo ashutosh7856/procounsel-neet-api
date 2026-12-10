@@ -1,0 +1,1580 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "CHEM-01",
+      "section": "CHEM",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Some Basic Concepts of Chemistry",
+      "subtopic": "Mole concept",
+      "difficulty": "easy",
+      "stemHtml": "<p>The number of oxygen atoms present in 4.4 g of CO<sub>2</sub> is (N<sub>A</sub> = 6.022 × 10<sup>23</sup> mol<sup>−1</sup>)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "6.022 × 10<sup>22</sup>"
+        },
+        {
+          "id": "B",
+          "textHtml": "1.204 × 10<sup>23</sup>"
+        },
+        {
+          "id": "C",
+          "textHtml": "2.408 × 10<sup>23</sup>"
+        },
+        {
+          "id": "D",
+          "textHtml": "3.011 × 10<sup>22</sup>"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Step 1: Molar mass of CO<sub>2</sub> = 44 g mol<sup>−1</sup>, so moles of CO<sub>2</sub> = 4.4/44 = 0.1 mol.</p><p>Step 2: Each CO<sub>2</sub> molecule has 2 O atoms, so moles of O atoms = 0.2 mol.</p><p>Step 3: Number of O atoms = 0.2 × 6.022 × 10<sup>23</sup> = 1.204 × 10<sup>23</sup>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-02",
+      "section": "CHEM",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Some Basic Concepts of Chemistry",
+      "subtopic": "Limiting reagent",
+      "difficulty": "medium",
+      "stemHtml": "<p>10 g of H<sub>2</sub> is allowed to react with 64 g of O<sub>2</sub> to form water: 2H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2H<sub>2</sub>O(l). The mass of water formed is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "90 g"
+        },
+        {
+          "id": "B",
+          "textHtml": "36 g"
+        },
+        {
+          "id": "C",
+          "textHtml": "72 g"
+        },
+        {
+          "id": "D",
+          "textHtml": "74 g"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Step 1: Moles of H<sub>2</sub> = 10/2 = 5 mol; moles of O<sub>2</sub> = 64/32 = 2 mol.</p><p>Step 2: 5 mol H<sub>2</sub> would need 2.5 mol O<sub>2</sub>, but only 2 mol is available, so O<sub>2</sub> is the limiting reagent.</p><p>Step 3: 2 mol O<sub>2</sub> gives 4 mol H<sub>2</sub>O = 4 × 18 = 72 g (1 mol H<sub>2</sub> remains unreacted).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-03",
+      "section": "CHEM",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Structure of Atom",
+      "subtopic": "Quantum numbers",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following sets of quantum numbers (n, l, m<sub>l</sub>, m<sub>s</sub>) is NOT permissible for an electron in an atom?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3, 2, −2, +½"
+        },
+        {
+          "id": "B",
+          "textHtml": "4, 0, 0, +½"
+        },
+        {
+          "id": "C",
+          "textHtml": "3, 1, 0, −½"
+        },
+        {
+          "id": "D",
+          "textHtml": "2, 2, 1, −½"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Step 1: For a given n, l can take values 0 to (n − 1); m<sub>l</sub> runs from −l to +l; m<sub>s</sub> = ±½.</p><p>Step 2: In option D, n = 2, so l can only be 0 or 1. l = 2 is not allowed.</p><p>Step 3: All other sets satisfy the rules, so set D is not permissible.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-04",
+      "section": "CHEM",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Structure of Atom",
+      "subtopic": "Hydrogen spectrum",
+      "difficulty": "medium",
+      "stemHtml": "<p>The ratio of the wavelength of the first line of the Lyman series to that of the first line of the Balmer series in the hydrogen spectrum is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\( \\dfrac{5}{27} \\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\( \\dfrac{27}{5} \\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\( \\dfrac{3}{4} \\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\( \\dfrac{4}{9} \\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Step 1: \\( \\dfrac{1}{\\lambda} = R_H\\left(\\dfrac{1}{n_1^2} - \\dfrac{1}{n_2^2}\\right) \\).</p><p>Step 2: Lyman first line (2 → 1): \\( \\dfrac{1}{\\lambda_L} = R_H\\left(1 - \\dfrac{1}{4}\\right) = \\dfrac{3R_H}{4} \\), so \\( \\lambda_L = \\dfrac{4}{3R_H} \\).</p><p>Step 3: Balmer first line (3 → 2): \\( \\dfrac{1}{\\lambda_B} = R_H\\left(\\dfrac{1}{4} - \\dfrac{1}{9}\\right) = \\dfrac{5R_H}{36} \\), so \\( \\lambda_B = \\dfrac{36}{5R_H} \\).</p><p>Step 4: \\( \\dfrac{\\lambda_L}{\\lambda_B} = \\dfrac{4}{3} \\times \\dfrac{5}{36} = \\dfrac{5}{27} \\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-05",
+      "section": "CHEM",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Thermodynamics",
+      "subtopic": "Relation between ΔH and ΔU",
+      "difficulty": "medium",
+      "stemHtml": "<p>For the reaction N<sub>2</sub>(g) + 3H<sub>2</sub>(g) → 2NH<sub>3</sub>(g), ΔH = −92.4 kJ at 298 K. The value of ΔU for this reaction at the same temperature is (R = 8.314 J K<sup>−1</sup> mol<sup>−1</sup>)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "−97.4 kJ"
+        },
+        {
+          "id": "B",
+          "textHtml": "−92.4 kJ"
+        },
+        {
+          "id": "C",
+          "textHtml": "−90.0 kJ"
+        },
+        {
+          "id": "D",
+          "textHtml": "−87.4 kJ"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Step 1: \\( \\Delta H = \\Delta U + \\Delta n_g RT \\), so \\( \\Delta U = \\Delta H - \\Delta n_g RT \\).</p><p>Step 2: Δn<sub>g</sub> = 2 − (1 + 3) = −2.</p><p>Step 3: \\( \\Delta n_g RT = -2 \\times 8.314 \\times 298 = -4955 \\text{ J} \\approx -4.96 \\text{ kJ} \\).</p><p>Step 4: ΔU = −92.4 − (−4.96) = −87.4 kJ.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-06",
+      "section": "CHEM",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Thermodynamics",
+      "subtopic": "Gibbs energy and spontaneity",
+      "difficulty": "easy",
+      "stemHtml": "<p>For a reaction, ΔH = +30 kJ mol<sup>−1</sup> and ΔS = +100 J K<sup>−1</sup> mol<sup>−1</sup>. Assuming ΔH and ΔS do not change with temperature, the reaction is spontaneous</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "above 300 K"
+        },
+        {
+          "id": "B",
+          "textHtml": "below 300 K"
+        },
+        {
+          "id": "C",
+          "textHtml": "at all temperatures"
+        },
+        {
+          "id": "D",
+          "textHtml": "at no temperature"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Step 1: A reaction is spontaneous when ΔG = ΔH − TΔS &lt; 0.</p><p>Step 2: At equilibrium, T = ΔH/ΔS = 30000 J mol<sup>−1</sup> / 100 J K<sup>−1</sup> mol<sup>−1</sup> = 300 K.</p><p>Step 3: Since both ΔH and ΔS are positive, the TΔS term outweighs ΔH only when T &gt; 300 K. So the reaction is spontaneous above 300 K.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-07",
+      "section": "CHEM",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Equilibrium",
+      "subtopic": "pH of mixture of strong acid and strong base",
+      "difficulty": "medium",
+      "stemHtml": "<p>50 mL of 0.2 M HCl is mixed with 50 mL of 0.1 M NaOH. The pH of the resulting solution is (log 2 = 0.30)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1.00"
+        },
+        {
+          "id": "B",
+          "textHtml": "1.30"
+        },
+        {
+          "id": "C",
+          "textHtml": "0.70"
+        },
+        {
+          "id": "D",
+          "textHtml": "2.00"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Step 1: mmol of H<sup>+</sup> = 50 × 0.2 = 10; mmol of OH<sup>−</sup> = 50 × 0.1 = 5.</p><p>Step 2: After neutralisation, excess H<sup>+</sup> = 10 − 5 = 5 mmol in a total volume of 100 mL.</p><p>Step 3: [H<sup>+</sup>] = 5/100 = 0.05 M.</p><p>Step 4: pH = −log(5 × 10<sup>−2</sup>) = 2 − 0.70 = 1.30.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-08",
+      "section": "CHEM",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Equilibrium",
+      "subtopic": "Solubility product",
+      "difficulty": "hard",
+      "stemHtml": "<p>The solubility product of a sparingly soluble hydroxide M(OH)<sub>2</sub> is 4.0 × 10<sup>−12</sup> at 298 K. The pH of its saturated aqueous solution is (log 2 = 0.30)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "10.00"
+        },
+        {
+          "id": "B",
+          "textHtml": "3.70"
+        },
+        {
+          "id": "C",
+          "textHtml": "10.30"
+        },
+        {
+          "id": "D",
+          "textHtml": "9.70"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Step 1: M(OH)<sub>2</sub> ⇌ M<sup>2+</sup> + 2OH<sup>−</sup>; if solubility is s, then \\( K_{sp} = s(2s)^2 = 4s^3 \\).</p><p>Step 2: \\( s^3 = \\dfrac{4.0 \\times 10^{-12}}{4} = 1.0 \\times 10^{-12} \\), so s = 1.0 × 10<sup>−4</sup> M.</p><p>Step 3: [OH<sup>−</sup>] = 2s = 2.0 × 10<sup>−4</sup> M, so pOH = 4 − 0.30 = 3.70.</p><p>Step 4: pH = 14 − 3.70 = 10.30.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-09",
+      "section": "CHEM",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Redox Reactions",
+      "subtopic": "Balancing redox equations (ion-electron method)",
+      "difficulty": "medium",
+      "stemHtml": "<p>In acidic medium, permanganate ion oxidises oxalate ion to carbon dioxide. The number of moles of C<sub>2</sub>O<sub>4</sub><sup>2−</sup> oxidised by one mole of MnO<sub>4</sub><sup>−</sup> is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5"
+        },
+        {
+          "id": "B",
+          "textHtml": "2"
+        },
+        {
+          "id": "C",
+          "textHtml": "0.4"
+        },
+        {
+          "id": "D",
+          "textHtml": "2.5"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Step 1: Reduction half: MnO<sub>4</sub><sup>−</sup> + 8H<sup>+</sup> + 5e<sup>−</sup> → Mn<sup>2+</sup> + 4H<sub>2</sub>O (Mn: +7 → +2, gains 5e<sup>−</sup>).</p><p>Step 2: Oxidation half: C<sub>2</sub>O<sub>4</sub><sup>2−</sup> → 2CO<sub>2</sub> + 2e<sup>−</sup> (each C: +3 → +4).</p><p>Step 3: Equating electrons: 2MnO<sub>4</sub><sup>−</sup> + 5C<sub>2</sub>O<sub>4</sub><sup>2−</sup> + 16H<sup>+</sup> → 2Mn<sup>2+</sup> + 10CO<sub>2</sub> + 8H<sub>2</sub>O.</p><p>Step 4: 1 mol MnO<sub>4</sub><sup>−</sup> oxidises 5/2 = 2.5 mol of oxalate.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-10",
+      "section": "CHEM",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Solutions",
+      "subtopic": "Colligative properties and van't Hoff factor",
+      "difficulty": "medium",
+      "stemHtml": "<p>Assuming complete dissociation of electrolytes, which of the following aqueous solutions has the lowest freezing point?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "0.1 m K<sub>2</sub>SO<sub>4</sub>"
+        },
+        {
+          "id": "B",
+          "textHtml": "0.1 m urea"
+        },
+        {
+          "id": "C",
+          "textHtml": "0.1 m NaCl"
+        },
+        {
+          "id": "D",
+          "textHtml": "0.05 m Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Step 1: ΔT<sub>f</sub> = i K<sub>f</sub> m, so the solution with the largest value of i × m has the lowest freezing point.</p><p>Step 2: Urea: i = 1, i × m = 0.1. NaCl: i = 2, i × m = 0.2.</p><p>Step 3: K<sub>2</sub>SO<sub>4</sub>: i = 3, i × m = 0.3. Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>: i = 5, i × m = 0.25.</p><p>Step 4: 0.1 m K<sub>2</sub>SO<sub>4</sub> has the largest i × m, so it has the lowest freezing point.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-11",
+      "section": "CHEM",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Solutions",
+      "subtopic": "Raoult's law and vapour composition",
+      "difficulty": "medium",
+      "stemHtml": "<p>Liquids A and B form an ideal solution. At a certain temperature, the vapour pressures of pure A and pure B are 450 mm Hg and 700 mm Hg respectively. For a solution in which the mole fraction of A is 0.4, the mole fraction of B in the vapour phase is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "0.70"
+        },
+        {
+          "id": "B",
+          "textHtml": "0.60"
+        },
+        {
+          "id": "C",
+          "textHtml": "0.30"
+        },
+        {
+          "id": "D",
+          "textHtml": "0.42"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Step 1: By Raoult's law, p<sub>A</sub> = 0.4 × 450 = 180 mm Hg and p<sub>B</sub> = 0.6 × 700 = 420 mm Hg.</p><p>Step 2: Total vapour pressure = 180 + 420 = 600 mm Hg.</p><p>Step 3: By Dalton's law, mole fraction of B in vapour, y<sub>B</sub> = p<sub>B</sub>/p<sub>total</sub> = 420/600 = 0.70.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-12",
+      "section": "CHEM",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Electrochemistry",
+      "subtopic": "Nernst equation",
+      "difficulty": "medium",
+      "stemHtml": "<p>The standard emf of the cell Zn(s) | Zn<sup>2+</sup>(aq) || Cu<sup>2+</sup>(aq) | Cu(s) is 1.10 V at 298 K. The emf of the cell Zn | Zn<sup>2+</sup>(0.01 M) || Cu<sup>2+</sup>(1.0 M) | Cu at 298 K is (take 2.303RT/F = 0.059 V)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1.041 V"
+        },
+        {
+          "id": "B",
+          "textHtml": "1.100 V"
+        },
+        {
+          "id": "C",
+          "textHtml": "1.159 V"
+        },
+        {
+          "id": "D",
+          "textHtml": "1.218 V"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Step 1: Cell reaction: Zn + Cu<sup>2+</sup> → Zn<sup>2+</sup> + Cu, with n = 2.</p><p>Step 2: \\( E_{cell} = E^\\circ_{cell} - \\dfrac{0.059}{2}\\log\\dfrac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]} \\).</p><p>Step 3: \\( \\log\\dfrac{0.01}{1.0} = -2 \\), so \\( E_{cell} = 1.10 - 0.0295 \\times (-2) = 1.10 + 0.059 \\).</p><p>Step 4: E<sub>cell</sub> = 1.159 V.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-13",
+      "section": "CHEM",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Electrochemistry",
+      "subtopic": "Kohlrausch law and degree of dissociation",
+      "difficulty": "hard",
+      "stemHtml": "<p>At 298 K, the limiting molar conductivities (in S cm<sup>2</sup> mol<sup>−1</sup>) of HCl, NaCl and CH<sub>3</sub>COONa are 425.9, 126.4 and 91.0 respectively. The molar conductivity of 0.001 M acetic acid at this temperature is 39.05 S cm<sup>2</sup> mol<sup>−1</sup>. The dissociation constant of acetic acid (without approximating 1 − α ≈ 1) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1.11 × 10<sup>−4</sup>"
+        },
+        {
+          "id": "B",
+          "textHtml": "1.11 × 10<sup>−5</sup>"
+        },
+        {
+          "id": "C",
+          "textHtml": "1.11 × 10<sup>−6</sup>"
+        },
+        {
+          "id": "D",
+          "textHtml": "9.0 × 10<sup>−5</sup>"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Step 1: By Kohlrausch's law, Λ°<sub>m</sub>(CH<sub>3</sub>COOH) = Λ°<sub>m</sub>(CH<sub>3</sub>COONa) + Λ°<sub>m</sub>(HCl) − Λ°<sub>m</sub>(NaCl) = 91.0 + 425.9 − 126.4 = 390.5 S cm<sup>2</sup> mol<sup>−1</sup>.</p><p>Step 2: Degree of dissociation α = Λ<sub>m</sub>/Λ°<sub>m</sub> = 39.05/390.5 = 0.10.</p><p>Step 3: \\( K_a = \\dfrac{c\\alpha^2}{1-\\alpha} = \\dfrac{0.001 \\times (0.10)^2}{0.90} = 1.11 \\times 10^{-5} \\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-14",
+      "section": "CHEM",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Chemical Kinetics",
+      "subtopic": "First-order reactions and half-life",
+      "difficulty": "easy",
+      "stemHtml": "<p>The rate constant of a first-order reaction is 0.0693 min<sup>−1</sup>. The time required for the concentration of the reactant to fall to one-eighth of its initial value is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "30 min"
+        },
+        {
+          "id": "B",
+          "textHtml": "10 min"
+        },
+        {
+          "id": "C",
+          "textHtml": "20 min"
+        },
+        {
+          "id": "D",
+          "textHtml": "80 min"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Step 1: For a first-order reaction, t<sub>½</sub> = 0.693/k = 0.693/0.0693 = 10 min.</p><p>Step 2: Falling to 1/8 = (1/2)<sup>3</sup> of the initial value needs 3 half-lives.</p><p>Step 3: Time = 3 × 10 = 30 min.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-15",
+      "section": "CHEM",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Chemical Kinetics",
+      "subtopic": "Arrhenius equation",
+      "difficulty": "hard",
+      "stemHtml": "<p>The rate constant of a reaction doubles when the temperature is raised from 300 K to 310 K. The activation energy of the reaction is approximately (R = 8.314 J K<sup>−1</sup> mol<sup>−1</sup>, log 2 = 0.301)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "53.6 kJ mol<sup>−1</sup>"
+        },
+        {
+          "id": "B",
+          "textHtml": "26.8 kJ mol<sup>−1</sup>"
+        },
+        {
+          "id": "C",
+          "textHtml": "5.36 kJ mol<sup>−1</sup>"
+        },
+        {
+          "id": "D",
+          "textHtml": "107.2 kJ mol<sup>−1</sup>"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Step 1: \\( \\log\\dfrac{k_2}{k_1} = \\dfrac{E_a}{2.303R}\\left(\\dfrac{T_2 - T_1}{T_1 T_2}\\right) \\).</p><p>Step 2: With k<sub>2</sub>/k<sub>1</sub> = 2: \\( 0.301 = \\dfrac{E_a}{2.303 \\times 8.314}\\times\\dfrac{10}{300 \\times 310} \\).</p><p>Step 3: \\( E_a = \\dfrac{0.301 \\times 2.303 \\times 8.314 \\times 93000}{10} \\approx 53\\,600 \\text{ J mol}^{-1} \\).</p><p>Step 4: E<sub>a</sub> ≈ 53.6 kJ mol<sup>−1</sup>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-16",
+      "section": "CHEM",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Classification of Elements and Periodicity in Properties",
+      "subtopic": "Ionisation enthalpy trends",
+      "difficulty": "easy",
+      "stemHtml": "<p>The correct order of first ionisation enthalpy of the elements B, Be, C, N and O is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Be &lt; B &lt; C &lt; N &lt; O"
+        },
+        {
+          "id": "B",
+          "textHtml": "B &lt; Be &lt; C &lt; N &lt; O"
+        },
+        {
+          "id": "C",
+          "textHtml": "B &lt; Be &lt; C &lt; O &lt; N"
+        },
+        {
+          "id": "D",
+          "textHtml": "Be &lt; B &lt; C &lt; O &lt; N"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Step 1: Ionisation enthalpy generally increases across period 2, but there are two exceptions.</p><p>Step 2: B &lt; Be: the 2p electron of B is shielded by the 2s electrons and is easier to remove than a 2s electron of Be.</p><p>Step 3: O &lt; N: N has a stable half-filled 2p<sup>3</sup> configuration; in O, removing one of the paired 2p electrons is easier because of electron–electron repulsion.</p><p>Step 4: Hence the order is B &lt; Be &lt; C &lt; O &lt; N.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-17",
+      "section": "CHEM",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Classification of Elements and Periodicity in Properties",
+      "subtopic": "Electron gain enthalpy and ionic radii",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p>Statement I: The electron gain enthalpy of fluorine is less negative than that of chlorine.</p><p>Statement II: In a series of isoelectronic species, the ionic radius increases as the nuclear charge increases.</p><p>In the light of the above statements, choose the correct answer.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are correct"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Step 1: Statement I is correct. F is very small, so the added electron enters a compact 2p subshell and faces strong repulsion from the electrons already present; hence its electron gain enthalpy is less negative than that of Cl.</p><p>Step 2: Statement II is incorrect. In an isoelectronic series, a larger nuclear charge pulls the same number of electrons more strongly, so the radius decreases (e.g. N<sup>3−</sup> &gt; O<sup>2−</sup> &gt; F<sup>−</sup> &gt; Na<sup>+</sup> &gt; Mg<sup>2+</sup>).</p><p>Step 3: So Statement I is correct but Statement II is incorrect.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-18",
+      "section": "CHEM",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Chemical Bonding and Molecular Structure",
+      "subtopic": "Dipole moment and molecular geometry",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following molecules has zero dipole moment?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "NH<sub>3</sub>"
+        },
+        {
+          "id": "B",
+          "textHtml": "BF<sub>3</sub>"
+        },
+        {
+          "id": "C",
+          "textHtml": "H<sub>2</sub>O"
+        },
+        {
+          "id": "D",
+          "textHtml": "CHCl<sub>3</sub>"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Step 1: BF<sub>3</sub> is trigonal planar; the three equal B–F bond dipoles at 120° cancel, so its net dipole moment is zero.</p><p>Step 2: NH<sub>3</sub> (trigonal pyramidal) and H<sub>2</sub>O (bent) have lone pairs and unsymmetrical shapes, so they have net dipole moments.</p><p>Step 3: CHCl<sub>3</sub> is tetrahedral but has unlike substituents (H and Cl), so the bond dipoles do not cancel.</p><p>Step 4: Hence BF<sub>3</sub> is the answer.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-19",
+      "section": "CHEM",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Chemical Bonding and Molecular Structure",
+      "subtopic": "Molecular orbital theory",
+      "difficulty": "medium",
+      "stemHtml": "<p>According to molecular orbital theory, which of the following species is diamagnetic?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "O<sub>2</sub>"
+        },
+        {
+          "id": "B",
+          "textHtml": "N<sub>2</sub><sup>+</sup>"
+        },
+        {
+          "id": "C",
+          "textHtml": "B<sub>2</sub>"
+        },
+        {
+          "id": "D",
+          "textHtml": "O<sub>2</sub><sup>2−</sup>"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Step 1: O<sub>2</sub> (16 e<sup>−</sup>) has two unpaired electrons in π*2p<sub>x</sub> and π*2p<sub>y</sub>, so it is paramagnetic.</p><p>Step 2: N<sub>2</sub><sup>+</sup> has 13 electrons, an odd number, so it must be paramagnetic.</p><p>Step 3: B<sub>2</sub> (10 e<sup>−</sup>) has one electron each in π2p<sub>x</sub> and π2p<sub>y</sub>, so it is paramagnetic.</p><p>Step 4: O<sub>2</sub><sup>2−</sup> (18 e<sup>−</sup>) has completely filled π* orbitals (π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup>), so all electrons are paired and it is diamagnetic (bond order 1).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-20",
+      "section": "CHEM",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Chemical Bonding and Molecular Structure",
+      "subtopic": "VSEPR theory: shapes of molecules",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I (molecule) with List II (shape):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>(a) SF<sub>4</sub></td><td>(i) Square planar</td></tr><tr><td>(b) ClF<sub>3</sub></td><td>(ii) T-shaped</td></tr><tr><td>(c) BrF<sub>5</sub></td><td>(iii) Square pyramidal</td></tr><tr><td>(d) XeF<sub>4</sub></td><td>(iv) See-saw</td></tr></tbody></table><p>Choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "(a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)"
+        },
+        {
+          "id": "B",
+          "textHtml": "(a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)"
+        },
+        {
+          "id": "C",
+          "textHtml": "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)"
+        },
+        {
+          "id": "D",
+          "textHtml": "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Step 1: SF<sub>4</sub>: 4 bond pairs + 1 lone pair (trigonal bipyramidal arrangement, lone pair equatorial) → see-saw: (a)-(iv).</p><p>Step 2: ClF<sub>3</sub>: 3 bond pairs + 2 lone pairs (both equatorial) → T-shaped: (b)-(ii).</p><p>Step 3: BrF<sub>5</sub>: 5 bond pairs + 1 lone pair (octahedral arrangement) → square pyramidal: (c)-(iii).</p><p>Step 4: XeF<sub>4</sub>: 4 bond pairs + 2 lone pairs (trans in an octahedron) → square planar: (d)-(i).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-21",
+      "section": "CHEM",
+      "number": 21,
+      "type": "MCQ",
+      "topic": "p-Block Elements",
+      "subtopic": "Oxoacids of phosphorus",
+      "difficulty": "easy",
+      "stemHtml": "<p>The basicities of H<sub>3</sub>PO<sub>2</sub>, H<sub>3</sub>PO<sub>3</sub> and H<sub>3</sub>PO<sub>4</sub> respectively are</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3, 3, 3"
+        },
+        {
+          "id": "B",
+          "textHtml": "3, 2, 1"
+        },
+        {
+          "id": "C",
+          "textHtml": "1, 1, 3"
+        },
+        {
+          "id": "D",
+          "textHtml": "1, 2, 3"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Step 1: Only H atoms bonded to oxygen (P–OH) are ionisable; H atoms bonded directly to P (P–H) are not acidic.</p><p>Step 2: H<sub>3</sub>PO<sub>2</sub> has one P–OH and two P–H bonds → monobasic.</p><p>Step 3: H<sub>3</sub>PO<sub>3</sub> has two P–OH and one P–H bond → dibasic. H<sub>3</sub>PO<sub>4</sub> has three P–OH bonds → tribasic.</p><p>Step 4: Basicities are 1, 2, 3.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-22",
+      "section": "CHEM",
+      "number": 22,
+      "type": "MCQ",
+      "topic": "p-Block Elements",
+      "subtopic": "Anomalous behaviour of nitrogen",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p>Assertion (A): Nitrogen does not form pentahalides, whereas phosphorus forms PCl<sub>5</sub>.</p><p>Reason (R): Nitrogen has no d orbitals in its valence shell, so it cannot expand its covalency beyond four.</p><p>In the light of the above statements, choose the correct answer.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both A and R are true but R is NOT the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "textHtml": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "A is false but R is true"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Step 1: Assertion is true: NCl<sub>5</sub> does not exist, while PCl<sub>5</sub> is a well-known compound.</p><p>Step 2: Reason is true: nitrogen's valence shell (n = 2) has only 2s and 2p orbitals, so its maximum covalency is four; phosphorus can use vacant 3d orbitals.</p><p>Step 3: The absence of d orbitals is exactly why nitrogen cannot form NX<sub>5</sub>, so R correctly explains A.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-23",
+      "section": "CHEM",
+      "number": 23,
+      "type": "MCQ",
+      "topic": "p-Block Elements",
+      "subtopic": "Group 17: bond dissociation enthalpy",
+      "difficulty": "medium",
+      "stemHtml": "<p>The correct order of bond dissociation enthalpy of the halogen molecules is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "F<sub>2</sub> &gt; Cl<sub>2</sub> &gt; Br<sub>2</sub> &gt; I<sub>2</sub>"
+        },
+        {
+          "id": "B",
+          "textHtml": "Cl<sub>2</sub> &gt; F<sub>2</sub> &gt; Br<sub>2</sub> &gt; I<sub>2</sub>"
+        },
+        {
+          "id": "C",
+          "textHtml": "Cl<sub>2</sub> &gt; Br<sub>2</sub> &gt; F<sub>2</sub> &gt; I<sub>2</sub>"
+        },
+        {
+          "id": "D",
+          "textHtml": "Br<sub>2</sub> &gt; Cl<sub>2</sub> &gt; F<sub>2</sub> &gt; I<sub>2</sub>"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Step 1: From Cl<sub>2</sub> to I<sub>2</sub>, bond dissociation enthalpy decreases with increasing atomic size: Cl<sub>2</sub> &gt; Br<sub>2</sub> &gt; I<sub>2</sub>.</p><p>Step 2: F<sub>2</sub> is anomalous: its very short F–F bond brings the lone pairs on the two F atoms close together, and the large repulsion weakens the bond.</p><p>Step 3: Approximate values (kJ mol<sup>−1</sup>): Cl<sub>2</sub> 243, Br<sub>2</sub> 193, F<sub>2</sub> 159, I<sub>2</sub> 151.</p><p>Step 4: Order: Cl<sub>2</sub> &gt; Br<sub>2</sub> &gt; F<sub>2</sub> &gt; I<sub>2</sub>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-24",
+      "section": "CHEM",
+      "number": 24,
+      "type": "MCQ",
+      "topic": "The d- and f-Block Elements",
+      "subtopic": "Oxidation states of 3d series",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which element of the first transition (3d) series shows the largest number of oxidation states?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Manganese"
+        },
+        {
+          "id": "B",
+          "textHtml": "Iron"
+        },
+        {
+          "id": "C",
+          "textHtml": "Chromium"
+        },
+        {
+          "id": "D",
+          "textHtml": "Copper"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Step 1: The number of oxidation states depends on how many 4s and 3d electrons can take part in bonding.</p><p>Step 2: Mn (3d<sup>5</sup>4s<sup>2</sup>) can use all seven of these electrons and shows every oxidation state from +2 to +7 (as in MnO<sub>4</sub><sup>−</sup>).</p><p>Step 3: Elements towards either end of the series have fewer electrons to lose or fewer vacant d orbitals, so they show fewer oxidation states. Hence manganese.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-25",
+      "section": "CHEM",
+      "number": 25,
+      "type": "MCQ",
+      "topic": "The d- and f-Block Elements",
+      "subtopic": "Spin-only magnetic moment",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following aqueous ions has a spin-only magnetic moment of 3.87 BM? (Atomic numbers: Ti = 22, Cr = 24, Mn = 25, Fe = 26)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Ti<sup>3+</sup>"
+        },
+        {
+          "id": "B",
+          "textHtml": "Mn<sup>2+</sup>"
+        },
+        {
+          "id": "C",
+          "textHtml": "Fe<sup>2+</sup>"
+        },
+        {
+          "id": "D",
+          "textHtml": "Cr<sup>3+</sup>"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Step 1: Spin-only moment \\( \\mu = \\sqrt{n(n+2)} \\) BM; 3.87 BM = \\( \\sqrt{15} \\), which corresponds to n = 3 unpaired electrons.</p><p>Step 2: Ti<sup>3+</sup> is 3d<sup>1</sup> (n = 1, 1.73 BM); Mn<sup>2+</sup> is 3d<sup>5</sup> (n = 5, 5.92 BM); Fe<sup>2+</sup> is 3d<sup>6</sup> (n = 4, 4.90 BM).</p><p>Step 3: Cr<sup>3+</sup> is 3d<sup>3</sup> with three unpaired electrons, giving 3.87 BM.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-26",
+      "section": "CHEM",
+      "number": 26,
+      "type": "MCQ",
+      "topic": "The d- and f-Block Elements",
+      "subtopic": "Chromate–dichromate interconversion",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p>Statement I: When an alkali is added to an orange solution of potassium dichromate, the solution turns yellow.</p><p>Statement II: The oxidation state of chromium is +6 in both the dichromate and the chromate ion.</p><p>In the light of the above statements, choose the correct answer.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are correct"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Step 1: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> (orange) + 2OH<sup>−</sup> → 2CrO<sub>4</sub><sup>2−</sup> (yellow) + H<sub>2</sub>O, so raising the pH turns the solution yellow. Statement I is correct.</p><p>Step 2: In Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>: 2x − 14 = −2 gives x = +6. In CrO<sub>4</sub><sup>2−</sup>: x − 8 = −2 gives x = +6. Statement II is correct.</p><p>Step 3: The interconversion depends only on pH and is not a redox change. Both statements are correct.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-27",
+      "section": "CHEM",
+      "number": 27,
+      "type": "MCQ",
+      "topic": "Coordination Compounds",
+      "subtopic": "IUPAC nomenclature of complexes",
+      "difficulty": "easy",
+      "stemHtml": "<p>The IUPAC name of [Co(NH<sub>3</sub>)<sub>5</sub>Cl]Cl<sub>2</sub> is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Pentaamminechloridocobalt(II) chloride"
+        },
+        {
+          "id": "B",
+          "textHtml": "Pentaamminechloridocobalt(III) chloride"
+        },
+        {
+          "id": "C",
+          "textHtml": "Chloridopentaamminecobalt(III) chloride"
+        },
+        {
+          "id": "D",
+          "textHtml": "Pentaamminechloridocobaltate(III) chloride"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Step 1: Ligands are named in alphabetical order: ammine (a) before chlorido (c), giving pentaamminechlorido.</p><p>Step 2: Oxidation state of Co: x + 5(0) + (−1) = +2 (charge on the complex cation), so x = +3.</p><p>Step 3: The complex is a cation, so the metal name stays 'cobalt' (not 'cobaltate').</p><p>Step 4: Name: pentaamminechloridocobalt(III) chloride.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-28",
+      "section": "CHEM",
+      "number": 28,
+      "type": "MCQ",
+      "topic": "Coordination Compounds",
+      "subtopic": "Crystal field theory and magnetic behaviour",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following complexes is paramagnetic?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "[Fe(CN)<sub>6</sub>]<sup>4−</sup>"
+        },
+        {
+          "id": "B",
+          "textHtml": "[Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup>"
+        },
+        {
+          "id": "C",
+          "textHtml": "[Fe(CN)<sub>6</sub>]<sup>3−</sup>"
+        },
+        {
+          "id": "D",
+          "textHtml": "[Ni(CO)<sub>4</sub>]"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Step 1: [Fe(CN)<sub>6</sub>]<sup>4−</sup>: Fe<sup>2+</sup> is d<sup>6</sup>; CN<sup>−</sup> is a strong-field ligand, giving t<sub>2g</sub><sup>6</sup> with no unpaired electrons (diamagnetic).</p><p>Step 2: [Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup>: Co<sup>3+</sup> is d<sup>6</sup>, low spin t<sub>2g</sub><sup>6</sup> (diamagnetic).</p><p>Step 3: [Ni(CO)<sub>4</sub>]: Ni(0) is d<sup>10</sup>, so all electrons are paired (diamagnetic).</p><p>Step 4: [Fe(CN)<sub>6</sub>]<sup>3−</sup>: Fe<sup>3+</sup> is d<sup>5</sup>, low spin t<sub>2g</sub><sup>5</sup> with one unpaired electron, so it is paramagnetic.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-29",
+      "section": "CHEM",
+      "number": 29,
+      "type": "MCQ",
+      "topic": "Coordination Compounds",
+      "subtopic": "Isomerism in coordination compounds",
+      "difficulty": "hard",
+      "stemHtml": "<p>The total number of stereoisomers possible for the complex ion [Co(en)<sub>2</sub>Cl<sub>2</sub>]<sup>+</sup> (en = ethane-1,2-diamine) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "2"
+        },
+        {
+          "id": "B",
+          "textHtml": "4"
+        },
+        {
+          "id": "C",
+          "textHtml": "1"
+        },
+        {
+          "id": "D",
+          "textHtml": "3"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Step 1: The octahedral complex [M(AA)<sub>2</sub>B<sub>2</sub>] shows geometrical isomerism: cis and trans forms.</p><p>Step 2: The trans isomer has a mirror plane and is optically inactive (1 isomer).</p><p>Step 3: The cis isomer has no plane of symmetry and exists as a pair of non-superimposable mirror images (2 enantiomers).</p><p>Step 4: Total stereoisomers = 1 + 2 = 3.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-30",
+      "section": "CHEM",
+      "number": 30,
+      "type": "MCQ",
+      "topic": "Principles Related to Practical Chemistry",
+      "subtopic": "Qualitative analysis of cations",
+      "difficulty": "medium",
+      "stemHtml": "<p>An aqueous solution of a salt gives a white precipitate with dilute HCl. The precipitate dissolves when the mixture is boiled with water, and the hot solution gives a yellow precipitate with potassium iodide solution. The cation present in the salt is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Ag<sup>+</sup>"
+        },
+        {
+          "id": "B",
+          "textHtml": "Hg<sub>2</sub><sup>2+</sup>"
+        },
+        {
+          "id": "C",
+          "textHtml": "Pb<sup>2+</sup>"
+        },
+        {
+          "id": "D",
+          "textHtml": "Ba<sup>2+</sup>"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Step 1: A white precipitate with dilute HCl indicates a group I cation (Pb<sup>2+</sup>, Ag<sup>+</sup> or Hg<sub>2</sub><sup>2+</sup>); Ba<sup>2+</sup> does not precipitate with HCl.</p><p>Step 2: Of the group I chlorides, only PbCl<sub>2</sub> is soluble in hot water; AgCl and Hg<sub>2</sub>Cl<sub>2</sub> are not.</p><p>Step 3: Pb<sup>2+</sup> + 2I<sup>−</sup> → PbI<sub>2</sub> (yellow precipitate), confirming lead.</p><p>Step 4: The cation is Pb<sup>2+</sup>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-31",
+      "section": "CHEM",
+      "number": 31,
+      "type": "MCQ",
+      "topic": "Organic Chemistry: Some Basic Principles and Techniques",
+      "subtopic": "Stability of carbocations",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following carbocations is the most stable?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "CH<sub>3</sub><sup>+</sup>"
+        },
+        {
+          "id": "B",
+          "textHtml": "CH<sub>3</sub>CH<sub>2</sub><sup>+</sup>"
+        },
+        {
+          "id": "C",
+          "textHtml": "(CH<sub>3</sub>)<sub>2</sub>CH<sup>+</sup>"
+        },
+        {
+          "id": "D",
+          "textHtml": "(CH<sub>3</sub>)<sub>3</sub>C<sup>+</sup>"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Step 1: Alkyl groups stabilise a carbocation by the +I effect and by hyperconjugation.</p><p>Step 2: The more alkyl groups attached to the positive carbon, the greater the stabilisation: 3° &gt; 2° &gt; 1° &gt; methyl.</p><p>Step 3: (CH<sub>3</sub>)<sub>3</sub>C<sup>+</sup> is tertiary with nine α-hydrogens for hyperconjugation, so it is the most stable.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-32",
+      "section": "CHEM",
+      "number": 32,
+      "type": "MCQ",
+      "topic": "Organic Chemistry: Some Basic Principles and Techniques",
+      "subtopic": "IUPAC nomenclature",
+      "difficulty": "easy",
+      "stemHtml": "<p>The IUPAC name of CH<sub>3</sub>–CH(CH<sub>3</sub>)–CH<sub>2</sub>–CH(OH)–CH<sub>3</sub> is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "4-Methylpentan-2-ol"
+        },
+        {
+          "id": "B",
+          "textHtml": "2-Methylpentan-4-ol"
+        },
+        {
+          "id": "C",
+          "textHtml": "4-Methylpentan-1-ol"
+        },
+        {
+          "id": "D",
+          "textHtml": "1,3-Dimethylbutan-1-ol"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Step 1: The longest chain containing the C bearing –OH has five carbons: pentanol.</p><p>Step 2: Number from the end that gives the –OH (principal functional group) the lowest locant: –OH at C-2.</p><p>Step 3: The methyl group is then at C-4.</p><p>Step 4: Name: 4-methylpentan-2-ol. (2-Methylpentan-4-ol uses the wrong numbering direction.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-33",
+      "section": "CHEM",
+      "number": 33,
+      "type": "MCQ",
+      "topic": "Organic Chemistry: Some Basic Principles and Techniques",
+      "subtopic": "Lassaigne's test",
+      "difficulty": "medium",
+      "stemHtml": "<p>In Lassaigne's test, when an organic compound contains both nitrogen and sulphur, the sodium fusion extract gives a blood-red colour with iron(III) chloride. The species responsible for this colour is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Fe<sub>4</sub>[Fe(CN)<sub>6</sub>]<sub>3</sub>"
+        },
+        {
+          "id": "B",
+          "textHtml": "[Fe(SCN)]<sup>2+</sup>"
+        },
+        {
+          "id": "C",
+          "textHtml": "[Fe(CN)<sub>5</sub>NOS]<sup>4−</sup>"
+        },
+        {
+          "id": "D",
+          "textHtml": "PbS"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Step 1: When both N and S are present, fusion with sodium forms sodium thiocyanate, NaSCN.</p><p>Step 2: SCN<sup>−</sup> reacts with Fe<sup>3+</sup>: Fe<sup>3+</sup> + SCN<sup>−</sup> → [Fe(SCN)]<sup>2+</sup>, which is blood red.</p><p>Step 3: Prussian blue (Fe<sub>4</sub>[Fe(CN)<sub>6</sub>]<sub>3</sub>) indicates N alone; violet [Fe(CN)<sub>5</sub>NOS]<sup>4−</sup> (with sodium nitroprusside) and black PbS indicate S.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-34",
+      "section": "CHEM",
+      "number": 34,
+      "type": "MCQ",
+      "topic": "Hydrocarbons",
+      "subtopic": "Ozonolysis of alkenes",
+      "difficulty": "medium",
+      "stemHtml": "<p>Ozonolysis of 2-methylbut-2-ene followed by treatment with zinc and water gives</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Propanone and ethanal"
+        },
+        {
+          "id": "B",
+          "textHtml": "Butanone and methanal"
+        },
+        {
+          "id": "C",
+          "textHtml": "Propanal and ethanal"
+        },
+        {
+          "id": "D",
+          "textHtml": "Propanone only"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Step 1: Structure of 2-methylbut-2-ene: (CH<sub>3</sub>)<sub>2</sub>C=CH–CH<sub>3</sub>.</p><p>Step 2: Ozonolysis (O<sub>3</sub>, then Zn/H<sub>2</sub>O) cleaves the C=C bond and puts a C=O on each carbon.</p><p>Step 3: (CH<sub>3</sub>)<sub>2</sub>C= becomes (CH<sub>3</sub>)<sub>2</sub>C=O (propanone); =CH–CH<sub>3</sub> becomes CH<sub>3</sub>CHO (ethanal).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-35",
+      "section": "CHEM",
+      "number": 35,
+      "type": "MCQ",
+      "topic": "Hydrocarbons",
+      "subtopic": "Free radical halogenation of alkanes",
+      "difficulty": "hard",
+      "stemHtml": "<p>The number of structurally isomeric monochloro products (ignoring stereoisomers) obtained on free radical chlorination of 2-methylbutane is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3"
+        },
+        {
+          "id": "B",
+          "textHtml": "5"
+        },
+        {
+          "id": "C",
+          "textHtml": "4"
+        },
+        {
+          "id": "D",
+          "textHtml": "6"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Step 1: 2-Methylbutane is (CH<sub>3</sub>)<sub>2</sub>CH–CH<sub>2</sub>–CH<sub>3</sub>. Identify the sets of equivalent hydrogens.</p><p>Step 2: The two CH<sub>3</sub> groups on C-2 are equivalent → 1-chloro-2-methylbutane.</p><p>Step 3: The H on C-2 → 2-chloro-2-methylbutane; the H on C-3 → 2-chloro-3-methylbutane.</p><p>Step 4: The terminal CH<sub>3</sub> (C-4) → 1-chloro-3-methylbutane.</p><p>Step 5: Four kinds of hydrogen give 4 structurally isomeric monochlorides.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-36",
+      "section": "CHEM",
+      "number": 36,
+      "type": "MCQ",
+      "topic": "Haloalkanes and Haloarenes",
+      "subtopic": "SN1 reactivity",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following undergoes S<sub>N</sub>1 reaction fastest?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Bromomethane"
+        },
+        {
+          "id": "B",
+          "textHtml": "1-Bromobutane"
+        },
+        {
+          "id": "C",
+          "textHtml": "2-Bromo-2-methylpropane"
+        },
+        {
+          "id": "D",
+          "textHtml": "2-Bromobutane"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Step 1: The rate of an S<sub>N</sub>1 reaction depends on the stability of the carbocation formed in the slow step.</p><p>Step 2: Carbocation stability: 3° &gt; 2° &gt; 1° &gt; methyl.</p><p>Step 3: 2-Bromo-2-methylpropane ionises to the tertiary (CH<sub>3</sub>)<sub>3</sub>C<sup>+</sup>, so it reacts fastest.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-37",
+      "section": "CHEM",
+      "number": 37,
+      "type": "MCQ",
+      "topic": "Haloalkanes and Haloarenes",
+      "subtopic": "Stereochemistry of SN2 and reactivity of haloarenes",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p>Statement I: Hydrolysis of (−)-2-bromooctane with hydroxide ion by the S<sub>N</sub>2 mechanism gives (−)-octan-2-ol with retention of configuration.</p><p>Statement II: Haloarenes are less reactive than haloalkanes towards nucleophilic substitution, partly because the C–X bond in haloarenes acquires partial double bond character due to resonance.</p><p>In the light of the above statements, choose the correct answer.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are correct"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Step 1: In S<sub>N</sub>2, the nucleophile attacks from the side opposite the leaving group, causing inversion of configuration. (−)-2-Bromooctane gives (+)-octan-2-ol, so Statement I is incorrect.</p><p>Step 2: In haloarenes, a lone pair of the halogen is delocalised into the ring, giving the C–X bond partial double bond character, which makes it harder to break. Statement II is correct.</p><p>Step 3: Statement I is incorrect but Statement II is correct.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-38",
+      "section": "CHEM",
+      "number": 38,
+      "type": "MCQ",
+      "topic": "Alcohols, Phenols and Ethers",
+      "subtopic": "Acidity of phenols",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following is the most acidic?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Ethanol"
+        },
+        {
+          "id": "B",
+          "textHtml": "Phenol"
+        },
+        {
+          "id": "C",
+          "textHtml": "Water"
+        },
+        {
+          "id": "D",
+          "textHtml": "4-Nitrophenol"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Step 1: Phenols are more acidic than water and alcohols because the phenoxide ion is stabilised by resonance.</p><p>Step 2: An electron-withdrawing –NO<sub>2</sub> group at the para position further stabilises the phenoxide ion by –R and –I effects.</p><p>Step 3: Order: 4-nitrophenol &gt; phenol &gt; water &gt; ethanol. 4-Nitrophenol is the most acidic.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-39",
+      "section": "CHEM",
+      "number": 39,
+      "type": "MCQ",
+      "topic": "Alcohols, Phenols and Ethers",
+      "subtopic": "Cleavage of ethers with HI",
+      "difficulty": "medium",
+      "stemHtml": "<p>Anisole (methoxybenzene) is heated with HI. The products formed are</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Iodobenzene and methanol"
+        },
+        {
+          "id": "B",
+          "textHtml": "Phenol and iodomethane"
+        },
+        {
+          "id": "C",
+          "textHtml": "Iodobenzene and iodomethane"
+        },
+        {
+          "id": "D",
+          "textHtml": "Phenol and methanol"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Step 1: HI protonates the ether oxygen, and I<sup>−</sup> then attacks one of the carbons attached to oxygen.</p><p>Step 2: The O–C(aryl) bond has partial double bond character and the sp<sup>2</sup> carbon resists nucleophilic attack, so this bond is not broken.</p><p>Step 3: I<sup>−</sup> attacks the methyl carbon (S<sub>N</sub>2), breaking the O–CH<sub>3</sub> bond.</p><p>Step 4: Products: C<sub>6</sub>H<sub>5</sub>OH (phenol) + CH<sub>3</sub>I (iodomethane).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-40",
+      "section": "CHEM",
+      "number": 40,
+      "type": "MCQ",
+      "topic": "Aldehydes, Ketones and Carboxylic Acids",
+      "subtopic": "Identification of carbonyl compounds",
+      "difficulty": "hard",
+      "stemHtml": "<p>An organic compound A (C<sub>4</sub>H<sub>8</sub>O) does not reduce Tollens' reagent but gives a yellow precipitate when warmed with iodine and sodium hydroxide. On Clemmensen reduction, A gives B. A and B respectively are</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Butanal and butane"
+        },
+        {
+          "id": "B",
+          "textHtml": "2-Methylpropanal and 2-methylpropane"
+        },
+        {
+          "id": "C",
+          "textHtml": "Butan-2-one and butan-2-ol"
+        },
+        {
+          "id": "D",
+          "textHtml": "Butan-2-one and butane"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Step 1: C<sub>4</sub>H<sub>8</sub>O has one degree of unsaturation; not reducing Tollens' reagent rules out aldehydes (butanal, 2-methylpropanal), so A is a ketone.</p><p>Step 2: A positive iodoform test requires a CH<sub>3</sub>CO– group. The only C<sub>4</sub> ketone, CH<sub>3</sub>COCH<sub>2</sub>CH<sub>3</sub> (butan-2-one), has it.</p><p>Step 3: Clemmensen reduction (Zn–Hg / conc. HCl) converts C=O into CH<sub>2</sub>, not into CH–OH.</p><p>Step 4: So B is CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> (butane). A = butan-2-one, B = butane.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-41",
+      "section": "CHEM",
+      "number": 41,
+      "type": "MCQ",
+      "topic": "Aldehydes, Ketones and Carboxylic Acids",
+      "subtopic": "Named reactions of carbonyl compounds",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I (reaction) with List II (reagent):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>(a) Rosenmund reduction</td><td>(i) Zn–Hg / conc. HCl</td></tr><tr><td>(b) Stephen reaction</td><td>(ii) H<sub>2</sub>, Pd–BaSO<sub>4</sub></td></tr><tr><td>(c) Etard reaction</td><td>(iii) SnCl<sub>2</sub> / HCl, then H<sub>3</sub>O<sup>+</sup></td></tr><tr><td>(d) Clemmensen reduction</td><td>(iv) CrO<sub>2</sub>Cl<sub>2</sub> in CS<sub>2</sub>, then H<sub>3</sub>O<sup>+</sup></td></tr></tbody></table><p>Choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "(a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)"
+        },
+        {
+          "id": "B",
+          "textHtml": "(a)-(i), (b)-(iii), (c)-(iv), (d)-(ii)"
+        },
+        {
+          "id": "C",
+          "textHtml": "(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)"
+        },
+        {
+          "id": "D",
+          "textHtml": "(a)-(iii), (b)-(ii), (c)-(iv), (d)-(i)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Step 1: Rosenmund reduction: acyl chloride + H<sub>2</sub> over Pd–BaSO<sub>4</sub> → aldehyde: (a)-(ii).</p><p>Step 2: Stephen reaction: nitrile + SnCl<sub>2</sub>/HCl gives an imine, hydrolysed to an aldehyde: (b)-(iii).</p><p>Step 3: Etard reaction: toluene + chromyl chloride (CrO<sub>2</sub>Cl<sub>2</sub>), then hydrolysis → benzaldehyde: (c)-(iv).</p><p>Step 4: Clemmensen reduction: C=O → CH<sub>2</sub> with zinc amalgam and conc. HCl: (d)-(i).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-42",
+      "section": "CHEM",
+      "number": 42,
+      "type": "MCQ",
+      "topic": "Amines",
+      "subtopic": "Basicity of amines in aqueous solution",
+      "difficulty": "hard",
+      "stemHtml": "<p>The correct order of basic strength of the following in aqueous solution is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "(CH<sub>3</sub>)<sub>3</sub>N &gt; (CH<sub>3</sub>)<sub>2</sub>NH &gt; CH<sub>3</sub>NH<sub>2</sub> &gt; NH<sub>3</sub>"
+        },
+        {
+          "id": "B",
+          "textHtml": "(CH<sub>3</sub>)<sub>2</sub>NH &gt; CH<sub>3</sub>NH<sub>2</sub> &gt; (CH<sub>3</sub>)<sub>3</sub>N &gt; NH<sub>3</sub>"
+        },
+        {
+          "id": "C",
+          "textHtml": "CH<sub>3</sub>NH<sub>2</sub> &gt; (CH<sub>3</sub>)<sub>2</sub>NH &gt; (CH<sub>3</sub>)<sub>3</sub>N &gt; NH<sub>3</sub>"
+        },
+        {
+          "id": "D",
+          "textHtml": "(CH<sub>3</sub>)<sub>2</sub>NH &gt; (CH<sub>3</sub>)<sub>3</sub>N &gt; CH<sub>3</sub>NH<sub>2</sub> &gt; NH<sub>3</sub>"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Step 1: In the gas phase, basicity follows the +I effect: 3° &gt; 2° &gt; 1° &gt; NH<sub>3</sub>.</p><p>Step 2: In water, the protonated amine is also stabilised by hydrogen bonding with water; this is greatest for 1° ammonium ions (three N–H) and least for 3° (one N–H).</p><p>Step 3: Bulky alkyl groups also hinder solvation (steric factor). For methyl amines, the balance of inductive, solvation and steric effects makes (CH<sub>3</sub>)<sub>3</sub>N weaker than CH<sub>3</sub>NH<sub>2</sub>.</p><p>Step 4: Order: (CH<sub>3</sub>)<sub>2</sub>NH &gt; CH<sub>3</sub>NH<sub>2</sub> &gt; (CH<sub>3</sub>)<sub>3</sub>N &gt; NH<sub>3</sub>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-43",
+      "section": "CHEM",
+      "number": 43,
+      "type": "MCQ",
+      "topic": "Amines",
+      "subtopic": "Preparation of amines: Hoffmann bromamide degradation",
+      "difficulty": "hard",
+      "stemHtml": "<p>Consider the sequence:</p><p>CH<sub>3</sub>CH<sub>2</sub>Br <strong>→</strong> (KCN) A <strong>→</strong> (H<sub>3</sub>O<sup>+</sup>, heat) B <strong>→</strong> (NH<sub>3</sub>, heat) C <strong>→</strong> (Br<sub>2</sub> / aq. NaOH) D</p><p>The final product D is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Propan-1-amine"
+        },
+        {
+          "id": "B",
+          "textHtml": "Ethanamine"
+        },
+        {
+          "id": "C",
+          "textHtml": "Propanamide"
+        },
+        {
+          "id": "D",
+          "textHtml": "Methanamine"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Step 1: CH<sub>3</sub>CH<sub>2</sub>Br + KCN → CH<sub>3</sub>CH<sub>2</sub>CN (A, propanenitrile); the chain grows by one carbon.</p><p>Step 2: Acid hydrolysis: CH<sub>3</sub>CH<sub>2</sub>CN → CH<sub>3</sub>CH<sub>2</sub>COOH (B, propanoic acid).</p><p>Step 3: With NH<sub>3</sub> on heating, the ammonium salt dehydrates to CH<sub>3</sub>CH<sub>2</sub>CONH<sub>2</sub> (C, propanamide).</p><p>Step 4: Hoffmann bromamide degradation removes one carbon: CH<sub>3</sub>CH<sub>2</sub>CONH<sub>2</sub> → CH<sub>3</sub>CH<sub>2</sub>NH<sub>2</sub> (D, ethanamine).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-44",
+      "section": "CHEM",
+      "number": 44,
+      "type": "MCQ",
+      "topic": "Biomolecules",
+      "subtopic": "Structure of glucose",
+      "difficulty": "easy",
+      "stemHtml": "<p>On prolonged heating with HI, glucose gives</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Gluconic acid"
+        },
+        {
+          "id": "B",
+          "textHtml": "Saccharic acid"
+        },
+        {
+          "id": "C",
+          "textHtml": "n-Hexane"
+        },
+        {
+          "id": "D",
+          "textHtml": "Sorbitol"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Step 1: Prolonged heating with HI reduces all the –OH groups and the –CHO group of glucose.</p><p>Step 2: The product is n-hexane, CH<sub>3</sub>(CH<sub>2</sub>)<sub>4</sub>CH<sub>3</sub>.</p><p>Step 3: This shows that the six carbon atoms of glucose are linked in a straight chain. (Gluconic acid forms with bromine water, saccharic acid with nitric acid.)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-45",
+      "section": "CHEM",
+      "number": 45,
+      "type": "MCQ",
+      "topic": "Biomolecules",
+      "subtopic": "Reducing and non-reducing sugars",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p>Assertion (A): Sucrose is a non-reducing sugar.</p><p>Reason (R): On hydrolysis, sucrose gives equimolar amounts of D-(+)-glucose and D-(−)-fructose.</p><p>In the light of the above statements, choose the correct answer.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both A and R are true but R is NOT the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "textHtml": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "A is false but R is true"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Step 1: Assertion is true: sucrose does not reduce Tollens' or Fehling's reagent.</p><p>Step 2: Reason is true: hydrolysis of sucrose gives equal amounts of glucose and fructose (invert sugar).</p><p>Step 3: However, sucrose is non-reducing because its glycosidic bond joins C1 of α-glucose and C2 of β-fructose, so neither reducing group is free. The hydrolysis products do not explain this.</p><p>Step 4: Both A and R are true, but R is not the correct explanation of A.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    }
+  ]
+}

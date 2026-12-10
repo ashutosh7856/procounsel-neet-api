@@ -1,0 +1,790 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "MATH-01",
+      "section": "MATH",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Sets, Relations and Functions",
+      "subtopic": "Types of relations",
+      "difficulty": "easy",
+      "stemHtml": "<p>Let \\(A = \\{1, 2, 3, 4\\}\\). The number of relations on \\(A\\) that are both reflexive and symmetric is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(1024\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(64\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(4096\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(256\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>A relation on \\(A\\) is a subset of \\(A \\times A\\), which has \\(16\\) ordered pairs.</p><p>Reflexivity forces all \\(4\\) diagonal pairs \\((a, a)\\) to be present, so they give no choice.</p><p>The remaining \\(12\\) off-diagonal pairs split into \\(6\\) unordered couples \\(\\{(a,b),(b,a)\\}\\) with \\(a \\ne b\\).</p><p>Symmetry means each couple is either taken whole or left out: \\(2\\) choices per couple.</p><p>Number of relations \\(= 2^{6} = 64\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-02",
+      "section": "MATH",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Complex Numbers and Quadratic Equations",
+      "subtopic": "Locus and modulus of a complex number",
+      "difficulty": "medium",
+      "stemHtml": "<p>Among all complex numbers \\(z\\) satisfying \\(|z - 3 - 4i| = 2\\), the one with the least modulus is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\frac{9}{5} + \\frac{12}{5}i\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\frac{21}{5} + \\frac{28}{5}i\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\frac{3}{5} + \\frac{4}{5}i\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\frac{6}{5} + \\frac{8}{5}i\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>\\(|z - (3+4i)| = 2\\) is a circle with centre \\(C = 3 + 4i\\) and radius \\(2\\).</p><p>The origin lies outside it, since \\(|C| = 5 > 2\\).</p><p>The point of the circle nearest to the origin lies on segment \\(OC\\), at distance \\(5 - 2 = 3\\) from \\(O\\).</p><p>So \\(z = \\frac{3}{5}(3 + 4i) = \\frac{9}{5} + \\frac{12}{5}i\\), with \\(|z|_{\\min} = 3\\).</p><p>(The point \\(\\frac{7}{5}(3+4i)\\) gives the greatest modulus, \\(7\\).)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-03",
+      "section": "MATH",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Complex Numbers and Quadratic Equations",
+      "subtopic": "Location of roots of a quadratic",
+      "difficulty": "medium",
+      "stemHtml": "<p>The set of all real values of \\(k\\) for which both roots of \\(x^{2} - 2kx + k^{2} + k - 5 = 0\\) are real and less than \\(5\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\((-\\infty, 5]\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\((4, 5]\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\((-\\infty, 4]\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\((-\\infty, 4)\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Let \\(f(x) = x^{2} - 2kx + k^{2} + k - 5\\). Both roots are real and less than \\(5\\) when (i) \\(D \\ge 0\\), (ii) \\(f(5) > 0\\) and (iii) the vertex \\(x = k\\) lies to the left of \\(5\\).</p><p>(i) \\(D = 4k^{2} - 4(k^{2} + k - 5) = 4(5 - k) \\ge 0 \\Rightarrow k \\le 5\\).</p><p>(ii) \\(f(5) = 25 - 10k + k^{2} + k - 5 = k^{2} - 9k + 20 = (k-4)(k-5) > 0 \\Rightarrow k < 4\\) or \\(k > 5\\).</p><p>(iii) \\(k < 5\\).</p><p>Combining, \\(k \\in (-\\infty, 4)\\). At \\(k = 4\\) one root equals \\(5\\), so \\(4\\) is excluded.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-04",
+      "section": "MATH",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Matrices and Determinants",
+      "subtopic": "Properties of adjoint and determinant",
+      "difficulty": "easy",
+      "stemHtml": "<p>Let \\(A\\) be a \\(3 \\times 3\\) matrix with \\(|A| = 4\\). Then \\(|\\operatorname{adj}(2A)|\\) is equal to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(32\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(128\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(1024\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(64\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>For an \\(n \\times n\\) matrix \\(M\\), \\(|\\operatorname{adj} M| = |M|^{\\,n-1}\\). Here \\(n = 3\\).</p><p>\\(|2A| = 2^{3}|A| = 8 \\times 4 = 32\\).</p><p>\\(|\\operatorname{adj}(2A)| = |2A|^{2} = 32^{2} = 1024\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-05",
+      "section": "MATH",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Permutations and Combinations",
+      "subtopic": "Counting numbers with a divisibility condition",
+      "difficulty": "medium",
+      "stemHtml": "<p>The number of 5-digit numbers that can be formed using the digits \\(0, 1, 2, 3, 4, 5\\), without repetition, and that are divisible by \\(3\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(216\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(240\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(192\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(120\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>A 5-digit number uses five of the six digits, so exactly one digit is left out.</p><p>The sum of all six digits is \\(15\\). The number is divisible by \\(3\\) only if the omitted digit is a multiple of \\(3\\), that is \\(0\\) or \\(3\\).</p><p>Omit \\(0\\): digits \\(1,2,3,4,5\\) give \\(5! = 120\\) numbers.</p><p>Omit \\(3\\): digits \\(0,1,2,4,5\\) give \\(5! - 4! = 120 - 24 = 96\\) numbers (removing those starting with \\(0\\)).</p><p>Total \\(= 120 + 96 = 216\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-06",
+      "section": "MATH",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Binomial Theorem and its Simple Applications",
+      "subtopic": "General term",
+      "difficulty": "easy",
+      "stemHtml": "<p>The term independent of \\(x\\) in the expansion of \\(\\left(2x^{2} - \\frac{1}{x}\\right)^{9}\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(-672\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(5376\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(672\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(-5376\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>\\(T_{r+1} = \\binom{9}{r}(2x^{2})^{9-r}\\left(-\\frac{1}{x}\\right)^{r} = \\binom{9}{r}\\,2^{9-r}(-1)^{r}x^{18-3r}\\).</p><p>For the term independent of \\(x\\): \\(18 - 3r = 0 \\Rightarrow r = 6\\).</p><p>\\(T_{7} = \\binom{9}{6}\\,2^{3}(-1)^{6} = 84 \\times 8 = 672\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-07",
+      "section": "MATH",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Sequence and Series",
+      "subtopic": "Arithmetic and geometric progressions",
+      "difficulty": "medium",
+      "stemHtml": "<p>In an arithmetic progression \\(a_1, a_2, a_3, \\ldots\\), the sum of the first \\(10\\) terms is \\(155\\) and the sum of the first \\(20\\) terms is \\(610\\). If \\(a_1, a_3, a_m\\) are in geometric progression, then \\(m\\) equals</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(10\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(11\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(12\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(16\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>\\(S_{10} = 5(2a + 9d) = 155 \\Rightarrow 2a + 9d = 31\\).</p><p>\\(S_{20} = 10(2a + 19d) = 610 \\Rightarrow 2a + 19d = 61\\).</p><p>Subtracting, \\(10d = 30 \\Rightarrow d = 3\\), and then \\(a = 2\\). So \\(a_n = 3n - 1\\).</p><p>\\(a_1 = 2\\), \\(a_3 = 8\\): common ratio \\(4\\), so \\(a_m = 32\\).</p><p>\\(3m - 1 = 32 \\Rightarrow m = 11\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-08",
+      "section": "MATH",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Limit, Continuity and Differentiability",
+      "subtopic": "Evaluation of limits",
+      "difficulty": "easy",
+      "stemHtml": "<p>\\[\\lim_{x \\to 0} \\frac{e^{3x} - 1 - 3x}{x \\sin 2x}\\]</p><p>is equal to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\frac{9}{2}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\frac{3}{2}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\frac{3}{4}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\frac{9}{4}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Expand: \\(e^{3x} = 1 + 3x + \\frac{9x^{2}}{2} + O(x^{3})\\), so the numerator is \\(\\frac{9x^{2}}{2} + O(x^{3})\\).</p><p>Denominator: \\(x \\sin 2x = x\\left(2x + O(x^{3})\\right) = 2x^{2} + O(x^{4})\\).</p><p>Limit \\(= \\dfrac{9/2}{2} = \\dfrac{9}{4}\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-09",
+      "section": "MATH",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Limit, Continuity and Differentiability",
+      "subtopic": "Continuity and differentiability of piecewise functions",
+      "difficulty": "medium",
+      "stemHtml": "<p>Let \\[f(x) = \\begin{cases} ax^{2} + bx, & x < 1 \\\\ 4\\log_e x + 3, & x \\ge 1 \\end{cases}\\]</p><p>If \\(f\\) is differentiable at \\(x = 1\\), then the ordered pair \\((a, b)\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\((1, 2)\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\((2, 1)\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\((-1, 4)\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\((3, 0)\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Continuity at \\(x = 1\\): \\(\\lim_{x \\to 1^-} f(x) = a + b\\) and \\(f(1) = 4\\log_e 1 + 3 = 3\\), so \\(a + b = 3\\).</p><p>Left derivative at \\(1\\): \\(2a + b\\). Right derivative: \\(\\frac{4}{x}\\big|_{x=1} = 4\\).</p><p>Differentiability: \\(2a + b = 4\\).</p><p>Subtracting, \\(a = 1\\), \\(b = 2\\). So \\((a, b) = (1, 2)\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-10",
+      "section": "MATH",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Limit, Continuity and Differentiability",
+      "subtopic": "Maxima, minima and number of real roots",
+      "difficulty": "hard",
+      "stemHtml": "<p>Let \\(f(x) = x^{3} + ax^{2} + bx + c\\) have local extrema at \\(x = 1\\) and \\(x = 3\\), and let the local maximum value of \\(f\\) be \\(6\\). Then the set of all real \\(k\\) for which the equation \\(f(x) = k\\) has three distinct real roots is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\([2, 6]\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\((-\\infty, 2) \\cup (6, \\infty)\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\((2, 6)\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\((0, 6)\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>\\(f'(x) = 3x^{2} + 2ax + b\\) has roots \\(1\\) and \\(3\\), so \\(f'(x) = 3(x-1)(x-3) = 3x^{2} - 12x + 9\\), giving \\(a = -6\\), \\(b = 9\\).</p><p>\\(f''(x) = 6x - 12\\): \\(f''(1) < 0\\) (local maximum at \\(x = 1\\)) and \\(f''(3) > 0\\) (local minimum at \\(x = 3\\)).</p><p>\\(f(1) = 1 - 6 + 9 + c = 4 + c = 6 \\Rightarrow c = 2\\).</p><p>Local minimum value: \\(f(3) = 27 - 54 + 27 + 2 = 2\\).</p><p>The horizontal line \\(y = k\\) cuts the cubic in three distinct points exactly when it lies strictly between the local minimum and maximum values: \\(2 < k < 6\\).</p><p>At \\(k = 2\\) or \\(k = 6\\) there is a repeated root, so the endpoints are excluded. Answer: \\((2, 6)\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-11",
+      "section": "MATH",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Integral Calculus",
+      "subtopic": "Properties of definite integrals",
+      "difficulty": "medium",
+      "stemHtml": "<p>The value of \\[\\int_{-2}^{2} \\frac{x^{4}}{1 + 3^{x}}\\,dx\\] is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\frac{64}{5}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\frac{32}{5}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\frac{16}{5}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(0\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Let \\(I = \\int_{-2}^{2} \\frac{x^{4}}{1 + 3^{x}}\\,dx\\). Replace \\(x\\) by \\(-x\\) (the limits are symmetric):</p><p>\\(I = \\int_{-2}^{2} \\frac{x^{4}}{1 + 3^{-x}}\\,dx = \\int_{-2}^{2} \\frac{3^{x}x^{4}}{3^{x} + 1}\\,dx\\).</p><p>Adding the two forms: \\(2I = \\int_{-2}^{2} x^{4}\\,dx = 2\\int_{0}^{2} x^{4}\\,dx = \\frac{64}{5}\\).</p><p>Hence \\(I = \\frac{32}{5}\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-12",
+      "section": "MATH",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Integral Calculus",
+      "subtopic": "Area between curves",
+      "difficulty": "hard",
+      "stemHtml": "<p>The area (in square units) of the region \\[\\{(x, y) : x^{2} - 2x \\le y \\le 5 - |x - 1|,\\ y \\ge 0\\}\\] is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\frac{44}{3}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(12\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\frac{52}{3}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\frac{40}{3}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Put \\(u = x - 1\\) (a horizontal shift does not change area). The curves become \\(y = u^{2} - 1\\) and \\(y = 5 - |u|\\), both symmetric about \\(u = 0\\).</p><p>For \\(u \\ge 0\\): \\(u^{2} - 1 = 5 - u \\Rightarrow u^{2} + u - 6 = 0 \\Rightarrow u = 2\\). By symmetry the curves meet at \\(u = \\pm 2\\).</p><p>Area between the curves (ignoring \\(y \\ge 0\\)): \\(2\\int_{0}^{2}\\left(6 - u - u^{2}\\right)du = 2\\left(12 - 2 - \\frac{8}{3}\\right) = \\frac{44}{3}\\).</p><p>The condition \\(y \\ge 0\\) removes the part below the \\(u\\)-axis and above the parabola, for \\(-1 \\le u \\le 1\\): \\(\\int_{-1}^{1}(1 - u^{2})\\,du = \\frac{4}{3}\\).</p><p>Required area \\(= \\frac{44}{3} - \\frac{4}{3} = \\frac{40}{3}\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-13",
+      "section": "MATH",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Differential Equations",
+      "subtopic": "Linear differential equations",
+      "difficulty": "medium",
+      "stemHtml": "<p>Let \\(y = y(x)\\) be the solution of \\[\\frac{dy}{dx} + y\\tan x = \\sin 2x,\\quad x \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right),\\] with \\(y(0) = 1\\). Then \\(y\\left(\\frac{\\pi}{3}\\right)\\) is equal to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\frac{1}{2}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\frac{3}{2}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(1\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(0\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>This is linear with \\(P = \\tan x\\). Integrating factor: \\(e^{\\int \\tan x\\,dx} = \\sec x\\).</p><p>\\(\\frac{d}{dx}(y\\sec x) = \\sin 2x \\sec x = 2\\sin x\\).</p><p>Integrating: \\(y\\sec x = -2\\cos x + C\\).</p><p>\\(y(0) = 1\\): \\(1 = -2 + C \\Rightarrow C = 3\\). So \\(y = 3\\cos x - 2\\cos^{2} x\\).</p><p>\\(y\\left(\\frac{\\pi}{3}\\right) = 3 \\cdot \\frac{1}{2} - 2 \\cdot \\frac{1}{4} = 1\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-14",
+      "section": "MATH",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Coordinate Geometry",
+      "subtopic": "Straight lines: image of a point",
+      "difficulty": "easy",
+      "stemHtml": "<p>The image of the point \\((3, 4)\\) in the line \\(x + 2y = 1\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\((-1, -4)\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\((1, 0)\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\((-3, -2)\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\((-1, 4)\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>For the image \\((h, k)\\) of \\((x_1, y_1)\\) in \\(ax + by + c = 0\\): \\(\\frac{h - x_1}{a} = \\frac{k - y_1}{b} = \\frac{-2(ax_1 + by_1 + c)}{a^{2} + b^{2}}\\).</p><p>Here \\(a = 1\\), \\(b = 2\\), \\(c = -1\\): \\(ax_1 + by_1 + c = 3 + 8 - 1 = 10\\), so the common ratio is \\(\\frac{-20}{5} = -4\\).</p><p>\\(h = 3 - 4 = -1\\), \\(k = 4 - 8 = -4\\).</p><p>Image \\(= (-1, -4)\\). (The foot of the perpendicular is the midpoint \\((1, 0)\\).)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-15",
+      "section": "MATH",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Coordinate Geometry",
+      "subtopic": "Circle: tangency and chord length",
+      "difficulty": "medium",
+      "stemHtml": "<p>A circle touches the \\(x\\)-axis at \\((3, 0)\\) and passes through \\((1, 2)\\). The length of the chord it cuts off on the line \\(y = x\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\sqrt{7}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\sqrt{14}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(2\\sqrt{7}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\sqrt{10}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Touching the \\(x\\)-axis at \\((3,0)\\) puts the centre at \\((3, k)\\) with radius \\(|k|\\).</p><p>Passing through \\((1,2)\\): \\(4 + (2 - k)^{2} = k^{2} \\Rightarrow 8 - 4k = 0 \\Rightarrow k = 2\\). Centre \\((3,2)\\), radius \\(2\\).</p><p>Distance from \\((3,2)\\) to \\(x - y = 0\\): \\(p = \\frac{|3 - 2|}{\\sqrt{2}} = \\frac{1}{\\sqrt{2}}\\).</p><p>Chord length \\(= 2\\sqrt{r^{2} - p^{2}} = 2\\sqrt{4 - \\frac{1}{2}} = 2\\sqrt{\\frac{7}{2}} = \\sqrt{14}\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-16",
+      "section": "MATH",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Coordinate Geometry",
+      "subtopic": "Hyperbola: tangent and asymptotes",
+      "difficulty": "hard",
+      "stemHtml": "<p>A hyperbola has its foci at \\((\\pm 5, 0)\\) and passes through the point \\(P(4\\sqrt{2}, 3)\\). The area (in square units) of the triangle formed by the tangent to the hyperbola at \\(P\\) and its two asymptotes is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(6\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(24\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(15\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(12\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Let the hyperbola be \\(\\frac{x^{2}}{a^{2}} - \\frac{y^{2}}{b^{2}} = 1\\) with \\(a^{2} + b^{2} = 25\\).</p><p>Through \\(P\\): \\(\\frac{32}{a^{2}} - \\frac{9}{25 - a^{2}} = 1 \\Rightarrow a^{4} - 66a^{2} + 800 = 0 \\Rightarrow a^{2} = 16\\) or \\(50\\). Since \\(a^{2} < 25\\), \\(a^{2} = 16\\), \\(b^{2} = 9\\).</p><p>Tangent at \\(P\\): \\(\\frac{4\\sqrt{2}\\,x}{16} - \\frac{3y}{9} = 1\\), i.e. \\(\\frac{\\sqrt{2}}{4}x - \\frac{y}{3} = 1\\). Asymptotes: \\(y = \\pm\\frac{3}{4}x\\).</p><p>With \\(y = \\frac{3}{4}x\\): \\(x\\left(\\frac{\\sqrt{2}}{4} - \\frac{1}{4}\\right) = 1 \\Rightarrow x = \\frac{4}{\\sqrt{2} - 1}\\). With \\(y = -\\frac{3}{4}x\\): \\(x = \\frac{4}{\\sqrt{2} + 1}\\).</p><p>Area \\(= \\frac{1}{2}|x_1y_2 - x_2y_1| = \\frac{1}{2}\\cdot\\frac{3}{2}\\,x_1x_2 = \\frac{3}{4}\\cdot\\frac{16}{(\\sqrt{2}-1)(\\sqrt{2}+1)} = 12\\).</p><p>This agrees with the standard result that this area is always \\(ab = 4 \\times 3 = 12\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-17",
+      "section": "MATH",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Three Dimensional Geometry",
+      "subtopic": "Shortest distance between skew lines",
+      "difficulty": "medium",
+      "stemHtml": "<p>The shortest distance between the lines \\[\\frac{x - 1}{1} = \\frac{y}{2} = \\frac{z + 1}{2} \\quad\\text{and}\\quad \\frac{x - 3}{2} = \\frac{y - 1}{1} = \\frac{z - 2}{-2}\\] is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\frac{5}{9}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\frac{3}{5}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\frac{5}{3}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(15\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Points: \\(A(1, 0, -1)\\), \\(B(3, 1, 2)\\); directions \\(\\vec{b_1} = \\hat{i} + 2\\hat{j} + 2\\hat{k}\\), \\(\\vec{b_2} = 2\\hat{i} + \\hat{j} - 2\\hat{k}\\).</p><p>\\(\\vec{b_1} \\times \\vec{b_2} = -6\\hat{i} + 6\\hat{j} - 3\\hat{k}\\), with \\(|\\vec{b_1} \\times \\vec{b_2}| = \\sqrt{36 + 36 + 9} = 9\\).</p><p>\\(\\vec{AB} = 2\\hat{i} + \\hat{j} + 3\\hat{k}\\); \\(\\vec{AB}\\cdot(\\vec{b_1} \\times \\vec{b_2}) = -12 + 6 - 9 = -15\\).</p><p>Shortest distance \\(= \\frac{|-15|}{9} = \\frac{5}{3}\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-18",
+      "section": "MATH",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Vector Algebra",
+      "subtopic": "Cross product and area",
+      "difficulty": "easy",
+      "stemHtml": "<p>The area (in square units) of the parallelogram whose diagonals are \\(3\\hat{i} + \\hat{j} - 2\\hat{k}\\) and \\(\\hat{i} - 3\\hat{j} + 4\\hat{k}\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(10\\sqrt{3}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(5\\sqrt{3}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(5\\sqrt{2}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(20\\sqrt{3}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>If \\(\\vec{d_1}, \\vec{d_2}\\) are the diagonals, the area is \\(\\frac{1}{2}|\\vec{d_1} \\times \\vec{d_2}|\\).</p><p>\\(\\vec{d_1} \\times \\vec{d_2} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 3 & 1 & -2 \\\\ 1 & -3 & 4 \\end{vmatrix} = -2\\hat{i} - 14\\hat{j} - 10\\hat{k}\\).</p><p>\\(|\\vec{d_1} \\times \\vec{d_2}| = \\sqrt{4 + 196 + 100} = \\sqrt{300} = 10\\sqrt{3}\\).</p><p>Area \\(= 5\\sqrt{3}\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-19",
+      "section": "MATH",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Statistics and Probability",
+      "subtopic": "Total probability and Bayes' theorem",
+      "difficulty": "hard",
+      "stemHtml": "<p>Bag I contains \\(3\\) red and \\(2\\) black balls, and Bag II contains \\(2\\) red and \\(3\\) black balls. Two balls are drawn at random from Bag I and put into Bag II without looking at them. A ball is then drawn at random from Bag II and is found to be red. The probability that both transferred balls were red is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\frac{3}{8}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\frac{9}{16}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\frac{1}{16}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\frac{4}{7}\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Transfer cases from Bag I (\\(\\binom{5}{2} = 10\\) pairs): both red \\(E_1\\): \\(\\frac{3}{10}\\); one of each \\(E_2\\): \\(\\frac{6}{10}\\); both black \\(E_3\\): \\(\\frac{1}{10}\\).</p><p>Bag II then has \\(7\\) balls. \\(P(R \\mid E_1) = \\frac{4}{7}\\), \\(P(R \\mid E_2) = \\frac{3}{7}\\), \\(P(R \\mid E_3) = \\frac{2}{7}\\).</p><p>\\(P(R) = \\frac{3}{10}\\cdot\\frac{4}{7} + \\frac{6}{10}\\cdot\\frac{3}{7} + \\frac{1}{10}\\cdot\\frac{2}{7} = \\frac{12 + 18 + 2}{70} = \\frac{32}{70}\\).</p><p>By Bayes' theorem, \\(P(E_1 \\mid R) = \\frac{12/70}{32/70} = \\frac{3}{8}\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-20",
+      "section": "MATH",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Trigonometry",
+      "subtopic": "Trigonometric equations",
+      "difficulty": "medium",
+      "stemHtml": "<p>The number of solutions of the equation \\(2\\cos^{2} x + 3\\sin x = 0\\) in the interval \\([-2\\pi, 3\\pi]\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(5\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(6\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(3\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(4\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Write \\(\\cos^{2} x = 1 - \\sin^{2} x\\): \\(2 - 2\\sin^{2} x + 3\\sin x = 0 \\Rightarrow 2\\sin^{2} x - 3\\sin x - 2 = 0\\).</p><p>\\((2\\sin x + 1)(\\sin x - 2) = 0\\). Since \\(\\sin x = 2\\) is impossible, \\(\\sin x = -\\frac{1}{2}\\).</p><p>General solutions: \\(x = \\frac{7\\pi}{6} + 2n\\pi\\) or \\(x = \\frac{11\\pi}{6} + 2n\\pi\\).</p><p>In \\([-2\\pi, 3\\pi]\\): \\(-\\frac{5\\pi}{6}, -\\frac{\\pi}{6}, \\frac{7\\pi}{6}, \\frac{11\\pi}{6}\\). The next ones, \\(\\frac{19\\pi}{6}\\) and \\(\\frac{23\\pi}{6}\\), exceed \\(3\\pi\\).</p><p>Number of solutions \\(= 4\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-21",
+      "section": "MATH",
+      "number": 21,
+      "type": "TITA",
+      "topic": "Matrices and Determinants",
+      "subtopic": "System of linear equations",
+      "difficulty": "medium",
+      "stemHtml": "<p>The system of equations \\[x + 2y + z = 4,\\quad 2x + y + 3z = 5,\\quad 4x + 5y + \\lambda z = \\mu\\] has infinitely many solutions. Then \\(\\lambda + \\mu\\) is equal to ______.</p>",
+      "answer": "18",
+      "solutionHtml": "<p>For infinitely many solutions the third equation must be a combination of the first two: \\(p(1, 2, 1 \\mid 4) + q(2, 1, 3 \\mid 5)\\).</p><p>Matching \\(x\\): \\(p + 2q = 4\\); matching \\(y\\): \\(2p + q = 5\\). So \\(p = 2\\), \\(q = 1\\).</p><p>Then \\(\\lambda = 2(1) + 1(3) = 5\\) and \\(\\mu = 2(4) + 1(5) = 13\\).</p><p>Check: \\(\\begin{vmatrix} 1 & 2 & 1 \\\\ 2 & 1 & 3 \\\\ 4 & 5 & 5 \\end{vmatrix} = 1(5 - 15) - 2(10 - 12) + 1(10 - 4) = 0\\), as required.</p><p>\\(\\lambda + \\mu = 18\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-22",
+      "section": "MATH",
+      "number": 22,
+      "type": "TITA",
+      "topic": "Permutations and Combinations",
+      "subtopic": "Derangements",
+      "difficulty": "hard",
+      "stemHtml": "<p>The number of permutations of the numbers \\(1, 2, 3, 4, 5, 6\\) in which exactly two of the numbers occupy their natural positions (the number \\(k\\) in the \\(k\\)-th place) is ______.</p>",
+      "answer": "135",
+      "solutionHtml": "<p>Choose the two numbers that stay in their own places: \\(\\binom{6}{2} = 15\\) ways.</p><p>The other \\(4\\) numbers must all be out of place, which is the derangement number \\(D_4\\).</p><p>\\(D_4 = 4!\\left(1 - \\frac{1}{1!} + \\frac{1}{2!} - \\frac{1}{3!} + \\frac{1}{4!}\\right) = 24 - 24 + 12 - 4 + 1 = 9\\).</p><p>Required number \\(= 15 \\times 9 = 135\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-23",
+      "section": "MATH",
+      "number": 23,
+      "type": "TITA",
+      "topic": "Sequence and Series",
+      "subtopic": "Arithmetico-geometric series",
+      "difficulty": "hard",
+      "stemHtml": "<p>The sum of the infinite series \\[\\frac{1 \\cdot 2}{2} + \\frac{2 \\cdot 3}{2^{2}} + \\frac{3 \\cdot 4}{2^{3}} + \\frac{4 \\cdot 5}{2^{4}} + \\cdots\\] is ______.</p>",
+      "answer": "8",
+      "solutionHtml": "<p>Let \\(S = \\sum_{n=1}^{\\infty} \\frac{n(n+1)}{2^{n}}\\). Then \\(\\frac{S}{2} = \\sum_{n=1}^{\\infty} \\frac{n(n+1)}{2^{n+1}} = \\sum_{n=2}^{\\infty} \\frac{(n-1)n}{2^{n}}\\).</p><p>Subtracting: \\(S - \\frac{S}{2} = \\frac{2}{2} + \\sum_{n=2}^{\\infty} \\frac{n(n+1) - n(n-1)}{2^{n}} = 1 + \\sum_{n=2}^{\\infty} \\frac{2n}{2^{n}}\\).</p><p>Let \\(T = \\sum_{n=1}^{\\infty} \\frac{n}{2^{n}}\\). The same subtraction gives \\(\\frac{T}{2} = \\sum_{n=1}^{\\infty} \\frac{1}{2^{n}} = 1\\), so \\(T = 2\\).</p><p>Then \\(\\sum_{n=2}^{\\infty} \\frac{2n}{2^{n}} = 2\\left(T - \\frac{1}{2}\\right) = 3\\).</p><p>So \\(\\frac{S}{2} = 1 + 3 = 4\\), giving \\(S = 8\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-24",
+      "section": "MATH",
+      "number": 24,
+      "type": "TITA",
+      "topic": "Integral Calculus",
+      "subtopic": "Integral equations with definite integrals",
+      "difficulty": "hard",
+      "stemHtml": "<p>Let \\(f\\) be a continuous function on \\(\\mathbb{R}\\) such that \\[f(x) = x^{2} + x\\int_{0}^{1} f(t)\\,dt + \\int_{0}^{1} t\\,f(t)\\,dt \\quad \\text{for all } x.\\] Then the value of \\(-6f(1)\\) is ______.</p>",
+      "answer": "41",
+      "solutionHtml": "<p>The two definite integrals are constants. Let \\(A = \\int_{0}^{1} f(t)\\,dt\\) and \\(B = \\int_{0}^{1} t f(t)\\,dt\\), so \\(f(x) = x^{2} + Ax + B\\).</p><p>\\(A = \\int_{0}^{1}(t^{2} + At + B)\\,dt = \\frac{1}{3} + \\frac{A}{2} + B \\Rightarrow A = \\frac{2}{3} + 2B\\).</p><p>\\(B = \\int_{0}^{1}(t^{3} + At^{2} + Bt)\\,dt = \\frac{1}{4} + \\frac{A}{3} + \\frac{B}{2} \\Rightarrow B = \\frac{1}{2} + \\frac{2A}{3}\\).</p><p>Substituting: \\(B = \\frac{1}{2} + \\frac{4}{9} + \\frac{4B}{3} \\Rightarrow -\\frac{B}{3} = \\frac{17}{18} \\Rightarrow B = -\\frac{17}{6}\\), and \\(A = \\frac{2}{3} - \\frac{17}{3} = -5\\).</p><p>\\(f(1) = 1 - 5 - \\frac{17}{6} = -\\frac{41}{6}\\), so \\(-6f(1) = 41\\).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "MATH-25",
+      "section": "MATH",
+      "number": 25,
+      "type": "TITA",
+      "topic": "Statistics and Probability",
+      "subtopic": "Mean and variance",
+      "difficulty": "medium",
+      "stemHtml": "<p>The mean and variance of five observations are \\(5\\) and \\(8\\) respectively. If three of the observations are \\(2, 4\\) and \\(6\\), and the remaining two are \\(a\\) and \\(b\\), then \\(|a - b|\\) is equal to ______.</p>",
+      "answer": "7",
+      "solutionHtml": "<p>Sum of observations \\(= 5 \\times 5 = 25\\), so \\(a + b = 25 - 12 = 13\\).</p><p>Variance \\(= \\frac{\\sum x_i^{2}}{5} - \\bar{x}^{2}\\): \\(8 = \\frac{\\sum x_i^{2}}{5} - 25 \\Rightarrow \\sum x_i^{2} = 165\\).</p><p>\\(a^{2} + b^{2} = 165 - (4 + 16 + 36) = 109\\).</p><p>\\((a - b)^{2} = 2(a^{2} + b^{2}) - (a + b)^{2} = 218 - 169 = 49\\).</p><p>\\(|a - b| = 7\\) (the observations are \\(10\\) and \\(3\\)).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    }
+  ]
+}

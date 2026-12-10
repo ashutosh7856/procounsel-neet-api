@@ -32,7 +32,7 @@ from api.db import SafeFirestore, get_db
 from api.db.firebase import DB_TIMEOUT
 
 from .confidence import apply_confidence, breakdown, clean_confidence
-from .deps import student
+from .deps import can_take, ensure_exam_access, test_taker
 from .exams import derive_tests, is_pyq
 from .models import Attempt, AttemptCreate, AttemptResult, AttemptsResponse, ResponsesPatch, SavedSeq
 from .public import public_question, reveal
@@ -337,10 +337,11 @@ def _attempt_doc_id(user_id: str, test_id: str, n: int) -> str:
 
 
 @router.post("/attempts", response_model=Attempt)
-def create_attempt(body: AttemptCreate, user: CurrentUser = Depends(student), db: SafeFirestore = Depends(get_db)) -> dict[str, Any]:
+def create_attempt(body: AttemptCreate, user: CurrentUser = Depends(test_taker), db: SafeFirestore = Depends(get_db)) -> dict[str, Any]:
     bank = get_bank(db)
     test = derive_tests(bank).get(body.testId)
     attempts = user_attempts(db, bank, user)
+    ensure_exam_access(user, test["examId"] if test else None)  # no test: a drill (mbaStudent only)
     if test is None:
         # Built tests (drills.py) are created by POST /drills; here they can only be resumed / reopened.
         own = sorted((a for a in attempts if a.get("testId") == body.testId), key=lambda a: a.get("status") != "in_progress")
@@ -412,14 +413,14 @@ def create_attempt(body: AttemptCreate, user: CurrentUser = Depends(student), db
 
 
 @router.get("/attempts/{attempt_id}", response_model=Attempt)
-def get_attempt(attempt_id: str, user: CurrentUser = Depends(student), db: SafeFirestore = Depends(get_db)) -> dict[str, Any]:
+def get_attempt(attempt_id: str, user: CurrentUser = Depends(test_taker), db: SafeFirestore = Depends(get_db)) -> dict[str, Any]:
     bank = get_bank(db)
     return attempt_payload({**transition(db, bank, attempt_id, user), "id": attempt_id}, bank)
 
 
 @router.patch("/attempts/{attempt_id}/responses", response_model=SavedSeq)
 def save_responses(
-    attempt_id: str, body: ResponsesPatch, user: CurrentUser = Depends(student), db: SafeFirestore = Depends(get_db)
+    attempt_id: str, body: ResponsesPatch, user: CurrentUser = Depends(test_taker), db: SafeFirestore = Depends(get_db)
 ) -> dict[str, Any]:
     bank = get_bank(db)
     outcome: dict[str, Any] = {}
@@ -465,7 +466,7 @@ def save_responses(
 
 @router.post("/attempts/{attempt_id}/sections/{section_id}/submit", response_model=Attempt)
 def submit_section(
-    attempt_id: str, section_id: str, user: CurrentUser = Depends(student), db: SafeFirestore = Depends(get_db)
+    attempt_id: str, section_id: str, user: CurrentUser = Depends(test_taker), db: SafeFirestore = Depends(get_db)
 ) -> dict[str, Any]:
     bank = get_bank(db)
 
@@ -486,7 +487,7 @@ def submit_section(
 
 
 @router.post("/attempts/{attempt_id}/submit", response_model=AttemptResult)
-def submit_attempt(attempt_id: str, user: CurrentUser = Depends(student), db: SafeFirestore = Depends(get_db)) -> dict[str, Any]:
+def submit_attempt(attempt_id: str, user: CurrentUser = Depends(test_taker), db: SafeFirestore = Depends(get_db)) -> dict[str, Any]:
     bank = get_bank(db)
 
     def action(att: dict[str, Any], _now: datetime) -> bool | None:
@@ -496,7 +497,7 @@ def submit_attempt(attempt_id: str, user: CurrentUser = Depends(student), db: Sa
 
 
 @router.get("/attempts/{attempt_id}/result", response_model=AttemptResult)
-def get_result(attempt_id: str, user: CurrentUser = Depends(student), db: SafeFirestore = Depends(get_db)) -> dict[str, Any]:
+def get_result(attempt_id: str, user: CurrentUser = Depends(test_taker), db: SafeFirestore = Depends(get_db)) -> dict[str, Any]:
     bank = get_bank(db)
     att = {**transition(db, bank, attempt_id, user), "id": attempt_id}
     if att.get("status") != "submitted":
@@ -505,5 +506,5 @@ def get_result(attempt_id: str, user: CurrentUser = Depends(student), db: SafeFi
 
 
 @router.get("/me/attempts", response_model=AttemptsResponse)
-def my_attempts(user: CurrentUser = Depends(student), db: SafeFirestore = Depends(get_db)) -> dict[str, Any]:
-    return {"attempts": [summary(att) for att in user_attempts(db, get_bank(db), user)]}
+def my_attempts(user: CurrentUser = Depends(test_taker), db: SafeFirestore = Depends(get_db)) -> dict[str, Any]:
+    return {"attempts": [summary(att) for att in user_attempts(db, get_bank(db), user) if can_take(user, att.get("examId"))]}

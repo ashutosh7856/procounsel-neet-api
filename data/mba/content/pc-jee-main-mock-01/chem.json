@@ -1,0 +1,790 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "CHEM-01",
+      "section": "CHEM",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Some Basic Concepts in Chemistry",
+      "subtopic": "Limiting reagent",
+      "difficulty": "easy",
+      "stemHtml": "<p>4.4 g of propane (C<sub>3</sub>H<sub>8</sub>) is burnt in a closed vessel containing 12.8 g of O<sub>2</sub>. The mass of CO<sub>2</sub> formed is (C = 12, H = 1, O = 16)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "13.2 g"
+        },
+        {
+          "id": "B",
+          "textHtml": "10.56 g"
+        },
+        {
+          "id": "C",
+          "textHtml": "8.80 g"
+        },
+        {
+          "id": "D",
+          "textHtml": "17.6 g"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<ol><li>Balanced equation: \\(\\text{C}_3\\text{H}_8 + 5\\,\\text{O}_2 \\rightarrow 3\\,\\text{CO}_2 + 4\\,\\text{H}_2\\text{O}\\).</li><li>Moles: propane = 4.4/44 = 0.10 mol; O<sub>2</sub> = 12.8/32 = 0.40 mol.</li><li>0.10 mol propane needs 0.50 mol O<sub>2</sub>, but only 0.40 mol is present, so O<sub>2</sub> is the limiting reagent.</li><li>CO<sub>2</sub> formed = \\(0.40 \\times \\frac{3}{5} = 0.24\\) mol.</li><li>Mass = 0.24 × 44 = 10.56 g. (13.2 g is the trap answer obtained by wrongly taking propane as limiting.)</li></ol><p><strong>Answer: (B)</strong> 10.56 g</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-02",
+      "section": "CHEM",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Atomic Structure",
+      "subtopic": "Hydrogen spectrum - Rydberg formula",
+      "difficulty": "medium",
+      "stemHtml": "<p>The ratio of the wavelength of the first line of the Lyman series of He<sup>+</sup> to that of the first line of the Balmer series of the hydrogen atom is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\frac{5}{108}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\frac{5}{27}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\frac{27}{5}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\frac{108}{5}\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<ol><li>Rydberg formula: \\(\\frac{1}{\\lambda} = R Z^2\\left(\\frac{1}{n_1^2}-\\frac{1}{n_2^2}\\right)\\).</li><li>First Lyman line of He<sup>+</sup> (Z = 2, 2 → 1): \\(\\frac{1}{\\lambda_1} = 4R\\left(1-\\frac{1}{4}\\right) = 3R\\).</li><li>First Balmer line of H (Z = 1, 3 → 2): \\(\\frac{1}{\\lambda_2} = R\\left(\\frac{1}{4}-\\frac{1}{9}\\right) = \\frac{5R}{36}\\).</li><li>\\(\\frac{\\lambda_1}{\\lambda_2} = \\frac{5R/36}{3R} = \\frac{5}{108}\\).</li></ol><p><strong>Answer: (A)</strong> \\(\\frac{5}{108}\\)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-03",
+      "section": "CHEM",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Chemical Bonding and Molecular Structure",
+      "subtopic": "Molecular orbital theory - bond order and magnetism",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following pairs contains species that have the <strong>same bond order</strong> and are <strong>both paramagnetic</strong>?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "O<sub>2</sub><sup>&minus;</sup> and NO<sup>+</sup>"
+        },
+        {
+          "id": "B",
+          "textHtml": "CN<sup>&minus;</sup> and O<sub>2</sub>"
+        },
+        {
+          "id": "C",
+          "textHtml": "O<sub>2</sub><sup>+</sup> and NO"
+        },
+        {
+          "id": "D",
+          "textHtml": "N<sub>2</sub> and O<sub>2</sub><sup>2+</sup>"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<ol><li>Use MO theory: bond order = ½(N<sub>b</sub> &minus; N<sub>a</sub>); count electrons first.</li><li>O<sub>2</sub><sup>+</sup> (15 e<sup>&minus;</sup>) and NO (15 e<sup>&minus;</sup>): bond order 2.5 each, one unpaired electron in a &pi;* orbital, so both paramagnetic.</li><li>O<sub>2</sub><sup>&minus;</sup>: bond order 1.5; NO<sup>+</sup> (14 e<sup>&minus;</sup>): bond order 3, diamagnetic.</li><li>CN<sup>&minus;</sup> (14 e<sup>&minus;</sup>): bond order 3, diamagnetic; O<sub>2</sub>: bond order 2.</li><li>N<sub>2</sub> and O<sub>2</sub><sup>2+</sup> are isoelectronic (14 e<sup>&minus;</sup>): same bond order 3, but both diamagnetic.</li><li>Only O<sub>2</sub><sup>+</sup> and NO satisfy both conditions.</li></ol><p><strong>Answer: (C)</strong> O<sub>2</sub><sup>+</sup> and NO</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-04",
+      "section": "CHEM",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Chemical Thermodynamics",
+      "subtopic": "Relation between ΔH and ΔU",
+      "difficulty": "medium",
+      "stemHtml": "<p>For the combustion of 1 mol of liquid benzene at 298 K, the internal energy change \\(\\Delta U = -3263.9\\ \\text{kJ mol}^{-1}\\). The products are CO<sub>2</sub>(g) and H<sub>2</sub>O(l). The enthalpy of combustion of benzene at 298 K is (R = 8.314 J K<sup>&minus;1</sup> mol<sup>&minus;1</sup>)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(-3267.6\\ \\text{kJ mol}^{-1}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(-3260.2\\ \\text{kJ mol}^{-1}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(-3263.9\\ \\text{kJ mol}^{-1}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(-3272.5\\ \\text{kJ mol}^{-1}\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<ol><li>Reaction: \\(\\text{C}_6\\text{H}_6(l) + \\frac{15}{2}\\text{O}_2(g) \\rightarrow 6\\,\\text{CO}_2(g) + 3\\,\\text{H}_2\\text{O}(l)\\).</li><li>Only gases count in \\(\\Delta n_g\\): \\(\\Delta n_g = 6 - 7.5 = -1.5\\).</li><li>\\(\\Delta H = \\Delta U + \\Delta n_g RT\\).</li><li>\\(\\Delta n_g RT = -1.5 \\times 8.314 \\times 298 = -3716\\ \\text{J} = -3.72\\ \\text{kJ}\\).</li><li>\\(\\Delta H = -3263.9 - 3.7 = -3267.6\\ \\text{kJ mol}^{-1}\\). (Adding instead of subtracting gives the distractor &minus;3260.2.)</li></ol><p><strong>Answer: (A)</strong> \\(-3267.6\\ \\text{kJ mol}^{-1}\\)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-05",
+      "section": "CHEM",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Equilibrium",
+      "subtopic": "Buffer solution - Henderson equation",
+      "difficulty": "medium",
+      "stemHtml": "<p>100 mL of 0.30 M CH<sub>3</sub>COOH is mixed with 100 mL of 0.10 M NaOH at 298 K. The pH of the resulting solution is (pK<sub>a</sub> of CH<sub>3</sub>COOH = 4.74, log 2 = 0.30)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "4.74"
+        },
+        {
+          "id": "B",
+          "textHtml": "5.04"
+        },
+        {
+          "id": "C",
+          "textHtml": "4.14"
+        },
+        {
+          "id": "D",
+          "textHtml": "4.44"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<ol><li>Millimoles: CH<sub>3</sub>COOH = 100 × 0.30 = 30; NaOH = 100 × 0.10 = 10.</li><li>NaOH neutralises 10 mmol acid: CH<sub>3</sub>COONa formed = 10 mmol, acid left = 20 mmol. The mixture is an acidic buffer.</li><li>Henderson equation: \\(\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{salt}]}{[\\text{acid}]}\\) (both in the same volume, so mmol ratio can be used).</li><li>\\(\\text{pH} = 4.74 + \\log\\frac{10}{20} = 4.74 - 0.30 = 4.44\\).</li></ol><p><strong>Answer: (D)</strong> 4.44</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-06",
+      "section": "CHEM",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Redox Reactions and Electrochemistry",
+      "subtopic": "Nernst equation - concentration cell",
+      "difficulty": "hard",
+      "stemHtml": "<p>The emf of the cell<br>Pt | H<sub>2</sub>(1 bar) | HA(aq, 0.10 M) || H<sup>+</sup>(aq, 1 M) | H<sub>2</sub>(1 bar) | Pt<br>is 0.18 V at 298 K, where HA is a weak monobasic acid. The dissociation constant K<sub>a</sub> of HA is (take \\(\\frac{2.303RT}{F} = 0.06\\ \\text{V}\\))</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(1 \\times 10^{-6}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(1 \\times 10^{-5}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(1 \\times 10^{-4}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(1 \\times 10^{-3}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<ol><li>Both electrodes are hydrogen electrodes, so \\(E^\\circ_{\\text{cell}} = 0\\); it is a concentration cell.</li><li>Anode: \\(\\text{H}_2 \\rightarrow 2\\text{H}^+(\\text{anode}) + 2e^-\\); cathode: \\(2\\text{H}^+(\\text{cathode}) + 2e^- \\rightarrow \\text{H}_2\\).</li><li>Nernst: \\(E = \\frac{0.06}{2}\\log\\frac{[\\text{H}^+]_c^2}{[\\text{H}^+]_a^2} = 0.06\\log\\frac{1}{[\\text{H}^+]_a} = 0.06\\,\\text{pH}_{\\text{anode}}\\).</li><li>0.18 = 0.06 × pH, so pH = 3 and [H<sup>+</sup>] = 10<sup>&minus;3</sup> M in the HA solution.</li><li>For a weak acid, \\([\\text{H}^+] = \\sqrt{K_a C}\\): \\(K_a = \\frac{(10^{-3})^2}{0.10} = 1 \\times 10^{-5}\\) (degree of dissociation 0.01, so the approximation holds).</li></ol><p><strong>Answer: (B)</strong> \\(1 \\times 10^{-5}\\)</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-07",
+      "section": "CHEM",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Classification of Elements and Periodicity in Properties",
+      "subtopic": "Ionisation enthalpy trend",
+      "difficulty": "easy",
+      "stemHtml": "<p>The correct order of first ionisation enthalpy is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "B &lt; C &lt; N &lt; O"
+        },
+        {
+          "id": "B",
+          "textHtml": "C &lt; B &lt; O &lt; N"
+        },
+        {
+          "id": "C",
+          "textHtml": "B &lt; C &lt; O &lt; N"
+        },
+        {
+          "id": "D",
+          "textHtml": "Be &lt; B &lt; C &lt; N"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<ol><li>Ionisation enthalpy generally increases across period 2, with two exceptions.</li><li>Be &gt; B: boron loses a 2p electron, which is shielded by 2s electrons and easier to remove than beryllium's 2s electron.</li><li>N &gt; O: nitrogen has a stable half-filled 2p<sup>3</sup> configuration; in oxygen (2p<sup>4</sup>) electron&ndash;electron repulsion in the doubly occupied orbital makes removal easier.</li><li>Values (kJ mol<sup>&minus;1</sup>, approx.): B 801, C 1086, O 1314, N 1402, so B &lt; C &lt; O &lt; N.</li></ol><p><strong>Answer: (C)</strong> B &lt; C &lt; O &lt; N</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-08",
+      "section": "CHEM",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "p-Block Elements",
+      "subtopic": "Groups 15 and 16 - properties (NCERT)",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following statements is <strong>correct</strong>?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "NH<sub>3</sub> has the highest boiling point among the hydrides of group 15 elements."
+        },
+        {
+          "id": "B",
+          "textHtml": "Nitrogen forms a pentachloride, NCl<sub>5</sub>, analogous to PCl<sub>5</sub>."
+        },
+        {
+          "id": "C",
+          "textHtml": "In the solid state, PCl<sub>5</sub> exists as an ionic solid, [PCl<sub>4</sub>]<sup>+</sup>[PCl<sub>6</sub>]<sup>&minus;</sup>."
+        },
+        {
+          "id": "D",
+          "textHtml": "The thermal stability of hydrides increases from H<sub>2</sub>O to H<sub>2</sub>Te."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<ol><li>Solid PCl<sub>5</sub> is ionic: [PCl<sub>4</sub>]<sup>+</sup> (tetrahedral) and [PCl<sub>6</sub>]<sup>&minus;</sup> (octahedral). This statement is correct.</li><li>Boiling points of group 15 hydrides: PH<sub>3</sub> &lt; AsH<sub>3</sub> &lt; NH<sub>3</sub> &lt; SbH<sub>3</sub> &lt; BiH<sub>3</sub>. Hydrogen bonding raises NH<sub>3</sub> above PH<sub>3</sub>, but SbH<sub>3</sub> and BiH<sub>3</sub> boil higher due to larger van der Waals forces.</li><li>Nitrogen has no d orbitals in its valence shell and cannot expand its octet, so NCl<sub>5</sub> does not exist.</li><li>As the E&ndash;H bond weakens down the group, the thermal stability of hydrides decreases from H<sub>2</sub>O to H<sub>2</sub>Te.</li></ol><p><strong>Answer: (C)</strong> In the solid state, PCl<sub>5</sub> exists as an ionic solid, [PCl<sub>4</sub>]<sup>+</sup>[PCl<sub>6</sub>]<sup>&minus;</sup>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-09",
+      "section": "CHEM",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "d- and f-Block Elements",
+      "subtopic": "Spin-only magnetic moment of transition metal ions",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which pair of aqueous ions has the <strong>same</strong> spin-only magnetic moment?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Cr<sup>2+</sup> and Fe<sup>2+</sup>"
+        },
+        {
+          "id": "B",
+          "textHtml": "Mn<sup>2+</sup> and Co<sup>2+</sup>"
+        },
+        {
+          "id": "C",
+          "textHtml": "V<sup>3+</sup> and Cu<sup>2+</sup>"
+        },
+        {
+          "id": "D",
+          "textHtml": "Ti<sup>3+</sup> and Ni<sup>2+</sup>"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<ol><li>Spin-only moment \\(\\mu = \\sqrt{n(n+2)}\\) BM depends only on the number of unpaired electrons n. Aqua ions are high-spin.</li><li>Cr<sup>2+</sup> = 3d<sup>4</sup> (n = 4); Fe<sup>2+</sup> = 3d<sup>6</sup> (n = 4). Both give 4.90 BM.</li><li>Mn<sup>2+</sup> = 3d<sup>5</sup> (n = 5, 5.92 BM); Co<sup>2+</sup> = 3d<sup>7</sup> (n = 3, 3.87 BM).</li><li>V<sup>3+</sup> = 3d<sup>2</sup> (n = 2); Cu<sup>2+</sup> = 3d<sup>9</sup> (n = 1).</li><li>Ti<sup>3+</sup> = 3d<sup>1</sup> (n = 1); Ni<sup>2+</sup> = 3d<sup>8</sup> (n = 2).</li></ol><p><strong>Answer: (A)</strong> Cr<sup>2+</sup> and Fe<sup>2+</sup></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-10",
+      "section": "CHEM",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Co-ordination Compounds",
+      "subtopic": "Valence bond / crystal field - magnetic behaviour",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following complex ions is <strong>diamagnetic</strong>?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "[CoF<sub>6</sub>]<sup>3&minus;</sup>"
+        },
+        {
+          "id": "B",
+          "textHtml": "[NiCl<sub>4</sub>]<sup>2&minus;</sup>"
+        },
+        {
+          "id": "C",
+          "textHtml": "[Fe(CN)<sub>6</sub>]<sup>3&minus;</sup>"
+        },
+        {
+          "id": "D",
+          "textHtml": "[Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup>"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<ol><li>[Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup>: Co<sup>3+</sup> is d<sup>6</sup>; NH<sub>3</sub> pairs the electrons (t<sub>2g</sub><sup>6</sup>e<sub>g</sub><sup>0</sup>, d<sup>2</sup>sp<sup>3</sup>), so no unpaired electrons &ndash; diamagnetic.</li><li>[CoF<sub>6</sub>]<sup>3&minus;</sup>: F<sup>&minus;</sup> is a weak-field ligand; high spin t<sub>2g</sub><sup>4</sup>e<sub>g</sub><sup>2</sup> (sp<sup>3</sup>d<sup>2</sup>), 4 unpaired electrons.</li><li>[NiCl<sub>4</sub>]<sup>2&minus;</sup>: Ni<sup>2+</sup> d<sup>8</sup>, tetrahedral (sp<sup>3</sup>), 2 unpaired electrons.</li><li>[Fe(CN)<sub>6</sub>]<sup>3&minus;</sup>: Fe<sup>3+</sup> d<sup>5</sup>, low spin t<sub>2g</sub><sup>5</sup>, 1 unpaired electron.</li><li>Only the cobalt(III) ammine complex is diamagnetic.</li></ol><p><strong>Answer: (D)</strong> [Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-11",
+      "section": "CHEM",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "d- and f-Block Elements",
+      "subtopic": "Lanthanoids - oxidation states and lanthanoid contraction (NCERT)",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following statements about the lanthanoids is <strong>incorrect</strong>?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Ce<sup>4+</sup> is a good oxidising agent in aqueous solution."
+        },
+        {
+          "id": "B",
+          "textHtml": "The basic strength of the hydroxides decreases from La(OH)<sub>3</sub> to Lu(OH)<sub>3</sub>."
+        },
+        {
+          "id": "C",
+          "textHtml": "Eu<sup>2+</sup> is a strong oxidising agent."
+        },
+        {
+          "id": "D",
+          "textHtml": "Zr and Hf have almost identical atomic radii as a consequence of the lanthanoid contraction."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<ol><li>The common oxidation state of lanthanoids is +3; other states tend to revert to +3.</li><li>Eu<sup>2+</sup> (4f<sup>7</sup>) readily loses an electron to become Eu<sup>3+</sup>, so it is a strong <em>reducing</em> agent, not an oxidising agent. This statement is incorrect.</li><li>Ce<sup>4+</sup> tends to go to Ce<sup>3+</sup>, so it is a good oxidant (E&deg; Ce<sup>4+</sup>/Ce<sup>3+</sup> = +1.74 V) &ndash; correct.</li><li>Ionic size decreases from La<sup>3+</sup> to Lu<sup>3+</sup>, the M&ndash;OH bond becomes more covalent, and basicity decreases &ndash; correct.</li><li>Lanthanoid contraction makes Hf (5d) nearly the same size as Zr (4d) &ndash; correct.</li></ol><p><strong>Answer: (C)</strong> Eu<sup>2+</sup> is a strong oxidising agent.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-12",
+      "section": "CHEM",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Purification and Characterisation of Organic Compounds",
+      "subtopic": "Lassaigne's test",
+      "difficulty": "easy",
+      "stemHtml": "<p>In Lassaigne's test, the sodium fusion extract of an organic compound gives a blood-red colour on adding FeCl<sub>3</sub> solution. This shows that the compound contains</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "nitrogen only"
+        },
+        {
+          "id": "B",
+          "textHtml": "both nitrogen and sulphur"
+        },
+        {
+          "id": "C",
+          "textHtml": "sulphur only"
+        },
+        {
+          "id": "D",
+          "textHtml": "a halogen"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<ol><li>During sodium fusion, N, S and halogens are converted to ionic forms (NaCN, Na<sub>2</sub>S, NaX).</li><li>If both N and S are present, sodium thiocyanate is formed: \\(\\text{Na} + \\text{C} + \\text{N} + \\text{S} \\rightarrow \\text{NaSCN}\\).</li><li>SCN<sup>&minus;</sup> gives a blood-red complex with Fe<sup>3+</sup>: \\(\\text{Fe}^{3+} + \\text{SCN}^- \\rightarrow [\\text{Fe(SCN)}]^{2+}\\).</li><li>Nitrogen alone gives Prussian blue; sulphur alone gives violet with sodium nitroprusside; halogens give a precipitate with AgNO<sub>3</sub>.</li></ol><p><strong>Answer: (B)</strong> both nitrogen and sulphur</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-13",
+      "section": "CHEM",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Some Basic Principles of Organic Chemistry",
+      "subtopic": "Inductive effect and acid strength",
+      "difficulty": "medium",
+      "stemHtml": "<p>The correct decreasing order of acid strength of the following acids is<br>(I) CH<sub>3</sub>COOH&nbsp;&nbsp;(II) ClCH<sub>2</sub>COOH&nbsp;&nbsp;(III) FCH<sub>2</sub>COOH&nbsp;&nbsp;(IV) Cl<sub>2</sub>CHCOOH</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "III &gt; IV &gt; II &gt; I"
+        },
+        {
+          "id": "B",
+          "textHtml": "III &gt; II &gt; IV &gt; I"
+        },
+        {
+          "id": "C",
+          "textHtml": "IV &gt; II &gt; III &gt; I"
+        },
+        {
+          "id": "D",
+          "textHtml": "IV &gt; III &gt; II &gt; I"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<ol><li>Electron-withdrawing (&minus;I) groups stabilise the carboxylate ion and increase acid strength.</li><li>F is more electronegative than Cl, so FCH<sub>2</sub>COOH (pK<sub>a</sub> &asymp; 2.6) is stronger than ClCH<sub>2</sub>COOH (pK<sub>a</sub> &asymp; 2.9).</li><li>Two Cl atoms on the same carbon exert a larger combined &minus;I effect than one F: Cl<sub>2</sub>CHCOOH (pK<sub>a</sub> &asymp; 1.3) is the strongest.</li><li>CH<sub>3</sub>COOH (pK<sub>a</sub> &asymp; 4.8; +I methyl) is the weakest.</li><li>Order: IV &gt; III &gt; II &gt; I.</li></ol><p><strong>Answer: (D)</strong> IV &gt; III &gt; II &gt; I</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-14",
+      "section": "CHEM",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Hydrocarbons",
+      "subtopic": "Ozonolysis of alkenes",
+      "difficulty": "medium",
+      "stemHtml": "<p>An alkene of molecular formula C<sub>6</sub>H<sub>12</sub> on reductive ozonolysis (O<sub>3</sub>, then Zn/H<sub>2</sub>O) gives propanone as the <strong>only</strong> organic product. The alkene is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "hex-3-ene"
+        },
+        {
+          "id": "B",
+          "textHtml": "2,3-dimethylbut-2-ene"
+        },
+        {
+          "id": "C",
+          "textHtml": "2-methylpent-2-ene"
+        },
+        {
+          "id": "D",
+          "textHtml": "3,3-dimethylbut-1-ene"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<ol><li>Ozonolysis cleaves the C=C bond and converts each alkene carbon into a C=O group.</li><li>A single product means the molecule is symmetrical about the double bond; propanone (CH<sub>3</sub>COCH<sub>3</sub>) means each alkene carbon carries two CH<sub>3</sub> groups.</li><li>So the alkene is (CH<sub>3</sub>)<sub>2</sub>C=C(CH<sub>3</sub>)<sub>2</sub>, 2,3-dimethylbut-2-ene (C<sub>6</sub>H<sub>12</sub>).</li><li>Check others: hex-3-ene gives only propanal; 2-methylpent-2-ene gives propanone + propanal; 3,3-dimethylbut-1-ene gives methanal + 2,2-dimethylpropanal.</li></ol><p><strong>Answer: (B)</strong> 2,3-dimethylbut-2-ene</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-15",
+      "section": "CHEM",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Organic Compounds Containing Halogens",
+      "subtopic": "SN2 reactivity",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following bromides reacts fastest with NaI in dry acetone?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1-Bromobutane"
+        },
+        {
+          "id": "B",
+          "textHtml": "2-Bromobutane"
+        },
+        {
+          "id": "C",
+          "textHtml": "2-Bromo-2-methylpropane"
+        },
+        {
+          "id": "D",
+          "textHtml": "1-Bromo-2,2-dimethylpropane"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<ol><li>NaI in dry acetone (Finkelstein reaction) proceeds by the S<sub>N</sub>2 mechanism: backside attack, one-step.</li><li>S<sub>N</sub>2 rate is controlled by steric hindrance at and near the reacting carbon: 1&deg; &gt; 2&deg; &gt; 3&deg;.</li><li>1-Bromobutane is an unhindered primary halide &ndash; fastest.</li><li>2-Bromobutane (2&deg;) is slower; 2-bromo-2-methylpropane (3&deg;) practically does not react by S<sub>N</sub>2.</li><li>1-Bromo-2,2-dimethylpropane (neopentyl bromide) is primary, but the bulky tert-butyl group on the adjacent carbon blocks backside attack, so it reacts extremely slowly.</li></ol><p><strong>Answer: (A)</strong> 1-Bromobutane</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-16",
+      "section": "CHEM",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Organic Compounds Containing Oxygen",
+      "subtopic": "Cleavage of ethers with HI",
+      "difficulty": "medium",
+      "stemHtml": "<p>Methoxybenzene (anisole) is heated with excess concentrated HI. The products formed are</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "phenol and iodomethane"
+        },
+        {
+          "id": "B",
+          "textHtml": "iodobenzene and methanol"
+        },
+        {
+          "id": "C",
+          "textHtml": "iodobenzene and iodomethane"
+        },
+        {
+          "id": "D",
+          "textHtml": "phenol and methane"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<ol><li>The ether oxygen is first protonated by HI to give an oxonium ion.</li><li>I<sup>&minus;</sup> then attacks by S<sub>N</sub>2 at the methyl carbon, which is easily accessible.</li><li>Attack at the aryl carbon does not occur: the O&ndash;C(aryl) bond has partial double-bond character due to resonance, and sp<sup>2</sup> carbon resists S<sub>N</sub>2.</li><li>Products: C<sub>6</sub>H<sub>5</sub>OH + CH<sub>3</sub>I. Phenol is not converted further to iodobenzene.</li></ol><p><strong>Answer: (A)</strong> phenol and iodomethane</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-17",
+      "section": "CHEM",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Organic Compounds Containing Oxygen",
+      "subtopic": "Aldol condensation and chemoselective reduction",
+      "difficulty": "hard",
+      "stemHtml": "<p>Ethanal is treated with dilute NaOH and the product is heated to give compound A. A is then reduced with NaBH<sub>4</sub> in ethanol to give B. B is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "butan-1-ol"
+        },
+        {
+          "id": "B",
+          "textHtml": "3-hydroxybutanal"
+        },
+        {
+          "id": "C",
+          "textHtml": "butane-1,3-diol"
+        },
+        {
+          "id": "D",
+          "textHtml": "but-2-en-1-ol"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<ol><li>Aldol addition: 2 CH<sub>3</sub>CHO \\(\\rightarrow\\) CH<sub>3</sub>CH(OH)CH<sub>2</sub>CHO (3-hydroxybutanal) with dilute NaOH.</li><li>On heating, the aldol dehydrates (aldol condensation) to the &alpha;,&beta;-unsaturated aldehyde A = CH<sub>3</sub>CH=CHCHO (but-2-enal).</li><li>NaBH<sub>4</sub> is a mild hydride donor: it reduces the C=O group but does not reduce an isolated or conjugated C=C bond under these conditions.</li><li>So B = CH<sub>3</sub>CH=CHCH<sub>2</sub>OH, but-2-en-1-ol.</li><li>Butan-1-ol would require H<sub>2</sub>/Ni (both C=C and C=O reduced); butane-1,3-diol comes from reducing the aldol without heating.</li></ol><p><strong>Answer: (D)</strong> but-2-en-1-ol</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-18",
+      "section": "CHEM",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Organic Compounds Containing Nitrogen",
+      "subtopic": "Basicity of amines in aqueous solution",
+      "difficulty": "medium",
+      "stemHtml": "<p>The correct order of basic strength in aqueous solution is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "(CH<sub>3</sub>)<sub>3</sub>N &gt; (CH<sub>3</sub>)<sub>2</sub>NH &gt; CH<sub>3</sub>NH<sub>2</sub> &gt; C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>"
+        },
+        {
+          "id": "B",
+          "textHtml": "(CH<sub>3</sub>)<sub>2</sub>NH &gt; CH<sub>3</sub>NH<sub>2</sub> &gt; (CH<sub>3</sub>)<sub>3</sub>N &gt; C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>"
+        },
+        {
+          "id": "C",
+          "textHtml": "CH<sub>3</sub>NH<sub>2</sub> &gt; (CH<sub>3</sub>)<sub>2</sub>NH &gt; (CH<sub>3</sub>)<sub>3</sub>N &gt; C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>"
+        },
+        {
+          "id": "D",
+          "textHtml": "(CH<sub>3</sub>)<sub>2</sub>NH &gt; (CH<sub>3</sub>)<sub>3</sub>N &gt; C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub> &gt; CH<sub>3</sub>NH<sub>2</sub>"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<ol><li>In water, basicity depends on three factors: +I effect of alkyl groups, solvation (H-bonding) of the protonated amine, and steric hindrance.</li><li>+I effect alone would predict 3&deg; &gt; 2&deg; &gt; 1&deg; (true in the gas phase).</li><li>In water, (CH<sub>3</sub>)<sub>3</sub>NH<sup>+</sup> has only one N&ndash;H for H-bonding with water and is poorly solvated, so trimethylamine falls below methylamine.</li><li>For methyl amines the net order is 2&deg; &gt; 1&deg; &gt; 3&deg; (pK<sub>b</sub>: 3.27, 3.38, 4.22).</li><li>Aniline is far weaker (pK<sub>b</sub> 9.38) because the N lone pair is delocalised into the ring.</li></ol><p><strong>Answer: (B)</strong> (CH<sub>3</sub>)<sub>2</sub>NH &gt; CH<sub>3</sub>NH<sub>2</sub> &gt; (CH<sub>3</sub>)<sub>3</sub>N &gt; C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-19",
+      "section": "CHEM",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Biomolecules",
+      "subtopic": "Carbohydrates - reducing sugars",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following is a non-reducing sugar?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Maltose"
+        },
+        {
+          "id": "B",
+          "textHtml": "Lactose"
+        },
+        {
+          "id": "C",
+          "textHtml": "Sucrose"
+        },
+        {
+          "id": "D",
+          "textHtml": "Glucose"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<ol><li>A reducing sugar has a free (hemiacetal) aldehyde or ketone group and reduces Tollens' reagent and Fehling's solution.</li><li>In sucrose, C1 of &alpha;-D-glucose is linked to C2 of &beta;-D-fructose: both anomeric carbons are tied up in the glycosidic bond.</li><li>So sucrose has no free hemiacetal group and is non-reducing.</li><li>Maltose and lactose keep one free anomeric carbon, and glucose is a free aldose &ndash; all three are reducing sugars.</li></ol><p><strong>Answer: (C)</strong> Sucrose</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-20",
+      "section": "CHEM",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Principles Related to Practical Chemistry",
+      "subtopic": "Qualitative salt analysis - group I cations",
+      "difficulty": "easy",
+      "stemHtml": "<p>An aqueous salt solution gives a white precipitate with dilute HCl. The precipitate dissolves on boiling with water, and the hot solution gives a yellow precipitate with potassium chromate. The cation present is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Ag<sup>+</sup>"
+        },
+        {
+          "id": "B",
+          "textHtml": "Hg<sub>2</sub><sup>2+</sup>"
+        },
+        {
+          "id": "C",
+          "textHtml": "Ba<sup>2+</sup>"
+        },
+        {
+          "id": "D",
+          "textHtml": "Pb<sup>2+</sup>"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<ol><li>Dilute HCl is the group reagent for group I cations (Pb<sup>2+</sup>, Ag<sup>+</sup>, Hg<sub>2</sub><sup>2+</sup>); they form white chlorides.</li><li>PbCl<sub>2</sub> is appreciably soluble in hot water; AgCl and Hg<sub>2</sub>Cl<sub>2</sub> are not.</li><li>Pb<sup>2+</sup> in the hot solution gives yellow PbCrO<sub>4</sub> with K<sub>2</sub>CrO<sub>4</sub>.</li><li>Ba<sup>2+</sup> gives no precipitate with dilute HCl, so it is ruled out.</li></ol><p><strong>Answer: (D)</strong> Pb<sup>2+</sup></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-21",
+      "section": "CHEM",
+      "number": 21,
+      "type": "TITA",
+      "topic": "Solutions",
+      "subtopic": "Depression in freezing point - molar mass",
+      "difficulty": "easy",
+      "stemHtml": "<p>3.0 g of a non-volatile, non-electrolyte solute is dissolved in 100 g of benzene. The freezing point of benzene is lowered by 0.64 K. If K<sub>f</sub> of benzene is 5.12 K kg mol<sup>&minus;1</sup>, the molar mass of the solute (in g mol<sup>&minus;1</sup>) is ______.</p>",
+      "answer": "240",
+      "solutionHtml": "<ol><li>Depression in freezing point: \\(\\Delta T_f = K_f\\, m\\), where m is molality.</li><li>\\(m = \\frac{w_2 \\times 1000}{M_2 \\times w_1}\\), so \\(M_2 = \\frac{K_f \\times w_2 \\times 1000}{\\Delta T_f \\times w_1}\\).</li><li>\\(M_2 = \\frac{5.12 \\times 3.0 \\times 1000}{0.64 \\times 100} = \\frac{15360}{64} = 240\\ \\text{g mol}^{-1}\\).</li></ol><p><strong>Answer: 240</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-22",
+      "section": "CHEM",
+      "number": 22,
+      "type": "TITA",
+      "topic": "Chemical Kinetics",
+      "subtopic": "First-order gas-phase reaction - pressure data",
+      "difficulty": "hard",
+      "stemHtml": "<p>The gas-phase decomposition A(g) \\(\\rightarrow\\) 2B(g) + C(g) follows first-order kinetics. It is carried out in a closed vessel at constant volume and temperature, starting with pure A at a pressure of 0.40 atm. After 10 min the total pressure is 1.00 atm. The total pressure after 20 min is ______ \\(\\times 10^{-2}\\) atm.</p>",
+      "answer": "115",
+      "solutionHtml": "<ol><li>Let the pressure of A that has decomposed be x: A = 0.40 &minus; x, B = 2x, C = x, so \\(P_{\\text{total}} = 0.40 + 2x\\).</li><li>At 10 min: 1.00 = 0.40 + 2x, so x = 0.30 atm and P<sub>A</sub> = 0.10 atm = 0.40/4.</li><li>For first order, falling to 1/4 means two half-lives have passed in 10 min, so t<sub>1/2</sub> = 5 min.</li><li>At 20 min = 4 half-lives: \\(P_A = \\frac{0.40}{2^4} = 0.025\\) atm, so x = 0.375 atm.</li><li>\\(P_{\\text{total}} = 0.40 + 2(0.375) = 1.15\\) atm = 115 × 10<sup>&minus;2</sup> atm.</li></ol><p><strong>Answer: 115</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-23",
+      "section": "CHEM",
+      "number": 23,
+      "type": "TITA",
+      "topic": "Co-ordination Compounds",
+      "subtopic": "Stereoisomerism in octahedral complexes",
+      "difficulty": "hard",
+      "stemHtml": "<p>The total number of stereoisomers (geometrical and optical together) possible for the complex ion [CoCl<sub>2</sub>(NH<sub>3</sub>)<sub>2</sub>(en)]<sup>+</sup> is ______. (en = ethane-1,2-diamine)</p>",
+      "answer": "4",
+      "solutionHtml": "<ol><li>The complex is of the type [M(AA)a<sub>2</sub>b<sub>2</sub>]; the bidentate en must span two cis positions.</li><li>Isomer 1: both Cl trans to each other (NH<sub>3</sub> groups then cis, trans to the en donors). It has a mirror plane &ndash; achiral.</li><li>Isomer 2: both NH<sub>3</sub> trans to each other (Cl groups cis, trans to the en donors). Also has a mirror plane &ndash; achiral.</li><li>Isomer 3: Cl cis, NH<sub>3</sub> cis, with one Cl and one NH<sub>3</sub> trans to the en donors (the other Cl is trans to the other NH<sub>3</sub>). This arrangement has no mirror plane and exists as a pair of enantiomers.</li><li>Total = 3 geometrical isomers, one of which is optically active: 2 + 2 = 4 stereoisomers.</li></ol><p><strong>Answer: 4</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-24",
+      "section": "CHEM",
+      "number": 24,
+      "type": "TITA",
+      "topic": "Some Basic Principles of Organic Chemistry",
+      "subtopic": "Stereoisomerism - geometrical and optical",
+      "difficulty": "hard",
+      "stemHtml": "<p>The total number of stereoisomers possible for 4-methylhepta-2,5-diene, CH<sub>3</sub>CH=CH&ndash;CH(CH<sub>3</sub>)&ndash;CH=CHCH<sub>3</sub>, is ______.</p>",
+      "answer": "4",
+      "solutionHtml": "<ol><li>Each C=C (C2=C3 and C5=C6) can be E or Z. C4 carries H, CH<sub>3</sub> and two propenyl groups.</li><li>C4 is a stereocentre only when the two propenyl groups differ, i.e. when one double bond is E and the other is Z.</li><li>(2E,5E): the two propenyl groups are identical, C4 is not stereogenic &ndash; 1 isomer. Similarly (2Z,5Z) &ndash; 1 isomer.</li><li>(2E,5Z) (same as 2Z,5E by renumbering): C4 is chiral, giving a pair of enantiomers &ndash; 2 isomers.</li><li>Total = 1 + 1 + 2 = 4 stereoisomers.</li></ol><p><strong>Answer: 4</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "CHEM-25",
+      "section": "CHEM",
+      "number": 25,
+      "type": "TITA",
+      "topic": "Equilibrium",
+      "subtopic": "Kp from vapour density - degree of dissociation",
+      "difficulty": "hard",
+      "stemHtml": "<p>For the equilibrium N<sub>2</sub>O<sub>4</sub>(g) \\(\\rightleftharpoons\\) 2NO<sub>2</sub>(g) at a certain temperature and a total pressure of 1.5 bar, the vapour density of the equilibrium mixture is 34.5. The value of K<sub>p</sub> is ______ \\(\\times 10^{-2}\\) bar. (Molar mass of N<sub>2</sub>O<sub>4</sub> = 92 g mol<sup>&minus;1</sup>)</p>",
+      "answer": "75",
+      "solutionHtml": "<ol><li>Average molar mass of mixture = 2 × vapour density = 69 g mol<sup>&minus;1</sup>.</li><li>Starting with 1 mol N<sub>2</sub>O<sub>4</sub> and degree of dissociation &alpha;, total moles = 1 + &alpha;, so \\(\\frac{92}{1+\\alpha} = 69\\) and \\(\\alpha = \\frac{1}{3}\\).</li><li>Mole fractions: N<sub>2</sub>O<sub>4</sub> = \\(\\frac{1-\\alpha}{1+\\alpha}\\), NO<sub>2</sub> = \\(\\frac{2\\alpha}{1+\\alpha}\\).</li><li>\\(K_p = \\frac{(p_{\\text{NO}_2})^2}{p_{\\text{N}_2\\text{O}_4}} = \\frac{4\\alpha^2 P}{1-\\alpha^2} = \\frac{4 \\times \\frac{1}{9} \\times 1.5}{\\frac{8}{9}} = 0.75\\) bar.</li><li>0.75 bar = 75 × 10<sup>&minus;2</sup> bar.</li></ol><p><strong>Answer: 75</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    }
+  ]
+}

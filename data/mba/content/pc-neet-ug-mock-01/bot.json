@@ -1,0 +1,1580 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "BOT-01",
+      "section": "BOT",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Biological Classification",
+      "subtopic": "Kingdom Protista - Chrysophytes",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which one of the following statements correctly describes diatoms?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Their cell walls bear stiff cellulose plates on the outer surface"
+        },
+        {
+          "id": "B",
+          "textHtml": "Their cell walls form two thin overlapping shells that fit together as in a soap box"
+        },
+        {
+          "id": "C",
+          "textHtml": "They lack a cell wall and have a protein-rich layer called pellicle instead"
+        },
+        {
+          "id": "D",
+          "textHtml": "They are found only in fresh water and do not contribute to primary production in oceans"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>In diatoms (chrysophytes) the cell walls form two thin overlapping shells which fit together as in a soap box. The walls are embedded with silica, which makes them indestructible; accumulated walls form diatomaceous earth. Diatoms occur in fresh water as well as marine environments and are the chief producers in the oceans.</p><p>Stiff cellulose plates on the cell wall are characteristic of dinoflagellates, and a protein-rich pellicle in place of a cell wall is characteristic of euglenoids.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-02",
+      "section": "BOT",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Biological Classification",
+      "subtopic": "Kingdom Fungi - classes",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements about fungi:</p><p>I. <em>Mucor</em>, <em>Rhizopus</em> and <em>Albugo</em> are members of Phycomycetes.<br>II. In Ascomycetes, the sexual spores called ascospores are produced exogenously on basidia.<br>III. In Basidiomycetes, sex organs are absent but plasmogamy is brought about by fusion of two vegetative or somatic cells of different strains.<br>IV. Deuteromycetes are called imperfect fungi because only their asexual or vegetative phases are known.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Statement I is correct: <em>Mucor</em>, <em>Rhizopus</em> (bread mould) and <em>Albugo</em> (parasite on mustard) are Phycomycetes.</p><p>Statement II is incorrect: ascospores are produced <strong>endogenously</strong> in sac-like asci. Exogenous spores on a basidium (basidiospores) belong to Basidiomycetes.</p><p>Statement III is correct: basidiomycetes lack sex organs, and plasmogamy occurs by fusion of two vegetative or somatic cells of different strains or genotypes.</p><p>Statement IV is correct: Deuteromycetes are 'imperfect fungi' because only their asexual or vegetative phases are known.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-03",
+      "section": "BOT",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Plant Kingdom",
+      "subtopic": "Algae - examples and uses",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I with List II.</p><table><thead><tr><th>List I (Alga)</th><th>List II (Feature)</th></tr></thead><tbody><tr><td>a. <em>Gelidium</em> and <em>Gracilaria</em></td><td>i. Stores food as floridean starch</td></tr><tr><td>b. <em>Chlorella</em></td><td>ii. Stores food as laminarin and mannitol</td></tr><tr><td>c. <em>Laminaria</em></td><td>iii. Source of agar used to grow microbes</td></tr><tr><td>d. <em>Polysiphonia</em></td><td>iv. Protein-rich food supplement used even by space travellers</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iii, b-ii, c-iv, d-i"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-i, b-iv, c-ii, d-iii"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-iv, b-iii, c-i, d-ii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-iii, b-iv, c-ii, d-i"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><em>Gelidium</em> and <em>Gracilaria</em> (red algae) are used to obtain agar, used to grow microbes and in ice-creams and jellies (a-iii).</p><p><em>Chlorella</em> is a unicellular green alga rich in proteins and is used as a food supplement even by space travellers (b-iv).</p><p><em>Laminaria</em> is a brown alga (Phaeophyceae); brown algae store food as complex carbohydrates such as laminarin or mannitol (c-ii).</p><p><em>Polysiphonia</em> is a red alga (Rhodophyceae); red algae store food as floridean starch, which is very similar to amylopectin and glycogen in structure (d-i).</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-04",
+      "section": "BOT",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Plant Kingdom",
+      "subtopic": "Pteridophytes - distribution",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p><strong>Assertion (A):</strong> The spread of living pteridophytes is limited and restricted to narrow geographical regions.</p><p><strong>Reason (R):</strong> The gametophytes of pteridophytes require cool, damp, shady places to grow, and water is required for fertilisation.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both A and R are true but R is NOT the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "textHtml": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "A is false but R is true"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Both statements are true. NCERT explains that the free-living, photosynthetic gametophytes (prothallus) of pteridophytes require cool, damp, shady places to grow, and the male gametes need water to reach the archegonium for fertilisation. Because of this restricted requirement and the need for water for fertilisation, the spread of living pteridophytes is limited to narrow geographical regions. Hence R correctly explains A.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-05",
+      "section": "BOT",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Plant Kingdom",
+      "subtopic": "Gymnosperms",
+      "difficulty": "medium",
+      "stemHtml": "<p>Read the following statements about gymnosperms:</p><p>I. Roots of <em>Pinus</em> have a fungal association in the form of mycorrhiza.<br>II. In <em>Cycas</em>, small specialised coralloid roots are associated with N<sub>2</sub>-fixing cyanobacteria.<br>III. The male and female gametophytes have an independent, free-living existence.<br>IV. Needle-like leaves with a thick cuticle and sunken stomata reduce water loss in many conifers.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and III only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, II and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Statements I and II are correct: <em>Pinus</em> roots form mycorrhiza, while <em>Cycas</em> has coralloid roots associated with N<sub>2</sub>-fixing cyanobacteria.</p><p>Statement III is incorrect: unlike bryophytes and pteridophytes, the male and female gametophytes of gymnosperms do <strong>not</strong> have an independent free-living existence; they remain within the sporangia on the sporophyte.</p><p>Statement IV is correct: in conifers the needle-like leaves reduce surface area, and their thick cuticle and sunken stomata help reduce water loss.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-06",
+      "section": "BOT",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Morphology of Flowering Plants",
+      "subtopic": "Stem modifications",
+      "difficulty": "easy",
+      "stemHtml": "<p>In which of the following plants of arid regions is the stem modified into a flattened, green, photosynthetic structure?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "<em>Opuntia</em>"
+        },
+        {
+          "id": "B",
+          "textHtml": "<em>Bougainvillea</em>"
+        },
+        {
+          "id": "C",
+          "textHtml": "<em>Pistia</em>"
+        },
+        {
+          "id": "D",
+          "textHtml": "Cucumber"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Some plants of arid regions modify their stems into flattened (<em>Opuntia</em>) or fleshy cylindrical (<em>Euphorbia</em>) structures that contain chlorophyll and carry out photosynthesis.</p><p>In <em>Bougainvillea</em> axillary buds are modified into thorns, <em>Pistia</em> propagates by offsets, and in cucumber stem tendrils (from axillary buds) help in climbing.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-07",
+      "section": "BOT",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Morphology of Flowering Plants",
+      "subtopic": "Placentation",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I with List II.</p><table><thead><tr><th>List I (Placentation)</th><th>List II (Example)</th></tr></thead><tbody><tr><td>a. Marginal</td><td>i. Marigold</td></tr><tr><td>b. Axile</td><td>ii. Pea</td></tr><tr><td>c. Parietal</td><td>iii. Lemon</td></tr><tr><td>d. Basal</td><td>iv. <em>Argemone</em></td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-ii, b-iv, c-iii, d-i"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-ii, b-iii, c-iv, d-i"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-iii, b-ii, c-i, d-iv"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-i, b-iii, c-iv, d-ii"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Marginal placentation (placenta forms a ridge along the ventral suture) occurs in pea (a-ii).</p><p>Axile placentation (placenta axial, ovules on it in a multilocular ovary) occurs in China rose, tomato and lemon (b-iii).</p><p>Parietal placentation (ovules on the inner wall or peripheral part of the ovary) occurs in mustard and <em>Argemone</em> (c-iv).</p><p>Basal placentation (placenta at the base of the ovary with a single ovule) occurs in sunflower and marigold (d-i).</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-08",
+      "section": "BOT",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Morphology of Flowering Plants",
+      "subtopic": "Position of floral parts and aestivation",
+      "difficulty": "hard",
+      "stemHtml": "<p>Consider the following statements about flowers:</p><p>I. In mustard, the flower is hypogynous and the ovary is superior.<br>II. In plum, rose and peach, the flower is perigynous and the ovary is said to be half-inferior.<br>III. In guava, cucumber and the ray florets of sunflower, the ovary is inferior.<br>IV. Twisted aestivation is the characteristic arrangement of petals in pea and bean flowers.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and IV only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, II, III and IV"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II and III only"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Statement I is correct: in hypogynous flowers (mustard, China rose, brinjal) the gynoecium occupies the highest position and the ovary is superior.</p><p>Statement II is correct: in perigynous flowers (plum, rose, peach) the gynoecium is in the centre and other parts are on the rim of the thalamus at almost the same level; the ovary is half-inferior.</p><p>Statement III is correct: in epigynous flowers (guava, cucumber, ray florets of sunflower) the thalamus grows up enclosing the ovary, which is inferior.</p><p>Statement IV is incorrect: pea and bean show <strong>vexillary</strong> (papilionaceous) aestivation. Twisted aestivation is found in China rose, lady's finger and cotton.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-09",
+      "section": "BOT",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Anatomy of Flowering Plants",
+      "subtopic": "Root anatomy - endodermis",
+      "difficulty": "easy",
+      "stemHtml": "<p>Casparian strips in the root are found in which layer and are made of which substance?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Pericycle; lignin on the inner tangential walls"
+        },
+        {
+          "id": "B",
+          "textHtml": "Epidermis; cutin on the outer walls"
+        },
+        {
+          "id": "C",
+          "textHtml": "Endodermis; water-impermeable waxy suberin on the tangential and radial walls"
+        },
+        {
+          "id": "D",
+          "textHtml": "Cortex; pectin in the intercellular spaces"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The innermost layer of the cortex is the endodermis, a single layer of barrel-shaped cells without intercellular spaces. The tangential as well as radial walls of endodermal cells have a deposition of water-impermeable, waxy material, suberin, in the form of casparian strips.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-10",
+      "section": "BOT",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Anatomy of Flowering Plants",
+      "subtopic": "Monocot stem",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which one of the following features is characteristic of the primary structure of a monocot stem?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Vascular bundles are arranged in a ring with cambium present between xylem and phloem"
+        },
+        {
+          "id": "B",
+          "textHtml": "Phloem parenchyma is absent and water-containing cavities are present within the vascular bundles"
+        },
+        {
+          "id": "C",
+          "textHtml": "Hypodermis is collenchymatous"
+        },
+        {
+          "id": "D",
+          "textHtml": "Vascular bundles are radial, with xylem and phloem on different radii"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>In a monocot stem the hypodermis is sclerenchymatous and there are a large number of scattered vascular bundles, each surrounded by a sclerenchymatous bundle sheath. The bundles are conjoint and closed; phloem parenchyma is absent, and water-containing cavities are present within the vascular bundles.</p><p>A ring of open bundles with cambium and a collenchymatous hypodermis are features of a dicot stem. Radial vascular bundles occur in roots, not stems.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-11",
+      "section": "BOT",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Anatomy of Flowering Plants",
+      "subtopic": "Simple and complex tissues",
+      "difficulty": "hard",
+      "stemHtml": "<p>Consider the following statements about plant tissues:</p><p>I. Collenchyma cells are thickened at the corners due to deposition of cellulose, hemicellulose and pectin.<br>II. A mature sieve tube element lacks a nucleus, and its functions are controlled by the nucleus of the companion cell.<br>III. Phloem fibres are abundant in the primary phloem but are generally absent in the secondary phloem.<br>IV. Gymnosperms have vessels in their xylem and companion cells in their phloem.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I, II and III only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, III and IV only"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Statement I is correct: collenchyma has corner thickenings of cellulose, hemicellulose and pectin.</p><p>Statement II is correct: a mature sieve element has peripheral cytoplasm and a large vacuole but lacks a nucleus; the functions of sieve tubes are controlled by the nucleus of companion cells.</p><p>Statement III is incorrect: it is the reverse. Phloem fibres (bast fibres) are generally absent in the primary phloem but are found in the secondary phloem.</p><p>Statement IV is incorrect: gymnosperms lack vessels in their xylem, and their phloem has albuminous cells and sieve cells, lacking sieve tubes and companion cells.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-12",
+      "section": "BOT",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Cell: The Unit of Life",
+      "subtopic": "Ribosomes",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which one of the following statements about ribosomes is correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Prokaryotic ribosomes are 70S, made of 40S and 30S subunits"
+        },
+        {
+          "id": "B",
+          "textHtml": "Ribosomes are bounded by a single unit membrane"
+        },
+        {
+          "id": "C",
+          "textHtml": "Mitochondria contain 80S ribosomes like the cytoplasm"
+        },
+        {
+          "id": "D",
+          "textHtml": "Eukaryotic cytoplasmic ribosomes are 80S, made of 60S and 40S subunits"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Eukaryotic ribosomes are 80S (60S + 40S) while prokaryotic ribosomes are 70S (50S + 30S); 'S' is the sedimentation coefficient (Svedberg unit), an indirect measure of density and size.</p><p>Ribosomes are non-membrane-bound organelles, and the mitochondrial matrix contains 70S ribosomes.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-13",
+      "section": "BOT",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Cell: The Unit of Life",
+      "subtopic": "Cell organelles",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements:</p><p>I. The mitochondrial matrix contains a single circular DNA molecule, a few RNA molecules and 70S ribosomes.<br>II. Cristae are infoldings of the outer mitochondrial membrane.<br>III. Stroma lamellae are flat membranous tubules connecting the thylakoids of different grana.<br>IV. The smooth endoplasmic reticulum is the major site of lipid synthesis; in animal cells, lipid-like steroidal hormones are synthesised in it.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II and III only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Statement I is correct: the matrix has a single circular DNA, a few RNA molecules, 70S ribosomes and components for protein synthesis.</p><p>Statement II is incorrect: cristae are infoldings of the <strong>inner</strong> mitochondrial membrane towards the matrix.</p><p>Statement III is correct: stroma lamellae connect the thylakoids of different grana.</p><p>Statement IV is correct: SER is the major site for lipid synthesis and, in animal cells, for steroidal hormones.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-14",
+      "section": "BOT",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Cell: The Unit of Life",
+      "subtopic": "Cell membrane",
+      "difficulty": "medium",
+      "stemHtml": "<p>Read the following statements about the cell membrane:</p><p>I. The fluid mosaic model was proposed by Singer and Nicolson (1972).<br>II. The membrane of human erythrocytes has approximately 52 per cent protein and 40 per cent lipids.<br>III. Neutral solutes may move across the membrane by simple diffusion along the concentration gradient.<br>IV. Integral proteins lie on the surface of the membrane while peripheral proteins are partially or totally buried in it.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and IV only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I, II and III only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "III and IV only"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Statements I, II and III are correct as per NCERT: Singer and Nicolson (1972) proposed the fluid mosaic model; the erythrocyte membrane has about 52% protein and 40% lipid; neutral solutes cross by simple diffusion along the concentration gradient (passive transport).</p><p>Statement IV is incorrect: it is reversed. <strong>Peripheral</strong> proteins lie on the surface while <strong>integral</strong> proteins are partially or totally buried in the membrane.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-15",
+      "section": "BOT",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Cell Cycle and Cell Division",
+      "subtopic": "Interphase - S phase",
+      "difficulty": "easy",
+      "stemHtml": "<p>A diploid cell has 2C amount of DNA in G<sub>1</sub> phase. What will be its DNA content and chromosome number at the end of S phase?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "4C DNA; chromosome number remains 2n"
+        },
+        {
+          "id": "B",
+          "textHtml": "4C DNA; chromosome number becomes 4n"
+        },
+        {
+          "id": "C",
+          "textHtml": "2C DNA; chromosome number remains 2n"
+        },
+        {
+          "id": "D",
+          "textHtml": "2C DNA; chromosome number becomes 4n"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>During S phase DNA replication takes place, so the amount of DNA per cell doubles from 2C to 4C. However, there is no increase in the chromosome number: a cell that had 2n chromosomes in G<sub>1</sub> still has 2n chromosomes after S phase (each now with two chromatids).</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-16",
+      "section": "BOT",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Cell Cycle and Cell Division",
+      "subtopic": "Meiosis - prophase I",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I with List II.</p><table><thead><tr><th>List I (Sub-stage of prophase I)</th><th>List II (Event)</th></tr></thead><tbody><tr><td>a. Zygotene</td><td>i. Terminalisation of chiasmata</td></tr><tr><td>b. Pachytene</td><td>ii. Appearance of recombination nodules</td></tr><tr><td>c. Diplotene</td><td>iii. Formation of synaptonemal complex</td></tr><tr><td>d. Diakinesis</td><td>iv. Dissolution of synaptonemal complex and appearance of chiasmata</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-ii, b-iii, c-iv, d-i"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-iii, b-iv, c-ii, d-i"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-iii, b-ii, c-i, d-iv"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-iii, b-ii, c-iv, d-i"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Zygotene: homologous chromosomes pair (synapsis) with formation of the synaptonemal complex (a-iii).</p><p>Pachytene: recombination nodules appear, the sites where crossing over occurs between non-sister chromatids (b-ii).</p><p>Diplotene: the synaptonemal complex dissolves and the recombined homologues separate except at the X-shaped chiasmata (c-iv).</p><p>Diakinesis: terminalisation of chiasmata; the nuclear envelope and nucleolus disappear (d-i).</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-17",
+      "section": "BOT",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Cell Cycle and Cell Division",
+      "subtopic": "Cell cycle and cytokinesis",
+      "difficulty": "hard",
+      "stemHtml": "<p>Consider the following statements:</p><p>I. Cells in the quiescent stage (G<sub>0</sub>) remain metabolically active but no longer proliferate unless called on to do so.<br>II. In animal cells, during S phase, DNA replication begins in the nucleus and the centriole duplicates in the cytoplasm.<br>III. In plant cells, cell plate formation begins at the periphery of the cell and grows inwards to the centre.<br>IV. Karyokinesis not followed by cytokinesis results in a multinucleate condition, as in the liquid endosperm of coconut.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and III only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, II and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Statement I is correct: G<sub>0</sub> cells are metabolically active but do not proliferate unless required.</p><p>Statement II is correct: during S phase DNA replicates in the nucleus while the centriole duplicates in the cytoplasm of animal cells.</p><p>Statement III is incorrect: in plant cells, wall formation starts in the <strong>centre</strong> of the cell (cell plate) and grows outward to meet the existing lateral walls. Cytokinesis by a furrow that deepens from the periphery occurs in animal cells.</p><p>Statement IV is correct: karyokinesis without cytokinesis forms a syncytium, e.g., liquid endosperm in coconut.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-18",
+      "section": "BOT",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Photosynthesis in Higher Plants",
+      "subtopic": "Light reaction",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements about the light reaction:</p><p>I. The reaction centre of PS I is chlorophyll <em>a</em> with an absorption peak at 700 nm (P700).<br>II. Non-cyclic photophosphorylation produces both ATP and NADPH + H<sup>+</sup>.<br>III. Cyclic photophosphorylation produces both ATP and NADPH + H<sup>+</sup>.<br>IV. Splitting of water is associated with PS II and takes place on the inner side of the thylakoid membrane.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and III only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I, II and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II and III only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, III and IV only"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Statement I is correct: PS I has P700 and PS II has P680 as reaction centres.</p><p>Statement II is correct: in non-cyclic photophosphorylation (Z scheme), both ATP and NADPH + H<sup>+</sup> are synthesised.</p><p>Statement III is incorrect: in cyclic photophosphorylation only PS I works and electrons cycle back, so only ATP is synthesised, not NADPH + H<sup>+</sup>.</p><p>Statement IV is correct: water splitting is linked to PS II and occurs on the inner (lumen) side of the thylakoid membrane, releasing protons into the lumen.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-19",
+      "section": "BOT",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Photosynthesis in Higher Plants",
+      "subtopic": "Calvin cycle",
+      "difficulty": "medium",
+      "stemHtml": "<p>How many molecules of ATP and NADPH are required in the Calvin cycle to produce one molecule of glucose?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "12 ATP and 18 NADPH"
+        },
+        {
+          "id": "B",
+          "textHtml": "18 ATP and 6 NADPH"
+        },
+        {
+          "id": "C",
+          "textHtml": "30 ATP and 12 NADPH"
+        },
+        {
+          "id": "D",
+          "textHtml": "18 ATP and 12 NADPH"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Fixing one molecule of CO<sub>2</sub> in the Calvin cycle needs 3 ATP and 2 NADPH. One glucose molecule requires six turns of the cycle (6 CO<sub>2</sub>), so 6 &times; 3 = 18 ATP and 6 &times; 2 = 12 NADPH are required.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-20",
+      "section": "BOT",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Photosynthesis in Higher Plants",
+      "subtopic": "C4 pathway and photorespiration",
+      "difficulty": "hard",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p><strong>Assertion (A):</strong> Photorespiration does not occur in C<sub>4</sub> plants.</p><p><strong>Reason (R):</strong> In C<sub>4</sub> plants, RuBisCO is present in the mesophyll cells, where it fixes CO<sub>2</sub> together with PEP carboxylase.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both A and R are true but R is NOT the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "textHtml": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "A is false but R is true"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Assertion is true: C<sub>4</sub> plants have a mechanism that increases the concentration of CO<sub>2</sub> at the enzyme site. The C<sub>4</sub> acid formed in mesophyll cells is broken down in the bundle sheath cells to release CO<sub>2</sub>, so RuBisCO functions as a carboxylase and photorespiration does not occur.</p><p>Reason is false: mesophyll cells of C<sub>4</sub> plants <strong>lack RuBisCO</strong>; they fix CO<sub>2</sub> using PEP carboxylase. RuBisCO is present in the bundle sheath cells, which lack PEP carboxylase.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-21",
+      "section": "BOT",
+      "number": 21,
+      "type": "MCQ",
+      "topic": "Respiration in Plants",
+      "subtopic": "Link reaction",
+      "difficulty": "easy",
+      "stemHtml": "<p>Oxidative decarboxylation of pyruvic acid to acetyl CoA by the pyruvate dehydrogenase complex takes place in the:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Mitochondrial matrix"
+        },
+        {
+          "id": "B",
+          "textHtml": "Cytoplasm"
+        },
+        {
+          "id": "C",
+          "textHtml": "Outer mitochondrial membrane"
+        },
+        {
+          "id": "D",
+          "textHtml": "Intermembrane space"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Pyruvate formed by glycolysis in the cytoplasm enters the mitochondrial matrix, where it undergoes oxidative decarboxylation by the pyruvate dehydrogenase complex (requiring Mg<sup>2+</sup>, NAD<sup>+</sup> and coenzyme A) to form acetyl CoA, CO<sub>2</sub> and NADH.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-22",
+      "section": "BOT",
+      "number": 22,
+      "type": "MCQ",
+      "topic": "Respiration in Plants",
+      "subtopic": "Respiratory quotient",
+      "difficulty": "medium",
+      "stemHtml": "<p>Tripalmitin is oxidised as: 2(C<sub>51</sub>H<sub>98</sub>O<sub>6</sub>) + 145 O<sub>2</sub> &rarr; 102 CO<sub>2</sub> + 98 H<sub>2</sub>O + energy. The respiratory quotient (RQ) for this substrate is approximately:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1.0"
+        },
+        {
+          "id": "B",
+          "textHtml": "0.7"
+        },
+        {
+          "id": "C",
+          "textHtml": "0.9"
+        },
+        {
+          "id": "D",
+          "textHtml": "1.4"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>RQ = volume of CO<sub>2</sub> evolved / volume of O<sub>2</sub> consumed = 102 / 145 &asymp; 0.7.</p><p>RQ is less than one for fats because they are poor in oxygen; it is 1 for carbohydrates and about 0.9 for proteins.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-23",
+      "section": "BOT",
+      "number": 23,
+      "type": "MCQ",
+      "topic": "Respiration in Plants",
+      "subtopic": "Krebs cycle and electron transport system",
+      "difficulty": "hard",
+      "stemHtml": "<p>Consider the following statements:</p><p>I. In the TCA cycle, a molecule of GTP is synthesised by substrate-level phosphorylation during the conversion of succinyl CoA to succinic acid.<br>II. Complex IV of the electron transport system contains cytochromes <em>b</em> and <em>c</em><sub>1</sub>.<br>III. Ubiquinone receives reducing equivalents from complex I (via NADH) as well as through FADH<sub>2</sub> (complex II).<br>IV. Cytochrome <em>c</em> is a large integral protein embedded in the inner mitochondrial membrane and is fixed in position.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I, II and III only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I and III only"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Statement I is correct: conversion of succinyl CoA to succinic acid yields GTP by substrate-level phosphorylation; GTP is then used to make ATP from ADP in a coupled reaction.</p><p>Statement II is incorrect: cytochromes <em>b</em> and <em>c</em><sub>1</sub> form complex III (cytochrome bc<sub>1</sub> complex). Complex IV is cytochrome <em>c</em> oxidase, containing cytochromes <em>a</em> and <em>a</em><sub>3</sub> and two copper centres.</p><p>Statement III is correct: ubiquinone receives electrons from NADH dehydrogenase (complex I) and also via FADH<sub>2</sub> from succinate dehydrogenase (complex II).</p><p>Statement IV is incorrect: cytochrome <em>c</em> is a <strong>small</strong> protein attached to the outer surface of the inner membrane and acts as a <strong>mobile carrier</strong> between complex III and IV.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-24",
+      "section": "BOT",
+      "number": 24,
+      "type": "MCQ",
+      "topic": "Plant Growth and Development",
+      "subtopic": "Plant growth regulators - effects",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I with List II.</p><table><thead><tr><th>List I (Plant growth regulator)</th><th>List II (Effect)</th></tr></thead><tbody><tr><td>a. Auxin</td><td>i. Closure of stomata during water stress</td></tr><tr><td>b. Gibberellin</td><td>ii. Bolting in beet and cabbage</td></tr><tr><td>c. Cytokinin</td><td>iii. Apical dominance</td></tr><tr><td>d. Abscisic acid</td><td>iv. Delay of leaf senescence</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iv, b-ii, c-iii, d-i"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-iii, b-i, c-iv, d-ii"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-iii, b-ii, c-iv, d-i"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-ii, b-iii, c-i, d-iv"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Auxins produced by the growing apical bud inhibit the growth of lateral buds: apical dominance (a-iii).</p><p>Gibberellins promote bolting (internode elongation just prior to flowering) in rosette plants like beet and cabbage (b-ii).</p><p>Cytokinins help delay leaf senescence and also help overcome apical dominance (c-iv).</p><p>Abscisic acid, the stress hormone, stimulates closure of stomata (d-i).</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-25",
+      "section": "BOT",
+      "number": 25,
+      "type": "MCQ",
+      "topic": "Plant Growth and Development",
+      "subtopic": "Arithmetic and geometric growth",
+      "difficulty": "easy",
+      "stemHtml": "<p>A root is 10 mm long and elongates at a constant rate of 2 mm per day. What will its length be after 7 days, and which type of growth does this represent?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "24 mm; arithmetic growth"
+        },
+        {
+          "id": "B",
+          "textHtml": "24 mm; geometric growth"
+        },
+        {
+          "id": "C",
+          "textHtml": "1280 mm; geometric growth"
+        },
+        {
+          "id": "D",
+          "textHtml": "17 mm; arithmetic growth"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Root elongation at a constant rate is the classic NCERT example of arithmetic growth, in which only one daughter cell keeps dividing after mitosis while the other differentiates and matures. It is expressed as L<sub>t</sub> = L<sub>0</sub> + rt = 10 + (2 &times; 7) = 24 mm. A plot of length against time gives a straight line.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-26",
+      "section": "BOT",
+      "number": 26,
+      "type": "MCQ",
+      "topic": "Plant Growth and Development",
+      "subtopic": "Differentiation, dedifferentiation and plasticity",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements:</p><p>I. Living differentiated cells that have lost the capacity to divide can regain it under certain conditions; this is called dedifferentiation.<br>II. Heterophylly seen in cotton, coriander and larkspur is an example of plasticity.<br>III. The difference in shapes of leaves produced in air and in water in buttercup is heterophyllous development due to the environment.<br>IV. During differentiation of tracheary elements, cells lose their protoplasm and develop strong, elastic, lignocellulosic secondary cell walls.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II and III only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>All four statements are correct as per NCERT.</p><p>I: regaining the capacity to divide by differentiated cells is dedifferentiation.</p><p>II: plants follow different pathways in response to environment or phases of life to form different structures (plasticity); heterophylly in cotton, coriander and larkspur is an example.</p><p>III: in buttercup, the different leaf shapes formed in air and in water are heterophylly caused by the environment.</p><p>IV: tracheary elements lose their protoplasm and develop strong, elastic, lignocellulosic secondary walls to carry water under extreme tension.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-27",
+      "section": "BOT",
+      "number": 27,
+      "type": "MCQ",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "subtopic": "Female gametophyte",
+      "difficulty": "easy",
+      "stemHtml": "<p>The mature embryo sac of a typical angiosperm (<em>Polygonum</em> type) is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "8-nucleate and 8-celled"
+        },
+        {
+          "id": "B",
+          "textHtml": "8-nucleate and 7-celled"
+        },
+        {
+          "id": "C",
+          "textHtml": "7-nucleate and 7-celled"
+        },
+        {
+          "id": "D",
+          "textHtml": "4-nucleate and 4-celled"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>The functional megaspore undergoes three successive free-nuclear mitotic divisions to form 8 nuclei. Six of them get cell walls (three at the micropylar end forming the egg apparatus and three antipodals at the chalazal end), while the two polar nuclei lie in the large central cell. Thus the typical embryo sac is 8-nucleate and 7-celled.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-28",
+      "section": "BOT",
+      "number": 28,
+      "type": "MCQ",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "subtopic": "Microsporangium and pollen grain",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements:</p><p>I. Cells of the tapetum have sparse cytoplasm and are always uninucleate.<br>II. The exine of the pollen grain is made of sporopollenin, which no known enzyme can degrade.<br>III. In rice and wheat, pollen grains lose viability within 30 minutes of their release.<br>IV. In over 60 per cent of angiosperms, pollen grains are shed at the 2-celled stage.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I, III and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "II and IV only"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Statement I is incorrect: tapetal cells, which nourish the developing pollen, have dense cytoplasm and generally have more than one nucleus.</p><p>Statement II is correct: sporopollenin is one of the most resistant organic materials known; it withstands high temperature and strong acids and alkali, and no enzyme that degrades it is known.</p><p>Statement III is correct: in rice and wheat, pollen grains lose viability within 30 minutes of release, while in some members of Rosaceae, Leguminosae and Solanaceae they stay viable for months.</p><p>Statement IV is correct: in over 60% of angiosperms pollen is shed at the 2-celled stage (vegetative cell + generative cell).</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-29",
+      "section": "BOT",
+      "number": 29,
+      "type": "MCQ",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "subtopic": "Ploidy of structures",
+      "difficulty": "medium",
+      "stemHtml": "<p>In an angiosperm with 2n = 24, the number of chromosomes in the cells of the endosperm, nucellus, synergid and zygote respectively will be:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "36, 24, 12, 24"
+        },
+        {
+          "id": "B",
+          "textHtml": "24, 24, 12, 36"
+        },
+        {
+          "id": "C",
+          "textHtml": "36, 12, 12, 24"
+        },
+        {
+          "id": "D",
+          "textHtml": "36, 24, 24, 12"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The primary endosperm nucleus is triploid (3n = 36) as it forms by fusion of the male gamete with the two polar nuclei (triple fusion). The nucellus is part of the ovule (sporophytic, 2n = 24). The synergid is a cell of the haploid embryo sac (n = 12). The zygote forms by fusion of male and female gametes (2n = 24).</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-30",
+      "section": "BOT",
+      "number": 30,
+      "type": "MCQ",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "subtopic": "Outbreeding devices",
+      "difficulty": "hard",
+      "stemHtml": "<p>Read the following statements about devices that discourage self-pollination:</p><p>I. In some species, pollen release and stigma receptivity are not synchronised.<br>II. Self-incompatibility is a genetic mechanism that prevents self-pollen from fertilising ovules by inhibiting pollen germination or pollen tube growth in the pistil.<br>III. Monoecy, as in castor and maize, prevents autogamy but not geitonogamy.<br>IV. Geitonogamy is functionally similar to autogamy and genetically similar to cross-pollination.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and IV only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I, II and III only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Statement I is correct: lack of synchrony between pollen release and stigma receptivity is one of the outbreeding devices.</p><p>Statement II is correct: self-incompatibility is a genetic mechanism that prevents self-pollen (from the same flower or other flowers of the same plant) from fertilising ovules.</p><p>Statement III is correct: unisexual flowers on the same plant (monoecious, e.g., castor and maize) prevent autogamy but not geitonogamy; dioecy (papaya) prevents both.</p><p>Statement IV is incorrect: it is the reverse. Geitonogamy is functionally cross-pollination (it involves a pollinating agent) but genetically similar to autogamy, since the pollen comes from the same plant.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-31",
+      "section": "BOT",
+      "number": 31,
+      "type": "MCQ",
+      "topic": "Principles of Inheritance and Variation",
+      "subtopic": "Dihybrid test cross",
+      "difficulty": "easy",
+      "stemHtml": "<p>A pea plant heterozygous for both seed shape and seed colour (RrYy) is crossed with a plant having wrinkled green seeds (rryy). The phenotypic ratio expected in the progeny is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "9 : 3 : 3 : 1"
+        },
+        {
+          "id": "B",
+          "textHtml": "3 : 1"
+        },
+        {
+          "id": "C",
+          "textHtml": "1 : 2 : 1"
+        },
+        {
+          "id": "D",
+          "textHtml": "1 : 1 : 1 : 1"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>This is a dihybrid test cross. The RrYy parent forms four types of gametes (RY, Ry, rY, ry) in equal proportion because of independent assortment, while the rryy parent forms only ry gametes. The progeny RrYy, Rryy, rrYy and rryy (round yellow, round green, wrinkled yellow, wrinkled green) appear in a 1 : 1 : 1 : 1 ratio.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-32",
+      "section": "BOT",
+      "number": 32,
+      "type": "MCQ",
+      "topic": "Principles of Inheritance and Variation",
+      "subtopic": "Dihybrid cross - F2 genotypes",
+      "difficulty": "hard",
+      "stemHtml": "<p>In Mendel's dihybrid cross between pure tall round-seeded (TTRR) and dwarf wrinkled-seeded (ttrr) plants, the F<sub>1</sub> was selfed. Among the F<sub>2</sub> plants that are tall with round seeds, what fraction will breed true for both traits on selfing?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1/16"
+        },
+        {
+          "id": "B",
+          "textHtml": "4/9"
+        },
+        {
+          "id": "C",
+          "textHtml": "1/9"
+        },
+        {
+          "id": "D",
+          "textHtml": "9/16"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Tall round plants form 9/16 of the F<sub>2</sub>. Only TTRR plants breed true for both traits, and they form 1/4 &times; 1/4 = 1/16 of the F<sub>2</sub>.</p><p>Fraction among tall round plants = (1/16) / (9/16) = 1/9. (4/9 is the fraction of TtRr plants among the tall round group.)</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-33",
+      "section": "BOT",
+      "number": 33,
+      "type": "MCQ",
+      "topic": "Principles of Inheritance and Variation",
+      "subtopic": "Multiple alleles and codominance - ABO blood groups",
+      "difficulty": "medium",
+      "stemHtml": "<p>A man with blood group A and a woman with blood group B have a child with blood group O. What is the probability that their next child will have blood group AB?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1/4"
+        },
+        {
+          "id": "B",
+          "textHtml": "1/2"
+        },
+        {
+          "id": "C",
+          "textHtml": "0"
+        },
+        {
+          "id": "D",
+          "textHtml": "3/4"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Since the child is O (ii), each parent must carry the recessive allele i. So the man is I<sup>A</sup>i and the woman is I<sup>B</sup>i.</p><p>Cross I<sup>A</sup>i &times; I<sup>B</sup>i gives I<sup>A</sup>I<sup>B</sup> (AB), I<sup>A</sup>i (A), I<sup>B</sup>i (B) and ii (O), each with probability 1/4. I<sup>A</sup> and I<sup>B</sup> are codominant, so the probability of an AB child is 1/4.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-34",
+      "section": "BOT",
+      "number": 34,
+      "type": "MCQ",
+      "topic": "Principles of Inheritance and Variation",
+      "subtopic": "Linkage, recombination and sex determination",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements:</p><p>I. Morgan coined the term linkage for the physical association of genes on a chromosome, and recombination for the generation of non-parental gene combinations.<br>II. In <em>Drosophila</em>, the genes for white eye and yellow body showed 37.2 per cent recombination.<br>III. In birds, the female is heterogametic and produces two types of eggs, with Z or W chromosome.<br>IV. In grasshopper, males have only one X chromosome besides the autosomes (XO type).</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I, III and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Statement I is correct as per NCERT.</p><p>Statement II is incorrect: white eye and yellow body genes were very tightly linked and showed only 1.3% recombination. White eye and miniature wing showed 37.2% recombination.</p><p>Statement III is correct: in birds (ZW type), females are heterogametic (ZW) and males are homogametic (ZZ).</p><p>Statement IV is correct: grasshopper shows XO type sex determination; males have only one X chromosome besides autosomes.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-35",
+      "section": "BOT",
+      "number": 35,
+      "type": "MCQ",
+      "topic": "Molecular Basis of Inheritance",
+      "subtopic": "Chargaff's rule",
+      "difficulty": "easy",
+      "stemHtml": "<p>A double-stranded DNA molecule contains 20 per cent adenine. What is the percentage of cytosine in it?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "20 per cent"
+        },
+        {
+          "id": "B",
+          "textHtml": "60 per cent"
+        },
+        {
+          "id": "C",
+          "textHtml": "40 per cent"
+        },
+        {
+          "id": "D",
+          "textHtml": "30 per cent"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>According to Chargaff's rule, in double-stranded DNA A = T and G = C. If A = 20%, then T = 20%, so A + T = 40% and G + C = 60%. Hence C = 30%.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-36",
+      "section": "BOT",
+      "number": 36,
+      "type": "MCQ",
+      "topic": "Molecular Basis of Inheritance",
+      "subtopic": "Lac operon",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements about the <em>lac</em> operon of <em>E. coli</em>:</p><p>I. The <em>i</em> gene codes for the repressor, while the <em>z</em>, <em>y</em> and <em>a</em> genes code for beta-galactosidase, permease and transacetylase respectively.<br>II. Lactose binds to the operator and prevents the repressor from attaching to it.<br>III. The repressor protein is synthesised only when lactose is present in the medium.<br>IV. Regulation of the <em>lac</em> operon by the repressor is referred to as negative regulation.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I, II and IV only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II and III only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, III and IV only"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Statement I is correct as per NCERT.</p><p>Statement II is incorrect: lactose (the inducer) binds to the <strong>repressor</strong> and inactivates it, so the repressor cannot bind to the operator; lactose does not bind the operator.</p><p>Statement III is incorrect: the repressor is synthesised all the time (constitutively) from the <em>i</em> gene.</p><p>Statement IV is correct: regulation by the repressor is negative regulation.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-37",
+      "section": "BOT",
+      "number": 37,
+      "type": "MCQ",
+      "topic": "Molecular Basis of Inheritance",
+      "subtopic": "Genetic code",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which one of the following statements about the genetic code is <strong>incorrect</strong>?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The code is ambiguous, as one codon can code for several amino acids"
+        },
+        {
+          "id": "B",
+          "textHtml": "AUG has a dual function: it codes for methionine and acts as the initiator codon"
+        },
+        {
+          "id": "C",
+          "textHtml": "UAA, UAG and UGA are stop codons that do not code for any amino acid"
+        },
+        {
+          "id": "D",
+          "textHtml": "The code is nearly universal; for example, UUU codes for phenylalanine in bacteria as well as humans"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The genetic code is <strong>unambiguous and specific</strong>: one codon codes for only one amino acid. It is, however, degenerate, because some amino acids are coded by more than one codon.</p><p>The other statements are correct: AUG codes for methionine and is the initiator codon; UAA, UAG and UGA are stop codons; the code is nearly universal.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-38",
+      "section": "BOT",
+      "number": 38,
+      "type": "MCQ",
+      "topic": "Molecular Basis of Inheritance",
+      "subtopic": "Transcription in prokaryotes and eukaryotes",
+      "difficulty": "hard",
+      "stemHtml": "<p>Consider the following statements:</p><p>I. In eukaryotes, RNA polymerase III transcribes the precursor of mRNA, the heterogeneous nuclear RNA (hnRNA).<br>II. RNA polymerase I transcribes rRNAs (28S, 18S and 5.8S).<br>III. During capping, adenylate residues are added to the 5' end of hnRNA.<br>IV. In bacteria, transcription and translation can be coupled, as mRNA does not require processing and both occur in the same compartment.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, III and IV only"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Statement I is incorrect: RNA polymerase II transcribes hnRNA. RNA polymerase III transcribes tRNA, 5S rRNA and snRNAs.</p><p>Statement II is correct: RNA polymerase I transcribes 28S, 18S and 5.8S rRNAs.</p><p>Statement III is incorrect: in capping, an unusual nucleotide (methyl guanosine triphosphate) is added to the 5' end. Adenylate residues (200-300) are added at the 3' end during tailing.</p><p>Statement IV is correct: in bacteria mRNA needs no processing and there is no separation of cytosol and nucleus, so transcription and translation can be coupled.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-39",
+      "section": "BOT",
+      "number": 39,
+      "type": "MCQ",
+      "topic": "Microbes in Human Welfare",
+      "subtopic": "Microbes in industrial products",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I with List II.</p><table><thead><tr><th>List I (Microbe)</th><th>List II (Product)</th></tr></thead><tbody><tr><td>a. <em>Streptococcus</em></td><td>i. Statins</td></tr><tr><td>b. <em>Trichoderma polysporum</em></td><td>ii. Citric acid</td></tr><tr><td>c. <em>Monascus purpureus</em></td><td>iii. Streptokinase</td></tr><tr><td>d. <em>Aspergillus niger</em></td><td>iv. Cyclosporin A</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iv, b-iii, c-i, d-ii"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-iii, b-i, c-iv, d-ii"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-ii, b-iv, c-i, d-iii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-iii, b-iv, c-i, d-ii"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><em>Streptococcus</em> produces streptokinase, a 'clot buster' (a-iii). <em>Trichoderma polysporum</em> produces cyclosporin A, an immunosuppressive agent used in organ transplant patients (b-iv). <em>Monascus purpureus</em> (a yeast) produces statins, blood-cholesterol-lowering agents (c-i). <em>Aspergillus niger</em> (a fungus) produces citric acid (d-ii).</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-40",
+      "section": "BOT",
+      "number": 40,
+      "type": "MCQ",
+      "topic": "Organisms and Populations",
+      "subtopic": "Logistic growth",
+      "difficulty": "medium",
+      "stemHtml": "<p>A population grows according to the Verhulst-Pearl logistic model, dN/dt = rN[(K &minus; N)/K]. If r = 0.2 per individual per year, K = 1000 and N = 500, the population growth rate (dN/dt) is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "100 individuals per year"
+        },
+        {
+          "id": "B",
+          "textHtml": "0 individuals per year"
+        },
+        {
+          "id": "C",
+          "textHtml": "50 individuals per year"
+        },
+        {
+          "id": "D",
+          "textHtml": "25 individuals per year"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>dN/dt = rN[(K &minus; N)/K] = 0.2 &times; 500 &times; (1000 &minus; 500)/1000 = 100 &times; 0.5 = 50 individuals per year.</p><p>Here K is the carrying capacity; growth becomes zero only when N reaches K. 100 per year would be the exponential rate (rN) without resistance.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-41",
+      "section": "BOT",
+      "number": 41,
+      "type": "MCQ",
+      "topic": "Organisms and Populations",
+      "subtopic": "Population interactions",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which one of the following is an example of commensalism?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "An orchid growing as an epiphyte on a mango branch"
+        },
+        {
+          "id": "B",
+          "textHtml": "<em>Cuscuta</em> growing on hedge plants"
+        },
+        {
+          "id": "C",
+          "textHtml": "Fig trees and their pollinator wasps"
+        },
+        {
+          "id": "D",
+          "textHtml": "Lichens formed by a fungus and photosynthesising algae or cyanobacteria"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Commensalism is an interaction in which one species benefits and the other is neither harmed nor benefited. An orchid growing as an epiphyte on a mango branch benefits, while the mango tree derives no apparent benefit.</p><p><em>Cuscuta</em> on hedge plants is parasitism; fig-wasp and lichens are examples of mutualism.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-42",
+      "section": "BOT",
+      "number": 42,
+      "type": "MCQ",
+      "topic": "Ecosystem",
+      "subtopic": "Energy flow - 10 per cent law",
+      "difficulty": "easy",
+      "stemHtml": "<p>In a grazing food chain, producers fix 10,000 J of energy. Assuming the 10 per cent law, how much energy will be available to the secondary consumers?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "100 J"
+        },
+        {
+          "id": "B",
+          "textHtml": "10 J"
+        },
+        {
+          "id": "C",
+          "textHtml": "1000 J"
+        },
+        {
+          "id": "D",
+          "textHtml": "1 J"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>According to the 10 per cent law, only about 10% of energy is transferred from one trophic level to the next. Producers 10,000 J &rarr; primary consumers (herbivores) 1000 J &rarr; secondary consumers (primary carnivores) 100 J.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-43",
+      "section": "BOT",
+      "number": 43,
+      "type": "MCQ",
+      "topic": "Ecosystem",
+      "subtopic": "Productivity, decomposition and pyramids",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements:</p><p>I. Net primary productivity is gross primary productivity minus the respiration losses of producers.<br>II. Of the annual net primary productivity of the biosphere, oceans contribute about 115 billion tons because they occupy about 70 per cent of the Earth's surface.<br>III. Decomposition is slower if the detritus is rich in lignin and chitin.<br>IV. The pyramid of energy is always upright and can never be inverted.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, II, III and IV"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, III and IV only"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Statement I is correct: NPP = GPP &minus; R.</p><p>Statement II is incorrect: the annual NPP of the whole biosphere is about 170 billion tons (dry weight), of which oceans contribute only about 55 billion tons, despite occupying about 70% of the surface.</p><p>Statement III is correct: decomposition is slower when detritus is rich in lignin and chitin, and faster when rich in nitrogen and water-soluble substances like sugars.</p><p>Statement IV is correct: the pyramid of energy is always upright, because some energy is always lost as heat at each step.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-44",
+      "section": "BOT",
+      "number": 44,
+      "type": "MCQ",
+      "topic": "Biodiversity and Conservation",
+      "subtopic": "Causes of biodiversity loss",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which one of the following is NOT one of the four major causes of biodiversity loss described as the 'Evil Quartet'?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Habitat loss and fragmentation"
+        },
+        {
+          "id": "B",
+          "textHtml": "Over-exploitation"
+        },
+        {
+          "id": "C",
+          "textHtml": "Genetic drift in small populations"
+        },
+        {
+          "id": "D",
+          "textHtml": "Co-extinctions"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The 'Evil Quartet' refers to the four major causes of accelerated species extinction: habitat loss and fragmentation, over-exploitation, alien species invasions, and co-extinctions. Genetic drift is not one of them.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "BOT-45",
+      "section": "BOT",
+      "number": 45,
+      "type": "MCQ",
+      "topic": "Biodiversity and Conservation",
+      "subtopic": "Species-area relationship",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which one of the following statements about the species-area relationship described by Alexander von Humboldt is correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Z values lie in the range of 0.6 to 1.2 for small areas, regardless of taxonomic group"
+        },
+        {
+          "id": "B",
+          "textHtml": "For very large areas such as entire continents, the slope of the line is much steeper, with Z values in the range of 0.6 to 1.2"
+        },
+        {
+          "id": "C",
+          "textHtml": "The relationship is a straight line when species richness is plotted against area on a linear scale"
+        },
+        {
+          "id": "D",
+          "textHtml": "In log S = log C + Z log A, C is the slope of the line (regression coefficient)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Within a region, species richness increases with explored area, but only up to a limit. On a logarithmic scale the relationship is a straight line, log S = log C + Z log A, where S is species richness, A is area, Z is the slope (regression coefficient) and C is the Y-intercept.</p><p>Z generally lies between 0.1 and 0.2 regardless of taxonomic group or region; for very large areas like entire continents, the slope becomes much steeper (Z = 0.6 to 1.2).</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    }
+  ]
+}

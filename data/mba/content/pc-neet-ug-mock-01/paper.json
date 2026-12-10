@@ -1,0 +1,13 @@
+{
+  "id": "pc-neet-ug-mock-01",
+  "examId": "neet-ug",
+  "title": "ProCounsel NEET UG Mock 01",
+  "examVersionYear": 2026,
+  "year": null,
+  "slot": null,
+  "source": {
+    "kind": "original",
+    "title": "ProCounsel original (NEET UG pattern)",
+    "retrievedAt": "2026-12-10"
+  }
+}
