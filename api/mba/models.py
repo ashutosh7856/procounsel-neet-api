@@ -36,6 +36,9 @@ class ExamSection(BaseModel):
     questionCount: int | None = Field(default=None, ge=0)  # null = not officially announced
     durationMinutes: int | None = Field(default=None, gt=0)  # null = no own timer (shares a timer block)
     countsInTotal: bool = True  # False: scored and shown separately (XAT GK)
+    # Time for a practice subject test when the section shares a timer block (JEE Main / NEET: one 180-minute
+    # paper). ProCounsel's own choice, not an official time; null = no subject test for a shared-timer section.
+    practiceMinutes: int | None = Field(default=None, gt=0)
 
 
 class MarkingRule(BaseModel):

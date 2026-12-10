@@ -62,6 +62,11 @@ body's own site or bulletin (sources: `data/mba/SOURCES.md` §6.5; unknown → `
   and add up to `totalDurationMinutes`.
 - `sectionOrderLocked: false` lets the student pick the block order before starting (NMAT, GMAT).
 - `marking[].sections` limits a rule to some sections; `countsInTotal: false` scores a section separately.
+- `practiceMinutes` (section, optional): for a section inside a shared timer block, also offer a subject test of
+  that section with this many minutes (ProCounsel's own timing, not official). JEE Main: 60, NEET UG: 45.
+- JEE Main and NEET UG (`jee-main.json`, `neet-ug.json`; content `pc-jee-main-mock-01`, `pc-neet-ug-mock-01`) are
+  free mocks open to every logged-in student, not only MBA students (docs/mba-api.md → Auth).
+  ProCounsel originals, AI-drafted; every answer re-solved blind by an independent check; published 2026-12-10.
 - `scoring: "practice"` marks a scheme that is not the exam's own score (NMAT/GMAT are adaptive and scaled; MAT does
   not state marks per correct answer) and `scoringNote` says so in plain words; `adaptive: true` for adaptive exams.
 - Section ids: `^[A-Z][A-Z0-9]{0,11}$`, never VARC/DILR/QA (reserved for CAT, whose CAT-only features key on them).

@@ -1,0 +1,1580 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "PHY-01",
+      "section": "PHY",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Units and Measurement",
+      "subtopic": "Dimensional analysis",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following pairs of physical quantities has the same dimensional formula?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Torque and work"
+        },
+        {
+          "id": "B",
+          "textHtml": "Impulse and force"
+        },
+        {
+          "id": "C",
+          "textHtml": "Planck's constant and energy"
+        },
+        {
+          "id": "D",
+          "textHtml": "Stress and strain"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Torque \\(= rF\\) has dimensions \\([ML^2T^{-2}]\\).</p><p>Work \\(= Fs\\) also has dimensions \\([ML^2T^{-2}]\\).</p><p>Check the others: impulse \\([MLT^{-1}]\\) vs force \\([MLT^{-2}]\\); Planck's constant \\([ML^2T^{-1}]\\) vs energy \\([ML^2T^{-2}]\\); stress \\([ML^{-1}T^{-2}]\\) vs strain (dimensionless).</p><p>So only torque and work have the same dimensions.</p><p><strong>Answer: (A)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-02",
+      "section": "PHY",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Units and Measurement",
+      "subtopic": "Propagation of errors",
+      "difficulty": "medium",
+      "stemHtml": "<p>A physical quantity is given by \\(P = \\dfrac{a^{3}b^{2}}{c\\sqrt{d}}\\). The percentage errors in the measurement of \\(a\\), \\(b\\), \\(c\\) and \\(d\\) are 1%, 2%, 3% and 4% respectively. The maximum percentage error in \\(P\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "10%"
+        },
+        {
+          "id": "B",
+          "textHtml": "8%"
+        },
+        {
+          "id": "C",
+          "textHtml": "12%"
+        },
+        {
+          "id": "D",
+          "textHtml": "14%"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>For a product of powers, the maximum fractional errors add, each multiplied by the magnitude of its power:</p><p>\\[\\frac{\\Delta P}{P}\\times 100 = 3\\left(\\frac{\\Delta a}{a}\\right) + 2\\left(\\frac{\\Delta b}{b}\\right) + 1\\left(\\frac{\\Delta c}{c}\\right) + \\tfrac{1}{2}\\left(\\frac{\\Delta d}{d}\\right)\\]</p><p>\\(= 3(1\\%) + 2(2\\%) + 3\\% + \\tfrac{1}{2}(4\\%) = 3 + 4 + 3 + 2 = 12\\%\\).</p><p><strong>Answer: (C)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-03",
+      "section": "PHY",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Motion in a Straight Line",
+      "subtopic": "Motion under gravity",
+      "difficulty": "easy",
+      "stemHtml": "<p>A ball is thrown vertically upward with a speed of \\(20\\ \\text{m s}^{-1}\\) from the top of a tower of height 25 m. The time after which it hits the ground at the foot of the tower is (take \\(g = 10\\ \\text{m s}^{-2}\\))</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5 s"
+        },
+        {
+          "id": "B",
+          "textHtml": "4 s"
+        },
+        {
+          "id": "C",
+          "textHtml": "6 s"
+        },
+        {
+          "id": "D",
+          "textHtml": "3 s"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Take upward as positive and the top of the tower as origin. The ball lands at displacement \\(s = -25\\ \\text{m}\\).</p><p>\\(s = ut - \\tfrac{1}{2}gt^{2} \\Rightarrow -25 = 20t - 5t^{2}\\), i.e. \\(t^{2} - 4t - 5 = 0\\).</p><p>\\((t-5)(t+1) = 0 \\Rightarrow t = 5\\ \\text{s}\\) (the negative root is rejected).</p><p><strong>Answer: (A)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-04",
+      "section": "PHY",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Motion in a Plane",
+      "subtopic": "Relative velocity: river crossing",
+      "difficulty": "medium",
+      "stemHtml": "<p>A river 1 km wide flows at \\(3\\ \\text{km h}^{-1}\\). A boatman who can row at \\(5\\ \\text{km h}^{-1}\\) in still water wants to cross the river along the shortest path (straight across). The time taken to cross is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "15 min"
+        },
+        {
+          "id": "B",
+          "textHtml": "12 min"
+        },
+        {
+          "id": "C",
+          "textHtml": "20 min"
+        },
+        {
+          "id": "D",
+          "textHtml": "7.5 min"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>For the shortest path, the boat is headed upstream so that its resultant velocity is perpendicular to the bank.</p><p>Resultant speed across \\(= \\sqrt{5^{2} - 3^{2}} = 4\\ \\text{km h}^{-1}\\).</p><p>Time \\(= \\dfrac{1\\ \\text{km}}{4\\ \\text{km h}^{-1}} = \\dfrac{1}{4}\\ \\text{h} = 15\\ \\text{min}\\).</p><p><strong>Answer: (A)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-05",
+      "section": "PHY",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Laws of Motion",
+      "subtopic": "Connected bodies: contact force",
+      "difficulty": "easy",
+      "stemHtml": "<p>Two blocks of masses 4 kg and 6 kg are placed in contact with each other on a smooth horizontal surface. A horizontal force of 20 N is applied on the 4 kg block, pushing it against the 6 kg block. The force exerted by the 4 kg block on the 6 kg block is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "8 N"
+        },
+        {
+          "id": "B",
+          "textHtml": "20 N"
+        },
+        {
+          "id": "C",
+          "textHtml": "12 N"
+        },
+        {
+          "id": "D",
+          "textHtml": "10 N"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Both blocks move together: \\(a = \\dfrac{F}{m_1+m_2} = \\dfrac{20}{10} = 2\\ \\text{m s}^{-2}\\).</p><p>The only horizontal force on the 6 kg block is the contact force \\(N\\): \\(N = 6 \\times 2 = 12\\ \\text{N}\\).</p><p><strong>Answer: (C)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-06",
+      "section": "PHY",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Laws of Motion",
+      "subtopic": "Friction on an inclined plane",
+      "difficulty": "medium",
+      "stemHtml": "<p>A block of mass 2 kg is released from rest on a rough inclined plane of inclination \\(37^\\circ\\). The coefficient of friction between the block and the plane is 0.5. The acceleration of the block down the plane is (take \\(g = 10\\ \\text{m s}^{-2}\\), \\(\\sin 37^\\circ = 0.6\\), \\(\\cos 37^\\circ = 0.8\\))</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(6\\ \\text{m s}^{-2}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(2\\ \\text{m s}^{-2}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(4\\ \\text{m s}^{-2}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(1\\ \\text{m s}^{-2}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Since \\(\\tan 37^\\circ = 0.75 > \\mu = 0.5\\), the block does slide.</p><p>Along the incline: \\(ma = mg\\sin\\theta - \\mu mg\\cos\\theta\\).</p><p>\\(a = g(\\sin\\theta - \\mu\\cos\\theta) = 10(0.6 - 0.5\\times 0.8) = 10(0.2) = 2\\ \\text{m s}^{-2}\\) (independent of mass).</p><p><strong>Answer: (B)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-07",
+      "section": "PHY",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Work, Energy and Power",
+      "subtopic": "Work done by friction and conservative forces",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> The work done by static friction on a body is always zero.</p><p><strong>Statement II:</strong> The work done by a conservative force on a body moving along any closed path is zero.</p><p>In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false."
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Statement I is false: a box kept on the floor of an accelerating truck moves with the truck because of static friction, and static friction does positive work on the box (the box gains kinetic energy).</p><p>Statement II is true: by definition, the work done by a conservative force depends only on the initial and final positions, so it is zero for a closed path.</p><p><strong>Answer: (D)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-08",
+      "section": "PHY",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Work, Energy and Power",
+      "subtopic": "Elastic collision in one dimension",
+      "difficulty": "medium",
+      "stemHtml": "<p>A ball of mass \\(m\\) moving with speed \\(v\\) collides head-on and elastically with a stationary ball of mass \\(2m\\). The fraction of the initial kinetic energy transferred to the heavier ball is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac{1}{9}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac{2}{3}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac{4}{9}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{8}{9}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>For a 1-D elastic collision with \\(m_2\\) initially at rest: \\(v_2 = \\dfrac{2m_1}{m_1+m_2}\\,v = \\dfrac{2m}{3m}\\,v = \\dfrac{2v}{3}\\).</p><p>KE of heavier ball \\(= \\tfrac{1}{2}(2m)\\left(\\tfrac{2v}{3}\\right)^{2} = \\tfrac{8}{9}\\cdot\\tfrac{1}{2}mv^{2}\\).</p><p>Fraction transferred \\(= \\dfrac{8}{9}\\). (Equivalently \\(\\dfrac{4m_1m_2}{(m_1+m_2)^2} = \\dfrac{8m^2}{9m^2}\\).)</p><p><strong>Answer: (D)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-09",
+      "section": "PHY",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "System of Particles and Rotational Motion",
+      "subtopic": "Rolling motion on an incline",
+      "difficulty": "hard",
+      "stemHtml": "<p>A solid sphere and a thin spherical shell, both starting from rest, roll down the same inclined plane without slipping from the same height. The ratio of the speed of the solid sphere to that of the spherical shell at the bottom of the incline is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac{\\sqrt{21}}{5}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(1\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac{5}{\\sqrt{21}}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{25}{21}\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>For rolling without slipping, \\(mgh = \\tfrac{1}{2}mv^{2}\\left(1 + \\dfrac{k^{2}}{R^{2}}\\right) \\Rightarrow v = \\sqrt{\\dfrac{2gh}{1 + k^{2}/R^{2}}}\\).</p><p>Solid sphere: \\(k^{2}/R^{2} = 2/5\\), so \\(v_s^{2} = \\dfrac{10gh}{7}\\). Spherical shell: \\(k^{2}/R^{2} = 2/3\\), so \\(v_h^{2} = \\dfrac{6gh}{5}\\).</p><p>\\(\\dfrac{v_s}{v_h} = \\sqrt{\\dfrac{10/7}{6/5}} = \\sqrt{\\dfrac{50}{42}} = \\sqrt{\\dfrac{25}{21}} = \\dfrac{5}{\\sqrt{21}}\\).</p><p><strong>Answer: (C)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-10",
+      "section": "PHY",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "System of Particles and Rotational Motion",
+      "subtopic": "Conservation of angular momentum",
+      "difficulty": "medium",
+      "stemHtml": "<p>A person stands on a platform that rotates freely (no external torque) about a vertical axis, holding heavy dumbbells with arms stretched out. The person now pulls the dumbbells close to the body. Which of the following is correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Angular momentum remains constant and rotational kinetic energy remains constant"
+        },
+        {
+          "id": "B",
+          "textHtml": "Angular momentum increases and rotational kinetic energy remains constant"
+        },
+        {
+          "id": "C",
+          "textHtml": "Angular momentum remains constant and rotational kinetic energy increases"
+        },
+        {
+          "id": "D",
+          "textHtml": "Angular momentum decreases and rotational kinetic energy increases"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>No external torque acts, so \\(L = I\\omega\\) is conserved.</p><p>Pulling the arms in reduces \\(I\\), so \\(\\omega\\) increases.</p><p>Rotational KE \\(= \\dfrac{L^{2}}{2I}\\); with \\(L\\) constant and \\(I\\) smaller, KE increases. The extra energy comes from the work done by the person's muscles.</p><p><strong>Answer: (C)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-11",
+      "section": "PHY",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Gravitation",
+      "subtopic": "Variation of g with height and depth",
+      "difficulty": "medium",
+      "stemHtml": "<p>The acceleration due to gravity at a depth \\(R/2\\) below the Earth's surface is equal to that at a height \\(h\\) above the surface (\\(R\\) = radius of the Earth). The value of \\(h\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac{R}{2}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\((\\sqrt{2} - 1)R\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac{R}{4}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\((\\sqrt{2} + 1)R\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>At depth \\(d\\): \\(g_d = g\\left(1 - \\dfrac{d}{R}\\right) = g\\left(1 - \\tfrac{1}{2}\\right) = \\dfrac{g}{2}\\).</p><p>At height \\(h\\) (not small compared with \\(R\\)): \\(g_h = \\dfrac{g}{(1 + h/R)^{2}}\\).</p><p>\\(\\dfrac{1}{(1+h/R)^{2}} = \\dfrac{1}{2} \\Rightarrow 1 + \\dfrac{h}{R} = \\sqrt{2} \\Rightarrow h = (\\sqrt{2}-1)R\\).</p><p>(The approximation \\(g_h \\approx g(1 - 2h/R)\\) giving \\(R/4\\) is invalid here because \\(h\\) is not small.)</p><p><strong>Answer: (B)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-12",
+      "section": "PHY",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Gravitation",
+      "subtopic": "Weightlessness in an orbiting satellite",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p><strong>Assertion (A):</strong> An astronaut inside a satellite orbiting the Earth feels weightless.</p><p><strong>Reason (R):</strong> The gravitational force of the Earth is zero at the height of the satellite.</p><p>In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Assertion (A) and Reason (R) are true and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Assertion (A) and Reason (R) are true but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "textHtml": "Assertion (A) is true but Reason (R) is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Assertion (A) is false but Reason (R) is true."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>(A) is true: the astronaut and the satellite are both in free fall with the same acceleration, so the floor exerts no normal reaction on the astronaut.</p><p>(R) is false: at height \\(h\\), \\(g_h = g\\left(\\dfrac{R}{R+h}\\right)^{2} \\neq 0\\). Gravity is what provides the centripetal force for the orbit.</p><p><strong>Answer: (C)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-13",
+      "section": "PHY",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Mechanical Properties of Solids",
+      "subtopic": "Young's modulus and extension",
+      "difficulty": "medium",
+      "stemHtml": "<p>Two wires A and B are made of the same material. The ratio of their lengths is \\(L_A : L_B = 1 : 2\\) and the ratio of their diameters is \\(d_A : d_B = 2 : 1\\). If they are stretched by the same force, the ratio of their extensions \\(\\Delta L_A : \\Delta L_B\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1 : 8"
+        },
+        {
+          "id": "B",
+          "textHtml": "8 : 1"
+        },
+        {
+          "id": "C",
+          "textHtml": "1 : 2"
+        },
+        {
+          "id": "D",
+          "textHtml": "1 : 4"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>\\(Y = \\dfrac{FL}{A\\,\\Delta L} \\Rightarrow \\Delta L = \\dfrac{FL}{AY} \\propto \\dfrac{L}{d^{2}}\\) (same \\(F\\) and \\(Y\\)).</p><p>\\(\\dfrac{\\Delta L_A}{\\Delta L_B} = \\dfrac{L_A}{L_B}\\cdot\\dfrac{d_B^{2}}{d_A^{2}} = \\dfrac{1}{2}\\cdot\\dfrac{1}{4} = \\dfrac{1}{8}\\).</p><p><strong>Answer: (A)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-14",
+      "section": "PHY",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Mechanical Properties of Fluids",
+      "subtopic": "Viscosity and surface tension",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements:</p><p>I. The coefficient of viscosity of a liquid decreases with rise in temperature.<br>II. The coefficient of viscosity of a gas increases with rise in temperature.<br>III. The surface tension of a liquid increases with rise in temperature.<br>IV. The excess pressure inside a soap bubble of radius \\(r\\) is \\(4T/r\\), where \\(T\\) is the surface tension.</p><p>Choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and III only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I and II only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II and IV only"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>I is true: in liquids, cohesive forces weaken as temperature rises, so viscosity falls.</p><p>II is true: in gases, viscosity arises from molecular momentum transfer, which increases with temperature.</p><p>III is false: surface tension generally decreases with rise in temperature.</p><p>IV is true: a soap bubble has two free surfaces, so \\(\\Delta P = 2 \\times \\dfrac{2T}{r} = \\dfrac{4T}{r}\\).</p><p>Hence I, II and IV are correct.</p><p><strong>Answer: (D)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-15",
+      "section": "PHY",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Mechanical Properties of Fluids",
+      "subtopic": "Equation of continuity and Bernoulli's principle",
+      "difficulty": "medium",
+      "stemHtml": "<p>Water flows steadily through a horizontal pipe. The radius of the pipe is 2 cm at section A and 1 cm at section B. If the speed of water at A is \\(1\\ \\text{m s}^{-1}\\), the pressure difference \\(P_A - P_B\\) is (density of water \\(= 1000\\ \\text{kg m}^{-3}\\))</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "8000 Pa"
+        },
+        {
+          "id": "B",
+          "textHtml": "15000 Pa"
+        },
+        {
+          "id": "C",
+          "textHtml": "7500 Pa"
+        },
+        {
+          "id": "D",
+          "textHtml": "1500 Pa"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Continuity: \\(A_Av_A = A_Bv_B \\Rightarrow v_B = v_A\\left(\\dfrac{r_A}{r_B}\\right)^{2} = 1 \\times 4 = 4\\ \\text{m s}^{-1}\\).</p><p>Bernoulli (horizontal pipe): \\(P_A - P_B = \\tfrac{1}{2}\\rho\\left(v_B^{2} - v_A^{2}\\right)\\).</p><p>\\(P_A - P_B = \\tfrac{1}{2}(1000)(16 - 1) = 7500\\ \\text{Pa}\\).</p><p><strong>Answer: (C)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-16",
+      "section": "PHY",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Thermal Properties of Matter",
+      "subtopic": "Calorimetry with change of state",
+      "difficulty": "hard",
+      "stemHtml": "<p>50 g of ice at \\(-10^\\circ\\text{C}\\) is put into 200 g of water at \\(40^\\circ\\text{C}\\) in a vessel of negligible heat capacity. The final temperature of the mixture is (specific heat of ice \\(= 0.5\\ \\text{cal g}^{-1}\\,{}^\\circ\\text{C}^{-1}\\), specific heat of water \\(= 1\\ \\text{cal g}^{-1}\\,{}^\\circ\\text{C}^{-1}\\), latent heat of fusion of ice \\(= 80\\ \\text{cal g}^{-1}\\))</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(15^\\circ\\text{C}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(16^\\circ\\text{C}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(0^\\circ\\text{C}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(20^\\circ\\text{C}\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Heat needed to bring ice to \\(0^\\circ\\text{C}\\) and melt it: \\(50 \\times 0.5 \\times 10 + 50 \\times 80 = 250 + 4000 = 4250\\ \\text{cal}\\).</p><p>Heat the water can give on cooling to \\(0^\\circ\\text{C}\\): \\(200 \\times 1 \\times 40 = 8000\\ \\text{cal} > 4250\\ \\text{cal}\\), so all the ice melts and the final temperature \\(T\\) is above \\(0^\\circ\\text{C}\\).</p><p>Heat lost = heat gained: \\(200(40 - T) = 4250 + 50T\\).</p><p>\\(8000 - 200T = 4250 + 50T \\Rightarrow 250T = 3750 \\Rightarrow T = 15^\\circ\\text{C}\\).</p><p><strong>Answer: (A)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-17",
+      "section": "PHY",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Thermodynamics",
+      "subtopic": "Carnot engine efficiency",
+      "difficulty": "medium",
+      "stemHtml": "<p>A Carnot engine has an efficiency of 40% when its sink is at \\(27^\\circ\\text{C}\\). Keeping the sink temperature unchanged, by how much should the temperature of the source be increased so that the efficiency becomes 50%?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "50 K"
+        },
+        {
+          "id": "B",
+          "textHtml": "150 K"
+        },
+        {
+          "id": "C",
+          "textHtml": "100 K"
+        },
+        {
+          "id": "D",
+          "textHtml": "250 K"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>\\(\\eta = 1 - \\dfrac{T_2}{T_1}\\) with \\(T_2 = 300\\ \\text{K}\\).</p><p>For \\(\\eta = 0.4\\): \\(\\dfrac{300}{T_1} = 0.6 \\Rightarrow T_1 = 500\\ \\text{K}\\).</p><p>For \\(\\eta = 0.5\\): \\(\\dfrac{300}{T_1'} = 0.5 \\Rightarrow T_1' = 600\\ \\text{K}\\).</p><p>Required increase \\(= 600 - 500 = 100\\ \\text{K}\\).</p><p><strong>Answer: (C)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-18",
+      "section": "PHY",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Thermodynamics",
+      "subtopic": "Thermodynamic processes of an ideal gas",
+      "difficulty": "easy",
+      "stemHtml": "<p>Match List-I (process undergone by an ideal gas) with List-II (condition that holds for the process).</p><table><thead><tr><th colspan=\"2\">List-I</th><th colspan=\"2\">List-II</th></tr></thead><tbody><tr><td>P.</td><td>Isothermal</td><td>(1)</td><td>\\(Q = 0\\)</td></tr><tr><td>Q.</td><td>Adiabatic</td><td>(2)</td><td>\\(Q = nC_p\\,\\Delta T\\)</td></tr><tr><td>R.</td><td>Isochoric</td><td>(3)</td><td>\\(\\Delta U = 0\\)</td></tr><tr><td>S.</td><td>Isobaric</td><td>(4)</td><td>\\(W = 0\\)</td></tr></tbody></table><p>Choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "P-(1), Q-(3), R-(4), S-(2)"
+        },
+        {
+          "id": "B",
+          "textHtml": "P-(3), Q-(1), R-(4), S-(2)"
+        },
+        {
+          "id": "C",
+          "textHtml": "P-(3), Q-(1), R-(2), S-(4)"
+        },
+        {
+          "id": "D",
+          "textHtml": "P-(4), Q-(1), R-(3), S-(2)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Isothermal: \\(T\\) constant, so for an ideal gas \\(\\Delta U = 0\\) → (3).</p><p>Adiabatic: no heat exchange, \\(Q = 0\\) → (1).</p><p>Isochoric: volume constant, so \\(W = \\int P\\,dV = 0\\) → (4).</p><p>Isobaric: pressure constant, so heat supplied \\(Q = nC_p\\,\\Delta T\\) → (2).</p><p><strong>Answer: (B)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-19",
+      "section": "PHY",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Kinetic Theory",
+      "subtopic": "Specific heats of a gas mixture",
+      "difficulty": "hard",
+      "stemHtml": "<p>One mole of helium (monatomic) is mixed with one mole of nitrogen (diatomic, rigid molecules, no vibrational modes). Treating both as ideal gases, the ratio of specific heats \\(\\gamma = C_p/C_v\\) of the mixture is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1.53"
+        },
+        {
+          "id": "B",
+          "textHtml": "1.40"
+        },
+        {
+          "id": "C",
+          "textHtml": "1.50"
+        },
+        {
+          "id": "D",
+          "textHtml": "1.67"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>By equipartition, \\(C_v = \\dfrac{f}{2}R\\): helium (\\(f = 3\\)) has \\(C_v = \\tfrac{3}{2}R\\); nitrogen (\\(f = 5\\)) has \\(C_v = \\tfrac{5}{2}R\\).</p><p>Mixture: \\(C_{v,\\text{mix}} = \\dfrac{n_1C_{v1} + n_2C_{v2}}{n_1 + n_2} = \\dfrac{\\tfrac{3}{2}R + \\tfrac{5}{2}R}{2} = 2R\\).</p><p>\\(C_{p,\\text{mix}} = C_{v,\\text{mix}} + R = 3R\\).</p><p>\\(\\gamma = \\dfrac{3R}{2R} = 1.50\\). (Simply averaging the two \\(\\gamma\\) values, 1.67 and 1.40, to get 1.53 is wrong.)</p><p><strong>Answer: (C)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-20",
+      "section": "PHY",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Oscillations",
+      "subtopic": "Acceleration and velocity in SHM",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p><strong>Assertion (A):</strong> In simple harmonic motion, the magnitude of the acceleration of the particle is maximum at the extreme positions.</p><p><strong>Reason (R):</strong> At the extreme positions, the velocity of the particle is zero.</p><p>In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Assertion (A) and Reason (R) are true and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Assertion (A) and Reason (R) are true but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "textHtml": "Assertion (A) is true but Reason (R) is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Assertion (A) is false but Reason (R) is true."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>(A) is true: in SHM, \\(a = -\\omega^{2}x\\), so \\(|a|\\) is largest where \\(|x|\\) is largest, i.e. at \\(x = \\pm A\\).</p><p>(R) is true: \\(v = \\omega\\sqrt{A^{2} - x^{2}} = 0\\) at \\(x = \\pm A\\).</p><p>But zero velocity does not cause maximum acceleration; the acceleration is maximum because the restoring force is proportional to displacement. So (R) is not the correct explanation of (A).</p><p><strong>Answer: (B)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-21",
+      "section": "PHY",
+      "number": 21,
+      "type": "MCQ",
+      "topic": "Oscillations",
+      "subtopic": "Spring–mass system: combination of springs",
+      "difficulty": "hard",
+      "stemHtml": "<p>A block of mass \\(m\\) attached to a light spring of force constant \\(k\\) oscillates with time period \\(T\\). The spring is cut into four equal parts, and two of these parts are connected in parallel. If the same block is attached to this combination, the new time period is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac{T}{2}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac{T}{4}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac{T}{2\\sqrt{2}}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(2\\sqrt{2}\\,T\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Spring constant is inversely proportional to length: each quarter has \\(k' = 4k\\).</p><p>Two such parts in parallel: \\(k_{\\text{eff}} = 4k + 4k = 8k\\).</p><p>\\(T = 2\\pi\\sqrt{m/k}\\), so \\(T' = 2\\pi\\sqrt{\\dfrac{m}{8k}} = \\dfrac{T}{\\sqrt{8}} = \\dfrac{T}{2\\sqrt{2}}\\).</p><p><strong>Answer: (C)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-22",
+      "section": "PHY",
+      "number": 22,
+      "type": "MCQ",
+      "topic": "Waves",
+      "subtopic": "Organ pipes: harmonics and overtones",
+      "difficulty": "medium",
+      "stemHtml": "<p>The fundamental frequency of a closed organ pipe is equal to the frequency of the first overtone of an open organ pipe of length 60 cm. The length of the closed pipe is (neglect end correction)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "30 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "120 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "7.5 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "15 cm"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Open pipe of length \\(L_o\\): first overtone is the second harmonic, \\(f = 2 \\cdot \\dfrac{v}{2L_o} = \\dfrac{v}{L_o}\\).</p><p>Closed pipe of length \\(L_c\\): fundamental \\(f = \\dfrac{v}{4L_c}\\).</p><p>\\(\\dfrac{v}{4L_c} = \\dfrac{v}{L_o} \\Rightarrow L_c = \\dfrac{L_o}{4} = \\dfrac{60}{4} = 15\\ \\text{cm}\\).</p><p><strong>Answer: (D)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-23",
+      "section": "PHY",
+      "number": 23,
+      "type": "MCQ",
+      "topic": "Waves",
+      "subtopic": "Doppler effect in sound",
+      "difficulty": "medium",
+      "stemHtml": "<p>A source of sound of frequency 450 Hz moves towards a stationary observer with a speed of \\(34\\ \\text{m s}^{-1}\\). If the speed of sound in air is \\(340\\ \\text{m s}^{-1}\\), the frequency heard by the observer is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "495 Hz"
+        },
+        {
+          "id": "B",
+          "textHtml": "409 Hz"
+        },
+        {
+          "id": "C",
+          "textHtml": "500 Hz"
+        },
+        {
+          "id": "D",
+          "textHtml": "550 Hz"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>For a source moving towards a stationary observer: \\(f' = f\\,\\dfrac{v}{v - v_s}\\).</p><p>\\(f' = 450 \\times \\dfrac{340}{340 - 34} = 450 \\times \\dfrac{340}{306} = 450 \\times \\dfrac{10}{9} = 500\\ \\text{Hz}\\).</p><p>(495 Hz would be the result if the observer, not the source, moved at \\(34\\ \\text{m s}^{-1}\\).)</p><p><strong>Answer: (C)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-24",
+      "section": "PHY",
+      "number": 24,
+      "type": "MCQ",
+      "topic": "Electric Charges and Fields",
+      "subtopic": "Gauss's law: flux through a cube",
+      "difficulty": "easy",
+      "stemHtml": "<p>A point charge \\(q\\) is placed at the centre of a closed cube. The electric flux through any one face of the cube is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac{q}{\\varepsilon_0}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac{q}{8\\varepsilon_0}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac{q}{6\\varepsilon_0}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{6q}{\\varepsilon_0}\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>By Gauss's law, total flux through the closed cube \\(= \\dfrac{q}{\\varepsilon_0}\\).</p><p>With the charge at the centre, all six faces are symmetric, so each face gets an equal share: \\(\\dfrac{q}{6\\varepsilon_0}\\).</p><p><strong>Answer: (C)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-25",
+      "section": "PHY",
+      "number": 25,
+      "type": "MCQ",
+      "topic": "Electric Charges and Fields",
+      "subtopic": "Electric dipole in a uniform field",
+      "difficulty": "medium",
+      "stemHtml": "<p>An electric dipole of dipole moment \\(4 \\times 10^{-9}\\ \\text{C m}\\) is placed in a uniform electric field of \\(5 \\times 10^{4}\\ \\text{N C}^{-1}\\) in the position of stable equilibrium. The work required to rotate it slowly through \\(180^\\circ\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(2 \\times 10^{-4}\\ \\text{J}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "zero"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(8 \\times 10^{-4}\\ \\text{J}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(4 \\times 10^{-4}\\ \\text{J}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Work done in rotating a dipole from \\(\\theta_1\\) to \\(\\theta_2\\): \\(W = pE(\\cos\\theta_1 - \\cos\\theta_2)\\).</p><p>Stable equilibrium: \\(\\theta_1 = 0^\\circ\\); final \\(\\theta_2 = 180^\\circ\\). So \\(W = pE(1 - (-1)) = 2pE\\).</p><p>\\(W = 2 \\times 4 \\times 10^{-9} \\times 5 \\times 10^{4} = 4 \\times 10^{-4}\\ \\text{J}\\).</p><p><strong>Answer: (D)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-26",
+      "section": "PHY",
+      "number": 26,
+      "type": "MCQ",
+      "topic": "Electrostatic Potential and Capacitance",
+      "subtopic": "Effect of dielectric on an isolated capacitor",
+      "difficulty": "medium",
+      "stemHtml": "<p>A parallel plate capacitor is charged by a battery and then disconnected from it. A dielectric slab of dielectric constant \\(K\\) is now inserted to completely fill the space between the plates. Which of the following is correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Charge increases, potential difference remains unchanged and stored energy increases"
+        },
+        {
+          "id": "B",
+          "textHtml": "Charge remains unchanged, potential difference increases and stored energy increases"
+        },
+        {
+          "id": "C",
+          "textHtml": "Charge remains unchanged, potential difference decreases and stored energy remains unchanged"
+        },
+        {
+          "id": "D",
+          "textHtml": "Charge remains unchanged, potential difference decreases and stored energy decreases"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The capacitor is isolated, so its charge \\(Q\\) cannot change.</p><p>Capacitance becomes \\(KC\\), so \\(V' = \\dfrac{Q}{KC} = \\dfrac{V}{K}\\) (decreases).</p><p>Energy \\(U' = \\dfrac{Q^{2}}{2KC} = \\dfrac{U}{K}\\) (decreases); the slab is pulled in by the field, which accounts for the lost energy.</p><p><strong>Answer: (D)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-27",
+      "section": "PHY",
+      "number": 27,
+      "type": "MCQ",
+      "topic": "Electrostatic Potential and Capacitance",
+      "subtopic": "Energy loss on sharing charge",
+      "difficulty": "hard",
+      "stemHtml": "<p>A \\(4\\ \\mu\\text{F}\\) capacitor charged to 50 V is connected across an uncharged \\(6\\ \\mu\\text{F}\\) capacitor (positive plate to one plate, negative plate to the other). The energy lost in the process of charge redistribution is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3.0 mJ"
+        },
+        {
+          "id": "B",
+          "textHtml": "2.0 mJ"
+        },
+        {
+          "id": "C",
+          "textHtml": "5.0 mJ"
+        },
+        {
+          "id": "D",
+          "textHtml": "1.2 mJ"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Initial energy: \\(U_i = \\tfrac{1}{2}(4 \\times 10^{-6})(50)^{2} = 5.0 \\times 10^{-3}\\ \\text{J}\\).</p><p>Charge is conserved: \\(Q = 4 \\times 10^{-6} \\times 50 = 200\\ \\mu\\text{C}\\); common potential \\(V = \\dfrac{200\\ \\mu\\text{C}}{10\\ \\mu\\text{F}} = 20\\ \\text{V}\\).</p><p>Final energy: \\(U_f = \\tfrac{1}{2}(10 \\times 10^{-6})(20)^{2} = 2.0 \\times 10^{-3}\\ \\text{J}\\).</p><p>Energy lost \\(= 5.0 - 2.0 = 3.0\\ \\text{mJ}\\) (check: \\(\\tfrac{1}{2}\\dfrac{C_1C_2}{C_1+C_2}V^{2} = \\tfrac{1}{2}(2.4\\ \\mu\\text{F})(2500) = 3.0\\ \\text{mJ}\\)). It is dissipated as heat and radiation in the connecting wires.</p><p><strong>Answer: (A)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-28",
+      "section": "PHY",
+      "number": 28,
+      "type": "MCQ",
+      "topic": "Current Electricity",
+      "subtopic": "Resistance and resistivity",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> The resistivity of a metallic conductor increases with increase in temperature.</p><p><strong>Statement II:</strong> The resistance of a wire depends on its length and area of cross-section, but the resistivity of its material does not.</p><p>In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false."
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Statement I is true: for metals, \\(\\rho_T = \\rho_0[1 + \\alpha(T - T_0)]\\) with \\(\\alpha > 0\\), because more frequent collisions reduce the relaxation time.</p><p>Statement II is true: \\(R = \\rho\\dfrac{L}{A}\\) depends on dimensions, while \\(\\rho = \\dfrac{m}{ne^{2}\\tau}\\) depends only on the material and temperature.</p><p><strong>Answer: (A)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-29",
+      "section": "PHY",
+      "number": 29,
+      "type": "MCQ",
+      "topic": "Current Electricity",
+      "subtopic": "EMF and internal resistance of a cell",
+      "difficulty": "medium",
+      "stemHtml": "<p>A cell drives a current of 2 A through an external resistance of \\(4\\ \\Omega\\) and a current of 1 A through an external resistance of \\(10\\ \\Omega\\). The emf and internal resistance of the cell are respectively</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "10 V and \\(1\\ \\Omega\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "12 V and \\(2\\ \\Omega\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "12 V and \\(1\\ \\Omega\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "8 V and \\(2\\ \\Omega\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>\\(I = \\dfrac{E}{R + r}\\), so \\(E = 2(4 + r)\\) and \\(E = 1(10 + r)\\).</p><p>Equating: \\(8 + 2r = 10 + r \\Rightarrow r = 2\\ \\Omega\\).</p><p>\\(E = 2(4 + 2) = 12\\ \\text{V}\\).</p><p><strong>Answer: (B)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-30",
+      "section": "PHY",
+      "number": 30,
+      "type": "MCQ",
+      "topic": "Moving Charges and Magnetism",
+      "subtopic": "Circular motion of charged particles in a magnetic field",
+      "difficulty": "hard",
+      "stemHtml": "<p>A proton, a deuteron and an alpha particle are accelerated from rest through the same potential difference and then enter a uniform magnetic field perpendicular to their velocities. The ratio of the radii of their circular paths \\(r_p : r_d : r_\\alpha\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(1 : \\sqrt{2} : 1\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(1 : \\sqrt{2} : \\sqrt{2}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(1 : 2 : 2\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\sqrt{2} : 1 : 1\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>After acceleration through \\(V\\): \\(\\tfrac{1}{2}mv^{2} = qV \\Rightarrow mv = \\sqrt{2mqV}\\).</p><p>Radius: \\(r = \\dfrac{mv}{qB} = \\dfrac{1}{B}\\sqrt{\\dfrac{2mV}{q}} \\propto \\sqrt{\\dfrac{m}{q}}\\).</p><p>Proton \\((m, e)\\): \\(\\sqrt{1}\\); deuteron \\((2m, e)\\): \\(\\sqrt{2}\\); alpha \\((4m, 2e)\\): \\(\\sqrt{4/2} = \\sqrt{2}\\).</p><p>Ratio \\(= 1 : \\sqrt{2} : \\sqrt{2}\\). (The ratio \\(1 : \\sqrt{2} : 1\\) would apply if they had equal kinetic energies.)</p><p><strong>Answer: (B)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-31",
+      "section": "PHY",
+      "number": 31,
+      "type": "MCQ",
+      "topic": "Moving Charges and Magnetism",
+      "subtopic": "Conversion of galvanometer into voltmeter",
+      "difficulty": "easy",
+      "stemHtml": "<p>A galvanometer of resistance \\(50\\ \\Omega\\) gives full-scale deflection for a current of 5 mA. To convert it into a voltmeter of range 0–10 V, one must connect</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(1950\\ \\Omega\\) in parallel"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(2000\\ \\Omega\\) in series"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(1950\\ \\Omega\\) in series"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(2050\\ \\Omega\\) in series"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>A voltmeter needs a high resistance \\(R\\) in series with the galvanometer.</p><p>At full scale: \\(I_g(G + R) = V \\Rightarrow R = \\dfrac{V}{I_g} - G = \\dfrac{10}{5 \\times 10^{-3}} - 50 = 2000 - 50 = 1950\\ \\Omega\\).</p><p><strong>Answer: (C)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-32",
+      "section": "PHY",
+      "number": 32,
+      "type": "MCQ",
+      "topic": "Magnetism and Matter",
+      "subtopic": "Diamagnetic, paramagnetic and ferromagnetic materials",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements about magnetic materials:</p><p>I. The magnetic susceptibility of a diamagnetic material is small and negative.<br>II. The susceptibility of a paramagnetic material is inversely proportional to its absolute temperature.<br>III. A ferromagnetic material becomes paramagnetic above its Curie temperature.<br>IV. A diamagnetic substance placed in a non-uniform magnetic field moves towards the region of stronger field.</p><p>Choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I, II and III only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>I is true: diamagnetic materials have \\(-1 \\le \\chi < 0\\), typically of order \\(-10^{-5}\\).</p><p>II is true: Curie's law, \\(\\chi = \\dfrac{C}{T}\\).</p><p>III is true: above the Curie temperature \\(T_c\\), thermal agitation destroys domain alignment and \\(\\chi = \\dfrac{C}{T - T_c}\\) (paramagnetic behaviour).</p><p>IV is false: diamagnetic substances are repelled, moving from stronger to weaker field regions.</p><p>Hence I, II and III only.</p><p><strong>Answer: (A)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-33",
+      "section": "PHY",
+      "number": 33,
+      "type": "MCQ",
+      "topic": "Electromagnetic Induction",
+      "subtopic": "Motional emf and magnetic force on a sliding rod",
+      "difficulty": "medium",
+      "stemHtml": "<p>A conducting rod of length 40 cm slides with a constant speed of \\(5\\ \\text{m s}^{-1}\\) on a pair of smooth parallel conducting rails connected at one end by a resistance of \\(2\\ \\Omega\\). A uniform magnetic field of 0.5 T acts perpendicular to the plane of the rails. Neglecting the resistance of the rod and rails, the external force needed to keep the rod moving at constant speed is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "0.5 N"
+        },
+        {
+          "id": "B",
+          "textHtml": "1.0 N"
+        },
+        {
+          "id": "C",
+          "textHtml": "0.2 N"
+        },
+        {
+          "id": "D",
+          "textHtml": "0.1 N"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Motional emf: \\(\\varepsilon = Blv = 0.5 \\times 0.4 \\times 5 = 1\\ \\text{V}\\).</p><p>Current: \\(I = \\dfrac{\\varepsilon}{R} = \\dfrac{1}{2} = 0.5\\ \\text{A}\\).</p><p>Magnetic force on the rod opposes its motion: \\(F = BIl = 0.5 \\times 0.5 \\times 0.4 = 0.1\\ \\text{N}\\).</p><p>For constant velocity, the external force must balance it: \\(0.1\\ \\text{N}\\).</p><p><strong>Answer: (D)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-34",
+      "section": "PHY",
+      "number": 34,
+      "type": "MCQ",
+      "topic": "Electromagnetic Induction",
+      "subtopic": "Faraday's law of induction",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p><strong>Assertion (A):</strong> The magnitude of the emf induced in a coil depends on the magnitude of the magnetic flux linked with the coil.</p><p><strong>Reason (R):</strong> The induced emf in a coil is proportional to the rate of change of magnetic flux linked with it.</p><p>In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Assertion (A) and Reason (R) are true and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Assertion (A) and Reason (R) are true but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "textHtml": "Assertion (A) is true but Reason (R) is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Assertion (A) is false but Reason (R) is true."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>By Faraday's law, \\(\\varepsilon = -N\\dfrac{d\\Phi}{dt}\\): the emf depends on how fast the flux changes, so (R) is true.</p><p>A large but constant flux induces no emf at all, so the emf does not depend on the magnitude of the flux itself. (A) is false.</p><p><strong>Answer: (D)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-35",
+      "section": "PHY",
+      "number": 35,
+      "type": "MCQ",
+      "topic": "Alternating Current",
+      "subtopic": "Power in a series LCR circuit",
+      "difficulty": "hard",
+      "stemHtml": "<p>A series LCR circuit has \\(R = 100\\ \\Omega\\), inductive reactance \\(X_L = 300\\ \\Omega\\) and capacitive reactance \\(X_C = 200\\ \\Omega\\). It is connected to a 220 V (rms) ac supply. The average power dissipated in the circuit is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "484 W"
+        },
+        {
+          "id": "B",
+          "textHtml": "242 W"
+        },
+        {
+          "id": "C",
+          "textHtml": "342 W"
+        },
+        {
+          "id": "D",
+          "textHtml": "121 W"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Impedance: \\(Z = \\sqrt{R^{2} + (X_L - X_C)^{2}} = \\sqrt{100^{2} + 100^{2}} = 100\\sqrt{2}\\ \\Omega\\).</p><p>\\(I_{\\text{rms}} = \\dfrac{220}{100\\sqrt{2}} \\approx 1.56\\ \\text{A}\\); power factor \\(\\cos\\phi = \\dfrac{R}{Z} = \\dfrac{1}{\\sqrt{2}}\\).</p><p>Average power \\(P = I_{\\text{rms}}^{2}R = \\dfrac{V_{\\text{rms}}^{2}R}{Z^{2}} = \\dfrac{48400 \\times 100}{20000} = 242\\ \\text{W}\\).</p><p>(342 W is the apparent power \\(V_{\\text{rms}}I_{\\text{rms}}\\), which ignores the power factor.)</p><p><strong>Answer: (B)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-36",
+      "section": "PHY",
+      "number": 36,
+      "type": "MCQ",
+      "topic": "Alternating Current",
+      "subtopic": "Energy losses in a transformer",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following is <strong>not</strong> a cause of energy loss in a practical transformer?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Eddy currents induced in the iron core"
+        },
+        {
+          "id": "B",
+          "textHtml": "Use of a laminated soft-iron core"
+        },
+        {
+          "id": "C",
+          "textHtml": "Hysteresis in the iron core"
+        },
+        {
+          "id": "D",
+          "textHtml": "Leakage of magnetic flux between the coils"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Eddy currents, hysteresis and flux leakage are all genuine sources of energy loss (along with Joule heating in the windings).</p><p>Laminating the core breaks up eddy-current paths and is done precisely to <em>reduce</em> loss; it is a remedy, not a cause.</p><p><strong>Answer: (B)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-37",
+      "section": "PHY",
+      "number": 37,
+      "type": "MCQ",
+      "topic": "Electromagnetic Waves",
+      "subtopic": "Electromagnetic spectrum and uses",
+      "difficulty": "easy",
+      "stemHtml": "<p>Match List-I (electromagnetic radiation) with List-II (typical use).</p><table><thead><tr><th colspan=\"2\">List-I</th><th colspan=\"2\">List-II</th></tr></thead><tbody><tr><td>P.</td><td>Microwaves</td><td>(1)</td><td>LASIK eye surgery and water purification</td></tr><tr><td>Q.</td><td>Infrared rays</td><td>(2)</td><td>Radar systems for aircraft navigation</td></tr><tr><td>R.</td><td>Ultraviolet rays</td><td>(3)</td><td>Detecting bone fractures</td></tr><tr><td>S.</td><td>X-rays</td><td>(4)</td><td>Physical therapy (heat treatment)</td></tr></tbody></table><p>Choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "P-(2), Q-(4), R-(1), S-(3)"
+        },
+        {
+          "id": "B",
+          "textHtml": "P-(4), Q-(2), R-(1), S-(3)"
+        },
+        {
+          "id": "C",
+          "textHtml": "P-(2), Q-(4), R-(3), S-(1)"
+        },
+        {
+          "id": "D",
+          "textHtml": "P-(1), Q-(4), R-(2), S-(3)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Microwaves have wavelengths suited to radar, so P → (2).</p><p>Infrared rays produce heating, used in physiotherapy, so Q → (4).</p><p>Ultraviolet rays kill germs and are used in LASIK surgery, so R → (1).</p><p>X-rays penetrate soft tissue but not bone, so S → (3).</p><p><strong>Answer: (A)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-38",
+      "section": "PHY",
+      "number": 38,
+      "type": "MCQ",
+      "topic": "Ray Optics and Optical Instruments",
+      "subtopic": "Lens maker's formula: lens in a medium",
+      "difficulty": "medium",
+      "stemHtml": "<p>A thin convex lens made of glass of refractive index 1.5 has a focal length of 20 cm in air. When it is completely immersed in a liquid of refractive index 1.25, its focal length becomes</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "25 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "50 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "40 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "100 cm"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Lens maker's formula: \\(\\dfrac{1}{f} = \\left(\\dfrac{\\mu_g}{\\mu_m} - 1\\right)\\left(\\dfrac{1}{R_1} - \\dfrac{1}{R_2}\\right)\\); the curvature term is the same in both media.</p><p>\\(\\dfrac{f_{\\text{liq}}}{f_{\\text{air}}} = \\dfrac{\\mu_g - 1}{\\mu_g/\\mu_m - 1} = \\dfrac{0.5}{1.5/1.25 - 1} = \\dfrac{0.5}{0.2} = 2.5\\).</p><p>\\(f_{\\text{liq}} = 2.5 \\times 20 = 50\\ \\text{cm}\\) (still converging, since \\(\\mu_g > \\mu_m\\)).</p><p><strong>Answer: (B)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-39",
+      "section": "PHY",
+      "number": 39,
+      "type": "MCQ",
+      "topic": "Ray Optics and Optical Instruments",
+      "subtopic": "Refraction through a prism: minimum deviation",
+      "difficulty": "easy",
+      "stemHtml": "<p>The angle of an equilateral glass prism is \\(60^\\circ\\) and the angle of minimum deviation for a certain light is \\(30^\\circ\\). The refractive index of the prism material for this light is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\sqrt{3}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\sqrt{2}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(1.5\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{2}{\\sqrt{3}}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>\\(\\mu = \\dfrac{\\sin\\left(\\frac{A + \\delta_m}{2}\\right)}{\\sin\\left(\\frac{A}{2}\\right)}\\).</p><p>\\(\\mu = \\dfrac{\\sin 45^\\circ}{\\sin 30^\\circ} = \\dfrac{1/\\sqrt{2}}{1/2} = \\sqrt{2}\\).</p><p><strong>Answer: (B)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-40",
+      "section": "PHY",
+      "number": 40,
+      "type": "MCQ",
+      "topic": "Wave Optics",
+      "subtopic": "Young's double-slit experiment: fringe width",
+      "difficulty": "easy",
+      "stemHtml": "<p>In Young's double-slit experiment performed in air with red light, which one of the following changes will <strong>increase</strong> the fringe width?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Increasing the separation between the two slits"
+        },
+        {
+          "id": "B",
+          "textHtml": "Replacing red light by blue light"
+        },
+        {
+          "id": "C",
+          "textHtml": "Immersing the entire apparatus in water"
+        },
+        {
+          "id": "D",
+          "textHtml": "Increasing the distance between the slits and the screen"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Fringe width \\(\\beta = \\dfrac{\\lambda D}{d}\\).</p><p>Increasing \\(D\\) increases \\(\\beta\\).</p><p>Increasing \\(d\\), using blue light (smaller \\(\\lambda\\)), or immersing in water (\\(\\lambda\\) becomes \\(\\lambda/\\mu\\)) all decrease \\(\\beta\\).</p><p><strong>Answer: (D)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-41",
+      "section": "PHY",
+      "number": 41,
+      "type": "MCQ",
+      "topic": "Dual Nature of Radiation and Matter",
+      "subtopic": "Einstein's photoelectric equation",
+      "difficulty": "hard",
+      "stemHtml": "<p>When light of wavelength \\(\\lambda\\) falls on a metal surface, the stopping potential is \\(V\\). When light of wavelength \\(2\\lambda\\) falls on the same surface, the stopping potential becomes \\(V/4\\). The threshold wavelength for the metal is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(4\\lambda\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(2\\lambda\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(6\\lambda\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(3\\lambda\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Einstein's equation: \\(eV_0 = \\dfrac{hc}{\\lambda} - \\phi\\).</p><p>\\(eV = \\dfrac{hc}{\\lambda} - \\phi\\) ... (i) and \\(\\dfrac{eV}{4} = \\dfrac{hc}{2\\lambda} - \\phi\\) ... (ii).</p><p>Subtract (ii) from (i): \\(\\dfrac{3eV}{4} = \\dfrac{hc}{2\\lambda} \\Rightarrow eV = \\dfrac{2hc}{3\\lambda}\\).</p><p>From (i): \\(\\phi = \\dfrac{hc}{\\lambda} - \\dfrac{2hc}{3\\lambda} = \\dfrac{hc}{3\\lambda}\\).</p><p>Threshold wavelength \\(\\lambda_0 = \\dfrac{hc}{\\phi} = 3\\lambda\\).</p><p><strong>Answer: (D)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-42",
+      "section": "PHY",
+      "number": 42,
+      "type": "MCQ",
+      "topic": "Atoms",
+      "subtopic": "Hydrogen spectrum: Lyman and Balmer series",
+      "difficulty": "medium",
+      "stemHtml": "<p>The ratio of the wavelength of the first line of the Lyman series to that of the first line of the Balmer series in the hydrogen spectrum is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5 : 27"
+        },
+        {
+          "id": "B",
+          "textHtml": "27 : 5"
+        },
+        {
+          "id": "C",
+          "textHtml": "1 : 4"
+        },
+        {
+          "id": "D",
+          "textHtml": "3 : 4"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>\\(\\dfrac{1}{\\lambda} = R\\left(\\dfrac{1}{n_1^{2}} - \\dfrac{1}{n_2^{2}}\\right)\\).</p><p>Lyman first line (\\(2 \\to 1\\)): \\(\\dfrac{1}{\\lambda_L} = R\\left(1 - \\dfrac{1}{4}\\right) = \\dfrac{3R}{4}\\).</p><p>Balmer first line (\\(3 \\to 2\\)): \\(\\dfrac{1}{\\lambda_B} = R\\left(\\dfrac{1}{4} - \\dfrac{1}{9}\\right) = \\dfrac{5R}{36}\\).</p><p>\\(\\dfrac{\\lambda_L}{\\lambda_B} = \\dfrac{5R/36}{3R/4} = \\dfrac{5}{27}\\).</p><p><strong>Answer: (A)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-43",
+      "section": "PHY",
+      "number": 43,
+      "type": "MCQ",
+      "topic": "Nuclei",
+      "subtopic": "Binding energy per nucleon and nuclear fission",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p><strong>Assertion (A):</strong> Energy is released when a heavy nucleus such as \\({}^{235}\\text{U}\\) undergoes fission.</p><p><strong>Reason (R):</strong> The binding energy per nucleon of the fission fragments is greater than that of the heavy parent nucleus.</p><p>In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Assertion (A) and Reason (R) are true and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Assertion (A) and Reason (R) are true but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "textHtml": "Assertion (A) is true but Reason (R) is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Assertion (A) is false but Reason (R) is true."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>(R) is true: on the binding energy curve, nuclei of mass number about 90–140 have \\(B/A \\approx 8.5\\ \\text{MeV}\\), larger than about \\(7.6\\ \\text{MeV}\\) for \\(A \\approx 236\\).</p><p>Because the fragments are more tightly bound, the total binding energy increases on fission; this increase is released as energy (about 200 MeV per fission). So (A) is true and (R) correctly explains it.</p><p><strong>Answer: (A)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-44",
+      "section": "PHY",
+      "number": 44,
+      "type": "MCQ",
+      "topic": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+      "subtopic": "Logic gates",
+      "difficulty": "easy",
+      "stemHtml": "<p>Inputs A and B are fed to a NAND gate. The output of this gate is connected to <strong>both</strong> inputs of a second NAND gate, whose output is Y. The combination behaves as</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "an OR gate"
+        },
+        {
+          "id": "B",
+          "textHtml": "an AND gate"
+        },
+        {
+          "id": "C",
+          "textHtml": "a NOR gate"
+        },
+        {
+          "id": "D",
+          "textHtml": "a NAND gate"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>First gate: \\(Y_1 = \\overline{A \\cdot B}\\).</p><p>A NAND gate with both inputs tied together acts as a NOT gate: \\(Y = \\overline{Y_1 \\cdot Y_1} = \\overline{Y_1}\\).</p><p>\\(Y = \\overline{\\overline{A \\cdot B}} = A \\cdot B\\), which is an AND gate. (Truth table: Y = 1 only when A = B = 1.)</p><p><strong>Answer: (B)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    },
+    {
+      "key": "PHY-45",
+      "section": "PHY",
+      "number": 45,
+      "type": "MCQ",
+      "topic": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+      "subtopic": "Carrier concentration in extrinsic semiconductors",
+      "difficulty": "medium",
+      "stemHtml": "<p>A silicon crystal with intrinsic carrier concentration \\(n_i = 1.5 \\times 10^{16}\\ \\text{m}^{-3}\\) is doped with \\(4.5 \\times 10^{22}\\ \\text{m}^{-3}\\) atoms of phosphorus. Assuming all donor atoms are ionised, the hole concentration in the doped crystal at the same temperature is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(1.5 \\times 10^{16}\\ \\text{m}^{-3}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(4.5 \\times 10^{22}\\ \\text{m}^{-3}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(3 \\times 10^{6}\\ \\text{m}^{-3}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(5 \\times 10^{9}\\ \\text{m}^{-3}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Phosphorus is pentavalent (donor), so the crystal is n-type with \\(n_e \\approx N_D = 4.5 \\times 10^{22}\\ \\text{m}^{-3}\\) (since \\(N_D \\gg n_i\\)).</p><p>Mass-action law: \\(n_e n_h = n_i^{2}\\).</p><p>\\(n_h = \\dfrac{(1.5 \\times 10^{16})^{2}}{4.5 \\times 10^{22}} = \\dfrac{2.25 \\times 10^{32}}{4.5 \\times 10^{22}} = 5 \\times 10^{9}\\ \\text{m}^{-3}\\).</p><p><strong>Answer: (D)</strong></p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-10"
+      }
+    }
+  ]
+}

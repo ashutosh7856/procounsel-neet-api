@@ -25,8 +25,9 @@ class _Snap:
 
 
 class _Doc:
-    def __init__(self, store: dict[str, dict[str, Any]], doc_id: str) -> None:
+    def __init__(self, store: dict[str, dict[str, Any]], doc_id: str, collection: str = "") -> None:
         self._store, self.id = store, doc_id
+        self.path = f"{collection}/{doc_id}"  # read by the SafeFirestore batch guard
 
     def get(self, timeout: Any = None, **_: Any) -> _Snap:
         return _Snap(self.id, self._store.get(self.id), datetime.now(timezone.utc))
@@ -62,25 +63,50 @@ class _Query:
 
 
 class _Collection(_Query):
-    def __init__(self, store: dict[str, dict[str, Any]]) -> None:
+    def __init__(self, store: dict[str, dict[str, Any]], name: str = "") -> None:
         super().__init__(store)
+        self._name = name
 
     def document(self, doc_id: str | None = None) -> _Doc:
-        return _Doc(self._store, doc_id or f"auto{next(_ids)}")
+        return _Doc(self._store, doc_id or f"auto{next(_ids)}", self._name)
+
+
+class _Batch:
+    """Writes are applied on commit, like a Firestore WriteBatch."""
+
+    def __init__(self) -> None:
+        self._ops: list[Any] = []
+
+    def set(self, ref: _Doc, data: dict[str, Any], merge: bool = False, **_: Any) -> None:
+        self._ops.append(lambda: ref.set(data, merge=merge))
+
+    def update(self, ref: _Doc, data: dict[str, Any], **_: Any) -> None:
+        self._ops.append(lambda: ref.update(data))
+
+    def delete(self, ref: _Doc, **_: Any) -> None:
+        self._ops.append(lambda: ref.delete())
+
+    def commit(self, timeout: Any = None, **_: Any) -> None:
+        for op in self._ops:
+            op()
+        self._ops = []
 
 
 class FakeClient:
     project = "test"
 
+    def batch(self) -> _Batch:
+        return _Batch()
+
     def __init__(self) -> None:
         self.data: dict[str, dict[str, dict[str, Any]]] = {}
 
     def collection(self, name: str) -> _Collection:
-        return _Collection(self.data.setdefault(name, {}))
+        return _Collection(self.data.setdefault(name, {}), name)
 
     def document(self, path: str) -> _Doc:
         name, doc_id = path.split("/", 1)
-        return _Doc(self.data.setdefault(name, {}), doc_id)
+        return _Doc(self.data.setdefault(name, {}), doc_id, name)
 
 
 def fake_db() -> tuple[SafeFirestore, FakeClient]:

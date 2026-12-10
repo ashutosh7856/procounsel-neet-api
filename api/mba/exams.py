@@ -15,7 +15,8 @@ its version's ``timerBlocks``: sections in one block share one timer and the stu
 freely between them (SNAP: one 60-minute block; XAT: Part 1 = 170 minutes for three sections,
 then GK). Without ``timerBlocks`` every section is its own block with its own
 ``durationMinutes`` (CAT, NMAT, GMAT). Sectional tests exist only for sections that are a block
-on their own, since an exam with one shared timer states no per-section time.
+on their own, since an exam with one shared timer states no per-section time, unless the section
+sets ``practiceMinutes`` (JEE Main, NEET: subject tests on ProCounsel's own timing).
 """
 
 from __future__ import annotations
@@ -27,7 +28,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from api.auth import CurrentUser
 from api.db import SafeFirestore, get_db
 
-from .deps import student
+from .deps import ensure_exam_access, test_taker
 from .models import SECTION_IDS, Exam, ExamsResponse, PapersResponse, TestsResponse
 from .scoring import marking_rule
 from .public import public_source
@@ -180,15 +181,21 @@ def derive_tests(bank: Bank) -> dict[str, dict[str, Any]]:
             "durationMinutes": sum(block["durationMinutes"] for block in blocks),
             "questionCount": sum(len(ids) for _, ids in sections),
         }
-        for block in blocks:
-            if len(block["sectionIds"]) != 1:
-                continue  # shared timer: no official per-section time, so no sectional test
+        names = {s.get("id"): s.get("name") for s in version.get("sections") or [] if isinstance(s, dict)}
+        practice = {s.get("id"): _int_or_none(s.get("practiceMinutes")) for s in version.get("sections") or [] if isinstance(s, dict)}
+        sectionals = [block for block in blocks if len(block["sectionIds"]) == 1]
+        for block in blocks:  # shared timer: no official per-section time; a practice subject test if configured
+            if len(block["sectionIds"]) > 1:
+                sectionals += [{"id": sid, "name": names.get(sid), "sectionIds": [sid], "durationMinutes": practice[sid],
+                                "practice": True} for sid in block["sectionIds"] if practice.get(sid)]
+        for block in sectionals:
             sid = block["sectionIds"][0]
+            title = f"{label} — {block['name'] or sid} test" if block.pop("practice", False) else f"{label} — {sid} sectional"
             ids = by_id[sid]
             tests[f"{paper_id}-{sid.lower()}"] = {
                 **common,
                 "id": f"{paper_id}-{sid.lower()}",
-                "title": f"{label} — {sid} sectional",
+                "title": title,
                 "kind": "sectional",
                 "sections": [sid],
                 "sectionPlan": [{"id": sid, "durationMinutes": block["durationMinutes"], "questionIds": ids}],
@@ -258,9 +265,10 @@ TEST_SUMMARY_KEYS = ("id", "title", "kind", "paperId", "paperTitle", "sections",
 def list_tests(
     source: TestSource = "all",
     examId: str = Query(default="cat", max_length=50),  # noqa: N803
-    _user: CurrentUser = Depends(student),
+    user: CurrentUser = Depends(test_taker),
     db: SafeFirestore = Depends(get_db),
 ) -> dict[str, Any]:
+    ensure_exam_access(user, examId)
     tests = open_tests(get_bank(db))
     return {"tests": [
         {key: test[key] for key in TEST_SUMMARY_KEYS} for test in tests.values()

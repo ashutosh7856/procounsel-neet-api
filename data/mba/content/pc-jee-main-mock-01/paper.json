@@ -1,0 +1,13 @@
+{
+  "id": "pc-jee-main-mock-01",
+  "examId": "jee-main",
+  "title": "ProCounsel JEE Main Mock 01",
+  "examVersionYear": 2026,
+  "year": null,
+  "slot": null,
+  "source": {
+    "kind": "original",
+    "title": "ProCounsel original (JEE Main pattern)",
+    "retrievedAt": "2026-12-10"
+  }
+}
