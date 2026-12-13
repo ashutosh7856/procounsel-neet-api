@@ -227,6 +227,35 @@ GET /api/v1/mht-cet/colleges?q=pune&branch=computer&category=OPEN&limit=20
 
 Prediction rows include `college`, `best_branch`, `branches`, `best_closing_rank`, `best_closing_percentile`, and `chance`.
 
+## JEE Main
+
+JEE Main rank and NIT college prediction under `/api/v1/jee-main`. Request and
+response bodies are the same as the chatbot backend's `/jee-main/predict-rank` and
+`/jee-main/predict-colleges` (the website calls this first and keeps that service
+as a backup). Read-only, no auth.
+
+```http
+GET  /api/v1/jee-main/health
+POST /api/v1/jee-main/predict-rank
+POST /api/v1/jee-main/predict-colleges
+```
+
+`predict-rank` body: `{ "marks": 0-300, "shift_level": "easy" | "moderate" | "difficult" | "very_difficult" }`
+(default `moderate`). Response: `marks`, `shift_level`, `percentile_range` `[low, high]`,
+`estimated_rank`, `rank_range` `[low, high]`, `confidence` (`High` | `Medium`).
+Unknown `shift_level` returns 400.
+
+`predict-colleges` body: exactly one of `marks` (0-300) or `percentile` (0-100), plus
+`shift_level` (used with marks), `category`, `quota`, `pool`. Response:
+`estimated_rank` and up to 10 `colleges`, each `institute_short`, `program_name`
+(list), `closing_rank`, `chance` (`High` | `Medium` | `Low`). Neither or both of
+marks/percentile returns 422.
+
+Data: `data/reference/jee-main/josaa_nit_closing_ranks.csv`, the NIT rows of the
+chatbot backend's JoSAA table (2016 R6, 2019 R7, 2020 R6, 2021 R1). It has no IIIT,
+GFTI or CSAB rows and nothing after 2021; replace it with JoSAA 2025 round-wise
+opening/closing ranks (josaa.admissions.nic.in) before the 2027 season.
+
 ## MCC Cutoffs
 
 ```http

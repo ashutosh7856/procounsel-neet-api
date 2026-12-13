@@ -17,6 +17,7 @@ from .auth.routes import router as auth_router
 from .db import DatabaseConfigError
 from .db.routes import router as db_router
 from .mht_cet import router as mht_cet_router
+from .jee_main import router as jee_main_router
 from .mba import router as mba_router
 from .abroad import router as abroad_router
 
@@ -83,6 +84,7 @@ app.add_middleware(
 )
 
 app.include_router(mht_cet_router)
+app.include_router(jee_main_router)
 app.include_router(db_router)
 app.include_router(auth_router)
 app.include_router(mba_router)

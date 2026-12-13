@@ -1,0 +1,790 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "CHEM-01",
+      "section": "CHEM",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Some Basic Concepts in Chemistry",
+      "subtopic": "Empirical and molecular formula",
+      "difficulty": "easy",
+      "stemHtml": "<p>An organic compound contains 40.0% carbon, 6.67% hydrogen and the rest oxygen by mass. Its molar mass is 180 g mol<sup>&minus;1</sup>. The molecular formula of the compound is (C = 12, H = 1, O = 16)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "CH<sub>2</sub>O"
+        },
+        {
+          "id": "B",
+          "textHtml": "C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>"
+        },
+        {
+          "id": "C",
+          "textHtml": "C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>"
+        },
+        {
+          "id": "D",
+          "textHtml": "C<sub>2</sub>H<sub>4</sub>O<sub>2</sub>"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Oxygen = 100 &minus; 40.0 &minus; 6.67 = 53.33%.</p><p><strong>Step 2:</strong> Moles in 100 g: C = 40.0/12 = 3.33; H = 6.67/1 = 6.67; O = 53.33/16 = 3.33. Ratio C : H : O = 1 : 2 : 1, so the empirical formula is CH<sub>2</sub>O (empirical formula mass 30).</p><p><strong>Step 3:</strong> n = 180/30 = 6, so the molecular formula is C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>.</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-02",
+      "section": "CHEM",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Atomic Structure",
+      "subtopic": "Quantum numbers",
+      "difficulty": "medium",
+      "stemHtml": "<p>The maximum number of electrons in an atom that can have the quantum numbers \\(n = 4\\) and \\(m_l = -1\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "2"
+        },
+        {
+          "id": "B",
+          "textHtml": "4"
+        },
+        {
+          "id": "C",
+          "textHtml": "8"
+        },
+        {
+          "id": "D",
+          "textHtml": "6"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> For \\(n = 4\\), \\(l\\) can be 0, 1, 2 or 3.</p><p><strong>Step 2:</strong> \\(m_l = -1\\) is possible only when \\(l \\ge 1\\), i.e. for \\(l = 1, 2, 3\\) (4p, 4d, 4f): one orbital each, so 3 orbitals.</p><p><strong>Step 3:</strong> Each orbital holds 2 electrons: 3 &times; 2 = 6.</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-03",
+      "section": "CHEM",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Chemical Bonding and Molecular Structure",
+      "subtopic": "VSEPR theory: shapes of molecules and ions",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following pairs consists of species that have the same shape?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "XeF<sub>2</sub> and I<sub>3</sub><sup>&minus;</sup>"
+        },
+        {
+          "id": "B",
+          "textHtml": "XeF<sub>4</sub> and SF<sub>4</sub>"
+        },
+        {
+          "id": "C",
+          "textHtml": "BF<sub>3</sub> and NH<sub>3</sub>"
+        },
+        {
+          "id": "D",
+          "textHtml": "ClF<sub>3</sub> and BF<sub>3</sub>"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> XeF<sub>2</sub>: Xe has 2 bond pairs and 3 lone pairs (5 electron pairs, trigonal bipyramidal arrangement, lone pairs equatorial), so the molecule is linear. I<sub>3</sub><sup>&minus;</sup>: the central I also has 2 bond pairs and 3 lone pairs, so it is linear too.</p><p><strong>Step 2:</strong> XeF<sub>4</sub> (4 bp + 2 lp) is square planar, whereas SF<sub>4</sub> (4 bp + 1 lp) is see-saw.</p><p><strong>Step 3:</strong> BF<sub>3</sub> (3 bp) is trigonal planar, whereas NH<sub>3</sub> (3 bp + 1 lp) is trigonal pyramidal.</p><p><strong>Step 4:</strong> ClF<sub>3</sub> (3 bp + 2 lp) is T-shaped, not trigonal planar like BF<sub>3</sub>.</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-04",
+      "section": "CHEM",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Chemical Thermodynamics",
+      "subtopic": "Hess's law: enthalpy of formation from combustion data",
+      "difficulty": "medium",
+      "stemHtml": "<p>The standard enthalpies of combustion of C(graphite), H<sub>2</sub>(g) and CH<sub>4</sub>(g) at 298 K are &minus;393.5, &minus;285.8 and &minus;890.3 kJ mol<sup>&minus;1</sup> respectively (water formed as liquid). The standard enthalpy of formation of CH<sub>4</sub>(g) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(+74.8\\ \\text{kJ mol}^{-1}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(+211.0\\ \\text{kJ mol}^{-1}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(-74.8\\ \\text{kJ mol}^{-1}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(-965.1\\ \\text{kJ mol}^{-1}\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> Target: C(graphite) + 2H<sub>2</sub>(g) &rarr; CH<sub>4</sub>(g).</p><p><strong>Step 2:</strong> Burn the reactants and &lsquo;un-burn&rsquo; the product: \\(\\Delta_f H = \\Delta_c H(\\text{C}) + 2\\Delta_c H(\\text{H}_2) - \\Delta_c H(\\text{CH}_4)\\).</p><p><strong>Step 3:</strong> \\(\\Delta_f H = -393.5 + 2(-285.8) - (-890.3) = -393.5 - 571.6 + 890.3 = -74.8\\ \\text{kJ mol}^{-1}\\).</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-05",
+      "section": "CHEM",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Equilibrium",
+      "subtopic": "Solubility product and common-ion effect",
+      "difficulty": "medium",
+      "stemHtml": "<p>The solubility product of Ag<sub>2</sub>CrO<sub>4</sub> at 298 K is \\(4.0 \\times 10^{-12}\\). Its solubility (in mol L<sup>&minus;1</sup>) in a 0.010 M K<sub>2</sub>CrO<sub>4</sub> solution at the same temperature is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(1.0 \\times 10^{-4}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(2.0 \\times 10^{-5}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(1.0 \\times 10^{-6}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(1.0 \\times 10^{-5}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Ag<sub>2</sub>CrO<sub>4</sub> &#8652; 2Ag<sup>+</sup> + CrO<sub>4</sub><sup>2&minus;</sup>. If the solubility is \\(s\\), then [Ag<sup>+</sup>] = \\(2s\\) and [CrO<sub>4</sub><sup>2&minus;</sup>] = \\(0.010 + s \\approx 0.010\\) (common ion).</p><p><strong>Step 2:</strong> \\(K_{sp} = (2s)^{2}(0.010) \\Rightarrow 4s^{2} \\times 0.010 = 4.0 \\times 10^{-12} \\Rightarrow s^{2} = 1.0 \\times 10^{-10}\\).</p><p><strong>Step 3:</strong> \\(s = 1.0 \\times 10^{-5}\\ \\text{mol L}^{-1}\\), which is indeed much smaller than 0.010, so the approximation holds. (In pure water it would be \\(1.0 \\times 10^{-4}\\ \\text{mol L}^{-1}\\).)</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-06",
+      "section": "CHEM",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Redox Reactions and Electrochemistry",
+      "subtopic": "Kohlrausch's law and dissociation constant",
+      "difficulty": "hard",
+      "stemHtml": "<p>The limiting molar conductivities (in S cm<sup>2</sup> mol<sup>&minus;1</sup>) of HCl, CH<sub>3</sub>COONa and NaCl at 298 K are 426, 91 and 126 respectively. The molar conductivity of 0.010 M acetic acid at 298 K is 39.1 S cm<sup>2</sup> mol<sup>&minus;1</sup>. The dissociation constant of acetic acid at this temperature is approximately</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(1.1 \\times 10^{-4}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(1.1 \\times 10^{-6}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(1.1 \\times 10^{-3}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(9.0 \\times 10^{-2}\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Kohlrausch's law: \\(\\Lambda^\\circ_m(\\text{CH}_3\\text{COOH}) = \\Lambda^\\circ_m(\\text{HCl}) + \\Lambda^\\circ_m(\\text{CH}_3\\text{COONa}) - \\Lambda^\\circ_m(\\text{NaCl}) = 426 + 91 - 126 = 391\\ \\text{S cm}^{2}\\ \\text{mol}^{-1}\\).</p><p><strong>Step 2:</strong> Degree of dissociation: \\(\\alpha = \\dfrac{\\Lambda_m}{\\Lambda^\\circ_m} = \\dfrac{39.1}{391} = 0.10\\).</p><p><strong>Step 3:</strong> \\(K_a = \\dfrac{c\\alpha^{2}}{1 - \\alpha} = \\dfrac{0.010 \\times (0.10)^{2}}{0.90} = 1.1 \\times 10^{-4}\\). (Ignoring \\(1 - \\alpha\\) gives \\(1.0 \\times 10^{-4}\\); either way only one option is of the order \\(10^{-4}\\).)</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-07",
+      "section": "CHEM",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Classification of Elements and Periodicity in Properties",
+      "subtopic": "Electron gain enthalpy",
+      "difficulty": "easy",
+      "stemHtml": "<p>The correct order of the magnitude of negative electron gain enthalpy (i.e. the energy released when an electron is added to the gaseous atom) of the halogens is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "F &gt; Cl &gt; Br &gt; I"
+        },
+        {
+          "id": "B",
+          "textHtml": "Cl &gt; Br &gt; F &gt; I"
+        },
+        {
+          "id": "C",
+          "textHtml": "Cl &gt; F &gt; Br &gt; I"
+        },
+        {
+          "id": "D",
+          "textHtml": "I &gt; Br &gt; Cl &gt; F"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> Down a group, the added electron enters a shell farther from the nucleus, so less energy is released: Cl &gt; Br &gt; I.</p><p><strong>Step 2:</strong> Fluorine is an exception. Its 2p subshell is very small, so the incoming electron is strongly repelled by the electrons already present, and F releases less energy than Cl.</p><p><strong>Step 3:</strong> The values are about &minus;349 (Cl), &minus;328 (F), &minus;325 (Br) and &minus;295 (I) kJ mol<sup>&minus;1</sup>, giving Cl &gt; F &gt; Br &gt; I.</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-08",
+      "section": "CHEM",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "p-Block Elements",
+      "subtopic": "Groups 15 and 16: structure and properties",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following statements is correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "H<sub>3</sub>PO<sub>3</sub> is a tribasic acid."
+        },
+        {
+          "id": "B",
+          "textHtml": "The H&ndash;O&ndash;H bond angle in H<sub>2</sub>O is larger than the H&ndash;S&ndash;H bond angle in H<sub>2</sub>S."
+        },
+        {
+          "id": "C",
+          "textHtml": "All five P&ndash;Cl bonds in gaseous PCl<sub>5</sub> are of equal length."
+        },
+        {
+          "id": "D",
+          "textHtml": "The thermal stability of the hydrides of group 16 increases from H<sub>2</sub>O to H<sub>2</sub>Te."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> H<sub>2</sub>O has a bond angle of about 104.5&deg; and H<sub>2</sub>S about 92&deg;. Oxygen is smaller and more electronegative, so the bonding pairs lie closer to it and repel each other more: <strong>correct</strong>.</p><p><strong>Step 2:</strong> H<sub>3</sub>PO<sub>3</sub> has two P&ndash;OH groups and one P&ndash;H bond; only the OH hydrogens are ionisable, so it is dibasic: incorrect.</p><p><strong>Step 3:</strong> PCl<sub>5</sub> is trigonal bipyramidal; the two axial bonds are longer than the three equatorial bonds: incorrect.</p><p><strong>Step 4:</strong> The E&ndash;H bond becomes weaker down the group, so thermal stability <em>decreases</em> from H<sub>2</sub>O to H<sub>2</sub>Te: incorrect.</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-09",
+      "section": "CHEM",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "d- and f-Block Elements",
+      "subtopic": "Redox titration with potassium permanganate",
+      "difficulty": "medium",
+      "stemHtml": "<p>The number of moles of KMnO<sub>4</sub> needed to oxidise one mole of iron(II) oxalate, FeC<sub>2</sub>O<sub>4</sub>, completely in acidic solution is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "0.6"
+        },
+        {
+          "id": "B",
+          "textHtml": "0.4"
+        },
+        {
+          "id": "C",
+          "textHtml": "1.67"
+        },
+        {
+          "id": "D",
+          "textHtml": "0.2"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Both ions are oxidised: Fe<sup>2+</sup> &rarr; Fe<sup>3+</sup> (1 electron) and C<sub>2</sub>O<sub>4</sub><sup>2&minus;</sup> &rarr; 2CO<sub>2</sub> (2 electrons). Total: 3 mol electrons per mol FeC<sub>2</sub>O<sub>4</sub>.</p><p><strong>Step 2:</strong> In acidic solution MnO<sub>4</sub><sup>&minus;</sup> &rarr; Mn<sup>2+</sup> takes 5 electrons.</p><p><strong>Step 3:</strong> Moles of KMnO<sub>4</sub> = 3/5 = 0.6.</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-10",
+      "section": "CHEM",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Co-ordination Compounds",
+      "subtopic": "Valence bond theory: hybridisation and magnetism",
+      "difficulty": "easy",
+      "stemHtml": "<p>The hybridisation of the metal and the number of unpaired electrons in the complex ion [NiCl<sub>4</sub>]<sup>2&minus;</sup> are, respectively,</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "dsp<sup>2</sup> and 0"
+        },
+        {
+          "id": "B",
+          "textHtml": "dsp<sup>2</sup> and 2"
+        },
+        {
+          "id": "C",
+          "textHtml": "sp<sup>3</sup> and 0"
+        },
+        {
+          "id": "D",
+          "textHtml": "sp<sup>3</sup> and 2"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Ni<sup>2+</sup> is 3d<sup>8</sup>. Cl<sup>&minus;</sup> is a weak-field ligand and does not pair the d electrons, so two 3d orbitals keep one unpaired electron each.</p><p><strong>Step 2:</strong> The four Cl<sup>&minus;</sup> ligands use the empty 4s and three 4p orbitals: sp<sup>3</sup> hybridisation, tetrahedral.</p><p><strong>Step 3:</strong> So [NiCl<sub>4</sub>]<sup>2&minus;</sup> is tetrahedral and paramagnetic with 2 unpaired electrons. (Compare [Ni(CN)<sub>4</sub>]<sup>2&minus;</sup>: strong field, dsp<sup>2</sup>, square planar, diamagnetic.)</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-11",
+      "section": "CHEM",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "d- and f-Block Elements",
+      "subtopic": "Colour of transition metal ions",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following ions is colourless in aqueous solution?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Ti<sup>3+</sup>"
+        },
+        {
+          "id": "B",
+          "textHtml": "Sc<sup>3+</sup>"
+        },
+        {
+          "id": "C",
+          "textHtml": "Cu<sup>2+</sup>"
+        },
+        {
+          "id": "D",
+          "textHtml": "Fe<sup>3+</sup>"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Colour of transition metal ions in solution arises from d&ndash;d transitions, which need partly filled d orbitals.</p><p><strong>Step 2:</strong> Sc<sup>3+</sup> is 3d<sup>0</sup>, so no d&ndash;d transition is possible and it is colourless.</p><p><strong>Step 3:</strong> Ti<sup>3+</sup> (3d<sup>1</sup>, purple), Cu<sup>2+</sup> (3d<sup>9</sup>, blue) and Fe<sup>3+</sup> (3d<sup>5</sup>, yellow-brown) are all coloured.</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-12",
+      "section": "CHEM",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Purification and Characterisation of Organic Compounds",
+      "subtopic": "Kjeldahl's method",
+      "difficulty": "easy",
+      "stemHtml": "<p>Kjeldahl's method cannot be used to estimate nitrogen in</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "aniline"
+        },
+        {
+          "id": "B",
+          "textHtml": "acetamide"
+        },
+        {
+          "id": "C",
+          "textHtml": "pyridine"
+        },
+        {
+          "id": "D",
+          "textHtml": "urea"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> In Kjeldahl's method the compound is heated with concentrated H<sub>2</sub>SO<sub>4</sub>, converting its nitrogen to ammonium sulphate, which is then estimated as ammonia.</p><p><strong>Step 2:</strong> Nitrogen in nitro and azo groups, and nitrogen in a ring (as in pyridine), is not converted to ammonium sulphate under these conditions.</p><p><strong>Step 3:</strong> Aniline, acetamide and urea all have amino/amide nitrogen and give correct results; pyridine does not.</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-13",
+      "section": "CHEM",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Some Basic Principles of Organic Chemistry",
+      "subtopic": "Resonance and inductive effects on acidity",
+      "difficulty": "medium",
+      "stemHtml": "<p>The correct decreasing order of acid strength of the following compounds is<br>(I) phenol&nbsp;&nbsp;(II) 4-nitrophenol&nbsp;&nbsp;(III) 4-methylphenol&nbsp;&nbsp;(IV) ethanol</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I &gt; II &gt; III &gt; IV"
+        },
+        {
+          "id": "B",
+          "textHtml": "II &gt; III &gt; I &gt; IV"
+        },
+        {
+          "id": "C",
+          "textHtml": "IV &gt; III &gt; I &gt; II"
+        },
+        {
+          "id": "D",
+          "textHtml": "II &gt; I &gt; III &gt; IV"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Phenols are much more acidic than ethanol because the phenoxide ion is stabilised by resonance with the ring; the ethoxide ion has no such stabilisation. So IV is the weakest.</p><p><strong>Step 2:</strong> A nitro group at the 4-position withdraws electrons by both &minus;R and &minus;I effects and delocalises the negative charge onto its oxygens, stabilising the phenoxide: II is the strongest.</p><p><strong>Step 3:</strong> A methyl group at the 4-position is electron-releasing (+I and hyperconjugation), destabilising the phenoxide: III is weaker than phenol.</p><p><strong>Step 4:</strong> Order: II &gt; I &gt; III &gt; IV.</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-14",
+      "section": "CHEM",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Hydrocarbons",
+      "subtopic": "Addition of HBr: peroxide effect",
+      "difficulty": "medium",
+      "stemHtml": "<p>2-Methylpropene reacts with HBr in the presence of benzoyl peroxide. The major product is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1-bromo-2-methylpropane"
+        },
+        {
+          "id": "B",
+          "textHtml": "2-bromo-2-methylpropane"
+        },
+        {
+          "id": "C",
+          "textHtml": "1-bromobutane"
+        },
+        {
+          "id": "D",
+          "textHtml": "2-bromobutane"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> In the presence of a peroxide, HBr adds by a free-radical mechanism (anti-Markovnikov addition).</p><p><strong>Step 2:</strong> The Br&middot; radical adds to the terminal CH<sub>2</sub>, giving the more stable tertiary radical (CH<sub>3</sub>)<sub>2</sub>C&middot;&ndash;CH<sub>2</sub>Br, which then takes H from HBr.</p><p><strong>Step 3:</strong> Product: (CH<sub>3</sub>)<sub>2</sub>CH&ndash;CH<sub>2</sub>Br, i.e. 1-bromo-2-methylpropane. (Without peroxide, Markovnikov addition gives 2-bromo-2-methylpropane.)</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-15",
+      "section": "CHEM",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Organic Compounds Containing Halogens",
+      "subtopic": "SN1 reactivity",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which of the following bromides undergoes S<sub>N</sub>1 hydrolysis fastest in aqueous ethanol?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "CH<sub>3</sub>CH<sub>2</sub>Br"
+        },
+        {
+          "id": "B",
+          "textHtml": "(CH<sub>3</sub>)<sub>2</sub>CHBr"
+        },
+        {
+          "id": "C",
+          "textHtml": "(C<sub>6</sub>H<sub>5</sub>)<sub>2</sub>CHBr"
+        },
+        {
+          "id": "D",
+          "textHtml": "CH<sub>3</sub>Br"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> The rate of an S<sub>N</sub>1 reaction depends on the stability of the carbocation formed in the slow step.</p><p><strong>Step 2:</strong> (C<sub>6</sub>H<sub>5</sub>)<sub>2</sub>CH<sup>+</sup> is stabilised by resonance with two benzene rings, far more than the secondary (CH<sub>3</sub>)<sub>2</sub>CH<sup>+</sup>, the primary CH<sub>3</sub>CH<sub>2</sub><sup>+</sup> or CH<sub>3</sub><sup>+</sup>.</p><p><strong>Step 3:</strong> So diphenylmethyl bromide reacts fastest.</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-16",
+      "section": "CHEM",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Organic Compounds Containing Oxygen",
+      "subtopic": "Reimer&ndash;Tiemann reaction",
+      "difficulty": "easy",
+      "stemHtml": "<p>Phenol is heated with chloroform and aqueous sodium hydroxide, and the mixture is then acidified. The major product is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "2-hydroxybenzoic acid (salicylic acid)"
+        },
+        {
+          "id": "B",
+          "textHtml": "2-hydroxybenzaldehyde (salicylaldehyde)"
+        },
+        {
+          "id": "C",
+          "textHtml": "benzaldehyde"
+        },
+        {
+          "id": "D",
+          "textHtml": "4-hydroxybenzoic acid"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> This is the Reimer&ndash;Tiemann reaction. CHCl<sub>3</sub> and NaOH form dichlorocarbene (:CCl<sub>2</sub>), which attacks the phenoxide ion mainly at the ortho position.</p><p><strong>Step 2:</strong> The &ndash;CHCl<sub>2</sub> group is hydrolysed by the alkali to &ndash;CHO; acidification gives the phenol.</p><p><strong>Step 3:</strong> Major product: salicylaldehyde. (With CCl<sub>4</sub> instead of CHCl<sub>3</sub>, salicylic acid is formed.)</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-17",
+      "section": "CHEM",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Organic Compounds Containing Oxygen",
+      "subtopic": "Iodoform test and side-chain oxidation",
+      "difficulty": "hard",
+      "stemHtml": "<p>A compound X (C<sub>8</sub>H<sub>8</sub>O) gives a yellow precipitate when warmed with iodine and sodium hydroxide. On oxidation with hot alkaline KMnO<sub>4</sub> followed by acidification, X gives benzoic acid. X is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "phenylacetaldehyde (C<sub>6</sub>H<sub>5</sub>CH<sub>2</sub>CHO)"
+        },
+        {
+          "id": "B",
+          "textHtml": "4-methylbenzaldehyde"
+        },
+        {
+          "id": "C",
+          "textHtml": "2-methylbenzaldehyde"
+        },
+        {
+          "id": "D",
+          "textHtml": "acetophenone (C<sub>6</sub>H<sub>5</sub>COCH<sub>3</sub>)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> All four options have the formula C<sub>8</sub>H<sub>8</sub>O.</p><p><strong>Step 2:</strong> The yellow precipitate is iodoform (CHI<sub>3</sub>), given by compounds with a CH<sub>3</sub>CO&ndash; group (or CH<sub>3</sub>CH(OH)&ndash;). Of the options only acetophenone has a CH<sub>3</sub>CO&ndash; group.</p><p><strong>Step 3:</strong> Hot alkaline KMnO<sub>4</sub> oxidises the side chain of acetophenone to &ndash;COOH, giving benzoic acid, which matches. (The methylbenzaldehydes would give benzenedicarboxylic acids.)</p><p><strong>Step 4:</strong> X is acetophenone.</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-18",
+      "section": "CHEM",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Organic Compounds Containing Nitrogen",
+      "subtopic": "Hofmann bromamide reaction and diazonium salts",
+      "difficulty": "medium",
+      "stemHtml": "<p>Benzamide is treated with Br<sub>2</sub> and aqueous NaOH to give A. A is treated with NaNO<sub>2</sub> and HCl at 0&ndash;5 &deg;C to give B, and B is warmed with CuCN to give C. C is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "benzonitrile (C<sub>6</sub>H<sub>5</sub>CN)"
+        },
+        {
+          "id": "B",
+          "textHtml": "benzylamine (C<sub>6</sub>H<sub>5</sub>CH<sub>2</sub>NH<sub>2</sub>)"
+        },
+        {
+          "id": "C",
+          "textHtml": "benzoic acid"
+        },
+        {
+          "id": "D",
+          "textHtml": "phenyl isocyanide (C<sub>6</sub>H<sub>5</sub>NC)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Hofmann bromamide degradation removes one carbon: C<sub>6</sub>H<sub>5</sub>CONH<sub>2</sub> &rarr; C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub> (A, aniline).</p><p><strong>Step 2:</strong> Diazotisation: C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub> + NaNO<sub>2</sub> + HCl (0&ndash;5 &deg;C) &rarr; C<sub>6</sub>H<sub>5</sub>N<sub>2</sub><sup>+</sup>Cl<sup>&minus;</sup> (B).</p><p><strong>Step 3:</strong> Sandmeyer reaction with CuCN: C<sub>6</sub>H<sub>5</sub>N<sub>2</sub><sup>+</sup> &rarr; C<sub>6</sub>H<sub>5</sub>CN (C, benzonitrile).</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-19",
+      "section": "CHEM",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Biomolecules",
+      "subtopic": "Nucleic acids",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which of the following bases is <strong>not</strong> present in DNA?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Adenine"
+        },
+        {
+          "id": "B",
+          "textHtml": "Guanine"
+        },
+        {
+          "id": "C",
+          "textHtml": "Uracil"
+        },
+        {
+          "id": "D",
+          "textHtml": "Thymine"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> DNA contains adenine, guanine, cytosine and thymine.</p><p><strong>Step 2:</strong> RNA contains uracil in place of thymine. So uracil is not present in DNA.</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-20",
+      "section": "CHEM",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Principles Related to Practical Chemistry",
+      "subtopic": "Redox titration: indicator",
+      "difficulty": "easy",
+      "stemHtml": "<p>In the titration of oxalic acid with potassium permanganate in the presence of dilute sulphuric acid, the end point is detected by</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "phenolphthalein"
+        },
+        {
+          "id": "B",
+          "textHtml": "the first permanent pink colour of excess KMnO<sub>4</sub>, which acts as its own indicator"
+        },
+        {
+          "id": "C",
+          "textHtml": "methyl orange"
+        },
+        {
+          "id": "D",
+          "textHtml": "starch solution"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> MnO<sub>4</sub><sup>&minus;</sup> is intensely purple, while Mn<sup>2+</sup> formed in the reaction is almost colourless.</p><p><strong>Step 2:</strong> As long as oxalic acid remains, each drop of KMnO<sub>4</sub> is decolourised. The first drop in excess gives a permanent light pink colour, which marks the end point, so no external indicator is needed.</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-21",
+      "section": "CHEM",
+      "number": 21,
+      "type": "TITA",
+      "topic": "Solutions",
+      "subtopic": "Osmotic pressure: molar mass",
+      "difficulty": "easy",
+      "stemHtml": "<p>A solution is prepared by dissolving 6.0 g of a non-volatile, non-electrolyte solute in water to make 500 mL of solution. Its osmotic pressure at 300 K is 2.46 atm. The molar mass of the solute (in g mol<sup>&minus;1</sup>) is ______. (R = 0.082 L atm K<sup>&minus;1</sup> mol<sup>&minus;1</sup>)</p>",
+      "answer": "120",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(\\pi = CRT = \\dfrac{w}{M V}RT \\Rightarrow M = \\dfrac{wRT}{\\pi V}\\).</p><p><strong>Step 2:</strong> \\(M = \\dfrac{6.0 \\times 0.082 \\times 300}{2.46 \\times 0.500} = \\dfrac{147.6}{1.23} = 120\\ \\text{g mol}^{-1}\\).</p><p>Answer: <strong>120</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-22",
+      "section": "CHEM",
+      "number": 22,
+      "type": "TITA",
+      "topic": "Chemical Kinetics",
+      "subtopic": "First-order reaction: half-life",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a first-order reaction, 75% of the reactant is consumed in 90 minutes. The time (in minutes) required for 87.5% of the reactant to be consumed is ______.</p>",
+      "answer": "135",
+      "solutionHtml": "<p><strong>Step 1:</strong> For a first-order reaction the half-life does not depend on the initial concentration.</p><p><strong>Step 2:</strong> 75% consumed means 25% = (1/2)<sup>2</sup> remains: 2 half-lives = 90 min, so t<sub>1/2</sub> = 45 min.</p><p><strong>Step 3:</strong> 87.5% consumed means 12.5% = (1/2)<sup>3</sup> remains: 3 half-lives = 3 &times; 45 = 135 min.</p><p>Answer: <strong>135</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-23",
+      "section": "CHEM",
+      "number": 23,
+      "type": "TITA",
+      "topic": "Co-ordination Compounds",
+      "subtopic": "Magnetic behaviour of complexes",
+      "difficulty": "hard",
+      "stemHtml": "<p>How many of the following complex species are paramagnetic?<br>[Fe(CN)<sub>6</sub>]<sup>4&minus;</sup>, [Fe(CN)<sub>6</sub>]<sup>3&minus;</sup>, [CoF<sub>6</sub>]<sup>3&minus;</sup>, [Ni(CO)<sub>4</sub>], [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>, [Zn(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>, [Ni(CN)<sub>4</sub>]<sup>2&minus;</sup>, [MnCl<sub>4</sub>]<sup>2&minus;</sup>, [Cr(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup>, [Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup></p>",
+      "answer": "5",
+      "solutionHtml": "<p><strong>Step 1:</strong> [Fe(CN)<sub>6</sub>]<sup>4&minus;</sup>: Fe<sup>2+</sup> d<sup>6</sup>, strong-field CN<sup>&minus;</sup>, t<sub>2g</sub><sup>6</sup>: diamagnetic. [Fe(CN)<sub>6</sub>]<sup>3&minus;</sup>: Fe<sup>3+</sup> d<sup>5</sup>, t<sub>2g</sub><sup>5</sup>: 1 unpaired, <strong>paramagnetic</strong>.</p><p><strong>Step 2:</strong> [CoF<sub>6</sub>]<sup>3&minus;</sup>: Co<sup>3+</sup> d<sup>6</sup> with weak-field F<sup>&minus;</sup>, high spin: 4 unpaired, <strong>paramagnetic</strong>. [Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup>: low spin t<sub>2g</sub><sup>6</sup>: diamagnetic.</p><p><strong>Step 3:</strong> [Ni(CO)<sub>4</sub>]: Ni(0), 3d<sup>10</sup> after pairing (sp<sup>3</sup>): diamagnetic. [Ni(CN)<sub>4</sub>]<sup>2&minus;</sup>: d<sup>8</sup>, square planar dsp<sup>2</sup>: diamagnetic.</p><p><strong>Step 4:</strong> [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>: Cu<sup>2+</sup> d<sup>9</sup>: 1 unpaired, <strong>paramagnetic</strong>. [Zn(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>: d<sup>10</sup>: diamagnetic.</p><p><strong>Step 5:</strong> [MnCl<sub>4</sub>]<sup>2&minus;</sup>: Mn<sup>2+</sup> d<sup>5</sup>, weak field: 5 unpaired, <strong>paramagnetic</strong>. [Cr(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup>: Cr<sup>3+</sup> d<sup>3</sup>: 3 unpaired, <strong>paramagnetic</strong>.</p><p><strong>Step 6:</strong> Paramagnetic: [Fe(CN)<sub>6</sub>]<sup>3&minus;</sup>, [CoF<sub>6</sub>]<sup>3&minus;</sup>, [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>, [MnCl<sub>4</sub>]<sup>2&minus;</sup>, [Cr(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup> = 5.</p><p>Answer: <strong>5</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-24",
+      "section": "CHEM",
+      "number": 24,
+      "type": "TITA",
+      "topic": "Some Basic Principles of Organic Chemistry",
+      "subtopic": "Structural isomerism",
+      "difficulty": "hard",
+      "stemHtml": "<p>The number of structurally isomeric alcohols (constitutional isomers only; do not count stereoisomers separately) with the molecular formula C<sub>5</sub>H<sub>12</sub>O is ______.</p>",
+      "answer": "8",
+      "solutionHtml": "<p><strong>Step 1:</strong> Write the three C<sub>5</sub> skeletons and put the &ndash;OH on each distinct carbon.</p><p><strong>Step 2:</strong> Pentane chain: pentan-1-ol, pentan-2-ol, pentan-3-ol (3).</p><p><strong>Step 3:</strong> 2-Methylbutane chain: 2-methylbutan-1-ol, 2-methylbutan-2-ol, 3-methylbutan-2-ol, 3-methylbutan-1-ol (4).</p><p><strong>Step 4:</strong> 2,2-Dimethylpropane chain: 2,2-dimethylpropan-1-ol (1; all four CH<sub>3</sub> groups are equivalent and the central carbon has no H).</p><p><strong>Step 5:</strong> Total = 3 + 4 + 1 = 8.</p><p>Answer: <strong>8</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "CHEM-25",
+      "section": "CHEM",
+      "number": 25,
+      "type": "TITA",
+      "topic": "Equilibrium",
+      "subtopic": "Hydrolysis of a salt of a weak acid",
+      "difficulty": "hard",
+      "stemHtml": "<p>The dissociation constant of a weak monobasic acid HA is 1.0 &times; 10<sup>&minus;5</sup> at 298 K. The pH of a 0.10 M aqueous solution of its sodium salt NaA at 298 K is ______. (K<sub>w</sub> = 1.0 &times; 10<sup>&minus;14</sup>)</p>",
+      "answer": "9",
+      "solutionHtml": "<p><strong>Step 1:</strong> A<sup>&minus;</sup> + H<sub>2</sub>O &#8652; HA + OH<sup>&minus;</sup>, with \\(K_h = \\dfrac{K_w}{K_a} = \\dfrac{10^{-14}}{10^{-5}} = 10^{-9}\\).</p><p><strong>Step 2:</strong> \\([\\text{OH}^-] = \\sqrt{K_h c} = \\sqrt{10^{-9} \\times 0.10} = 10^{-5}\\ \\text{M}\\) (degree of hydrolysis \\(10^{-4}\\), small enough to neglect).</p><p><strong>Step 3:</strong> pOH = 5, so pH = 14 &minus; 5 = 9.</p><p>Answer: <strong>9</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    }
+  ]
+}
