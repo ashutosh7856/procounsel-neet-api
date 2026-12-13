@@ -1,0 +1,790 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "PHY-01",
+      "section": "PHY",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Units and Measurements",
+      "subtopic": "Dimensions of constants in an equation",
+      "difficulty": "easy",
+      "stemHtml": "<p>In the van der Waals equation \\(\\left(P + \\dfrac{a}{V^{2}}\\right)(V - b) = RT\\), \\(P\\) is pressure and \\(V\\) is volume. The dimensions of \\(\\dfrac{a}{b}\\) are:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\([ML^{5}T^{-2}]\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\([ML^{2}T^{-2}]\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\([ML^{-1}T^{-2}]\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\([ML^{2}T^{-1}]\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Only like quantities can be added, so \\(\\dfrac{a}{V^{2}}\\) has the dimensions of pressure: \\([a] = [P][V^{2}] = [ML^{-1}T^{-2}][L^{6}] = [ML^{5}T^{-2}]\\).</p><p><strong>Step 2:</strong> Similarly \\(b\\) is subtracted from \\(V\\), so \\([b] = [L^{3}]\\).</p><p><strong>Step 3:</strong> \\(\\left[\\dfrac{a}{b}\\right] = \\dfrac{[ML^{5}T^{-2}]}{[L^{3}]} = [ML^{2}T^{-2}]\\), the dimensions of energy.</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-02",
+      "section": "PHY",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Kinematics",
+      "subtopic": "Distance and displacement from a velocity function",
+      "difficulty": "medium",
+      "stemHtml": "<p>A particle starts from the origin at \\(t = 0\\) and moves along the x-axis with velocity \\(v = 3t^{2} - 12t + 9\\) (in m/s, \\(t\\) in s). The distance travelled by the particle from \\(t = 0\\) to \\(t = 3\\ \\text{s}\\) is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(0\\ \\text{m}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(4\\ \\text{m}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(12\\ \\text{m}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(8\\ \\text{m}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Integrate: \\(x(t) = t^{3} - 6t^{2} + 9t\\) (since \\(x(0) = 0\\)).</p><p><strong>Step 2:</strong> \\(v = 3(t-1)(t-3)\\) is zero at \\(t = 1\\ \\text{s}\\) and \\(t = 3\\ \\text{s}\\), so the particle turns back at \\(t = 1\\ \\text{s}\\).</p><p><strong>Step 3:</strong> \\(x(1) = 1 - 6 + 9 = 4\\ \\text{m}\\) and \\(x(3) = 27 - 54 + 27 = 0\\).</p><p><strong>Step 4:</strong> Distance \\(= |4 - 0| + |0 - 4| = 8\\ \\text{m}\\) (the displacement is zero).</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-03",
+      "section": "PHY",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Laws of Motion",
+      "subtopic": "Banking of roads",
+      "difficulty": "easy",
+      "stemHtml": "<p>A circular road of radius \\(160\\ \\text{m}\\) is banked at an angle \\(\\theta\\) with \\(\\tan\\theta = 0.25\\). The speed at which a car can go round the curve without needing any friction is (take \\(g = 10\\ \\text{m/s}^{2}\\)):</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(72\\ \\text{km/h}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(54\\ \\text{km/h}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(36\\ \\text{km/h}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(90\\ \\text{km/h}\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Without friction, the horizontal component of the normal force supplies the centripetal force: \\(N\\sin\\theta = \\dfrac{mv^{2}}{r}\\), \\(N\\cos\\theta = mg\\), so \\(\\tan\\theta = \\dfrac{v^{2}}{rg}\\).</p><p><strong>Step 2:</strong> \\(v = \\sqrt{rg\\tan\\theta} = \\sqrt{160 \\times 10 \\times 0.25} = \\sqrt{400} = 20\\ \\text{m/s}\\).</p><p><strong>Step 3:</strong> \\(20\\ \\text{m/s} = 20 \\times \\dfrac{18}{5} = 72\\ \\text{km/h}\\).</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-04",
+      "section": "PHY",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Work, Energy and Power",
+      "subtopic": "Motion in a vertical circle",
+      "difficulty": "medium",
+      "stemHtml": "<p>A small stone tied to a light string of length \\(L\\) is whirled in a vertical circle. Its speed at the lowest point is \\(\\sqrt{7gL}\\). The ratio of the tension in the string at the lowest point to that at the highest point is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(2\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(3\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(4\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(6\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> At the lowest point: \\(T_{\\text{low}} - mg = \\dfrac{m(7gL)}{L}\\Rightarrow T_{\\text{low}} = 8mg\\).</p><p><strong>Step 2:</strong> Energy conservation up a height \\(2L\\): \\(v_{\\text{top}}^{2} = 7gL - 4gL = 3gL\\).</p><p><strong>Step 3:</strong> At the highest point: \\(T_{\\text{top}} + mg = \\dfrac{m(3gL)}{L}\\Rightarrow T_{\\text{top}} = 2mg\\).</p><p><strong>Step 4:</strong> Ratio \\(= \\dfrac{8mg}{2mg} = 4\\).</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-05",
+      "section": "PHY",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Rotational Motion",
+      "subtopic": "Centre of mass of a disc with a hole",
+      "difficulty": "medium",
+      "stemHtml": "<p>From a uniform circular disc of radius \\(R\\), a circular hole of radius \\(R/2\\) is cut out. The centre of the hole is at a distance \\(R/2\\) from the centre of the disc. The centre of mass of the remaining part is at a distance from the centre of the original disc equal to:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(R/4\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(R/3\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(R/6\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(R/2\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> Mass is proportional to area. Whole disc: area \\(\\pi R^{2}\\) (centre at origin). Removed part: area \\(\\dfrac{\\pi R^{2}}{4}\\), centre at \\(x = R/2\\).</p><p><strong>Step 2:</strong> Treat the hole as negative mass: \\(x_{\\text{cm}} = \\dfrac{\\pi R^{2}(0) - \\frac{\\pi R^{2}}{4}\\cdot\\frac{R}{2}}{\\pi R^{2} - \\frac{\\pi R^{2}}{4}} = \\dfrac{-R/8}{3/4} = -\\dfrac{R}{6}\\).</p><p><strong>Step 3:</strong> So the centre of mass is \\(R/6\\) from the centre, on the side opposite to the hole.</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-06",
+      "section": "PHY",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Gravitation",
+      "subtopic": "Variation of g with height and depth",
+      "difficulty": "medium",
+      "stemHtml": "<p>The acceleration due to gravity at a height \\(R/2\\) above the Earth's surface is equal to that at a depth \\(d\\) below the surface (\\(R\\) = radius of the Earth, Earth assumed a uniform sphere). Then \\(d\\) is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac{5R}{9}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac{4R}{9}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac{R}{2}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{R}{3}\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> At height \\(h\\): \\(g_{h} = \\dfrac{g}{(1 + h/R)^{2}} = \\dfrac{g}{(3/2)^{2}} = \\dfrac{4g}{9}\\) (the exact formula is needed because \\(h\\) is not small).</p><p><strong>Step 2:</strong> At depth \\(d\\): \\(g_{d} = g\\left(1 - \\dfrac{d}{R}\\right)\\).</p><p><strong>Step 3:</strong> \\(1 - \\dfrac{d}{R} = \\dfrac{4}{9}\\Rightarrow d = \\dfrac{5R}{9}\\).</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-07",
+      "section": "PHY",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Properties of Solids and Liquids",
+      "subtopic": "Torricelli's law of efflux",
+      "difficulty": "medium",
+      "stemHtml": "<p>A large open tank standing on level ground is filled with water up to a height of \\(5.0\\ \\text{m}\\) above the ground. A small hole is made in its vertical side wall at a depth of \\(1.8\\ \\text{m}\\) below the water surface. The horizontal distance from the wall at which the water jet strikes the ground is (take \\(g = 10\\ \\text{m/s}^{2}\\)):</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(2.4\\ \\text{m}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(3.6\\ \\text{m}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(6.0\\ \\text{m}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(4.8\\ \\text{m}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Efflux speed (Torricelli): \\(v = \\sqrt{2gh} = \\sqrt{2 \\times 10 \\times 1.8} = 6\\ \\text{m/s}\\), horizontal.</p><p><strong>Step 2:</strong> The hole is \\(5.0 - 1.8 = 3.2\\ \\text{m}\\) above the ground, so the time of fall is \\(t = \\sqrt{\\dfrac{2 \\times 3.2}{10}} = 0.8\\ \\text{s}\\).</p><p><strong>Step 3:</strong> Range \\(= vt = 6 \\times 0.8 = 4.8\\ \\text{m}\\). (Equivalently \\(2\\sqrt{h(H-h)} = 2\\sqrt{1.8 \\times 3.2}\\).)</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-08",
+      "section": "PHY",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Thermodynamics",
+      "subtopic": "First law at constant pressure",
+      "difficulty": "easy",
+      "stemHtml": "<p>An ideal monoatomic gas is heated at constant pressure. The fraction of the heat supplied that is used to do work against the surroundings is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac{3}{5}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac{2}{5}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac{2}{3}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{1}{3}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> At constant pressure, heat supplied \\(Q = nC_{p}\\Delta T\\) and work done \\(W = P\\Delta V = nR\\Delta T\\).</p><p><strong>Step 2:</strong> For a monoatomic gas \\(C_{p} = \\dfrac{5}{2}R\\).</p><p><strong>Step 3:</strong> \\(\\dfrac{W}{Q} = \\dfrac{R}{\\frac{5}{2}R} = \\dfrac{2}{5}\\).</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-09",
+      "section": "PHY",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Kinetic Theory of Gases",
+      "subtopic": "Degrees of freedom and internal energy",
+      "difficulty": "easy",
+      "stemHtml": "<p>The internal energy of \\(2\\) moles of oxygen gas at \\(300\\ \\text{K}\\), treating the molecules as rigid diatomic (no vibration), is (take \\(R = 8.3\\ \\text{J mol}^{-1}\\text{K}^{-1}\\)):</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(7470\\ \\text{J}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(17430\\ \\text{J}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(24900\\ \\text{J}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(12450\\ \\text{J}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> A rigid diatomic molecule has \\(5\\) degrees of freedom (3 translational, 2 rotational), each contributing \\(\\tfrac12 RT\\) per mole.</p><p><strong>Step 2:</strong> \\(U = n \\cdot \\dfrac{5}{2}RT = 2 \\times \\dfrac{5}{2} \\times 8.3 \\times 300\\).</p><p><strong>Step 3:</strong> \\(U = 5 \\times 2490 = 12450\\ \\text{J}\\).</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-10",
+      "section": "PHY",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Oscillations and Waves",
+      "subtopic": "Doppler effect: echo from a wall",
+      "difficulty": "hard",
+      "stemHtml": "<p>A car moves at \\(34\\ \\text{m/s}\\) towards a large vertical wall, sounding its horn of frequency \\(900\\ \\text{Hz}\\). The speed of sound in air is \\(340\\ \\text{m/s}\\) and the air is still. The frequency of the echo heard by the driver is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(1100\\ \\text{Hz}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(1000\\ \\text{Hz}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(990\\ \\text{Hz}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(810\\ \\text{Hz}\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> The wall acts as a stationary observer receiving sound from an approaching source: \\(f_{1} = f\\dfrac{v}{v - u} = 900 \\times \\dfrac{340}{306} = 1000\\ \\text{Hz}\\).</p><p><strong>Step 2:</strong> The wall then reflects this frequency as a stationary source, and the driver is an observer moving towards it: \\(f_{2} = f_{1}\\dfrac{v + u}{v} = 1000 \\times \\dfrac{374}{340} = 1100\\ \\text{Hz}\\).</p><p><strong>Step 3:</strong> In one step: \\(f_{2} = f\\dfrac{v + u}{v - u} = 900 \\times \\dfrac{374}{306} = 900 \\times \\dfrac{11}{9} = 1100\\ \\text{Hz}\\).</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-11",
+      "section": "PHY",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Current Electricity",
+      "subtopic": "Drift velocity",
+      "difficulty": "easy",
+      "stemHtml": "<p>A current of \\(1.6\\ \\text{A}\\) flows through a copper wire of cross-sectional area \\(1.0\\ \\text{mm}^{2}\\). Taking the number density of free electrons as \\(1.0 \\times 10^{29}\\ \\text{m}^{-3}\\) and \\(e = 1.6 \\times 10^{-19}\\ \\text{C}\\), the drift speed of the electrons is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(1\\ \\text{mm/s}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(0.1\\ \\text{mm/s}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(0.01\\ \\text{mm/s}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(10\\ \\text{mm/s}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(I = neAv_{d}\\Rightarrow v_{d} = \\dfrac{I}{neA}\\).</p><p><strong>Step 2:</strong> \\(v_{d} = \\dfrac{1.6}{(1.0 \\times 10^{29})(1.6 \\times 10^{-19})(1.0 \\times 10^{-6})} = \\dfrac{1.6}{1.6 \\times 10^{4}} = 1.0 \\times 10^{-4}\\ \\text{m/s}\\).</p><p><strong>Step 3:</strong> \\(1.0 \\times 10^{-4}\\ \\text{m/s} = 0.1\\ \\text{mm/s}\\).</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-12",
+      "section": "PHY",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Magnetic Effects of Current and Magnetism",
+      "subtopic": "Conversion of a galvanometer into an ammeter",
+      "difficulty": "medium",
+      "stemHtml": "<p>A galvanometer of resistance \\(99\\ \\Omega\\) gives full-scale deflection for a current of \\(10\\ \\text{mA}\\). To convert it into an ammeter of range \\(0\\)&ndash;\\(1\\ \\text{A}\\), the resistance of the shunt to be connected in parallel is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(0.1\\ \\Omega\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(10\\ \\Omega\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(1\\ \\Omega\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(0.01\\ \\Omega\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> At full scale, \\(I_{g} = 0.01\\ \\text{A}\\) passes through the galvanometer and the rest, \\(I - I_{g} = 0.99\\ \\text{A}\\), through the shunt.</p><p><strong>Step 2:</strong> Both are in parallel, so \\(I_{g}G = (I - I_{g})S\\).</p><p><strong>Step 3:</strong> \\(S = \\dfrac{0.01 \\times 99}{0.99} = 1\\ \\Omega\\).</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-13",
+      "section": "PHY",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Electromagnetic Induction and Alternating Currents",
+      "subtopic": "Growth of current in an LR circuit",
+      "difficulty": "hard",
+      "stemHtml": "<p>An inductor of inductance \\(2\\ \\text{H}\\) and a resistor of \\(10\\ \\Omega\\) are connected in series to an ideal battery of emf \\(20\\ \\text{V}\\) at \\(t = 0\\). At the instant when the energy stored in the inductor is one-fourth of its final (steady-state) value, the rate of increase of current is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(10\\ \\text{A/s}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(2.5\\ \\text{A/s}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(7.5\\ \\text{A/s}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(5\\ \\text{A/s}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Steady-state current \\(I_{0} = \\dfrac{E}{R} = 2\\ \\text{A}\\). Energy \\(\\tfrac12 LI^{2}\\) is one-fourth of \\(\\tfrac12 LI_{0}^{2}\\) when \\(I = \\dfrac{I_{0}}{2} = 1\\ \\text{A}\\).</p><p><strong>Step 2:</strong> Kirchhoff's loop rule: \\(E = IR + L\\dfrac{dI}{dt}\\).</p><p><strong>Step 3:</strong> \\(\\dfrac{dI}{dt} = \\dfrac{E - IR}{L} = \\dfrac{20 - 10}{2} = 5\\ \\text{A/s}\\).</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-14",
+      "section": "PHY",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Electromagnetic Waves",
+      "subtopic": "Displacement current",
+      "difficulty": "easy",
+      "stemHtml": "<p>A parallel-plate capacitor of capacitance \\(2\\ \\mu\\text{F}\\) is being charged so that the potential difference between its plates increases at the rate of \\(10^{6}\\ \\text{V/s}\\). The displacement current between the plates is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(2\\ \\text{A}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(0.5\\ \\text{A}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(20\\ \\text{A}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(0.2\\ \\text{A}\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Displacement current \\(I_{d} = \\varepsilon_{0}\\dfrac{d\\Phi_{E}}{dt}\\); for a parallel-plate capacitor this equals \\(\\dfrac{dq}{dt} = C\\dfrac{dV}{dt}\\).</p><p><strong>Step 2:</strong> \\(I_{d} = (2 \\times 10^{-6})(10^{6}) = 2\\ \\text{A}\\), equal to the conduction current in the connecting wires.</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-15",
+      "section": "PHY",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Optics",
+      "subtopic": "Minimum deviation in a prism",
+      "difficulty": "medium",
+      "stemHtml": "<p>A prism has refracting angle \\(60^{\\circ}\\) and refractive index \\(\\sqrt{2}\\). The angle of minimum deviation is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(45^{\\circ}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(60^{\\circ}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(30^{\\circ}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(15^{\\circ}\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(\\mu = \\dfrac{\\sin\\left(\\frac{A + \\delta_{m}}{2}\\right)}{\\sin\\left(\\frac{A}{2}\\right)}\\).</p><p><strong>Step 2:</strong> \\(\\sin\\left(\\dfrac{60^{\\circ} + \\delta_{m}}{2}\\right) = \\sqrt{2}\\sin 30^{\\circ} = \\dfrac{1}{\\sqrt{2}}\\Rightarrow \\dfrac{60^{\\circ} + \\delta_{m}}{2} = 45^{\\circ}\\).</p><p><strong>Step 3:</strong> \\(\\delta_{m} = 30^{\\circ}\\).</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-16",
+      "section": "PHY",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Optics",
+      "subtopic": "Single-slit diffraction: width of central maximum",
+      "difficulty": "medium",
+      "stemHtml": "<p>Light of wavelength \\(600\\ \\text{nm}\\) falls normally on a single slit of width \\(0.2\\ \\text{mm}\\). The diffraction pattern is observed on a screen \\(2\\ \\text{m}\\) away. The width of the central bright maximum is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(6\\ \\text{mm}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(12\\ \\text{mm}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(3\\ \\text{mm}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(24\\ \\text{mm}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> The first minima are at \\(a\\sin\\theta = \\pm\\lambda\\), i.e. at \\(y = \\pm\\dfrac{\\lambda D}{a}\\) on the screen (small angles).</p><p><strong>Step 2:</strong> Width of central maximum \\(= \\dfrac{2\\lambda D}{a} = \\dfrac{2 \\times 600 \\times 10^{-9} \\times 2}{0.2 \\times 10^{-3}} = 1.2 \\times 10^{-2}\\ \\text{m}\\).</p><p><strong>Step 3:</strong> \\(1.2 \\times 10^{-2}\\ \\text{m} = 12\\ \\text{mm}\\).</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-17",
+      "section": "PHY",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Dual Nature of Matter and Radiation",
+      "subtopic": "Photon flux of a monochromatic source",
+      "difficulty": "easy",
+      "stemHtml": "<p>A monochromatic source emits light of wavelength \\(600\\ \\text{nm}\\) with a power of \\(6.6\\ \\text{W}\\). The number of photons emitted per second is (take \\(h = 6.6 \\times 10^{-34}\\ \\text{J s}\\), \\(c = 3 \\times 10^{8}\\ \\text{m/s}\\)):</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(2 \\times 10^{19}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(2 \\times 10^{18}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(5 \\times 10^{19}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(1 \\times 10^{20}\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Energy of one photon: \\(E = \\dfrac{hc}{\\lambda} = \\dfrac{6.6 \\times 10^{-34} \\times 3 \\times 10^{8}}{600 \\times 10^{-9}} = 3.3 \\times 10^{-19}\\ \\text{J}\\).</p><p><strong>Step 2:</strong> Photons per second \\(= \\dfrac{P}{E} = \\dfrac{6.6}{3.3 \\times 10^{-19}} = 2 \\times 10^{19}\\).</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-18",
+      "section": "PHY",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Atoms and Nuclei",
+      "subtopic": "Bohr radius of hydrogen-like ions",
+      "difficulty": "medium",
+      "stemHtml": "<p>According to the Bohr model, the ratio of the radius of the second orbit of \\(\\text{He}^{+}\\) to the radius of the first orbit of the hydrogen atom is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(4\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac{1}{2}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(1\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(2\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> For a hydrogen-like species, \\(r_{n} = a_{0}\\dfrac{n^{2}}{Z}\\).</p><p><strong>Step 2:</strong> \\(\\text{He}^{+}\\) (\\(Z = 2\\)), \\(n = 2\\): \\(r = a_{0}\\dfrac{4}{2} = 2a_{0}\\). Hydrogen (\\(Z = 1\\)), \\(n = 1\\): \\(r = a_{0}\\).</p><p><strong>Step 3:</strong> Ratio \\(= 2\\).</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-19",
+      "section": "PHY",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Electronic Devices",
+      "subtopic": "Ideal diodes in a DC circuit",
+      "difficulty": "medium",
+      "stemHtml": "<p>An ideal \\(6\\ \\text{V}\\) battery is connected across two parallel branches. Branch 1 has an ideal diode \\(D_{1}\\), connected so that it is forward biased, in series with a \\(12\\ \\Omega\\) resistor. Branch 2 has an ideal diode \\(D_{2}\\), connected so that it is reverse biased, in series with a \\(4\\ \\Omega\\) resistor. The current drawn from the battery is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(2.0\\ \\text{A}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(1.5\\ \\text{A}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(0.5\\ \\text{A}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(0\\ \\text{A}\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> An ideal diode has zero resistance when forward biased and infinite resistance when reverse biased.</p><p><strong>Step 2:</strong> Branch 2 carries no current because \\(D_{2}\\) is reverse biased.</p><p><strong>Step 3:</strong> Current through branch 1 \\(= \\dfrac{6}{12} = 0.5\\ \\text{A}\\), which is the total current drawn.</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-20",
+      "section": "PHY",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Experimental Skills",
+      "subtopic": "Simple pendulum: percentage error in g",
+      "difficulty": "medium",
+      "stemHtml": "<p>In a simple pendulum experiment, the length is measured as \\(100.0\\ \\text{cm}\\) using a scale of least count \\(1\\ \\text{mm}\\), and the time for \\(20\\) oscillations is measured as \\(40\\ \\text{s}\\) using a watch of resolution \\(1\\ \\text{s}\\). The maximum percentage error in the value of \\(g\\) is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(2.6\\%\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(5.1\\%\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(2.5\\%\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(5.0\\%\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(g = \\dfrac{4\\pi^{2}L}{T^{2}}\\Rightarrow \\dfrac{\\Delta g}{g} = \\dfrac{\\Delta L}{L} + 2\\dfrac{\\Delta T}{T}\\).</p><p><strong>Step 2:</strong> \\(\\dfrac{\\Delta L}{L} = \\dfrac{0.1}{100.0} = 0.1\\%\\). The time period is found from the total time, so \\(\\dfrac{\\Delta T}{T} = \\dfrac{1}{40} = 2.5\\%\\).</p><p><strong>Step 3:</strong> \\(\\dfrac{\\Delta g}{g} = 0.1\\% + 2(2.5\\%) = 5.1\\%\\).</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-21",
+      "section": "PHY",
+      "number": 21,
+      "type": "TITA",
+      "topic": "Properties of Solids and Liquids",
+      "subtopic": "Calorimetry with a change of state",
+      "difficulty": "easy",
+      "stemHtml": "<p>\\(100\\ \\text{g}\\) of ice at \\(0^{\\circ}\\text{C}\\) is put into \\(200\\ \\text{g}\\) of water at \\(30^{\\circ}\\text{C}\\) in an insulated container of negligible heat capacity. (Latent heat of fusion of ice \\(= 80\\ \\text{cal/g}\\), specific heat of water \\(= 1\\ \\text{cal g}^{-1}\\,{}^{\\circ}\\text{C}^{-1}\\).) When equilibrium is reached, the mass of ice (in g) remaining is ______.</p>",
+      "answer": "25",
+      "solutionHtml": "<p><strong>Step 1:</strong> Heat the water can give by cooling to \\(0^{\\circ}\\text{C}\\): \\(200 \\times 1 \\times 30 = 6000\\ \\text{cal}\\).</p><p><strong>Step 2:</strong> Heat needed to melt all the ice: \\(100 \\times 80 = 8000\\ \\text{cal}\\) &gt; \\(6000\\ \\text{cal}\\), so not all the ice melts and the final temperature is \\(0^{\\circ}\\text{C}\\).</p><p><strong>Step 3:</strong> Ice melted \\(= \\dfrac{6000}{80} = 75\\ \\text{g}\\); ice remaining \\(= 100 - 75 = 25\\ \\text{g}\\).</p><p>Answer: <strong>25</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-22",
+      "section": "PHY",
+      "number": 22,
+      "type": "TITA",
+      "topic": "Magnetic Effects of Current and Magnetism",
+      "subtopic": "Field on the axis of a circular coil",
+      "difficulty": "medium",
+      "stemHtml": "<p>A circular loop of radius \\(R\\) carries a steady current. The ratio of the magnetic field at its centre to the magnetic field at a point on its axis at a distance \\(\\sqrt{3}R\\) from the centre is ______.</p>",
+      "answer": "8",
+      "solutionHtml": "<p><strong>Step 1:</strong> On the axis at distance \\(x\\): \\(B_{x} = \\dfrac{\\mu_{0}IR^{2}}{2(R^{2} + x^{2})^{3/2}}\\); at the centre \\(B_{0} = \\dfrac{\\mu_{0}I}{2R}\\).</p><p><strong>Step 2:</strong> \\(\\dfrac{B_{0}}{B_{x}} = \\dfrac{(R^{2} + x^{2})^{3/2}}{R^{3}}\\). With \\(x = \\sqrt{3}R\\): \\((R^{2} + 3R^{2})^{3/2} = (4R^{2})^{3/2} = 8R^{3}\\).</p><p><strong>Step 3:</strong> Ratio \\(= 8\\).</p><p>Answer: <strong>8</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-23",
+      "section": "PHY",
+      "number": 23,
+      "type": "TITA",
+      "topic": "Rotational Motion",
+      "subtopic": "Rolling with slipping: spinning disc on a rough floor",
+      "difficulty": "hard",
+      "stemHtml": "<p>A uniform disc of radius \\(0.2\\ \\text{m}\\), spinning about its axis with angular speed \\(30\\ \\text{rad/s}\\), is gently placed (with zero linear velocity) with its rim on a rough horizontal floor, its plane vertical. After slipping stops and it rolls without slipping, the speed (in m/s) of its centre is ______.</p>",
+      "answer": "2",
+      "solutionHtml": "<p><strong>Step 1:</strong> Friction acts at the contact point, so the angular momentum about the (fixed) point of contact on the floor is conserved. Gravity and the normal force pass through that line and give no torque.</p><p><strong>Step 2:</strong> Initially: \\(L = I_{\\text{cm}}\\omega_{0} = \\tfrac12 mR^{2}\\omega_{0}\\) (the centre is at rest). Finally (rolling, \\(\\omega = v/R\\)): \\(L = \\tfrac12 mR^{2}\\dfrac{v}{R} + mvR = \\tfrac32 mvR\\).</p><p><strong>Step 3:</strong> \\(\\tfrac12 mR^{2}\\omega_{0} = \\tfrac32 mvR\\Rightarrow v = \\dfrac{\\omega_{0}R}{3} = \\dfrac{30 \\times 0.2}{3} = 2\\ \\text{m/s}\\).</p><p>Answer: <strong>2</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-24",
+      "section": "PHY",
+      "number": 24,
+      "type": "TITA",
+      "topic": "Kinematics",
+      "subtopic": "Projectile on an inclined plane",
+      "difficulty": "hard",
+      "stemHtml": "<p>A particle is projected from the foot of a fixed inclined plane of inclination \\(30^{\\circ}\\), up the plane, with speed \\(15\\ \\text{m/s}\\) at an angle of \\(60^{\\circ}\\) above the horizontal (in the vertical plane containing the line of greatest slope). Taking \\(g = 10\\ \\text{m/s}^{2}\\), the distance (in m) along the incline from the point of projection to the point where the particle lands on the plane is ______.</p>",
+      "answer": "15",
+      "solutionHtml": "<p><strong>Step 1:</strong> Take axes along (\\(x\\)) and perpendicular to (\\(y\\)) the incline. The angle of projection with the incline is \\(\\alpha = 60^{\\circ} - 30^{\\circ} = 30^{\\circ}\\). Components: \\(u_{x} = 15\\cos 30^{\\circ}\\), \\(u_{y} = 15\\sin 30^{\\circ} = 7.5\\ \\text{m/s}\\); accelerations \\(a_{x} = -g\\sin 30^{\\circ} = -5\\), \\(a_{y} = -g\\cos 30^{\\circ} = -5\\sqrt{3}\\ \\text{m/s}^{2}\\).</p><p><strong>Step 2:</strong> Time of flight: \\(y = 0\\Rightarrow T = \\dfrac{2u_{y}}{g\\cos 30^{\\circ}} = \\dfrac{15}{5\\sqrt{3}} = \\sqrt{3}\\ \\text{s}\\).</p><p><strong>Step 3:</strong> Range along the incline: \\(x = u_{x}T + \\tfrac12 a_{x}T^{2} = \\dfrac{15\\sqrt{3}}{2}\\cdot\\sqrt{3} - \\tfrac12 \\cdot 5 \\cdot 3 = 22.5 - 7.5 = 15\\ \\text{m}\\).</p><p>Answer: <strong>15</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-25",
+      "section": "PHY",
+      "number": 25,
+      "type": "TITA",
+      "topic": "Electrostatics",
+      "subtopic": "Coulomb's law in a dielectric medium",
+      "difficulty": "hard",
+      "stemHtml": "<p>Two identical small charged balls are suspended from a common point by insulating threads of equal length, and the threads make a certain angle with each other in equilibrium in air. When the whole arrangement is immersed in a liquid of density \\(800\\ \\text{kg/m}^{3}\\) and dielectric constant \\(3\\), the angle between the threads remains the same. The density (in kg/m<sup>3</sup>) of the material of the balls is ______.</p>",
+      "answer": "1200",
+      "solutionHtml": "<p><strong>Step 1:</strong> In equilibrium each thread makes angle \\(\\theta\\) with the vertical, with \\(\\tan\\theta = \\dfrac{F}{W_{\\text{eff}}}\\), where \\(F\\) is the electric repulsion and \\(W_{\\text{eff}}\\) the effective weight.</p><p><strong>Step 2:</strong> In air: \\(\\tan\\theta = \\dfrac{F}{mg}\\). In the liquid the force becomes \\(F/K\\) and the effective weight \\(mg\\left(1 - \\dfrac{\\sigma}{\\rho}\\right)\\) (buoyancy), with the separation unchanged since the angle is unchanged.</p><p><strong>Step 3:</strong> Equal angles: \\(K\\left(1 - \\dfrac{\\sigma}{\\rho}\\right) = 1\\Rightarrow 1 - \\dfrac{800}{\\rho} = \\dfrac13\\Rightarrow \\rho = 1200\\ \\text{kg/m}^{3}\\).</p><p>Answer: <strong>1200</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    }
+  ]
+}

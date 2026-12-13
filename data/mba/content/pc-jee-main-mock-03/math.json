@@ -1,0 +1,790 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "MATH-01",
+      "section": "MATH",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Sets, Relations and Functions",
+      "subtopic": "Domain of a function",
+      "difficulty": "easy",
+      "stemHtml": "<p>The domain of the real function \\(f(x) = \\sqrt{\\log_{1/2}(x - 1)}\\) is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\([1, 2]\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\((1, \\infty)\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\([2, \\infty)\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\((1, 2]\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> The logarithm needs \\(x - 1 &gt; 0\\), i.e. \\(x &gt; 1\\).</p><p><strong>Step 2:</strong> The square root needs \\(\\log_{1/2}(x - 1) \\ge 0\\). Since the base \\(\\tfrac12 &lt; 1\\), the logarithm is decreasing, so this means \\(0 &lt; x - 1 \\le 1\\), i.e. \\(x \\le 2\\).</p><p><strong>Step 3:</strong> Domain: \\(1 &lt; x \\le 2\\), i.e. \\((1, 2]\\).</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-02",
+      "section": "MATH",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Complex Numbers and Quadratic Equations",
+      "subtopic": "Cube roots of unity",
+      "difficulty": "medium",
+      "stemHtml": "<p>If \\(\\omega\\) is a non-real cube root of unity, then \\((1 + \\omega - \\omega^{2})^{5} + (1 - \\omega + \\omega^{2})^{5}\\) equals:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(-32\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(32\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(0\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(64\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Use \\(1 + \\omega + \\omega^{2} = 0\\): \\(1 + \\omega = -\\omega^{2}\\) and \\(1 + \\omega^{2} = -\\omega\\).</p><p><strong>Step 2:</strong> So \\(1 + \\omega - \\omega^{2} = -2\\omega^{2}\\) and \\(1 - \\omega + \\omega^{2} = -2\\omega\\).</p><p><strong>Step 3:</strong> Sum \\(= (-2\\omega^{2})^{5} + (-2\\omega)^{5} = -32(\\omega^{10} + \\omega^{5}) = -32(\\omega + \\omega^{2}) = -32(-1) = 32\\).</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-03",
+      "section": "MATH",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Complex Numbers and Quadratic Equations",
+      "subtopic": "Common root of quadratic equations",
+      "difficulty": "medium",
+      "stemHtml": "<p>The equations \\(x^{2} + ax + 12 = 0\\), \\(x^{2} + bx + 15 = 0\\) and \\(x^{2} + (a + b)x + 36 = 0\\) have a common positive root. This common root is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(2\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(4\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(3\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(6\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> Let \\(\\alpha\\) be the common root. Adding the first two equations: \\(2\\alpha^{2} + (a + b)\\alpha + 27 = 0\\).</p><p><strong>Step 2:</strong> The third equation gives \\(\\alpha^{2} + (a + b)\\alpha + 36 = 0\\). Subtracting: \\(\\alpha^{2} - 9 = 0\\), so \\(\\alpha = 3\\) (positive).</p><p><strong>Step 3:</strong> Check: \\(a = -\\dfrac{9 + 12}{3} = -7\\), \\(b = -\\dfrac{9 + 15}{3} = -8\\), and \\(9 + (-15)(3) + 36 = 0\\).</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-04",
+      "section": "MATH",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Matrices and Determinants",
+      "subtopic": "Powers of an idempotent matrix",
+      "difficulty": "medium",
+      "stemHtml": "<p>Let \\(A\\) be a square matrix with \\(A^{2} = A\\), and let \\(I\\) be the identity matrix of the same order. If \\((I + A)^{5} = I + kA\\), then \\(k\\) equals:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(31\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(32\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(5\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(16\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(I\\) and \\(A\\) commute, so the binomial theorem applies: \\((I + A)^{5} = \\sum_{r=0}^{5}\\binom{5}{r}A^{r}\\).</p><p><strong>Step 2:</strong> Since \\(A^{2} = A\\), every \\(A^{r} = A\\) for \\(r \\ge 1\\): \\((I + A)^{5} = I + \\left(\\binom51 + \\binom52 + \\dots + \\binom55\\right)A = I + (2^{5} - 1)A\\).</p><p><strong>Step 3:</strong> \\(k = 31\\).</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-05",
+      "section": "MATH",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Permutations and Combinations",
+      "subtopic": "Selection with an 'at least' condition",
+      "difficulty": "medium",
+      "stemHtml": "<p>A committee of \\(5\\) is to be chosen from \\(6\\) men and \\(4\\) women. The number of ways in which the committee contains at least \\(2\\) women is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(192\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(186\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(180\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(246\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Total committees: \\(\\binom{10}{5} = 252\\).</p><p><strong>Step 2:</strong> Committees with no woman: \\(\\binom65 = 6\\). With exactly one woman: \\(\\binom41\\binom64 = 4 \\times 15 = 60\\).</p><p><strong>Step 3:</strong> At least two women: \\(252 - 6 - 60 = 186\\).</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-06",
+      "section": "MATH",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Binomial Theorem and its Simple Applications",
+      "subtopic": "Remainder using the binomial theorem",
+      "difficulty": "medium",
+      "stemHtml": "<p>The remainder when \\(7^{103}\\) is divided by \\(25\\) is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(7\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(24\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(1\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(18\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(7^{2} = 49 = 50 - 1\\), so \\(7^{4} = (50 - 1)^{2} = 2500 - 100 + 1 \\equiv 1 \\pmod{25}\\).</p><p><strong>Step 2:</strong> \\(103 = 4 \\times 25 + 3\\), so \\(7^{103} = (7^{4})^{25}\\cdot 7^{3} \\equiv 7^{3} = 343 \\pmod{25}\\).</p><p><strong>Step 3:</strong> \\(343 = 13 \\times 25 + 18\\), so the remainder is \\(18\\).</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-07",
+      "section": "MATH",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Sequence and Series",
+      "subtopic": "AM&ndash;GM inequality",
+      "difficulty": "easy",
+      "stemHtml": "<p>The minimum value of \\(4^{x} + 4^{1 - x}\\), \\(x \\in \\mathbb{R}\\), is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(4\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(2\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(5\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(8\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Both terms are positive, so by AM &ge; GM: \\(4^{x} + 4^{1-x} \\ge 2\\sqrt{4^{x}\\cdot 4^{1-x}} = 2\\sqrt{4} = 4\\).</p><p><strong>Step 2:</strong> Equality holds when \\(4^{x} = 4^{1-x}\\), i.e. \\(x = \\tfrac12\\), so the minimum \\(4\\) is attained.</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-08",
+      "section": "MATH",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Limit, Continuity and Differentiability",
+      "subtopic": "Limits of the form 1 to the power infinity",
+      "difficulty": "easy",
+      "stemHtml": "<p>\\(\\displaystyle\\lim_{x \\to 0}(1 + 3x)^{2/x}\\) equals:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(e^{3}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(e^{2/3}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(e^{6}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(1\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> For the form \\(1^{\\infty}\\): \\(\\lim f^{g} = e^{\\lim (f - 1)g}\\).</p><p><strong>Step 2:</strong> \\(\\lim_{x \\to 0}(3x)\\cdot\\dfrac{2}{x} = 6\\), so the limit is \\(e^{6}\\).</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-09",
+      "section": "MATH",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Limit, Continuity and Differentiability",
+      "subtopic": "Lagrange's mean value theorem",
+      "difficulty": "medium",
+      "stemHtml": "<p>For \\(f(x) = x^{3} - 3x\\) on \\([0, 2]\\), the value of \\(c \\in (0, 2)\\) given by Lagrange's mean value theorem is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac{1}{\\sqrt{3}}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac{2}{\\sqrt{3}}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(1\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{\\sqrt{3}}{2}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(f\\) is a polynomial, hence continuous and differentiable. \\(\\dfrac{f(2) - f(0)}{2 - 0} = \\dfrac{(8 - 6) - 0}{2} = 1\\).</p><p><strong>Step 2:</strong> \\(f'(c) = 3c^{2} - 3 = 1\\Rightarrow c^{2} = \\dfrac43\\Rightarrow c = \\dfrac{2}{\\sqrt3}\\) (positive root, about \\(1.15\\), which lies in \\((0, 2)\\)).</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-10",
+      "section": "MATH",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Limit, Continuity and Differentiability",
+      "subtopic": "Increasing functions",
+      "difficulty": "medium",
+      "stemHtml": "<p>The set of all real values of \\(a\\) for which \\(f(x) = x^{3} + ax^{2} + 3x + 5\\) is increasing on \\(\\mathbb{R}\\) is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\([-3, 3]\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\([-9, 9]\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\((-\\infty, -3] \\cup [3, \\infty)\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\([0, 3]\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(f'(x) = 3x^{2} + 2ax + 3\\). We need \\(f'(x) \\ge 0\\) for all \\(x\\) (equality only at isolated points).</p><p><strong>Step 2:</strong> An upward quadratic is non-negative everywhere iff its discriminant is \\(\\le 0\\): \\(4a^{2} - 36 \\le 0\\Rightarrow -3 \\le a \\le 3\\).</p><p><strong>Step 3:</strong> At \\(a = \\pm 3\\), \\(f'(x) = 3(x \\pm 1)^{2}\\) vanishes at one point only, so \\(f\\) is still increasing. Answer: \\([-3, 3]\\).</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-11",
+      "section": "MATH",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Integral Calculus",
+      "subtopic": "Integration by substitution",
+      "difficulty": "medium",
+      "stemHtml": "<p>\\(\\displaystyle\\int \\frac{dx}{x(x^{4} + 1)}\\) (for \\(x &gt; 0\\)) equals:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac14\\ln\\left(\\dfrac{x^{4} + 1}{x^{4}}\\right) + C\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\ln\\left(\\dfrac{x^{4}}{x^{4} + 1}\\right) + C\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac12\\ln\\left(\\dfrac{x^{4}}{x^{4} + 1}\\right) + C\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac14\\ln\\left(\\dfrac{x^{4}}{x^{4} + 1}\\right) + C\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Multiply numerator and denominator by \\(x^{3}\\): \\(\\displaystyle\\int \\frac{x^{3}\\,dx}{x^{4}(x^{4} + 1)}\\). Put \\(t = x^{4}\\), \\(dt = 4x^{3}dx\\).</p><p><strong>Step 2:</strong> \\(\\displaystyle\\frac14\\int \\frac{dt}{t(t + 1)} = \\frac14\\int\\left(\\frac1t - \\frac{1}{t + 1}\\right)dt = \\frac14\\ln\\frac{t}{t + 1} + C\\).</p><p><strong>Step 3:</strong> Result: \\(\\dfrac14\\ln\\left(\\dfrac{x^{4}}{x^{4} + 1}\\right) + C\\).</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-12",
+      "section": "MATH",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Integral Calculus",
+      "subtopic": "Definite integral of the greatest integer function",
+      "difficulty": "hard",
+      "stemHtml": "<p>\\(\\displaystyle\\int_{0}^{2}[x^{2}]\\,dx\\), where \\([\\cdot]\\) denotes the greatest integer function, equals:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(5 + \\sqrt{2} - \\sqrt{3}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(5 - \\sqrt{2} - \\sqrt{3}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(4 - \\sqrt{2} - \\sqrt{3}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(6 - \\sqrt{2} - \\sqrt{3}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\([x^{2}]\\) changes value where \\(x^{2}\\) is an integer: \\(x = 1, \\sqrt2, \\sqrt3\\). On \\([0, 1)\\) it is \\(0\\); on \\([1, \\sqrt2)\\) it is \\(1\\); on \\([\\sqrt2, \\sqrt3)\\) it is \\(2\\); on \\([\\sqrt3, 2)\\) it is \\(3\\).</p><p><strong>Step 2:</strong> Integral \\(= 0 + 1(\\sqrt2 - 1) + 2(\\sqrt3 - \\sqrt2) + 3(2 - \\sqrt3)\\).</p><p><strong>Step 3:</strong> \\(= \\sqrt2 - 1 + 2\\sqrt3 - 2\\sqrt2 + 6 - 3\\sqrt3 = 5 - \\sqrt2 - \\sqrt3\\).</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-13",
+      "section": "MATH",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Differential Equations",
+      "subtopic": "Order and degree",
+      "difficulty": "medium",
+      "stemHtml": "<p>The order and degree of the differential equation \\(\\left[1 + \\left(\\dfrac{dy}{dx}\\right)^{2}\\right]^{3/2} = 5\\dfrac{d^{2}y}{dx^{2}}\\) are, respectively:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(2\\) and \\(1\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(1\\) and \\(2\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(2\\) and \\(2\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(2\\) and \\(3\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> The highest derivative present is \\(\\dfrac{d^{2}y}{dx^{2}}\\), so the order is \\(2\\).</p><p><strong>Step 2:</strong> The degree is defined only after the equation is made free of fractional powers of derivatives. Squaring: \\(\\left[1 + \\left(\\dfrac{dy}{dx}\\right)^{2}\\right]^{3} = 25\\left(\\dfrac{d^{2}y}{dx^{2}}\\right)^{2}\\).</p><p><strong>Step 3:</strong> The highest-order derivative now appears to power \\(2\\), so the degree is \\(2\\).</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-14",
+      "section": "MATH",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Coordinate Geometry",
+      "subtopic": "Area of a triangle formed by lines",
+      "difficulty": "easy",
+      "stemHtml": "<p>The area of the triangle formed by the lines \\(y = x\\), \\(y = -x\\) and \\(y = 4\\) is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(16\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(8\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(32\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(4\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Vertices: \\(y = x\\) and \\(y = -x\\) meet at \\((0, 0)\\); with \\(y = 4\\) they meet at \\((4, 4)\\) and \\((-4, 4)\\).</p><p><strong>Step 2:</strong> Base (on \\(y = 4\\)) \\(= 8\\), height \\(= 4\\). Area \\(= \\tfrac12 \\times 8 \\times 4 = 16\\).</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-15",
+      "section": "MATH",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Coordinate Geometry",
+      "subtopic": "Orthogonal circles",
+      "difficulty": "medium",
+      "stemHtml": "<p>The circles \\(x^{2} + y^{2} - 4x + 6y + k = 0\\) and \\(x^{2} + y^{2} + 2x - 4y - 6 = 0\\) cut each other orthogonally. The value of \\(k\\) is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(10\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(-10\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(-22\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(2\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Two circles \\(x^{2} + y^{2} + 2g_{i}x + 2f_{i}y + c_{i} = 0\\) are orthogonal iff \\(2g_{1}g_{2} + 2f_{1}f_{2} = c_{1} + c_{2}\\).</p><p><strong>Step 2:</strong> Here \\(g_{1} = -2, f_{1} = 3, c_{1} = k\\) and \\(g_{2} = 1, f_{2} = -2, c_{2} = -6\\).</p><p><strong>Step 3:</strong> \\(2(-2)(1) + 2(3)(-2) = k - 6\\Rightarrow -16 = k - 6\\Rightarrow k = -10\\). (The first circle then has radius \\(\\sqrt{4 + 9 + 10} = \\sqrt{23}\\), so it is real.)</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-16",
+      "section": "MATH",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Coordinate Geometry",
+      "subtopic": "Ellipse: eccentricity from a given condition",
+      "difficulty": "hard",
+      "stemHtml": "<p>For an ellipse \\(\\dfrac{x^{2}}{a^{2}} + \\dfrac{y^{2}}{b^{2}} = 1\\) (\\(a &gt; b &gt; 0\\)), the distance between the foci equals the length of the latus rectum. The eccentricity of the ellipse is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac{\\sqrt5 + 1}{4}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac{1}{\\sqrt2}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac{\\sqrt3 - 1}{2}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{\\sqrt5 - 1}{2}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Distance between foci \\(= 2ae\\); latus rectum \\(= \\dfrac{2b^{2}}{a}\\). So \\(2ae = \\dfrac{2b^{2}}{a}\\Rightarrow e = \\dfrac{b^{2}}{a^{2}}\\).</p><p><strong>Step 2:</strong> \\(\\dfrac{b^{2}}{a^{2}} = 1 - e^{2}\\), so \\(e = 1 - e^{2}\\Rightarrow e^{2} + e - 1 = 0\\).</p><p><strong>Step 3:</strong> \\(e = \\dfrac{-1 + \\sqrt5}{2}\\) (the positive root, about \\(0.618\\), which is less than \\(1\\)).</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-17",
+      "section": "MATH",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Three Dimensional Geometry",
+      "subtopic": "Angle between a line and a plane",
+      "difficulty": "easy",
+      "stemHtml": "<p>The angle between the line \\(\\vec r = (\\hat i - 2\\hat j + 3\\hat k) + \\lambda(\\hat i + \\hat j)\\) and the plane \\(\\vec r \\cdot (\\hat i + \\hat k) = 7\\) is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(60^{\\circ}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(45^{\\circ}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(30^{\\circ}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(90^{\\circ}\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> If \\(\\vec b\\) is the direction of the line and \\(\\vec n\\) the normal to the plane, the angle \\(\\theta\\) between the line and the plane satisfies \\(\\sin\\theta = \\dfrac{|\\vec b \\cdot \\vec n|}{|\\vec b||\\vec n|}\\).</p><p><strong>Step 2:</strong> \\(\\vec b = \\hat i + \\hat j\\), \\(\\vec n = \\hat i + \\hat k\\): \\(\\vec b \\cdot \\vec n = 1\\), \\(|\\vec b| = |\\vec n| = \\sqrt2\\).</p><p><strong>Step 3:</strong> \\(\\sin\\theta = \\dfrac{1}{2}\\Rightarrow \\theta = 30^{\\circ}\\). (\\(60^{\\circ}\\) is the angle between the line and the normal.)</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-18",
+      "section": "MATH",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Vector Algebra",
+      "subtopic": "Magnitude of sum and difference of vectors",
+      "difficulty": "easy",
+      "stemHtml": "<p>If \\(|\\vec a| = 3\\), \\(|\\vec b| = 4\\) and \\(|\\vec a + \\vec b| = 5\\), then \\(|\\vec a - \\vec b|\\) equals:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(5\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(1\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(7\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\sqrt7\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(|\\vec a + \\vec b|^{2} + |\\vec a - \\vec b|^{2} = 2(|\\vec a|^{2} + |\\vec b|^{2})\\) (parallelogram law).</p><p><strong>Step 2:</strong> \\(25 + |\\vec a - \\vec b|^{2} = 2(9 + 16) = 50\\Rightarrow |\\vec a - \\vec b| = 5\\). (Here \\(\\vec a \\cdot \\vec b = 0\\): the vectors are perpendicular.)</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-19",
+      "section": "MATH",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Statistics and Probability",
+      "subtopic": "Conditional probability with dice",
+      "difficulty": "medium",
+      "stemHtml": "<p>Two fair dice are thrown. Given that the sum of the numbers shown is \\(8\\), the probability that at least one of the dice shows \\(3\\) is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac15\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac13\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac35\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac25\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Outcomes with sum \\(8\\): \\((2,6), (3,5), (4,4), (5,3), (6,2)\\), five equally likely outcomes.</p><p><strong>Step 2:</strong> Of these, \\((3,5)\\) and \\((5,3)\\) contain a \\(3\\).</p><p><strong>Step 3:</strong> Required probability \\(= \\dfrac25\\).</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-20",
+      "section": "MATH",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Trigonometry",
+      "subtopic": "Product of sines",
+      "difficulty": "medium",
+      "stemHtml": "<p>The value of \\(\\sin 10^{\\circ}\\sin 50^{\\circ}\\sin 70^{\\circ}\\) is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac14\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac18\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac{1}{16}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{\\sqrt3}{8}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Use \\(\\sin\\theta\\sin(60^{\\circ} - \\theta)\\sin(60^{\\circ} + \\theta) = \\dfrac14\\sin 3\\theta\\).</p><p><strong>Step 2:</strong> With \\(\\theta = 10^{\\circ}\\): \\(\\sin 10^{\\circ}\\sin 50^{\\circ}\\sin 70^{\\circ} = \\dfrac14\\sin 30^{\\circ} = \\dfrac18\\).</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-21",
+      "section": "MATH",
+      "number": 21,
+      "type": "TITA",
+      "topic": "Sets, Relations and Functions",
+      "subtopic": "Counting with union and intersection",
+      "difficulty": "easy",
+      "stemHtml": "<p>In a class of \\(60\\) students, \\(35\\) study Physics, \\(30\\) study Chemistry and \\(10\\) study neither subject. The number of students who study both Physics and Chemistry is ______.</p>",
+      "answer": "15",
+      "solutionHtml": "<p><strong>Step 1:</strong> Students studying at least one subject: \\(n(P \\cup C) = 60 - 10 = 50\\).</p><p><strong>Step 2:</strong> \\(n(P \\cap C) = n(P) + n(C) - n(P \\cup C) = 35 + 30 - 50 = 15\\).</p><p>Answer: <strong>15</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-22",
+      "section": "MATH",
+      "number": 22,
+      "type": "TITA",
+      "topic": "Permutations and Combinations",
+      "subtopic": "Counting numbers with distinct digits",
+      "difficulty": "hard",
+      "stemHtml": "<p>The number of four-digit even numbers greater than \\(5000\\) that can be formed using the digits \\(0, 1, 2, \\dots, 9\\), with no digit repeated, is ______.</p>",
+      "answer": "1288",
+      "solutionHtml": "<p><strong>Step 1:</strong> The thousands digit must be one of \\(5, 6, 7, 8, 9\\) (any such number is automatically greater than \\(5000\\), since \\(5000\\) itself repeats a digit). The units digit must be even.</p><p><strong>Step 2:</strong> Thousands digit even (\\(6\\) or \\(8\\)): units digit from \\(\\{0, 2, 4, 6, 8\\}\\) minus the one used: \\(4\\) ways; middle two digits from the remaining \\(8\\) digits: \\(8 \\times 7 = 56\\). Count \\(= 2 \\times 4 \\times 56 = 448\\).</p><p><strong>Step 3:</strong> Thousands digit odd (\\(5, 7, 9\\)): units digit \\(5\\) ways; middle digits \\(8 \\times 7 = 56\\). Count \\(= 3 \\times 5 \\times 56 = 840\\).</p><p><strong>Step 4:</strong> Total \\(= 448 + 840 = 1288\\).</p><p>Answer: <strong>1288</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-23",
+      "section": "MATH",
+      "number": 23,
+      "type": "TITA",
+      "topic": "Integral Calculus",
+      "subtopic": "Definite integrals of odd and even functions",
+      "difficulty": "medium",
+      "stemHtml": "<p>The value of \\(\\displaystyle\\int_{-2}^{2}\\left(x^{3}\\cos x + 3x^{2} + |x|\\right)dx\\) is ______.</p>",
+      "answer": "20",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(x^{3}\\cos x\\) is odd, so its integral over \\([-2, 2]\\) is \\(0\\).</p><p><strong>Step 2:</strong> \\(\\displaystyle\\int_{-2}^{2}3x^{2}\\,dx = \\left[x^{3}\\right]_{-2}^{2} = 16\\) and \\(\\displaystyle\\int_{-2}^{2}|x|\\,dx = 2\\int_{0}^{2}x\\,dx = 4\\).</p><p><strong>Step 3:</strong> Total \\(= 0 + 16 + 4 = 20\\).</p><p>Answer: <strong>20</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-24",
+      "section": "MATH",
+      "number": 24,
+      "type": "TITA",
+      "topic": "Complex Numbers and Quadratic Equations",
+      "subtopic": "Powers of a complex number in polar form",
+      "difficulty": "medium",
+      "stemHtml": "<p>The number of positive integers \\(n \\le 100\\) for which \\((1 + i)^{n}\\) is a real number is ______.</p>",
+      "answer": "25",
+      "solutionHtml": "<p><strong>Step 1:</strong> Polar form: \\(1 + i = \\sqrt2\\left(\\cos\\dfrac{\\pi}{4} + i\\sin\\dfrac{\\pi}{4}\\right)\\), so by De Moivre \\((1 + i)^{n} = 2^{n/2}\\left(\\cos\\dfrac{n\\pi}{4} + i\\sin\\dfrac{n\\pi}{4}\\right)\\).</p><p><strong>Step 2:</strong> It is real iff \\(\\sin\\dfrac{n\\pi}{4} = 0\\), i.e. \\(n\\) is a multiple of \\(4\\). (Check: \\((1 + i)^{2} = 2i\\) is not real, \\((1 + i)^{4} = -4\\) is.)</p><p><strong>Step 3:</strong> Multiples of \\(4\\) from \\(1\\) to \\(100\\): \\(4, 8, \\dots, 100\\), i.e. \\(25\\) values.</p><p>Answer: <strong>25</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-25",
+      "section": "MATH",
+      "number": 25,
+      "type": "TITA",
+      "topic": "Binomial Theorem and its Simple Applications",
+      "subtopic": "Number of rational terms in an expansion",
+      "difficulty": "hard",
+      "stemHtml": "<p>The number of rational terms in the expansion of \\(\\left(\\sqrt{3} + \\sqrt[4]{5}\\right)^{100}\\) is ______.</p>",
+      "answer": "26",
+      "solutionHtml": "<p><strong>Step 1:</strong> General term: \\(T_{r+1} = \\binom{100}{r}3^{(100 - r)/2}\\,5^{r/4}\\), \\(r = 0, 1, \\dots, 100\\).</p><p><strong>Step 2:</strong> It is rational iff \\(\\dfrac{100 - r}{2}\\) and \\(\\dfrac{r}{4}\\) are both integers. If \\(r\\) is a multiple of \\(4\\), \\(100 - r\\) is automatically even.</p><p><strong>Step 3:</strong> So \\(r = 0, 4, 8, \\dots, 100\\): \\(\\dfrac{100}{4} + 1 = 26\\) terms.</p><p>Answer: <strong>26</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    }
+  ]
+}
