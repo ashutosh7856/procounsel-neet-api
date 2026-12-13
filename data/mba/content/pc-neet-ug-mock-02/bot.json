@@ -1,0 +1,1580 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "BOT-01",
+      "section": "BOT",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "The Living World",
+      "subtopic": "Binomial nomenclature",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which one of the following is NOT a rule of binomial nomenclature?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Biological names are generally in Latin and written in italics"
+        },
+        {
+          "id": "B",
+          "textHtml": "The first word in a biological name represents the genus while the second component denotes the specific epithet"
+        },
+        {
+          "id": "C",
+          "textHtml": "When handwritten, both words in a biological name are separately underlined"
+        },
+        {
+          "id": "D",
+          "textHtml": "The specific epithet starts with a capital letter, while the genus name starts with a small letter"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>As per the universal rules of binomial nomenclature, biological names are generally in Latin and written in italics; the first word is the genus and the second is the specific epithet; when handwritten, the two words are separately underlined (or printed in italics to show their Latin origin).</p><p>The rule is the reverse of option (D): the first word (genus) starts with a capital letter, while the specific epithet starts with a small letter, as in <em>Mangifera indica</em>.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-02",
+      "section": "BOT",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Biological Classification",
+      "subtopic": "Kingdom Monera - archaebacteria, cyanobacteria, mycoplasma",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements about Kingdom Monera:</p><p>I. Archaebacteria differ from other bacteria in having a different cell wall structure, which helps them survive in extreme conditions.<br>II. Methanogens present in the gut of ruminant animals such as cows and buffaloes are responsible for the production of methane (biogas) from their dung.<br>III. Some cyanobacteria such as <em>Nostoc</em> and <em>Anabaena</em> can fix atmospheric nitrogen in specialised cells called heterocysts.<br>IV. Mycoplasma have a rigid cell wall and cannot survive without oxygen.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I, II and III only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Statement I is correct: archaebacteria live in harsh habitats (salt areas, hot springs, marshy areas), and this is due to a different cell wall structure.</p><p>Statement II is correct: methanogens in the gut of ruminants produce methane (biogas) from the dung of these animals.</p><p>Statement III is correct: colonial filamentous cyanobacteria like <em>Nostoc</em> and <em>Anabaena</em> fix atmospheric nitrogen in heterocysts.</p><p>Statement IV is incorrect: mycoplasma completely <strong>lack a cell wall</strong>; they are the smallest living cells known and many can survive without oxygen.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-03",
+      "section": "BOT",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Biological Classification",
+      "subtopic": "Viroids",
+      "difficulty": "easy",
+      "stemHtml": "<p>Viroids, discovered by T.O. Diener as the cause of potato spindle tuber disease, differ from viruses in that they:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "have a protein coat but no nucleic acid"
+        },
+        {
+          "id": "B",
+          "textHtml": "consist of free RNA and lack the protein coat found in viruses"
+        },
+        {
+          "id": "C",
+          "textHtml": "contain double-stranded DNA enclosed in a lipid envelope"
+        },
+        {
+          "id": "D",
+          "textHtml": "are prokaryotic cells that lack a cell wall"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>In 1971, T.O. Diener discovered a new infectious agent smaller than viruses that caused potato spindle tuber disease. It consisted of free RNA and lacked the protein coat found in viruses, so it was named viroid. The RNA of the viroid is of low molecular weight.</p><p>Option (A) wrongly says viroids have a protein coat; the lack of a coat is their defining feature. Option (C) is wrong because viroids contain RNA, not DNA in an envelope. Option (D) describes mycoplasma, which are cells; viroids are not cells.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-04",
+      "section": "BOT",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Plant Kingdom",
+      "subtopic": "Bryophytes - life cycle",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> In mosses, the first stage of the life cycle is the leafy stage, which develops directly from the spore.</p><p><strong>Statement II:</strong> In bryophytes, the main plant body is haploid, and the sporophyte is not free-living but attached to the photosynthetic gametophyte, from which it derives nourishment.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false"
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Statement I is false: in mosses, the first stage is the <strong>protonema</strong> stage, a creeping, green, branched and frequently filamentous stage that develops directly from the spore. The leafy stage develops later from the protonema as a lateral bud.</p><p>Statement II is true: the bryophyte plant body is haploid (gametophyte). The zygote develops into a multicellular sporophyte which is not free-living; it remains attached to the photosynthetic gametophyte and derives nourishment from it.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-05",
+      "section": "BOT",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Plant Kingdom",
+      "subtopic": "Pteridophytes - classes",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I with List II.</p><table><thead><tr><th>List I (Class of pteridophytes)</th><th>List II (Example)</th></tr></thead><tbody><tr><td>a. Psilopsida</td><td>i. <em>Equisetum</em></td></tr><tr><td>b. Lycopsida</td><td>ii. <em>Dryopteris</em></td></tr><tr><td>c. Sphenopsida</td><td>iii. <em>Psilotum</em></td></tr><tr><td>d. Pteropsida</td><td>iv. <em>Selaginella</em></td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iv, b-iii, c-i, d-ii"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-iii, b-i, c-iv, d-ii"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-iii, b-iv, c-i, d-ii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-ii, b-iv, c-i, d-iii"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>NCERT classifies pteridophytes into four classes: Psilopsida (<em>Psilotum</em>), Lycopsida (<em>Selaginella</em>, <em>Lycopodium</em>), Sphenopsida (<em>Equisetum</em>) and Pteropsida (<em>Dryopteris</em>, <em>Pteris</em>, <em>Adiantum</em>).</p><p>So, a-iii, b-iv, c-i, d-ii.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-06",
+      "section": "BOT",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Plant Kingdom",
+      "subtopic": "Algae - sexual reproduction",
+      "difficulty": "easy",
+      "stemHtml": "<p>In which one of the following algae does sexual reproduction take place by fusion of two gametes that are dissimilar in size (anisogamy)?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "<em>Spirogyra</em>"
+        },
+        {
+          "id": "B",
+          "textHtml": "<em>Eudorina</em>"
+        },
+        {
+          "id": "C",
+          "textHtml": "<em>Volvox</em>"
+        },
+        {
+          "id": "D",
+          "textHtml": "<em>Fucus</em>"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>In algae, fusion of two gametes similar in size is isogamous (for example, non-flagellated gametes in <em>Spirogyra</em>). Fusion of two gametes dissimilar in size is anisogamous, as in species of <em>Eudorina</em>. Fusion between a large, non-motile (static) female gamete and a smaller, motile male gamete is oogamous, as in <em>Volvox</em> and <em>Fucus</em>.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-07",
+      "section": "BOT",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Morphology of Flowering Plants",
+      "subtopic": "Root modifications",
+      "difficulty": "easy",
+      "stemHtml": "<p>In plants growing in swampy areas, many roots come out of the ground and grow vertically upwards to get oxygen for respiration. Such roots, called pneumatophores, are found in:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "<em>Rhizophora</em>"
+        },
+        {
+          "id": "B",
+          "textHtml": "Banyan tree"
+        },
+        {
+          "id": "C",
+          "textHtml": "Maize"
+        },
+        {
+          "id": "D",
+          "textHtml": "Sweet potato"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Pneumatophores are seen in plants such as <em>Rhizophora</em> growing in swampy areas; these roots grow vertically upwards to obtain oxygen for respiration.</p><p>The banyan tree has prop roots (hanging structures that support the tree), maize has stilt roots arising from the lower nodes of the stem, and sweet potato has tap roots swollen for food storage.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-08",
+      "section": "BOT",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Morphology of Flowering Plants",
+      "subtopic": "Leaf - phyllotaxy and venation",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements about the leaf:</p><p>I. In alternate phyllotaxy, a single leaf arises at each node, as in china rose, mustard and sunflower.<br>II. In opposite phyllotaxy, a pair of leaves arises at each node and lie opposite to each other, as in <em>Calotropis</em> and guava.<br>III. In whorled phyllotaxy, more than two leaves arise at a node and form a whorl, as in <em>Alstonia</em>.<br>IV. Parallel venation is the characteristic feature of most dicotyledonous plants.<br>V. In a palmately compound leaf, the leaflets are attached at a common point, the tip of the petiole, as in silk cotton.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I, III and IV only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II, IV and V only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, II, III and V only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III, IV and V"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Statements I, II and III correctly describe alternate, opposite and whorled phyllotaxy with the NCERT examples.</p><p>Statement IV is incorrect: leaves of dicotyledonous plants generally have <strong>reticulate</strong> venation; parallel venation is the characteristic of most monocotyledons.</p><p>Statement V is correct: in palmately compound leaves, leaflets are attached at a common point (tip of the petiole), as in silk cotton.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-09",
+      "section": "BOT",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Morphology of Flowering Plants",
+      "subtopic": "Fruit - drupe",
+      "difficulty": "easy",
+      "stemHtml": "<p>Mango and coconut develop from monocarpellary superior ovaries and are one-seeded. Which option correctly names this type of fruit and describes its mesocarp?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Berry; mesocarp fleshy and edible in both"
+        },
+        {
+          "id": "B",
+          "textHtml": "Drupe; mesocarp stony in mango and fibrous in coconut"
+        },
+        {
+          "id": "C",
+          "textHtml": "Pome; mesocarp fleshy in mango and fibrous in coconut"
+        },
+        {
+          "id": "D",
+          "textHtml": "Drupe; mesocarp fleshy and edible in mango and fibrous in coconut"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>In mango and coconut, the fruit is known as a drupe. In mango, the pericarp is differentiated into an outer thin epicarp, a middle fleshy edible mesocarp and an inner stony hard endocarp. In coconut, the mesocarp is fibrous.</p><p>Option (B) is wrong because the stony layer in mango is the endocarp, not the mesocarp. These fruits are not berries or pomes.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-10",
+      "section": "BOT",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Anatomy of Flowering Plants",
+      "subtopic": "Dicot root anatomy",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements about the internal structure of a dicot root:</p><p>I. Cells of the pericycle initiate lateral roots, and vascular cambium during secondary growth.<br>II. Dicot roots usually have more than six xylem bundles (polyarch condition).<br>III. The parenchymatous cells which lie between the xylem and the phloem are called conjunctive tissue.<br>IV. The pith is large and well developed.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "II and IV only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I and III only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, II and III only"
+        },
+        {
+          "id": "D",
+          "textHtml": "III and IV only"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Statement I is correct: the pericycle consists of thick-walled parenchymatous cells; initiation of lateral roots and of vascular cambium during secondary growth takes place in these cells.</p><p>Statement II is incorrect: dicot roots usually have two to four xylem and phloem patches. More than six xylem bundles (polyarch) is a feature of monocot roots.</p><p>Statement III is correct: the parenchyma between xylem and phloem is the conjunctive tissue.</p><p>Statement IV is incorrect: in dicot roots the pith is small or inconspicuous; a large, well-developed pith is a feature of monocot roots.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-11",
+      "section": "BOT",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Anatomy of Flowering Plants",
+      "subtopic": "Epidermal tissue system - stomata",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which one of the following statements about the epidermal tissue system is correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "In grasses, the guard cells of stomata are dumb-bell shaped"
+        },
+        {
+          "id": "B",
+          "textHtml": "The outer walls of guard cells (away from the stomatal pore) are highly thickened, while the inner walls are thin"
+        },
+        {
+          "id": "C",
+          "textHtml": "Guard cells lack chloroplasts"
+        },
+        {
+          "id": "D",
+          "textHtml": "Root hairs are multicellular outgrowths of the epidermis"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Stomata are usually bounded by two bean-shaped guard cells; in grasses, the guard cells are dumb-bell shaped.</p><p>Option (B) is reversed: the outer walls of guard cells are thin and the inner walls (towards the pore) are highly thickened. Option (C) is wrong because guard cells possess chloroplasts and regulate the opening and closing of stomata. Option (D) is wrong because root hairs are unicellular elongations of epidermal cells.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-12",
+      "section": "BOT",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Anatomy of Flowering Plants",
+      "subtopic": "Isobilateral (monocot) leaf",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p><strong>Assertion (A):</strong> In an isobilateral (monocot) leaf, the mesophyll is not differentiated into palisade and spongy parenchyma.</p><p><strong>Reason (R):</strong> In an isobilateral leaf, stomata are present on both surfaces of the epidermis.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both A and R are true but R is NOT the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "textHtml": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "A is false but R is true"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Both statements are true. NCERT describes the isobilateral leaf as similar to the dorsiventral leaf in many ways, except that the stomata are present on both surfaces of the epidermis, and the mesophyll is not differentiated into palisade and spongy parenchyma.</p><p>However, these are two independent features. The presence of stomata on both surfaces does not cause the lack of differentiation in the mesophyll, so R is not the correct explanation of A.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-13",
+      "section": "BOT",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Cell: The Unit of Life",
+      "subtopic": "Prokaryotic cell - mesosome",
+      "difficulty": "easy",
+      "stemHtml": "<p>Mesosomes, formed by the extension of the plasma membrane into the cell in bacteria, are NOT involved in:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "cell wall formation"
+        },
+        {
+          "id": "B",
+          "textHtml": "DNA replication and distribution to daughter cells"
+        },
+        {
+          "id": "C",
+          "textHtml": "respiration and secretion processes"
+        },
+        {
+          "id": "D",
+          "textHtml": "synthesis of proteins by translation of mRNA"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Mesosomes are infoldings of the plasma membrane in the form of vesicles, tubules and lamellae. They help in cell wall formation, DNA replication and distribution to daughter cells, respiration and secretion processes, and they increase the surface area of the plasma membrane and its enzymatic content.</p><p>Protein synthesis by translation occurs on ribosomes (70S in prokaryotes), often as polysomes, not in mesosomes.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-14",
+      "section": "BOT",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Cell: The Unit of Life",
+      "subtopic": "Endomembrane system - Golgi, lysosomes, vacuoles",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements:</p><p>I. The Golgi apparatus has a convex <em>cis</em> (forming) face and a concave <em>trans</em> (maturing) face, and it is the important site of formation of glycoproteins and glycolipids.<br>II. Lysosomes are formed by packaging in the Golgi apparatus and contain hydrolytic enzymes that are optimally active at acidic pH.<br>III. In plant cells, the tonoplast facilitates the transport of a number of ions and other materials against concentration gradients into the vacuole.<br>IV. Mitochondria and chloroplasts are considered part of the endomembrane system because their functions are coordinated with the ER and Golgi complex.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and IV only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, II and III only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Statement I is correct: Golgi cisternae have a <em>cis</em> (forming) face and a <em>trans</em> (maturing) face, and the Golgi is the important site of formation of glycoproteins and glycolipids.</p><p>Statement II is correct: lysosomal vesicles are formed by packaging in the Golgi apparatus and are rich in hydrolases (lipases, proteases, carbohydrases) that are optimally active at acidic pH.</p><p>Statement III is correct: the tonoplast facilitates transport of ions and other materials against concentration gradients into the vacuole, so their concentration is much higher in the vacuole than in the cytoplasm.</p><p>Statement IV is incorrect: the ER, Golgi complex, lysosomes and vacuoles form the endomembrane system. Mitochondria, chloroplasts and peroxisomes are <strong>not</strong> part of it because their functions are not coordinated with these components.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-15",
+      "section": "BOT",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Cell: The Unit of Life",
+      "subtopic": "Nucleus - types of chromosomes",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I with List II.</p><table><thead><tr><th>List I (Type of chromosome)</th><th>List II (Position of centromere)</th></tr></thead><tbody><tr><td>a. Metacentric</td><td>i. Terminal centromere</td></tr><tr><td>b. Sub-metacentric</td><td>ii. Middle of the chromosome, forming two equal arms</td></tr><tr><td>c. Acrocentric</td><td>iii. Close to its end, forming one extremely short and one very long arm</td></tr><tr><td>d. Telocentric</td><td>iv. Slightly away from the middle, forming one shorter arm and one longer arm</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-ii, b-iv, c-iii, d-i"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-ii, b-iii, c-iv, d-i"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-iv, b-ii, c-i, d-iii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-i, b-iv, c-iii, d-ii"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Based on the position of the centromere: a metacentric chromosome has a middle centromere forming two equal arms; a sub-metacentric chromosome has the centromere slightly away from the middle, giving one shorter and one longer arm; an acrocentric chromosome has the centromere close to its end, giving one extremely short and one very long arm; a telocentric chromosome has a terminal centromere.</p><p>So, a-ii, b-iv, c-iii, d-i.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-16",
+      "section": "BOT",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Cell Cycle and Cell Division",
+      "subtopic": "Mitosis - stages",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements about mitosis:</p><p>I. During prophase, the centrosome, which had duplicated during the S phase of interphase, begins to move towards opposite poles of the cell.<br>II. The complete disintegration of the nuclear envelope marks the start of metaphase.<br>III. During anaphase, the chromatids move towards opposite poles with their arms leading and the centromere trailing.<br>IV. During telophase, the nucleolus, Golgi complex and ER reform.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and III only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I, II and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Statement I is correct: in prophase, the centrosome, duplicated during the S phase, begins to move towards opposite poles, and each centrosome radiates microtubules called asters.</p><p>Statement II is correct: the complete disintegration of the nuclear envelope marks the start of the second phase of mitosis (metaphase), so the chromosomes spread through the cytoplasm.</p><p>Statement III is incorrect: as the chromatids move away from the equatorial plate, the <strong>centromere of each chromosome remains directed towards the pole</strong> and is at the leading edge, with the arms trailing behind.</p><p>Statement IV is correct: in telophase, the nuclear envelope assembles around each chromosome cluster and the nucleolus, Golgi complex and ER reform.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-17",
+      "section": "BOT",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Cell Cycle and Cell Division",
+      "subtopic": "Meiosis I - reductional division",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p><strong>Assertion (A):</strong> Meiosis I is called the reductional division.</p><p><strong>Reason (R):</strong> During anaphase I, the centromeres split and the sister chromatids separate and move towards opposite poles.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both A and R are true but R is NOT the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "textHtml": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "A is false but R is true"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Assertion is true: in meiosis I, homologous chromosomes separate, so the chromosome number is halved; hence it is a reductional division.</p><p>Reason is false: during anaphase I, the <strong>homologous chromosomes</strong> separate while the sister chromatids remain associated at their centromeres. Splitting of centromeres and separation of sister chromatids take place in anaphase II (and in mitotic anaphase).</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-18",
+      "section": "BOT",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Cell Cycle and Cell Division",
+      "subtopic": "Meiosis - chromosome and chromatid number",
+      "difficulty": "hard",
+      "stemHtml": "<p>A plant has a diploid chromosome number 2n = 20. How many bivalents are formed in a meiocyte at metaphase I, how many chromatids are present in that meiocyte at this stage, and how many chromosomes are present in each cell formed at the end of meiosis II?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "10 bivalents, 40 chromatids, 10 chromosomes"
+        },
+        {
+          "id": "B",
+          "textHtml": "20 bivalents, 40 chromatids, 10 chromosomes"
+        },
+        {
+          "id": "C",
+          "textHtml": "10 bivalents, 20 chromatids, 10 chromosomes"
+        },
+        {
+          "id": "D",
+          "textHtml": "10 bivalents, 40 chromatids, 20 chromosomes"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The meiocyte has 20 chromosomes, that is 10 homologous pairs. Each pair synapses to form one bivalent (tetrad), so 10 bivalents align at metaphase I.</p><p>DNA replicated in the preceding S phase, so each chromosome has two sister chromatids: 20 &times; 2 = 40 chromatids.</p><p>Meiosis I halves the chromosome number (10 per cell) and meiosis II separates sister chromatids without further reduction, so each of the four haploid cells has 10 chromosomes.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-19",
+      "section": "BOT",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Photosynthesis in Higher Plants",
+      "subtopic": "Early experiments on photosynthesis",
+      "difficulty": "hard",
+      "stemHtml": "<p>Consider the following statements about early experiments on photosynthesis:</p><p>I. Joseph Priestley hypothesised that plants restore to the air whatever breathing animals and burning candles remove.<br>II. Jan Ingenhousz showed that sunlight is essential to the plant process that somehow purifies the air fouled by burning candles or breathing animals.<br>III. Julius von Sachs provided evidence for the production of glucose when plants grow; this glucose is usually stored as starch.<br>IV. T.W. Engelmann, using a prism, a green alga <em>Cladophora</em> and aerobic bacteria, described the first action spectrum of photosynthesis.<br>V. Cornelius van Niel showed that the O<sub>2</sub> evolved by green plants comes from CO<sub>2</sub> and not from H<sub>2</sub>O.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I, II and V only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, III, IV and V only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV only"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Statements I to IV are correct as described in NCERT. Priestley (1770) concluded that plants restore to the air what breathing animals and burning candles remove. Ingenhousz showed that sunlight is essential for this process. Sachs (1854) showed glucose production, stored as starch. Engelmann observed aerobic bacteria accumulating mainly in the blue and red regions of the split spectrum, which resembles the absorption spectra of chlorophyll <em>a</em> and <em>b</em>; this was the first action spectrum of photosynthesis.</p><p>Statement V is incorrect: van Niel, working on purple and green bacteria, inferred that the O<sub>2</sub> evolved by green plants comes from <strong>H<sub>2</sub>O</strong>, not from CO<sub>2</sub>.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-20",
+      "section": "BOT",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Photosynthesis in Higher Plants",
+      "subtopic": "Chemiosmotic hypothesis",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which one of the following statements about ATP synthesis by chemiosmosis in chloroplasts is correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Protons accumulate in the stroma, and ATP is formed as they move into the lumen"
+        },
+        {
+          "id": "B",
+          "textHtml": "Protons accumulate in the lumen of the thylakoid, and ATP is formed as they move to the stroma through the transmembrane channel of the CF<sub>0</sub> part of ATP synthase"
+        },
+        {
+          "id": "C",
+          "textHtml": "The CF<sub>1</sub> part of ATP synthase protrudes into the lumen of the thylakoid"
+        },
+        {
+          "id": "D",
+          "textHtml": "Splitting of water takes place on the stromal side of the thylakoid membrane"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>In chemiosmosis, water is split on the inner (lumen) side of the thylakoid membrane, so protons accumulate in the lumen. The primary acceptor transfers electrons to an H carrier that removes a proton from the stroma, and NADP reductase on the stroma side also removes protons from the stroma. This creates a proton gradient with a lower pH in the lumen.</p><p>Protons move back to the stroma through the transmembrane channel of the CF<sub>0</sub> part of ATP synthase. The CF<sub>1</sub> part protrudes on the outer surface of the thylakoid membrane, facing the stroma; the conformational change in CF<sub>1</sub> drives ATP synthesis.</p><p>Options (A), (C) and (D) reverse these locations.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-21",
+      "section": "BOT",
+      "number": 21,
+      "type": "MCQ",
+      "topic": "Photosynthesis in Higher Plants",
+      "subtopic": "Factors affecting photosynthesis",
+      "difficulty": "hard",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> C<sub>4</sub> plants respond to increased CO<sub>2</sub> concentration and show saturation only beyond 450 &micro;L L<sup>-1</sup>, while C<sub>3</sub> plants show saturation at about 360 &micro;L L<sup>-1</sup>.</p><p><strong>Statement II:</strong> According to Blackman's law of limiting factors, if a chemical process is affected by more than one factor, its rate will be determined by the factor which is nearest to its minimal value.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false"
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Statement I is false because it swaps the two plant groups. NCERT states that <strong>C<sub>4</sub> plants</strong> show saturation at about 360 &micro;L L<sup>-1</sup>, while <strong>C<sub>3</sub> plants</strong> respond to increased CO<sub>2</sub> concentration and show saturation only beyond 450 &micro;L L<sup>-1</sup>. This is why some greenhouse crops such as tomatoes and bell pepper give higher yields in CO<sub>2</sub>-enriched air.</p><p>Statement II is true: it is Blackman's (1905) law of limiting factors. The factor nearest its minimal value directly affects the process if its quantity is changed.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-22",
+      "section": "BOT",
+      "number": 22,
+      "type": "MCQ",
+      "topic": "Respiration in Plants",
+      "subtopic": "Glycolysis",
+      "difficulty": "medium",
+      "stemHtml": "<p>At which one of the following steps of glycolysis is ATP synthesised directly?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Glucose &rarr; glucose-6-phosphate"
+        },
+        {
+          "id": "B",
+          "textHtml": "Fructose-6-phosphate &rarr; fructose 1,6-bisphosphate"
+        },
+        {
+          "id": "C",
+          "textHtml": "1,3-bisphosphoglycerate &rarr; 3-phosphoglycerate"
+        },
+        {
+          "id": "D",
+          "textHtml": "Glyceraldehyde-3-phosphate &rarr; 1,3-bisphosphoglycerate"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>In glycolysis, ATP is synthesised directly at two steps: the conversion of 1,3-bisphosphoglycerate (BPGA) to 3-phosphoglycerate (PGA), and the conversion of phosphoenolpyruvate (PEP) to pyruvic acid.</p><p>ATP is <strong>used</strong> in the conversion of glucose to glucose-6-phosphate and of fructose-6-phosphate to fructose 1,6-bisphosphate. In the oxidation of glyceraldehyde-3-phosphate to 1,3-BPGA, NADH is formed, not ATP.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-23",
+      "section": "BOT",
+      "number": 23,
+      "type": "MCQ",
+      "topic": "Respiration in Plants",
+      "subtopic": "Fermentation",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> In alcoholic fermentation by yeast, pyruvic acid is converted to CO<sub>2</sub> and ethanol, catalysed by the enzymes pyruvic acid decarboxylase and alcohol dehydrogenase.</p><p><strong>Statement II:</strong> In both lactic acid and alcoholic fermentation, less than seven per cent of the energy in glucose is released, and not all of it is trapped as high-energy bonds of ATP.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false"
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Statement I is true: in yeast, incomplete oxidation of glucose under anaerobic conditions converts pyruvic acid to CO<sub>2</sub> and ethanol through pyruvic acid decarboxylase and alcohol dehydrogenase.</p><p>Statement II is true: fermentation releases little energy. Less than seven per cent of the energy in glucose is released, and not all of it is trapped as ATP.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-24",
+      "section": "BOT",
+      "number": 24,
+      "type": "MCQ",
+      "topic": "Respiration in Plants",
+      "subtopic": "Amphibolic pathway",
+      "difficulty": "medium",
+      "stemHtml": "<p>The respiratory pathway is considered an amphibolic pathway rather than a purely catabolic one because:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "it can take place both in the presence and in the absence of oxygen"
+        },
+        {
+          "id": "B",
+          "textHtml": "it is involved in both breakdown and synthesis; for example, fatty acids are broken down to acetyl CoA before entering it, and acetyl CoA is withdrawn from it when the organism needs to synthesise fatty acids"
+        },
+        {
+          "id": "C",
+          "textHtml": "it involves both substrate-level and oxidative phosphorylation"
+        },
+        {
+          "id": "D",
+          "textHtml": "it takes place partly in the cytoplasm and partly in the mitochondria"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Substrates enter the respiratory pathway after breakdown (catabolism). For example, fats are broken down into glycerol and fatty acids, and fatty acids are broken down to acetyl CoA. When the organism needs to synthesise fatty acids, acetyl CoA is withdrawn from the pathway (anabolism). Proteins and amino acids are handled the same way. Because the pathway takes part in both catabolism and anabolism, it is called amphibolic.</p><p>The other options are true facts about respiration but do not define an amphibolic pathway.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-25",
+      "section": "BOT",
+      "number": 25,
+      "type": "MCQ",
+      "topic": "Plant Growth and Development",
+      "subtopic": "Discovery of plant growth regulators",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I with List II.</p><table><thead><tr><th>List I (Plant growth regulator)</th><th>List II (Discovery)</th></tr></thead><tbody><tr><td>a. Auxin</td><td>i. 'Bakanae' (foolish seedling) disease of rice seedlings caused by the fungal pathogen <em>Gibberella fujikuroi</em></td></tr><tr><td>b. Gibberellin</td><td>ii. Kinetin identified from autoclaved herring sperm DNA</td></tr><tr><td>c. Cytokinin</td><td>iii. Isolated from the tips of coleoptiles of oat seedlings</td></tr><tr><td>d. Abscisic acid</td><td>iv. Inhibitor-B, abscission II and dormin later proved to be chemically identical</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-i, b-iii, c-ii, d-iv"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-iii, b-ii, c-i, d-iv"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-iv, b-i, c-ii, d-iii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-iii, b-i, c-ii, d-iv"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>F.W. Went isolated auxin from the tips of coleoptiles of oat seedlings (a-iii). E. Kurosawa reported the 'bakanae' disease of rice seedlings caused by <em>Gibberella fujikuroi</em>, whose active substance was later identified as gibberellic acid (b-i). Skoog and Miller identified kinetin, a cytokinin-like substance, from autoclaved herring sperm DNA (c-ii). Inhibitor-B, abscission II and dormin were later found to be chemically identical and named abscisic acid (d-iv).</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-26",
+      "section": "BOT",
+      "number": 26,
+      "type": "MCQ",
+      "topic": "Plant Growth and Development",
+      "subtopic": "Growth - indeterminate growth and meristems",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> Plant growth is generally indeterminate, because meristems at certain locations in the plant body can divide and self-perpetuate throughout life.</p><p><strong>Statement II:</strong> The root and shoot apical meristems are responsible for secondary growth, which increases the girth of organs in dicotyledonous plants and gymnosperms.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false"
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Statement I is true: plants retain the capacity for unlimited growth throughout their life because of meristems, whose cells can divide and self-perpetuate.</p><p>Statement II is false: the root and shoot apical meristems are responsible for <strong>primary growth</strong> (elongation along the axis). The increase in girth (secondary growth) in dicots and gymnosperms is due to the <strong>lateral meristems</strong>, the vascular cambium and cork cambium.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-27",
+      "section": "BOT",
+      "number": 27,
+      "type": "MCQ",
+      "topic": "Plant Growth and Development",
+      "subtopic": "Ethylene - applications",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which plant growth regulator is used to promote female flowers in cucumbers, thereby increasing the yield?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Ethylene"
+        },
+        {
+          "id": "B",
+          "textHtml": "Gibberellin"
+        },
+        {
+          "id": "C",
+          "textHtml": "Abscisic acid"
+        },
+        {
+          "id": "D",
+          "textHtml": "Cytokinin"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Ethylene, a gaseous plant growth regulator, has many uses in agriculture: it initiates flowering and synchronises fruit set in pineapples, induces flowering in mango, promotes fruit ripening and promotes female flowers in cucumbers, thereby increasing the yield. Ethephon is the most widely used compound as a source of ethylene.</p><p>Gibberellins mainly promote stem elongation and bolting; abscisic acid is a growth inhibitor; cytokinins promote cell division and delay leaf senescence.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-28",
+      "section": "BOT",
+      "number": 28,
+      "type": "MCQ",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "subtopic": "Pollination by wind and water",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements about pollination:</p><p>I. Wind-pollinated flowers often have a single ovule in each ovary and numerous flowers packed into an inflorescence, as in the corn cob.<br>II. Pollination by water is quite rare in flowering plants and is limited to about 30 genera, mostly monocotyledons.<br>III. In <em>Vallisneria</em>, the female flower reaches the surface of water by its long stalk, and the male flowers or pollen grains are released on to the surface of water.<br>IV. In most water-pollinated species, the pollen grains are protected from wetting by a mucilaginous covering.<br>V. Water hyacinth and water lily are pollinated by water.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I, II and V only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I, II, III and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III, IV and V only"
+        },
+        {
+          "id": "D",
+          "textHtml": "III and V only"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Statements I to IV are correct as described in NCERT. Wind-pollinated flowers usually have one ovule per ovary and many flowers in an inflorescence (corn cob). Water pollination is rare, limited to about 30 genera, mostly monocots. In <em>Vallisneria</em>, male flowers or pollen float on the water surface and reach the stigma of the female flower brought to the surface on a long stalk. A mucilaginous covering protects pollen from wetting.</p><p>Statement V is incorrect: in most aquatic plants such as water hyacinth and water lily, the flowers emerge above the water level and are pollinated by <strong>insects or wind</strong>, as in most land plants.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-29",
+      "section": "BOT",
+      "number": 29,
+      "type": "MCQ",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "subtopic": "Endosperm development",
+      "difficulty": "easy",
+      "stemHtml": "<p>The water of a tender coconut and the surrounding white kernel, respectively, are:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "nucellus and cellular endosperm"
+        },
+        {
+          "id": "B",
+          "textHtml": "cellular endosperm and free-nuclear endosperm"
+        },
+        {
+          "id": "C",
+          "textHtml": "free-nuclear endosperm and perisperm"
+        },
+        {
+          "id": "D",
+          "textHtml": "free-nuclear endosperm and cellular endosperm"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The primary endosperm nucleus undergoes repeated free-nuclear divisions to form a free-nuclear endosperm, and later cell walls form to make it cellular. The water of tender coconut is free-nuclear endosperm, made up of thousands of nuclei, and the surrounding white kernel is the cellular endosperm.</p><p>Perisperm is the persistent residual nucellus seen in seeds such as black pepper and beet, not in coconut.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-30",
+      "section": "BOT",
+      "number": 30,
+      "type": "MCQ",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "subtopic": "Apomixis and hybrid seeds",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p><strong>Assertion (A):</strong> If hybrid seeds were made into apomicts, farmers could keep using the hybrid seeds to raise new crops year after year.</p><p><strong>Reason (R):</strong> In apomictic seeds, there is no segregation of characters in the hybrid progeny.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both A and R are true but R is NOT the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "textHtml": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "A is false but R is true"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Both statements are true. Seeds of ordinary hybrids must be bought every year, because if seeds collected from hybrids are sown, the plants in the progeny segregate and do not keep the hybrid characters.</p><p>Apomictic seeds are formed without fertilisation, so the embryo is genetically identical to the parent and there is no segregation of characters. Hence, if hybrids are made into apomicts, farmers can keep using the seeds year after year. R correctly explains A.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-31",
+      "section": "BOT",
+      "number": 31,
+      "type": "MCQ",
+      "topic": "Sexual Reproduction in Flowering Plants",
+      "subtopic": "Structure of ovule",
+      "difficulty": "easy",
+      "stemHtml": "<p>Match List I with List II.</p><table><thead><tr><th>List I (Part of ovule)</th><th>List II (Description)</th></tr></thead><tbody><tr><td>a. Funicle</td><td>i. Basal part of the ovule, opposite the micropylar end</td></tr><tr><td>b. Hilum</td><td>ii. Stalk that attaches the ovule to the placenta</td></tr><tr><td>c. Micropyle</td><td>iii. Region where the body of the ovule fuses with the funicle</td></tr><tr><td>d. Chalaza</td><td>iv. Small opening at the tip of the ovule where the integuments are absent</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iii, b-ii, c-iv, d-i"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-ii, b-iii, c-i, d-iv"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-ii, b-iii, c-iv, d-i"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-iv, b-iii, c-ii, d-i"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The ovule is attached to the placenta by a stalk called the funicle (a-ii). The body of the ovule fuses with the funicle in the region called the hilum, the junction between ovule and funicle (b-iii). The integuments leave a small opening at the tip called the micropyle (c-iv). Opposite the micropylar end is the chalaza, the basal part of the ovule (d-i).</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-32",
+      "section": "BOT",
+      "number": 32,
+      "type": "MCQ",
+      "topic": "Principles of Inheritance and Variation",
+      "subtopic": "Incomplete dominance",
+      "difficulty": "easy",
+      "stemHtml": "<p>In snapdragon (<em>Antirrhinum</em> sp.), a cross between true-breeding red-flowered (RR) and true-breeding white-flowered (rr) plants gives pink-flowered F<sub>1</sub> plants. When the F<sub>1</sub> is self-pollinated, the phenotypic ratio in the F<sub>2</sub> generation will be:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "3 red : 1 white"
+        },
+        {
+          "id": "B",
+          "textHtml": "1 red : 2 pink : 1 white"
+        },
+        {
+          "id": "C",
+          "textHtml": "All pink"
+        },
+        {
+          "id": "D",
+          "textHtml": "9 red : 6 pink : 1 white"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>This is incomplete dominance: the F<sub>1</sub> (Rr) is pink, intermediate between the parents. On selfing, the F<sub>2</sub> genotypes are 1 RR : 2 Rr : 1 rr. Since Rr is pink, the phenotypes are 1 red : 2 pink : 1 white.</p><p>In incomplete dominance, the phenotypic ratio is therefore the same as the genotypic ratio, unlike the 3 : 1 ratio seen with complete dominance.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-33",
+      "section": "BOT",
+      "number": 33,
+      "type": "MCQ",
+      "topic": "Principles of Inheritance and Variation",
+      "subtopic": "Pleiotropy, polygenic inheritance and dominance",
+      "difficulty": "hard",
+      "stemHtml": "<p>Consider the following statements:</p><p>I. Human skin colour is an example of polygenic inheritance, in which the phenotype reflects the contribution of each allele.<br>II. Phenylketonuria is an example of pleiotropy, in which a single gene mutation causes mental retardation and a reduction in hair and skin pigmentation.<br>III. In pea, starch grain size is controlled by alleles B and b; BB plants produce large starch grains, bb plants produce smaller grains and Bb plants produce grains of intermediate size.<br>IV. When seed shape is taken as the phenotype in pea, the alleles B and b show incomplete dominance.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and IV only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, II and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II and III only"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Statement I is correct: skin colour is controlled by three or more genes, and in a polygenic trait the effect of each allele is additive.</p><p>Statement II is correct: phenylketonuria is caused by mutation in the gene for phenylalanine hydroxylase. NCERT cites it as an example of pleiotropy because it shows mental retardation and reduced hair and skin pigmentation.</p><p>Statement III is correct: for starch grain size, the heterozygote is intermediate, so the alleles show incomplete dominance for this phenotype.</p><p>Statement IV is incorrect: if seed shape is taken as the phenotype, the same alleles show <strong>complete dominance</strong> (round over wrinkled). Whether we call it dominance or incomplete dominance depends on which phenotype we look at.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-34",
+      "section": "BOT",
+      "number": 34,
+      "type": "MCQ",
+      "topic": "Principles of Inheritance and Variation",
+      "subtopic": "Chromosomal disorders",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> Klinefelter's syndrome is caused by the presence of an additional copy of the X chromosome, resulting in the karyotype 47, XXY.</p><p><strong>Statement II:</strong> Turner's syndrome is caused by the absence of one of the X chromosomes (45, X0); such females are sterile because their ovaries are rudimentary, and they lack other secondary sexual characters.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false"
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Statement I is true: an extra X chromosome gives the karyotype 47, XXY. Such individuals have an overall masculine development but also some feminine features (such as development of breasts, gynaecomastia), and they are sterile.</p><p>Statement II is true: Turner's syndrome results from the absence of one X chromosome (45 with X0). These females are sterile, as the ovaries are rudimentary, and they lack other secondary sexual characters.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-35",
+      "section": "BOT",
+      "number": 35,
+      "type": "MCQ",
+      "topic": "Principles of Inheritance and Variation",
+      "subtopic": "Mendelian disorders - sickle-cell anaemia",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which one of the following correctly explains the molecular basis of sickle-cell anaemia?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Valine is replaced by glutamic acid at the sixth position of the &beta;-globin chain"
+        },
+        {
+          "id": "B",
+          "textHtml": "Glutamic acid is replaced by valine at the sixth position of the &alpha;-globin chain"
+        },
+        {
+          "id": "C",
+          "textHtml": "Glutamic acid is replaced by valine at the sixth position of the &beta;-globin chain because of a single base substitution changing the codon GAG to GUG"
+        },
+        {
+          "id": "D",
+          "textHtml": "Glutamic acid is replaced by valine at the sixth position of the &beta;-globin chain because the codon GUG changes to GAG"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Sickle-cell anaemia is an autosomal recessive trait. The defect is caused by the substitution of glutamic acid (Glu) by valine (Val) at the sixth position of the &beta;-globin chain of haemoglobin. This happens because of a single base substitution at the sixth codon of the &beta;-globin gene, from GAG to GUG.</p><p>Option (A) reverses the amino acids, option (B) names the wrong chain, and option (D) reverses the codon change (GAG codes for glutamic acid and GUG for valine).</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-36",
+      "section": "BOT",
+      "number": 36,
+      "type": "MCQ",
+      "topic": "Molecular Basis of Inheritance",
+      "subtopic": "Packaging of DNA - nucleosome",
+      "difficulty": "hard",
+      "stemHtml": "<p>Consider the following statements about the packaging of DNA:</p><p>I. Histones are rich in the basic amino acid residues lysine and arginine, which carry positive charges in their side chains.<br>II. A typical nucleosome contains 200 bp of DNA helix.<br>III. Euchromatin is densely packed, stains dark and is transcriptionally inactive.<br>IV. In prokaryotes, the negatively charged DNA is held with some proteins that have positive charges, in a region termed the nucleoid.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and III only"
+        },
+        {
+          "id": "B",
+          "textHtml": "I, II and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Statement I is correct: histones are positively charged, basic proteins rich in lysine and arginine. Eight histone molecules form a histone octamer, around which the negatively charged DNA is wrapped to form a nucleosome.</p><p>Statement II is correct: a typical nucleosome contains 200 bp of DNA helix.</p><p>Statement III is incorrect: it describes <strong>heterochromatin</strong>. Euchromatin is loosely packed, stains light and is transcriptionally active.</p><p>Statement IV is correct: prokaryotes lack a defined nucleus; their DNA is held with positively charged proteins in the nucleoid, organised in large loops.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-37",
+      "section": "BOT",
+      "number": 37,
+      "type": "MCQ",
+      "topic": "Molecular Basis of Inheritance",
+      "subtopic": "Semiconservative replication - Meselson and Stahl",
+      "difficulty": "hard",
+      "stemHtml": "<p>In an experiment like that of Meselson and Stahl, <em>E. coli</em> grown for many generations in a medium containing <sup>15</sup>NH<sub>4</sub>Cl was transferred to a medium containing <sup>14</sup>NH<sub>4</sub>Cl. If <em>E. coli</em> divides every 20 minutes, what will be the composition of DNA extracted 60 minutes after the transfer?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "All DNA of hybrid density"
+        },
+        {
+          "id": "B",
+          "textHtml": "50 per cent hybrid and 50 per cent light DNA"
+        },
+        {
+          "id": "C",
+          "textHtml": "25 per cent heavy and 75 per cent light DNA"
+        },
+        {
+          "id": "D",
+          "textHtml": "25 per cent hybrid and 75 per cent light DNA"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>60 minutes means three generations (60 &divide; 20 = 3). DNA replicates semiconservatively, so the two original heavy (<sup>15</sup>N) strands are never lost and each stays paired with a new <sup>14</sup>N strand.</p><p>One original DNA molecule gives 2<sup>3</sup> = 8 molecules after three generations. Of these, 2 are hybrid (<sup>15</sup>N/<sup>14</sup>N) and 6 are light (<sup>14</sup>N/<sup>14</sup>N). So 2/8 = 25 per cent hybrid and 75 per cent light. No fully heavy DNA remains after the first generation.</p><p>After 20 minutes all DNA would be hybrid, and after 40 minutes it would be 50 per cent hybrid and 50 per cent light.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-38",
+      "section": "BOT",
+      "number": 38,
+      "type": "MCQ",
+      "topic": "Molecular Basis of Inheritance",
+      "subtopic": "Translation - charging of tRNA and UTRs",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> The untranslated regions (UTRs) are present at both the 5' end and the 3' end of mRNA and are translated along with the coding sequence.</p><p><strong>Statement II:</strong> Before translation, amino acids are activated in the presence of ATP and linked to their cognate tRNA, a process called charging of tRNA or aminoacylation of tRNA.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false"
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Statement I is false: an mRNA has additional sequences that are <strong>not translated</strong>, called untranslated regions (UTRs). They are present both at the 5' end (before the start codon) and at the 3' end (after the stop codon), and they are needed for an efficient translation process.</p><p>Statement II is true: the first phase of translation is charging of tRNA (aminoacylation), in which amino acids are activated in the presence of ATP and linked to their cognate tRNA.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-39",
+      "section": "BOT",
+      "number": 39,
+      "type": "MCQ",
+      "topic": "Molecular Basis of Inheritance",
+      "subtopic": "Hershey-Chase experiment",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which one of the following correctly describes the Hershey and Chase (1952) experiment?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Viruses grown with radioactive sulphur had radioactive DNA and those grown with radioactive phosphorus had radioactive protein; bacteria became radioactive with sulphur-labelled viruses"
+        },
+        {
+          "id": "B",
+          "textHtml": "Viruses were labelled with radioactive phosphorus in DNA and radioactive sulphur in protein; bacteria became radioactive only when infected with sulphur-labelled viruses"
+        },
+        {
+          "id": "C",
+          "textHtml": "Viruses were labelled with radioactive phosphorus in DNA and radioactive sulphur in protein; bacteria became radioactive only when infected with phosphorus-labelled viruses, showing that DNA enters the bacteria"
+        },
+        {
+          "id": "D",
+          "textHtml": "Bacteria were grown in <sup>15</sup>N and <sup>14</sup>N media and their DNA was separated by caesium chloride density gradient centrifugation"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Hershey and Chase grew bacteriophages on a medium containing radioactive phosphorus and on another containing radioactive sulphur. DNA contains phosphorus but no sulphur, so phosphorus labelled the DNA; protein contains sulphur but no phosphorus, so sulphur labelled the protein coat.</p><p>After infection, blending and centrifugation, bacteria infected with phosphorus-labelled viruses were radioactive, showing that DNA entered the bacteria. Bacteria infected with sulphur-labelled viruses were not radioactive, as the protein coat did not enter. This proved that DNA is the genetic material.</p><p>Option (A) wrongly assigns the labels, option (B) states the opposite result, and option (D) describes the Meselson and Stahl experiment.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-40",
+      "section": "BOT",
+      "number": 40,
+      "type": "MCQ",
+      "topic": "Microbes in Human Welfare",
+      "subtopic": "Microbes as biocontrol agents, biofertilisers and in biogas",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I with List II.</p><table><thead><tr><th>List I (Microbe)</th><th>List II (Use)</th></tr></thead><tbody><tr><td>a. <em>Bacillus thuringiensis</em></td><td>i. Control of butterfly caterpillars</td></tr><tr><td>b. <em>Trichoderma</em></td><td>ii. Free-living fungus effective as a biocontrol agent against several plant pathogens</td></tr><tr><td>c. <em>Glomus</em></td><td>iii. Mycorrhiza that helps the plant absorb phosphorus from soil</td></tr><tr><td>d. <em>Methanobacterium</em></td><td>iv. Production of biogas from cattle dung</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-i, b-ii, c-iii, d-iv"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-ii, b-i, c-iii, d-iv"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-i, b-iii, c-ii, d-iv"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-iv, b-ii, c-iii, d-i"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><em>Bacillus thuringiensis</em> (Bt) spores are sprayed on plants such as brassicas and fruit trees, where they are eaten by insect larvae and kill butterfly caterpillars (a-i). <em>Trichoderma</em> species are free-living fungi common in root ecosystems and are effective biocontrol agents of several plant pathogens (b-ii). Fungi of the genus <em>Glomus</em> form mycorrhiza and absorb phosphorus from soil for the plant (c-iii). Methanogens such as <em>Methanobacterium</em> produce biogas (mainly methane) from cattle dung (d-iv).</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-41",
+      "section": "BOT",
+      "number": 41,
+      "type": "MCQ",
+      "topic": "Organisms and Populations",
+      "subtopic": "Population attributes - birth and death rates",
+      "difficulty": "easy",
+      "stemHtml": "<p>A laboratory population of 80 fruit flies produced 24 new individuals and lost 8 individuals by death during one week. The birth rate and death rate of this population, respectively, are:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "0.1 and 0.3 individuals per fruit fly per week"
+        },
+        {
+          "id": "B",
+          "textHtml": "0.3 and 0.1 individuals per fruit fly per week"
+        },
+        {
+          "id": "C",
+          "textHtml": "0.2 and 0.1 individuals per fruit fly per week"
+        },
+        {
+          "id": "D",
+          "textHtml": "3.0 and 1.0 individuals per fruit fly per week"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Birth rate and death rate are expressed per capita, that is, relative to the members of the population.</p><p>Birth rate = 24 &divide; 80 = 0.3 individuals per fruit fly per week.</p><p>Death rate = 8 &divide; 80 = 0.1 individuals per fruit fly per week.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-42",
+      "section": "BOT",
+      "number": 42,
+      "type": "MCQ",
+      "topic": "Organisms and Populations",
+      "subtopic": "Population interactions - competition",
+      "difficulty": "hard",
+      "stemHtml": "<p>Consider the following statements about competition:</p><p>I. Gause's competitive exclusion principle states that two closely related species competing for the same resources cannot co-exist indefinitely, and the competitively inferior one will be eliminated eventually.<br>II. MacArthur showed that five closely related species of warblers living on the same tree could avoid competition and co-exist because of behavioural differences in their foraging activities.<br>III. On the rocky sea coasts of Scotland, the larger and competitively superior barnacle <em>Balanus</em> dominates the intertidal area and excludes the smaller barnacle <em>Chthamalus</em> from that zone.<br>IV. Competition occurs only between closely related species, and it cannot occur when resources are not limiting.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I and IV only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II, III and IV only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, II and III only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Statement I correctly states Gause's competitive exclusion principle.</p><p>Statement II is correct: MacArthur's warblers co-existed through resource partitioning.</p><p>Statement III is correct: Connell's field experiments showed this for <em>Balanus</em> and <em>Chthamalus</em>.</p><p>Statement IV is incorrect on both counts. Totally unrelated species can also compete for the same resource; for example, flamingoes and resident fishes in some shallow South American lakes compete for zooplankton. Resources also need not be limiting: in interference competition, the feeding efficiency of one species may be reduced by the presence of another even when resources are abundant.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-43",
+      "section": "BOT",
+      "number": 43,
+      "type": "MCQ",
+      "topic": "Ecosystem",
+      "subtopic": "Food chains - detritus food chain",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which one of the following statements about food chains is correct?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "The detritus food chain begins with producers that fix solar energy"
+        },
+        {
+          "id": "B",
+          "textHtml": "Decomposers of the detritus food chain are autotrophic organisms"
+        },
+        {
+          "id": "C",
+          "textHtml": "In an aquatic ecosystem, the detritus food chain is the major conduit for energy flow"
+        },
+        {
+          "id": "D",
+          "textHtml": "Decomposers secrete digestive enzymes that break down dead and waste materials into simple inorganic materials, which they then absorb"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>The detritus food chain (DFC) begins with dead organic matter. It is made up of decomposers, which are heterotrophic organisms, mainly fungi and bacteria, also called saprotrophs. They secrete digestive enzymes that break down dead and waste materials into simple inorganic materials, which they then absorb.</p><p>Option (A) describes the grazing food chain. Option (B) is wrong because decomposers are heterotrophs. Option (C) is wrong because in an aquatic ecosystem the grazing food chain is the major conduit for energy flow; in a terrestrial ecosystem, a much larger fraction of energy flows through the detritus food chain.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-44",
+      "section": "BOT",
+      "number": 44,
+      "type": "MCQ",
+      "topic": "Ecosystem",
+      "subtopic": "Decomposition - steps",
+      "difficulty": "easy",
+      "stemHtml": "<p>The step of decomposition in which water-soluble inorganic nutrients go down into the soil horizon and get precipitated as unavailable salts is called:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "leaching"
+        },
+        {
+          "id": "B",
+          "textHtml": "catabolism"
+        },
+        {
+          "id": "C",
+          "textHtml": "humification"
+        },
+        {
+          "id": "D",
+          "textHtml": "fragmentation"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The important steps of decomposition are fragmentation, leaching, catabolism, humification and mineralisation. In leaching, water-soluble inorganic nutrients go down into the soil horizon and get precipitated as unavailable salts.</p><p>In fragmentation, detritivores such as earthworms break down detritus into smaller particles. In catabolism, bacterial and fungal enzymes degrade detritus into simpler inorganic substances. Humification leads to the accumulation of humus, a dark-coloured amorphous substance highly resistant to microbial action.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "BOT-45",
+      "section": "BOT",
+      "number": 45,
+      "type": "MCQ",
+      "topic": "Biodiversity and Conservation",
+      "subtopic": "Biodiversity in India, hotspots and conservation",
+      "difficulty": "medium",
+      "stemHtml": "<p>Consider the following statements:</p><p>I. India has only 2.4 per cent of the world's land area, but its share of the global species diversity is about 8.1 per cent.<br>II. Biodiversity hotspots are regions with very high levels of species richness and a high degree of endemism; the total number of hotspots in the world is 34.<br>III. Sacred groves are an example of <em>ex situ</em> conservation.<br>IV. The Earth Summit held in Rio de Janeiro in 1992 called upon all nations to take appropriate measures for the conservation of biodiversity and the sustainable use of its benefits.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "I, II and III only"
+        },
+        {
+          "id": "B",
+          "textHtml": "II and III only"
+        },
+        {
+          "id": "C",
+          "textHtml": "I, II and IV only"
+        },
+        {
+          "id": "D",
+          "textHtml": "I, II, III and IV"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Statement I is correct: India is one of the 12 mega-diversity countries, with 2.4 per cent of the world's land area and about 8.1 per cent of global species diversity.</p><p>Statement II is correct: hotspots have high species richness and high endemism, and the world has 34 such hotspots.</p><p>Statement III is incorrect: sacred groves are tracts of forest set aside and protected for religious reasons in their natural habitat, so they are a form of <strong><em>in situ</em></strong> conservation. <em>Ex situ</em> conservation includes zoological parks, botanical gardens, wildlife safari parks and seed banks.</p><p>Statement IV is correct: the historic Convention on Biological Diversity (the Earth Summit) was held in Rio de Janeiro in 1992.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    }
+  ]
+}

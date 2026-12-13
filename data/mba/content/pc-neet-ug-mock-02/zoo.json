@@ -1,0 +1,1580 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "ZOO-01",
+      "section": "ZOO",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Animal Kingdom",
+      "subtopic": "Porifera - water canal system",
+      "difficulty": "easy",
+      "stemHtml": "<p>In sponges, water enters the central cavity through minute pores (ostia) in the body wall. Through which structure does this water finally leave the body?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Choanocytes"
+        },
+        {
+          "id": "B",
+          "textHtml": "Osculum"
+        },
+        {
+          "id": "C",
+          "textHtml": "Spicules"
+        },
+        {
+          "id": "D",
+          "textHtml": "Spongocoel"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>NCERT: sponges have a water transport or canal system. Water enters through minute pores (ostia) in the body wall into a central cavity, the <strong>spongocoel</strong>, from where it goes out through the <strong>osculum</strong>. Choanocytes (collar cells) line the spongocoel and the canals; spicules and spongin fibres form the skeleton. The spongocoel is the cavity through which water passes, not the exit opening.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-02",
+      "section": "ZOO",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Animal Kingdom",
+      "subtopic": "Ctenophora - general features",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> Ctenophores are exclusively marine, radially symmetrical, diploblastic organisms with tissue level of organisation.</p><p><strong>Statement II:</strong> In ctenophores, reproduction takes place only by asexual means.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false."
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Statement I is true:</strong> NCERT describes ctenophores (sea walnuts or comb jellies, e.g., <em>Pleurobrachia</em>, <em>Ctenoplana</em>) as exclusively marine, radially symmetrical, diploblastic organisms with tissue level of organisation.</p><p><strong>Statement II is false:</strong> sexes are not separate and reproduction takes place <em>only by sexual means</em>; fertilisation is external with indirect development.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-03",
+      "section": "ZOO",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Animal Kingdom",
+      "subtopic": "Non-chordate phyla - distinguishing features",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I (phylum) with List II (characteristic feature):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>a. Platyhelminthes</td><td>i. Water vascular system</td></tr><tr><td>b. Aschelminthes</td><td>ii. Radula, a file-like rasping organ for feeding</td></tr><tr><td>c. Mollusca</td><td>iii. Flame cells for osmoregulation and excretion</td></tr><tr><td>d. Echinodermata</td><td>iv. Pseudocoelom</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iv, b-iii, c-ii, d-i"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-iii, b-ii, c-iv, d-i"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-i, b-iv, c-ii, d-iii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-iii, b-iv, c-ii, d-i"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Flatworms (Platyhelminthes) have specialised flame cells that help in osmoregulation and excretion (a-iii). Roundworms (Aschelminthes) are pseudocoelomates (b-iv). In molluscs the mouth contains a file-like rasping organ for feeding called the radula (c-ii). The water vascular system is the most distinctive feature of echinoderms (d-i).</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-04",
+      "section": "ZOO",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Animal Kingdom",
+      "subtopic": "Mollusca, Arthropoda, Echinodermata and Hemichordata",
+      "difficulty": "hard",
+      "stemHtml": "<p>Read the following statements:</p><p><strong>A.</strong> In <em>Balanoglossus</em>, the excretory organ is the proboscis gland.<br><strong>B.</strong> Adult echinoderms are bilaterally symmetrical.<br><strong>C.</strong> In arthropods, excretion takes place through Malpighian tubules.<br><strong>D.</strong> In molluscs, feather-like gills are present in the mantle cavity.<br><strong>E.</strong> In echinoderms, sexes are separate.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A, C, D and E only"
+        },
+        {
+          "id": "B",
+          "textHtml": "A, B and C only"
+        },
+        {
+          "id": "C",
+          "textHtml": "B, D and E only"
+        },
+        {
+          "id": "D",
+          "textHtml": "A, C and E only"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>A &ndash; correct:</strong> in Hemichordata (e.g., <em>Balanoglossus</em>) the excretory organ is the proboscis gland.<br><strong>B &ndash; incorrect:</strong> adult echinoderms are <em>radially</em> symmetrical; only the larvae are bilaterally symmetrical.<br><strong>C &ndash; correct:</strong> arthropods excrete through Malpighian tubules.<br><strong>D &ndash; correct:</strong> the space between the hump and the mantle is the mantle cavity, in which feather-like gills are present.<br><strong>E &ndash; correct:</strong> echinoderms have separate sexes; fertilisation is usually external.</p><p>So A, C, D and E are correct.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-05",
+      "section": "ZOO",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Structural Organisation in Animals",
+      "subtopic": "Dense regular connective tissue - tendons and ligaments",
+      "difficulty": "easy",
+      "stemHtml": "<p>Tendons are dense regular connective tissue structures that attach:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "one bone to another bone"
+        },
+        {
+          "id": "B",
+          "textHtml": "skeletal muscles to bones"
+        },
+        {
+          "id": "C",
+          "textHtml": "skin to the underlying muscles"
+        },
+        {
+          "id": "D",
+          "textHtml": "cartilage to the vertebral column"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>In dense regular connective tissue, collagen fibres are present in rows between many parallel bundles of fibres. NCERT: <strong>tendons</strong> attach skeletal muscles to bones, while <strong>ligaments</strong> attach one bone to another. The other options do not describe tendons.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-06",
+      "section": "ZOO",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Structural Organisation in Animals",
+      "subtopic": "Cockroach - female reproductive system",
+      "difficulty": "easy",
+      "stemHtml": "<p>In the female cockroach (<em>Periplaneta americana</em>), each ovary is made up of a group of how many ovarian tubules (ovarioles)?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Four"
+        },
+        {
+          "id": "B",
+          "textHtml": "Six"
+        },
+        {
+          "id": "C",
+          "textHtml": "Ten"
+        },
+        {
+          "id": "D",
+          "textHtml": "Eight"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>NCERT: the female reproductive system of cockroach consists of two large ovaries lying laterally in the 2nd&ndash;6th abdominal segments. Each ovary is formed of a group of <strong>eight</strong> ovarian tubules or ovarioles, containing a chain of developing ova.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-07",
+      "section": "ZOO",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Biomolecules",
+      "subtopic": "Secondary metabolites - categories and examples",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I (category of secondary metabolite) with List II (example):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>a. Alkaloids</td><td>i. Morphine, codeine</td></tr><tr><td>b. Terpenoids</td><td>ii. Concanavalin A</td></tr><tr><td>c. Toxins</td><td>iii. Monoterpenes, diterpenes</td></tr><tr><td>d. Lectins</td><td>iv. Abrin, ricin</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iii, b-i, c-iv, d-ii"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-i, b-iv, c-iii, d-ii"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-i, b-iii, c-iv, d-ii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-ii, b-iii, c-iv, d-i"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>According to the NCERT table of secondary metabolites: alkaloids &ndash; morphine, codeine (a-i); terpenoids &ndash; monoterpenes, diterpenes (b-iii); toxins &ndash; abrin, ricin (c-iv); lectins &ndash; concanavalin A (d-ii).</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-08",
+      "section": "ZOO",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Biomolecules",
+      "subtopic": "Structure of proteins",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> In a polypeptide, the left end represented by the first amino acid is called the C-terminal amino acid.</p><p><strong>Statement II:</strong> Adult human haemoglobin consists of four subunits, two of the &alpha;-type and two of the &beta;-type.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false."
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Statement I is false:</strong> in the primary structure, the left end represented by the first amino acid is the <strong>N-terminal</strong> amino acid and the right end represented by the last amino acid is the C-terminal amino acid.</p><p><strong>Statement II is true:</strong> NCERT gives adult human haemoglobin as an example of quaternary structure; it has four subunits, two identical &alpha; subunits and two identical &beta; subunits.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-09",
+      "section": "ZOO",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Biomolecules",
+      "subtopic": "Enzymes - co-factors and coenzymes",
+      "difficulty": "easy",
+      "stemHtml": "<p>The coenzymes nicotinamide adenine dinucleotide (NAD) and NADP contain which vitamin?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Riboflavin"
+        },
+        {
+          "id": "B",
+          "textHtml": "Niacin"
+        },
+        {
+          "id": "C",
+          "textHtml": "Thiamine"
+        },
+        {
+          "id": "D",
+          "textHtml": "Pyridoxine"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>NCERT notes that the essential chemical components of many coenzymes are vitamins; for example, the coenzymes NAD and NADP contain the vitamin <strong>niacin</strong>. Riboflavin, thiamine and pyridoxine are other B-vitamins but are not the components of NAD/NADP.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-10",
+      "section": "ZOO",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Breathing and Exchange of Gases",
+      "subtopic": "Mechanism of breathing",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> Contraction of the diaphragm increases the volume of the thoracic chamber in the antero-posterior axis.</p><p><strong>Statement II:</strong> Expiration takes place when the intra-pulmonary pressure is higher than the atmospheric pressure.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false."
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Statement I is true:</strong> during inspiration the diaphragm contracts and the volume of the thoracic chamber increases in the antero-posterior axis (contraction of the external intercostal muscles increases it in the dorso-ventral axis).</p><p><strong>Statement II is true:</strong> NCERT: inspiration occurs if the pressure within the lungs (intra-pulmonary pressure) is less than atmospheric pressure, and expiration takes place when the intra-pulmonary pressure is higher than atmospheric pressure, so air is expelled.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-11",
+      "section": "ZOO",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Breathing and Exchange of Gases",
+      "subtopic": "Exchange of gases - partial pressures",
+      "difficulty": "hard",
+      "stemHtml": "<p>Match List I with List II (partial pressures in mm Hg, as given in NCERT):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>a. pO<sub>2</sub> in alveoli</td><td>i. 40</td></tr><tr><td>b. pCO<sub>2</sub> in deoxygenated blood</td><td>ii. 159</td></tr><tr><td>c. pO<sub>2</sub> in tissues</td><td>iii. 104</td></tr><tr><td>d. pO<sub>2</sub> in atmospheric air</td><td>iv. 45</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iii, b-i, c-iv, d-ii"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-ii, b-iv, c-i, d-iii"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-iii, b-iv, c-i, d-ii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-iv, b-iii, c-ii, d-i"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>NCERT table of partial pressures (mm Hg): atmospheric air &ndash; pO<sub>2</sub> 159, pCO<sub>2</sub> 0.3; alveoli &ndash; pO<sub>2</sub> 104, pCO<sub>2</sub> 40; deoxygenated blood &ndash; pO<sub>2</sub> 40, pCO<sub>2</sub> 45; oxygenated blood &ndash; pO<sub>2</sub> 95, pCO<sub>2</sub> 40; tissues &ndash; pO<sub>2</sub> 40, pCO<sub>2</sub> 45.</p><p>So a-iii (104), b-iv (45), c-i (40), d-ii (159).</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-12",
+      "section": "ZOO",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Breathing and Exchange of Gases",
+      "subtopic": "Disorders of the respiratory system",
+      "difficulty": "easy",
+      "stemHtml": "<p>A chronic disorder in which the alveolar walls are damaged, so that the respiratory surface is decreased, and of which cigarette smoking is a major cause, is:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Asthma"
+        },
+        {
+          "id": "B",
+          "textHtml": "Bronchitis"
+        },
+        {
+          "id": "C",
+          "textHtml": "Occupational fibrosis"
+        },
+        {
+          "id": "D",
+          "textHtml": "Emphysema"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>NCERT defines <strong>emphysema</strong> as a chronic disorder in which alveolar walls are damaged, decreasing the respiratory surface; one of the major causes is cigarette smoking. Asthma is difficulty in breathing causing wheezing due to inflammation of bronchi and bronchioles. Occupational respiratory disorders lead to fibrosis due to long exposure to dust.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-13",
+      "section": "ZOO",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Body Fluids and Circulation",
+      "subtopic": "Plasma proteins",
+      "difficulty": "easy",
+      "stemHtml": "<p>Which plasma proteins are primarily involved in the defence mechanisms of the body?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Globulins"
+        },
+        {
+          "id": "B",
+          "textHtml": "Fibrinogen"
+        },
+        {
+          "id": "C",
+          "textHtml": "Albumins"
+        },
+        {
+          "id": "D",
+          "textHtml": "Prothrombin"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Plasma contains 6&ndash;8 per cent proteins, mainly fibrinogen, globulins and albumins. NCERT: fibrinogens are needed for clotting or coagulation of blood, <strong>globulins</strong> are primarily involved in the defence mechanisms of the body, and albumins help in osmotic balance. Prothrombin is a clotting factor precursor.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-14",
+      "section": "ZOO",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Body Fluids and Circulation",
+      "subtopic": "Double circulation and disorders of the circulatory system",
+      "difficulty": "hard",
+      "stemHtml": "<p>Read the following statements:</p><p><strong>A.</strong> The hepatic portal vein carries blood from the intestine to the liver before it is delivered to the systemic circulation.<br><strong>B.</strong> A special coronary system of blood vessels is present exclusively for the circulation of blood to and from the cardiac musculature.<br><strong>C.</strong> Angina pectoris is a symptom of acute chest pain that appears when enough oxygen is not reaching the heart muscle.<br><strong>D.</strong> Heart failure means the same as cardiac arrest.<br><strong>E.</strong> In pulmonary circulation, the deoxygenated blood pumped by the right ventricle is passed on to the pulmonary artery.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A, B and D only"
+        },
+        {
+          "id": "B",
+          "textHtml": "B, C, D and E only"
+        },
+        {
+          "id": "C",
+          "textHtml": "A, B, C and E only"
+        },
+        {
+          "id": "D",
+          "textHtml": "A, C and D only"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>A, B and E &ndash; correct:</strong> these are NCERT descriptions of the hepatic portal system, the coronary system and pulmonary circulation respectively.<br><strong>C &ndash; correct:</strong> angina (angina pectoris) is acute chest pain that appears when not enough oxygen reaches the heart muscle; it is more common among middle-aged and elderly people.<br><strong>D &ndash; incorrect:</strong> heart failure is the state in which the heart is not pumping blood effectively enough to meet the needs of the body. NCERT states that heart failure is <em>not</em> the same as cardiac arrest (when the heart stops beating) or a heart attack.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-15",
+      "section": "ZOO",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Body Fluids and Circulation",
+      "subtopic": "Myogenic heart - nodal tissue",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Assertion (A):</strong> The human heart is described as myogenic.</p><p><strong>Reason (R):</strong> The normal activities of the human heart are auto-regulated by specialised cardiac musculature called the nodal tissue.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Assertion (A) and Reason (R) are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Assertion (A) and Reason (R) are true but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "textHtml": "Assertion (A) is true but Reason (R) is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "Assertion (A) is false but Reason (R) is true"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Both statements are true. NCERT: the normal activities of the heart are regulated intrinsically, i.e., auto-regulated by specialised muscles (nodal tissue such as the SA node and AV node); <strong>hence the heart is called myogenic</strong>. Neural signals (sympathetic and parasympathetic) only modify the heart rate. So R correctly explains A.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-16",
+      "section": "ZOO",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Excretory Products and their Elimination",
+      "subtopic": "Excretory structures in animals",
+      "difficulty": "easy",
+      "stemHtml": "<p>Antennal glands, also called green glands, perform the excretory function in:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "<em>Planaria</em>"
+        },
+        {
+          "id": "B",
+          "textHtml": "Earthworm"
+        },
+        {
+          "id": "C",
+          "textHtml": "Cockroach"
+        },
+        {
+          "id": "D",
+          "textHtml": "Prawn"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>NCERT: antennal glands or green glands perform the excretory function in crustaceans like <strong>prawns</strong>. Protonephridia (flame cells) are found in Platyhelminthes such as <em>Planaria</em>; nephridia are found in earthworms and other annelids; Malpighian tubules are found in most insects including cockroaches.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-17",
+      "section": "ZOO",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Excretory Products and their Elimination",
+      "subtopic": "Counter current mechanism",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> The proximity between Henle&rsquo;s loop and vasa recta, as well as the counter current in them, helps in maintaining an increasing osmolarity towards the inner medullary interstitium, from 300 mOsmol L<sup>&minus;1</sup> in the cortex to about 1200 mOsmol L<sup>&minus;1</sup> in the inner medulla.</p><p><strong>Statement II:</strong> This medullary gradient is mainly caused by NaCl and urea.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false."
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Statement I is true:</strong> flow in the two limbs of Henle&rsquo;s loop and in the two limbs of vasa recta is in opposite directions (counter current). This and their proximity maintain an increasing osmolarity from about 300 mOsmol L<sup>&minus;1</sup> in the cortex to about 1200 mOsmol L<sup>&minus;1</sup> in the inner medulla.</p><p><strong>Statement II is true:</strong> NCERT: this gradient is mainly caused by NaCl and urea. NaCl is transported by the ascending limb of Henle&rsquo;s loop and exchanged with the descending limb of vasa recta; small amounts of urea enter the thin segment of the ascending limb and are transported back to the interstitium by the collecting tubule.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-18",
+      "section": "ZOO",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Excretory Products and their Elimination",
+      "subtopic": "Disorders - uraemia and haemodialysis",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which one of the following correctly describes haemodialysis carried out in a patient with uraemia?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Blood is drained from a vein, mixed with anti-heparin and returned to the body through an artery."
+        },
+        {
+          "id": "B",
+          "textHtml": "An anticoagulant like heparin is added to the blood before dialysis, and anti-heparin is added before the cleared blood is returned to the body through a vein."
+        },
+        {
+          "id": "C",
+          "textHtml": "The dialysing fluid has the same composition as plasma, including the nitrogenous wastes."
+        },
+        {
+          "id": "D",
+          "textHtml": "The cellophane tube of the dialysing unit is impermeable to nitrogenous wastes."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>NCERT: blood drained from a convenient <em>artery</em> is pumped into a dialysing unit after adding an anticoagulant like <strong>heparin</strong>. The unit contains a coiled cellophane tube surrounded by dialysing fluid having the same composition as plasma <em>except the nitrogenous wastes</em>. Because there are no nitrogenous wastes in the fluid, these substances move out freely across the porous cellophane membrane. The cleared blood is pumped back to the body through a <em>vein</em> after adding <strong>anti-heparin</strong>. Hence (A), (C) and (D) are wrong.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-19",
+      "section": "ZOO",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Locomotion and Movement",
+      "subtopic": "Structure of contractile proteins - myosin",
+      "difficulty": "medium",
+      "stemHtml": "<p>Each meromyosin monomer of a thick filament has a globular head with a short arm, which is an active ATPase enzyme and has binding sites for ATP and active sites for actin. This part is called:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Light meromyosin (LMM)"
+        },
+        {
+          "id": "B",
+          "textHtml": "Tropomyosin"
+        },
+        {
+          "id": "C",
+          "textHtml": "Heavy meromyosin (HMM)"
+        },
+        {
+          "id": "D",
+          "textHtml": "Troponin"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Many monomeric proteins called meromyosins form one thick filament. Each meromyosin has a globular head with a short arm, called <strong>heavy meromyosin (HMM)</strong>, and a tail, called light meromyosin (LMM). The HMM components (heads and short arms) project outwards and form cross arms; the head is an active ATPase. Tropomyosin and troponin are proteins of the thin (actin) filament.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-20",
+      "section": "ZOO",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Locomotion and Movement",
+      "subtopic": "Human skeletal system - axial and appendicular skeleton",
+      "difficulty": "hard",
+      "stemHtml": "<p>Read the following statements about the human skeleton:</p><p><strong>A.</strong> The human skull is composed of 22 bones.<br><strong>B.</strong> The vertebral column is formed by 26 serially arranged vertebrae.<br><strong>C.</strong> The 8th, 9th and 10th pairs of ribs are called floating ribs.<br><strong>D.</strong> Each limb is made of 30 bones.<br><strong>E.</strong> A single U-shaped bone called hyoid is present at the base of the buccal cavity.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A, B and C only"
+        },
+        {
+          "id": "B",
+          "textHtml": "C, D and E only"
+        },
+        {
+          "id": "C",
+          "textHtml": "A, C, D and E only"
+        },
+        {
+          "id": "D",
+          "textHtml": "A, B, D and E only"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>A &ndash; correct:</strong> the skull has 8 cranial and 14 facial bones, totalling 22 bones.<br><strong>B &ndash; correct:</strong> the vertebral column has 26 vertebrae.<br><strong>C &ndash; incorrect:</strong> the 8th, 9th and 10th pairs of ribs do not articulate directly with the sternum but join the seventh rib with hyaline cartilage; they are called vertebrochondral (<em>false</em>) ribs. The last two pairs (11th and 12th) are floating ribs.<br><strong>D &ndash; correct:</strong> each limb (fore or hind) is made of 30 bones.<br><strong>E &ndash; correct:</strong> the hyoid is a single U-shaped bone at the base of the buccal cavity and is included in the skull.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-21",
+      "section": "ZOO",
+      "number": 21,
+      "type": "MCQ",
+      "topic": "Locomotion and Movement",
+      "subtopic": "Disorders of muscular and skeletal system",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I (disorder) with List II (description):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>a. Myasthenia gravis</td><td>i. Inflammation of joints due to accumulation of uric acid crystals</td></tr><tr><td>b. Tetany</td><td>ii. Rapid spasms in muscles due to low Ca<sup>2+</sup> in body fluid</td></tr><tr><td>c. Muscular dystrophy</td><td>iii. Autoimmune disorder affecting the neuromuscular junction</td></tr><tr><td>d. Gout</td><td>iv. Progressive degeneration of skeletal muscle, mostly due to a genetic disorder</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iv, b-ii, c-iii, d-i"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-iii, b-ii, c-iv, d-i"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-iii, b-i, c-iv, d-ii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-ii, b-iii, c-i, d-iv"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Myasthenia gravis is an autoimmune disorder affecting the neuromuscular junction, leading to fatigue, weakening and paralysis of skeletal muscle (a-iii). Tetany is rapid spasms (wild contractions) in muscle due to low Ca<sup>2+</sup> in body fluid (b-ii). Muscular dystrophy is progressive degeneration of skeletal muscle, mostly due to a genetic disorder (c-iv). Gout is inflammation of joints due to accumulation of uric acid crystals (d-i).</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-22",
+      "section": "ZOO",
+      "number": 22,
+      "type": "MCQ",
+      "topic": "Neural Control and Coordination",
+      "subtopic": "Transmission of impulses - synapse",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> Impulse transmission across a chemical synapse is always faster than that across an electrical synapse.</p><p><strong>Statement II:</strong> At a chemical synapse, the neurotransmitters released into the synaptic cleft bind to specific receptors present on the post-synaptic membrane.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false."
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Statement I is false:</strong> NCERT states that impulse transmission across an <em>electrical</em> synapse is always faster than that across a chemical synapse; at electrical synapses the membranes are in very close proximity and current flows directly from one neuron to the other.</p><p><strong>Statement II is true:</strong> at a chemical synapse the membranes are separated by a fluid-filled synaptic cleft; neurotransmitters released from synaptic vesicles diffuse across it and bind to specific receptors on the post-synaptic membrane, opening ion channels.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-23",
+      "section": "ZOO",
+      "number": 23,
+      "type": "MCQ",
+      "topic": "Neural Control and Coordination",
+      "subtopic": "Neuron - types based on structure",
+      "difficulty": "easy",
+      "stemHtml": "<p>Bipolar neurons, which have one axon and one dendrite, are found in the:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "retina of the eye"
+        },
+        {
+          "id": "B",
+          "textHtml": "cerebral cortex"
+        },
+        {
+          "id": "C",
+          "textHtml": "embryonic stage only"
+        },
+        {
+          "id": "D",
+          "textHtml": "neuromuscular junction"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>NCERT classifies neurons by the number of axons and dendrites: multipolar (one axon, two or more dendrites) &ndash; found in the cerebral cortex; <strong>bipolar</strong> (one axon and one dendrite) &ndash; found in the <strong>retina of the eye</strong>; unipolar (cell body with one axon only) &ndash; usually found in the embryonic stage. A neuromuscular junction is a junction, not a location of a neuron type.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-24",
+      "section": "ZOO",
+      "number": 24,
+      "type": "MCQ",
+      "topic": "Neural Control and Coordination",
+      "subtopic": "Hindbrain - pons and cerebellum",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Assertion (A):</strong> The pons consists of fibre tracts that interconnect different regions of the brain.</p><p><strong>Reason (R):</strong> The cerebellum has a very convoluted surface in order to provide additional space for many more neurons.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Assertion (A) and Reason (R) are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Assertion (A) and Reason (R) are true but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "textHtml": "Assertion (A) is true but Reason (R) is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "Assertion (A) is false but Reason (R) is true"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Both statements are true NCERT facts about the hindbrain, which comprises the pons, cerebellum and medulla. The pons consists of fibre tracts that interconnect different regions of the brain. The cerebellum has a very convoluted surface to provide the additional space for many more neurons. The convoluted surface of the cerebellum has nothing to do with the fibre tracts of the pons, so R does not explain A.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-25",
+      "section": "ZOO",
+      "number": 25,
+      "type": "MCQ",
+      "topic": "Chemical Coordination and Integration",
+      "subtopic": "Thyroid gland - thyrocalcitonin",
+      "difficulty": "easy",
+      "stemHtml": "<p>Thyrocalcitonin (TCT), a protein hormone secreted by the thyroid gland, regulates:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "the basal metabolic rate"
+        },
+        {
+          "id": "B",
+          "textHtml": "the sleep&ndash;wake cycle"
+        },
+        {
+          "id": "C",
+          "textHtml": "blood calcium levels"
+        },
+        {
+          "id": "D",
+          "textHtml": "blood glucose levels"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>NCERT: the thyroid gland also secretes a protein hormone called thyrocalcitonin (TCT), which regulates <strong>blood calcium levels</strong>. The basal metabolic rate is regulated by the iodothyronines (T<sub>3</sub>, T<sub>4</sub>); the sleep&ndash;wake (diurnal) rhythm by melatonin of the pineal gland; blood glucose by insulin and glucagon.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-26",
+      "section": "ZOO",
+      "number": 26,
+      "type": "MCQ",
+      "topic": "Chemical Coordination and Integration",
+      "subtopic": "Hormones of the gastrointestinal tract",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I (gastrointestinal hormone) with List II (action):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>a. Gastrin</td><td>i. Acts on both the pancreas and the gall bladder, stimulating secretion of pancreatic enzymes and bile juice</td></tr><tr><td>b. Secretin</td><td>ii. Inhibits gastric secretion and motility</td></tr><tr><td>c. Cholecystokinin (CCK)</td><td>iii. Acts on the gastric glands, stimulating secretion of HCl and pepsinogen</td></tr><tr><td>d. Gastric inhibitory peptide (GIP)</td><td>iv. Acts on the exocrine pancreas, stimulating secretion of water and bicarbonate ions</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iv, b-iii, c-i, d-ii"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-iii, b-i, c-iv, d-ii"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-ii, b-iv, c-i, d-iii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-iii, b-iv, c-i, d-ii"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>NCERT: gastrin acts on the gastric glands and stimulates the secretion of hydrochloric acid and pepsinogen (a-iii). Secretin acts on the exocrine pancreas and stimulates secretion of water and bicarbonate ions (b-iv). CCK acts on both the pancreas and gall bladder and stimulates secretion of pancreatic enzymes and bile juice (c-i). GIP inhibits gastric secretion and motility (d-ii).</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-27",
+      "section": "ZOO",
+      "number": 27,
+      "type": "MCQ",
+      "topic": "Chemical Coordination and Integration",
+      "subtopic": "Parathyroid and pineal glands",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> Parathyroid hormone (PTH) is a hypocalcemic hormone that decreases the Ca<sup>2+</sup> level in blood.</p><p><strong>Statement II:</strong> Melatonin is secreted by the thymus and plays a very important role in the regulation of the 24-hour (diurnal) rhythm of the body.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false."
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Statement I is false:</strong> PTH increases the Ca<sup>2+</sup> levels in blood. It stimulates resorption of bone, reabsorption of Ca<sup>2+</sup> by the renal tubules and absorption of Ca<sup>2+</sup> from digested food, so it is a <em>hypercalcemic</em> hormone.</p><p><strong>Statement II is false:</strong> melatonin is secreted by the <em>pineal gland</em> (on the dorsal side of the forebrain) and regulates the diurnal rhythm. The thymus secretes thymosins, which help in differentiation of T-lymphocytes.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-28",
+      "section": "ZOO",
+      "number": 28,
+      "type": "MCQ",
+      "topic": "Human Reproduction",
+      "subtopic": "Male reproductive system - accessory ducts",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which one of the following correctly shows the path followed by sperms from their site of formation to the outside in the human male?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Seminiferous tubules &rarr; rete testis &rarr; vasa efferentia &rarr; epididymis &rarr; vas deferens &rarr; ejaculatory duct &rarr; urethra"
+        },
+        {
+          "id": "B",
+          "textHtml": "Seminiferous tubules &rarr; rete testis &rarr; epididymis &rarr; vasa efferentia &rarr; vas deferens &rarr; ejaculatory duct &rarr; urethra"
+        },
+        {
+          "id": "C",
+          "textHtml": "Seminiferous tubules &rarr; vasa efferentia &rarr; rete testis &rarr; epididymis &rarr; vas deferens &rarr; ejaculatory duct &rarr; urethra"
+        },
+        {
+          "id": "D",
+          "textHtml": "Seminiferous tubules &rarr; rete testis &rarr; vasa efferentia &rarr; vas deferens &rarr; epididymis &rarr; ejaculatory duct &rarr; urethra"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>NCERT: the seminiferous tubules of the testis open into the vasa efferentia through the rete testis. The vasa efferentia leave the testis and open into the epididymis on the posterior surface of each testis. The epididymis leads to the vas deferens, which ascends into the abdomen, loops over the urinary bladder, receives a duct from the seminal vesicle and opens into the urethra as the ejaculatory duct. The urethra opens to the outside through the urethral meatus.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-29",
+      "section": "ZOO",
+      "number": 29,
+      "type": "MCQ",
+      "topic": "Human Reproduction",
+      "subtopic": "Female reproductive system - ovary and oviduct",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> The ovaries are the primary female sex organs that produce the female gamete (ovum) and several steroid hormones.</p><p><strong>Statement II:</strong> The isthmus is the part of the oviduct closer to the ovary and bears finger-like projections called fimbriae.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false."
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Statement I is true:</strong> NCERT: ovaries are the primary female sex organs that produce the ovum and several steroid hormones (ovarian hormones).</p><p><strong>Statement II is false:</strong> the part of the oviduct closer to the ovary is the funnel-shaped <em>infundibulum</em>, whose edges have finger-like projections called fimbriae that help collect the ovum after ovulation. The infundibulum leads to the wider ampulla; the last part, the isthmus, has a narrow lumen and joins the uterus.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-30",
+      "section": "ZOO",
+      "number": 30,
+      "type": "MCQ",
+      "topic": "Human Reproduction",
+      "subtopic": "Hormones during pregnancy",
+      "difficulty": "medium",
+      "stemHtml": "<p>In the later phase of pregnancy, which hormone is also secreted by the ovary?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Human chorionic gonadotropin (hCG)"
+        },
+        {
+          "id": "B",
+          "textHtml": "Human placental lactogen (hPL)"
+        },
+        {
+          "id": "C",
+          "textHtml": "Oxytocin"
+        },
+        {
+          "id": "D",
+          "textHtml": "Relaxin"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>NCERT: the placenta acts as an endocrine tissue and produces hCG, hPL, estrogens, progestogens, etc. In the later phase of pregnancy, a hormone called <strong>relaxin</strong> is also secreted by the ovary. hCG and hPL come from the placenta, and oxytocin is released from the maternal pituitary.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-31",
+      "section": "ZOO",
+      "number": 31,
+      "type": "MCQ",
+      "topic": "Human Reproduction",
+      "subtopic": "Parturition and lactation",
+      "difficulty": "hard",
+      "stemHtml": "<p>Read the following statements:</p><p><strong>A.</strong> The signals for parturition originate from the fully developed foetus and the placenta, which induce mild uterine contractions called the foetal ejection reflex.<br><strong>B.</strong> The foetal ejection reflex triggers release of oxytocin from the maternal pituitary.<br><strong>C.</strong> The milk produced during the initial few days of lactation, called colostrum, contains several antibodies.<br><strong>D.</strong> The mammary ducts join to form a wider mammary ampulla, which is connected to the lactiferous duct.<br><strong>E.</strong> Oxytocin acts on the uterine muscle to inhibit its contraction until the foetus is fully mature.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A, B and E only"
+        },
+        {
+          "id": "B",
+          "textHtml": "A, B, C and D only"
+        },
+        {
+          "id": "C",
+          "textHtml": "B, C, D and E only"
+        },
+        {
+          "id": "D",
+          "textHtml": "A, C and E only"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>A and B &ndash; correct:</strong> parturition is induced by a complex neuroendocrine mechanism. The fully developed foetus and placenta send signals that induce mild uterine contractions (foetal ejection reflex), which trigger release of oxytocin from the maternal pituitary.<br><strong>C &ndash; correct:</strong> colostrum contains several antibodies that help the new-born develop resistance.<br><strong>D &ndash; correct:</strong> in the mammary gland, the mammary ducts join to form a wider mammary ampulla, which is connected to the lactiferous duct through which milk is sucked out.<br><strong>E &ndash; incorrect:</strong> oxytocin acts on the uterine muscle and causes <em>stronger</em> uterine contractions, which in turn stimulate further secretion of oxytocin, leading to expulsion of the baby.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-32",
+      "section": "ZOO",
+      "number": 32,
+      "type": "MCQ",
+      "topic": "Reproductive Health",
+      "subtopic": "Contraception - natural methods",
+      "difficulty": "easy",
+      "stemHtml": "<p>Lactational amenorrhea, as a natural method of contraception, has been reported to be effective only up to a maximum period of:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "two months following parturition"
+        },
+        {
+          "id": "B",
+          "textHtml": "three months following parturition"
+        },
+        {
+          "id": "C",
+          "textHtml": "six months following parturition"
+        },
+        {
+          "id": "D",
+          "textHtml": "twelve months following parturition"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>NCERT: ovulation and therefore the cycle do not occur during the period of intense lactation following parturition. As long as the mother breast-feeds the child fully, the chances of conception are almost nil. This method has been reported to be effective only up to a maximum period of <strong>six months</strong> following parturition.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-33",
+      "section": "ZOO",
+      "number": 33,
+      "type": "MCQ",
+      "topic": "Reproductive Health",
+      "subtopic": "Contraception - oral pills (Saheli)",
+      "difficulty": "easy",
+      "stemHtml": "<p>&lsquo;Saheli&rsquo;, the oral contraceptive pill for females developed at the Central Drug Research Institute (CDRI), Lucknow, is to be taken:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "once a week"
+        },
+        {
+          "id": "B",
+          "textHtml": "daily for a period of 21 days"
+        },
+        {
+          "id": "C",
+          "textHtml": "once a month"
+        },
+        {
+          "id": "D",
+          "textHtml": "only within 72 hours of coitus"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>NCERT: Saheli contains a non-steroidal preparation. It is a &lsquo;once a week&rsquo; pill with very few side effects and high contraceptive value. The usual combined pills are taken daily for 21 days starting within the first five days of the menstrual cycle. Emergency contraceptives are used within 72 hours of coitus.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-34",
+      "section": "ZOO",
+      "number": 34,
+      "type": "MCQ",
+      "topic": "Reproductive Health",
+      "subtopic": "Contraception - surgical methods",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Assertion (A):</strong> Sterilisation methods are highly effective but are generally advised as a terminal method to prevent any more pregnancies.</p><p><strong>Reason (R):</strong> In tubectomy, a small part of the vas deferens is removed or tied up through a small incision on the scrotum.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Assertion (A) and Reason (R) are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Assertion (A) and Reason (R) are true but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "textHtml": "Assertion (A) is true but Reason (R) is false"
+        },
+        {
+          "id": "D",
+          "textHtml": "Assertion (A) is false but Reason (R) is true"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Assertion is true:</strong> surgical methods (sterilisation) are generally advised for the male/female partner as a terminal method to prevent any more pregnancies. They are highly effective but their reversibility is very poor.</p><p><strong>Reason is false:</strong> the procedure described is <em>vasectomy</em> (in males). In tubectomy, a small part of the fallopian tube is removed or tied up through a small incision in the abdomen or through the vagina.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-35",
+      "section": "ZOO",
+      "number": 35,
+      "type": "MCQ",
+      "topic": "Evolution",
+      "subtopic": "Origin of life - Miller's experiment",
+      "difficulty": "easy",
+      "stemHtml": "<p>In his experiment, S.L. Miller created an electric discharge at 800&deg;C in a closed flask containing:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "CO<sub>2</sub>, N<sub>2</sub>, O<sub>2</sub> and water vapour"
+        },
+        {
+          "id": "B",
+          "textHtml": "CH<sub>4</sub>, O<sub>2</sub>, NH<sub>3</sub> and water vapour"
+        },
+        {
+          "id": "C",
+          "textHtml": "CO<sub>2</sub>, H<sub>2</sub>, N<sub>2</sub> and water vapour"
+        },
+        {
+          "id": "D",
+          "textHtml": "CH<sub>4</sub>, H<sub>2</sub>, NH<sub>3</sub> and water vapour"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>NCERT: in 1953, S.L. Miller created electric discharge in a closed flask containing CH<sub>4</sub>, H<sub>2</sub>, NH<sub>3</sub> and water vapour at 800&deg;C, and observed formation of amino acids. This supported the idea of chemical evolution under a reducing early atmosphere, so free O<sub>2</sub> was not included.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-36",
+      "section": "ZOO",
+      "number": 36,
+      "type": "MCQ",
+      "topic": "Evolution",
+      "subtopic": "Theories of origin of life and evolution",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I (scientist) with List II (idea associated with the scientist):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>a. Hugo de Vries</td><td>i. Use and disuse of organs</td></tr><tr><td>b. Lamarck</td><td>ii. Mutations cause evolution; single-step large mutation (saltation)</td></tr><tr><td>c. Louis Pasteur</td><td>iii. The first form of life could have come from pre-existing non-living organic molecules</td></tr><tr><td>d. Oparin and Haldane</td><td>iv. Life comes only from pre-existing life</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-i, b-ii, c-iv, d-iii"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-ii, b-i, c-iv, d-iii"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-ii, b-iv, c-i, d-iii"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-iii, b-i, c-ii, d-iv"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Hugo de Vries, working on evening primrose, proposed that mutations cause evolution and called single-step large mutation saltation (a-ii). Lamarck said evolution of life forms occurred driven by use and disuse of organs, e.g., the giraffe&rsquo;s neck (b-i). Louis Pasteur&rsquo;s experiments demonstrated that life comes only from pre-existing life (c-iv). Oparin and Haldane proposed that the first form of life could have come from pre-existing non-living organic molecules, i.e., chemical evolution (d-iii).</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-37",
+      "section": "ZOO",
+      "number": 37,
+      "type": "MCQ",
+      "topic": "Evolution",
+      "subtopic": "Factors affecting Hardy-Weinberg equilibrium",
+      "difficulty": "hard",
+      "stemHtml": "<p>Which of the following are factors that affect the Hardy&ndash;Weinberg equilibrium of a population?</p><p><strong>A.</strong> Gene migration (gene flow)<br><strong>B.</strong> Genetic drift<br><strong>C.</strong> Mutation<br><strong>D.</strong> Random mating<br><strong>E.</strong> Natural selection</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A, B, C and E only"
+        },
+        {
+          "id": "B",
+          "textHtml": "A, B and D only"
+        },
+        {
+          "id": "C",
+          "textHtml": "B, C, D and E only"
+        },
+        {
+          "id": "D",
+          "textHtml": "A, D and E only"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>NCERT lists five factors that affect Hardy&ndash;Weinberg equilibrium: gene migration or gene flow, genetic drift, mutation, genetic recombination and natural selection. These change allele frequencies, which is interpreted as evolution.</p><p><strong>Random mating</strong> does not disturb the equilibrium. It is one of the conditions under which allele frequencies stay constant. So A, B, C and E are correct.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-38",
+      "section": "ZOO",
+      "number": 38,
+      "type": "MCQ",
+      "topic": "Human Health and Disease",
+      "subtopic": "Common diseases in humans - pathogens and diagnosis",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List I (disease) with List II (related fact):</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>a. Typhoid</td><td>i. Houseflies act as mechanical carriers of the parasite</td></tr><tr><td>b. Elephantiasis</td><td>ii. <em>Trichophyton</em></td></tr><tr><td>c. Ringworm</td><td>iii. <em>Wuchereria</em></td></tr><tr><td>d. Amoebiasis</td><td>iv. Confirmed by Widal test</td></tr></tbody></table><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "a-iii, b-iv, c-ii, d-i"
+        },
+        {
+          "id": "B",
+          "textHtml": "a-iv, b-ii, c-iii, d-i"
+        },
+        {
+          "id": "C",
+          "textHtml": "a-i, b-iii, c-ii, d-iv"
+        },
+        {
+          "id": "D",
+          "textHtml": "a-iv, b-iii, c-ii, d-i"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Typhoid (caused by <em>Salmonella typhi</em>) can be confirmed by the Widal test (a-iv). Elephantiasis (filariasis) is caused by filarial worms <em>Wuchereria</em> (<em>W. bancrofti</em> and <em>W. malayi</em>) (b-iii). Ringworm is caused by fungi of the genera <em>Microsporum</em>, <em>Trichophyton</em> and <em>Epidermophyton</em> (c-ii). In amoebiasis (caused by <em>Entamoeba histolytica</em>), houseflies act as mechanical carriers and transmit the parasite from faeces to food (d-i).</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-39",
+      "section": "ZOO",
+      "number": 39,
+      "type": "MCQ",
+      "topic": "Human Health and Disease",
+      "subtopic": "Acquired immunity - antibodies and allergy",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> Each antibody molecule has four peptide chains, two small called light chains and two longer called heavy chains, and is therefore represented as H<sub>2</sub>L<sub>2</sub>.</p><p><strong>Statement II:</strong> The antibodies produced in response to allergens are of the IgE type.</p><p>In the light of the above statements, choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false."
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Statement I is true:</strong> NCERT: each antibody molecule has four peptide chains, two small (light) and two longer (heavy) chains; hence an antibody is represented as H<sub>2</sub>L<sub>2</sub>.</p><p><strong>Statement II is true:</strong> allergy is the exaggerated response of the immune system to certain antigens (allergens). The antibodies produced to these are of the IgE type, and allergy is due to release of chemicals like histamine and serotonin from mast cells.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-40",
+      "section": "ZOO",
+      "number": 40,
+      "type": "MCQ",
+      "topic": "Human Health and Disease",
+      "subtopic": "Lymphoid organs - MALT",
+      "difficulty": "medium",
+      "stemHtml": "<p>The mucosa-associated lymphoid tissue (MALT), located within the lining of the major tracts (respiratory, digestive and urogenital), constitutes about what percentage of the lymphoid tissue in the human body?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "20 per cent"
+        },
+        {
+          "id": "B",
+          "textHtml": "50 per cent"
+        },
+        {
+          "id": "C",
+          "textHtml": "70 per cent"
+        },
+        {
+          "id": "D",
+          "textHtml": "90 per cent"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>NCERT: lymphoid tissue is also located within the lining of the major tracts (respiratory, digestive and urogenital) and is called mucosa-associated lymphoid tissue (MALT). It constitutes about <strong>50 per cent</strong> of the lymphoid tissue in the human body.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-41",
+      "section": "ZOO",
+      "number": 41,
+      "type": "MCQ",
+      "topic": "Human Health and Disease",
+      "subtopic": "Cancer - properties of cancer cells and carcinogens",
+      "difficulty": "hard",
+      "stemHtml": "<p>Read the following statements about cancer:</p><p><strong>A.</strong> Normal cells show contact inhibition, a property that cancer cells have lost.<br><strong>B.</strong> Benign tumours normally remain confined to their original location and cause little damage.<br><strong>C.</strong> Malignant tumours grow slowly and do not invade the surrounding normal tissues.<br><strong>D.</strong> Ionising radiations like X-rays and gamma rays and non-ionising radiations like UV cause DNA damage leading to neoplastic transformation.<br><strong>E.</strong> Proto-oncogenes are found only in oncogenic viruses and never in normal cells.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A, C and E only"
+        },
+        {
+          "id": "B",
+          "textHtml": "A, B, C and D only"
+        },
+        {
+          "id": "C",
+          "textHtml": "A, B and D only"
+        },
+        {
+          "id": "D",
+          "textHtml": "B, D and E only"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>A &ndash; correct:</strong> in normal cells, contact with other cells inhibits their uncontrolled growth (contact inhibition); cancer cells have lost this property.<br><strong>B &ndash; correct:</strong> benign tumours normally remain confined to their original location, do not spread to other parts of the body and cause little damage.<br><strong>C &ndash; incorrect:</strong> malignant tumours are a mass of proliferating neoplastic cells that grow very rapidly, invade and damage the surrounding normal tissues, and show metastasis.<br><strong>D &ndash; correct:</strong> this is the NCERT description of physical carcinogens.<br><strong>E &ndash; incorrect:</strong> cellular oncogenes (c-onc) or proto-oncogenes have been identified in <em>normal</em> cells. When activated under certain conditions they can lead to oncogenic transformation.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-42",
+      "section": "ZOO",
+      "number": 42,
+      "type": "MCQ",
+      "topic": "Biotechnology: Principles and Processes",
+      "subtopic": "Polymerase chain reaction (PCR)",
+      "difficulty": "medium",
+      "stemHtml": "<p>Which one of the following correctly gives the sequence of steps in one cycle of the polymerase chain reaction (PCR) and the enzyme used in it?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Annealing &rarr; denaturation &rarr; extension; thermostable DNA polymerase from <em>Thermus aquaticus</em>"
+        },
+        {
+          "id": "B",
+          "textHtml": "Denaturation &rarr; annealing &rarr; extension; DNA polymerase of <em>Escherichia coli</em>"
+        },
+        {
+          "id": "C",
+          "textHtml": "Denaturation &rarr; extension &rarr; annealing; thermostable DNA polymerase from <em>Thermus aquaticus</em>"
+        },
+        {
+          "id": "D",
+          "textHtml": "Denaturation &rarr; annealing &rarr; extension; thermostable DNA polymerase from <em>Thermus aquaticus</em>"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>In each PCR cycle, the double-stranded DNA is first <strong>denatured</strong> at high temperature. Then the primers <strong>anneal</strong> to the single strands, and finally the primers are <strong>extended</strong> by DNA polymerase. NCERT: repeated amplification is achieved by using a thermostable DNA polymerase (Taq polymerase, isolated from the bacterium <em>Thermus aquaticus</em>), which remains active during the high temperature induced denaturation of double-stranded DNA. A normal <em>E. coli</em> polymerase would be inactivated at that temperature.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-43",
+      "section": "ZOO",
+      "number": 43,
+      "type": "MCQ",
+      "topic": "Biotechnology: Principles and Processes",
+      "subtopic": "Methods of introducing recombinant DNA into host cells - biolistics",
+      "difficulty": "easy",
+      "stemHtml": "<p>In the biolistics (gene gun) method, used mainly for introducing alien DNA into plant cells, the cells are bombarded with high-velocity micro-particles of which metals coated with DNA?</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Gold or tungsten"
+        },
+        {
+          "id": "B",
+          "textHtml": "Silver or copper"
+        },
+        {
+          "id": "C",
+          "textHtml": "Iron or zinc"
+        },
+        {
+          "id": "D",
+          "textHtml": "Platinum or aluminium"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>NCERT: in the biolistics or gene gun method, cells are bombarded with high-velocity micro-particles of <strong>gold or tungsten</strong> coated with DNA. This method is suitable for plants. Other methods include microinjection, in which recombinant DNA is injected directly into the nucleus of an animal cell.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-44",
+      "section": "ZOO",
+      "number": 44,
+      "type": "MCQ",
+      "topic": "Biotechnology and its Applications",
+      "subtopic": "Transgenic animals - biological products",
+      "difficulty": "medium",
+      "stemHtml": "<p>Transgenic animals have been used to produce the human protein &alpha;-1-antitrypsin. This protein is used to treat:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "haemophilia"
+        },
+        {
+          "id": "B",
+          "textHtml": "emphysema"
+        },
+        {
+          "id": "C",
+          "textHtml": "diabetes mellitus"
+        },
+        {
+          "id": "D",
+          "textHtml": "rheumatoid arthritis"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>NCERT, under uses of transgenic animals (biological products): transgenic animals that produce useful biological products can be created by introducing the portion of DNA that codes for a particular product. One example is human protein (&alpha;-1-antitrypsin) used to treat <strong>emphysema</strong>.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "ZOO-45",
+      "section": "ZOO",
+      "number": 45,
+      "type": "MCQ",
+      "topic": "Biotechnology and its Applications",
+      "subtopic": "Transgenic animals, ethical issues and biopiracy",
+      "difficulty": "hard",
+      "stemHtml": "<p>Read the following statements:</p><p><strong>A.</strong> The Indian Government has set up the GEAC (Genetic Engineering Appraisal Committee), which makes decisions regarding the validity of GM research and the safety of introducing GM organisms for public services.<br><strong>B.</strong> Rosie, the first transgenic cow, produced milk containing human insulin.<br><strong>C.</strong> Transgenic sheep are being used to test the safety of the polio vaccine.<br><strong>D.</strong> There are 27 documented varieties of Basmati rice grown in India.<br><strong>E.</strong> Biopiracy refers to the use of bio-resources by multinational companies and other organisations without proper authorisation from the countries and people concerned, without compensatory payment.</p><p>Choose the correct answer from the options given below:</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "A, B and C only"
+        },
+        {
+          "id": "B",
+          "textHtml": "A, C, D and E only"
+        },
+        {
+          "id": "C",
+          "textHtml": "A, D and E only"
+        },
+        {
+          "id": "D",
+          "textHtml": "B, C and E only"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>A &ndash; correct:</strong> this is the NCERT description of GEAC.<br><strong>B &ndash; incorrect:</strong> Rosie (1997) produced human protein-enriched milk (2.4 g per litre) containing the human <em>alpha-lactalbumin</em>, which is nutritionally a more balanced product for human babies than natural cow milk. It was not insulin.<br><strong>C &ndash; incorrect:</strong> NCERT states that transgenic <em>mice</em> are being used to test the safety of the polio vaccine.<br><strong>D &ndash; correct:</strong> Indian Basmati is distinct for its aroma and flavour, and 27 documented varieties of Basmati are grown in India.<br><strong>E &ndash; correct:</strong> this is the NCERT definition of biopiracy.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    }
+  ]
+}
