@@ -127,8 +127,29 @@ python -m api.mcc_import \
   --year 2026 \
   --round R1 \
   --source-url "https://mcc.nic.in/..." \
-  --out data/official/normalized/mcc-cutoffs.json
+  --out data/official/normalized/mcc-cutoffs.json \
+  --merge
 ```
+
+Always pass `--merge` when adding a round to the shared file: it replaces only that `year` + `round` and keeps every other year and round. Without it the file is overwritten with the one PDF.
+
+The importer reads both MCC result layouts:
+
+- Round 1 and stray rounds: one row per allotment (`SNo, Rank[, Roll No], Quota, Institute, Course, Allotted Category, Candidate Category, Remarks`).
+- Round 2 onwards: one row per candidate with every earlier round's seat followed by this round's seat. Only candidates with a seat in this round's columns (fresh allotment, upgraded, retained) count towards that round's opening/closing rank; candidates who kept an earlier seat without opting for upgradation are not counted again.
+
+PwD seats get their own category (`OPEN PwD`, `OBC PwD`, `EWS PwD`, `SC PwD`, `ST PwD`), so they no longer inflate the `OPEN`/`OBC`/... closing ranks.
+
+Loaded data (NEET UG 2026, MCC final allotment results from mcc.nic.in → UG Medical → Current Events):
+
+| Round label | MCC result | Cut-off groups |
+|---|---|---|
+| `R1` | Final Allotment Result for Round 1 (24-08-2026) | 3363 |
+| `R2` | Final Result UG Round 2 (12-09-2026) | 3164 |
+| `R3` | Final Allotment result for UG Round 3 (01-10-2026) | 2953 |
+| `Stray` | Final Allotment Result for the Stray Vacancy Round (20-10-2026) | 1167 |
+| `Special Stray` | Special stray vacancy round for MBBS + Round 5 BDS/B.Sc Nursing (06-11-2026) | 214 |
+| `R6` | Final Allotment Result for UG Round 6, BDS/B.Sc Nursing only (20-11-2026) | 62 |
 
 Each normalized cutoff row keeps `authority`, `year`, `round`, `quota`, `category`, `course`, `collegeName`, `openingRank`, `closingRank`, `sourceUrl`, `sourceFile`, `sourcePages`, `contentHash`, and `verificationStatus`.
 
@@ -265,9 +286,9 @@ GET /api/v1/mcc/cutoffs?year=2026&round=R1&course=MBBS&category=OPEN&quota=AIQ&c
 Query params:
 
 - `year`: optional counselling year
-- `round`: optional round label such as `R1`, `R2`, `R3`, `Stray`
-- `quota`: optional quota, such as `AIQ`, `DEEMED`, `ESIC`
-- `category`: optional category, such as `OPEN`, `OBC`, `SC`, `ST`, `EWS`
+- `round`: optional round label: `R1`, `R2`, `R3`, `Stray`, `Special Stray`, `R6` (case-insensitive; see `/api/v1/mcc/metadata` for the loaded list)
+- `quota`: optional quota, such as `AIQ`, `Open Seat Quota` (AIIMS/JIPMER), `Self-Financed Merit Seat` (deemed), `DELHI UNIVERSITY QUOTA`
+- `category`: optional category: `OPEN`, `OBC`, `SC`, `ST`, `EWS`, or the PwD variants `OPEN PwD`, `OBC PwD`, `SC PwD`, `ST PwD`, `EWS PwD`
 - `course`: optional course, such as `MBBS`, `BDS`
 - `college_name`: optional partial college name search
 - `max_closing_rank`: optional rank ceiling
@@ -303,6 +324,10 @@ Response shape:
   "source": "data/official/normalized/mcc-cutoffs.json"
 }
 ```
+
+Auth: none (public). Errors: `422` for invalid query params (e.g. `limit` > 500, non-integer `year`). Unknown filter values return `200` with `total: 0`.
+
+Real example: `GET /api/v1/mcc/cutoffs?year=2026&round=R2&course=MBBS&quota=AIQ&category=OPEN&college_name=King%20George` returns one item, `King George Medical University, Lucknow`, `openingRank` 1088, `closingRank` 1687.
 
 ## Predictor
 

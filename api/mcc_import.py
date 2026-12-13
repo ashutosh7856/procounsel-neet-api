@@ -18,7 +18,11 @@ DEFAULT_OUT = ROOT / "data" / "official" / "normalized" / "mcc-cutoffs.json"
 COURSE_RE = re.compile(r"\b(MBBS|BDS|B\.?Sc\.?\s*Nursing)\b", re.I)
 RANK_RE = re.compile(r"\b(\d{1,7})\b")
 CATEGORY_RE = re.compile(
-    r"\b(OPEN|GENERAL|GN|UR|EWS|EW|OBC|BC|SC|ST|GN-PH|OPEN-PH|OPEN PWD|EWS-PH|EWS PWD|OBC-PH|OBC PWD|BC PWD|SC-PH|SC PWD|ST-PH|ST PWD|NRI|MNG|MANAGEMENT)\b",
+    # PwD / -PH variants must come before the bare categories, otherwise
+    # "Open PwD" is read as "Open" and PwD ranks inflate the OPEN closing rank.
+    r"\b(GN PWD|OPEN PWD|GENERAL PWD|EWS PWD|EW PWD|OBC PWD|BC PWD|SC PWD|ST PWD|"
+    r"GN-PH|OPEN-PH|EWS-PH|OBC-PH|BC-PH|SC-PH|ST-PH|"
+    r"OPEN|GENERAL|GN|UR|EWS|EW|OBC|BC|SC|ST|NRI|MNG|MANAGEMENT)\b",
     re.I,
 )
 QUOTA_RE = re.compile(
@@ -26,6 +30,7 @@ QUOTA_RE = re.compile(
     re.I,
 )
 ROW_START_RE = re.compile(r"^\s*(\d{1,6})\s+(\d{1,7})\s+(.*)$")
+ROLL_NO_RE = re.compile(r"^\d{9,12}\s+")
 REMARK_RE = re.compile(r"\b(Allotted|Upgraded|Retained|Not\s+Reported|Joined)\b", re.I)
 KNOWN_QUOTAS = [
     "(AMU) Self finance All India",
@@ -38,6 +43,7 @@ KNOWN_QUOTAS = [
     "Non-Resident Indian(AMU)Quota",
     "Non-Resident Indian",
     "B.Sc Nursing Delhi NCR CW Quota",
+    "B.Sc Nursing IP CW Quota",
     "B.Sc Nursing Delhi NCR",
     "B.Sc Nursing All India",
     "Self-Financed Merit Seat",
@@ -83,17 +89,14 @@ def normalize_course(value: str | None) -> str | None:
 def normalize_category(value: str | None) -> str | None:
     if not value:
         return None
-    normalized = value.upper()
-    normalized = normalized.replace(" PWD", " PwD").replace("-PH", " PwD")
-    if normalized in {"GN", "UR", "OPEN"}:
-        return "OPEN"
-    if normalized == "EW":
-        return "EWS"
-    if normalized == "BC":
-        return "OBC"
-    if normalized == "GENERAL":
-        return "OPEN"
-    return normalized
+    normalized = compact_space(value.upper())
+    pwd = False
+    for suffix in (" PWD", "-PH"):
+        if normalized.endswith(suffix):
+            normalized = normalized[: -len(suffix)]
+            pwd = True
+    base = {"GN": "OPEN", "UR": "OPEN", "GENERAL": "OPEN", "EW": "EWS", "BC": "OBC"}.get(normalized, normalized)
+    return f"{base} PwD" if pwd else base
 
 
 def normalize_quota(value: str | None) -> str | None:
@@ -213,7 +216,7 @@ def clean_college_name(value: str) -> str:
     include_second = (
         len(second) <= 35
         and not re.search(r"\b(road|sector|phase|campus|building|near|post|pin|village|nagar|marg|po|p\.o)\b", second, re.I)
-    ) or second.upper() in {"BHU", "AMU"}
+    ) or second.upper() in {"BHU", "AMU"} or len(first) <= 6  # "AIIMS, Bibi Nagar" -> keep the campus
     return f"{first}, {second}" if include_second else first
 
 
@@ -224,7 +227,15 @@ def parse_mcc_table_row(row: str, page: int, year: int, round_name: str, source_
     serial = int(start.group(1))
     rank = int(start.group(2))
     rest = compact_space(start.group(3))
-    course_match = COURSE_RE.search(rest)
+    # Later-round results (special stray, round 6) add a NEET roll number
+    # column between Rank and Quota; drop it so the quota match still works.
+    rest = ROLL_NO_RE.sub("", rest, count=1)
+    # Skip "B.Sc Nursing" when it is part of a quota name ("B.Sc Nursing All India").
+    quota_spans = [match.span() for match in NURSING_QUOTA_RE.finditer(rest)]
+    course_match = next(
+        (match for match in COURSE_RE.finditer(rest) if not any(start <= match.start() < end for start, end in quota_spans)),
+        None,
+    )
     if not course_match:
         return None
 
@@ -268,9 +279,163 @@ def parse_mcc_table_row(row: str, page: int, year: int, round_name: str, source_
     }
 
 
+# --- Round 2+ "cumulative" layout -------------------------------------------
+# From Round 2 onwards MCC prints one row per candidate:
+#   Rank | R1 quota, institute, course, remark | ... | Rn quota, institute,
+#   course, allotted category, candidate category, option no. | remarks
+# Earlier-round blocks are "- - - -" when empty; the current-round block is
+# "- - - - - -" when the candidate holds no seat in this round. Only rows with
+# a filled current-round block count towards this round's cut-offs.
+CUMULATIVE_HEADER_RE = re.compile(r"Round\s+1\s+Round\s+2", re.I)
+CUMULATIVE_ROW_START_RE = re.compile(r"^(\d{1,7})\s+(.*)$")
+CUMULATIVE_SKIP_RE = re.compile(
+    r"^(NEET-UG\s+Counselling|Round\s+\d+(\s+Round\s+\d+)+$|Rank\s+Allotted$|Quota\s+Allotted\s+Institute|"
+    r"Category$|candidate$|option\s+No\.?\s+Remarks$|Page\s+No\.|Note\*)",
+    re.I,
+)
+COURSE_ANY_RE = re.compile(r"(?<![A-Za-z.])(MBBS|BDS|B\.?\s*Sc\.?\s*Nursing)\b", re.I)
+# "B.Sc Nursing All India" etc. are quota names, not the course column.
+NURSING_QUOTA_RE = re.compile(r"B\.?\s*Sc\.?\s*Nursing\s+(?:All\s+India|Delhi\s+NCR|IP\s+CW)", re.I)
+CURRENT_TAIL_RE = re.compile(r"^\s*(?P<allotted>\S+(?:\s+PwD)?)\s+(?P<candidate>\S+(?:\s+PwD)?)\s+(?P<option>\d+)\b", re.I)
+PREVIOUS_REMARK_RE = re.compile(
+    r"^(?:\s*(?:-(?=\s|$)|(?:Reported|Not\s+Reported|Retained|Upgraded|Seat\s+Surrendered|Seat\s+Cancelled|Cancelled|Not\s+Joined|Fresh\s+Allotted|Allotted|Not\s+Allotted|Joined)\b\.?))+",
+    re.I,
+)
+
+
+def _squash(value: str) -> str:
+    return re.sub(r"\s+", "", value).lower()
+
+
+def match_known_quota_loose(value: str) -> tuple[str | None, str]:
+    """Like match_known_quota, but tolerant of words broken across lines ("Self- Financed")."""
+    text = compact_space(value)
+    for quota in sorted(KNOWN_QUOTAS, key=len, reverse=True):
+        target = _squash(quota)
+        consumed = ""
+        for index, char in enumerate(text):
+            if not char.isspace():
+                consumed += char.lower()
+            if len(consumed) == len(target):
+                if consumed == target:
+                    rest = text[index + 1 :]
+                    if not rest or rest[0].isspace() or rest[0] in ",":
+                        return quota, compact_space(rest)
+                break
+            if not target.startswith(consumed):
+                break
+    return None, text
+
+
+def is_cumulative_layout(reader: PdfReader) -> bool:
+    for page in reader.pages[:6]:
+        if CUMULATIVE_HEADER_RE.search(page.extract_text() or ""):
+            return True
+    return False
+
+
+def split_cumulative_rows(reader: PdfReader) -> list[tuple[int, str]]:
+    # Quota names wrap mid-word ("Employee s State ..."), so compare squashed prefixes.
+    quota_prefixes = [_squash(quota)[:6] for quota in KNOWN_QUOTAS]
+    quota_first_words = {_squash(quota.split()[0]).rstrip("-") for quota in KNOWN_QUOTAS}
+
+    def looks_like_row_start(rank: int, remainder: str) -> bool:
+        if rank <= last_rank:  # rows are printed in AIR order
+            return False
+        if remainder.startswith("-"):
+            return True
+        if _squash(remainder.split()[0]).rstrip("-") in quota_first_words:
+            return True
+        head = _squash(remainder[:40])[:6]
+        return len(head) >= 3 and any(prefix.startswith(head) or head.startswith(prefix) for prefix in quota_prefixes)
+
+    last_rank = 0
+    rows: list[tuple[int, str]] = []
+    current: list[str] = []
+    current_page = 0
+    for page_no, page in enumerate(reader.pages, start=1):
+        for raw_line in (page.extract_text() or "").splitlines():
+            line = compact_space(raw_line)
+            if not line or CUMULATIVE_SKIP_RE.search(line):
+                continue
+            start = CUMULATIVE_ROW_START_RE.match(line)
+            if start:
+                if looks_like_row_start(int(start.group(1)), start.group(2)):
+                    if current:
+                        rows.append((current_page, compact_space(" ".join(current))))
+                    current = [line]
+                    current_page = page_no
+                    last_rank = int(start.group(1))
+                    continue
+            if current:
+                current.append(line)
+    if current:
+        rows.append((current_page, compact_space(" ".join(current))))
+    return rows
+
+
+def parse_cumulative_row(row: str, page: int, year: int, round_name: str, source_url: str | None, source_file: str, content_hash: str) -> dict[str, Any] | None:
+    start = CUMULATIVE_ROW_START_RE.match(row)
+    if not start:
+        return None
+    rank = int(start.group(1))
+    rest = start.group(2)
+    quota_spans = [match.span() for match in NURSING_QUOTA_RE.finditer(rest)]
+    courses = [
+        match
+        for match in COURSE_ANY_RE.finditer(rest)
+        if not any(start <= match.start() < end for start, end in quota_spans)
+    ]
+    if not courses:
+        return None
+    last = courses[-1]
+    tail = CURRENT_TAIL_RE.match(rest[last.end() :])
+    if not tail:
+        return None  # no seat in the current round ("- - - - - -")
+    allotted = CATEGORY_RE.fullmatch(compact_space(tail.group("allotted")))
+    if not allotted:
+        return None
+    candidate = CATEGORY_RE.fullmatch(compact_space(tail.group("candidate")))
+
+    segment_start = courses[-2].end() if len(courses) > 1 else 0
+    segment = rest[segment_start : last.start()]
+    segment = PREVIOUS_REMARK_RE.sub("", segment).strip()
+    quota, college_text = match_known_quota_loose(segment)
+    if not quota:
+        return None
+    college_name = clean_college_name(college_text)
+    if len(college_name) < 4:
+        return None
+
+    return {
+        "authority": "MCC",
+        "year": year,
+        "round": round_name,
+        "quota": normalize_quota(quota),
+        "category": normalize_category(allotted.group(1)),
+        "candidateCategory": normalize_category(candidate.group(1)) if candidate else None,
+        "course": normalize_course(last.group(1)),
+        "collegeName": college_name,
+        "rank": rank,
+        "serial": None,
+        "sourceUrl": source_url,
+        "sourceFile": source_file,
+        "sourcePage": page,
+        "contentHash": content_hash,
+        "verificationStatus": "parsed_from_official_pdf",
+    }
+
+
 def extract_rows(pdf_path: Path, year: int, round_name: str, source_url: str | None) -> list[dict[str, Any]]:
     reader = PdfReader(str(pdf_path))
     content_hash = sha256_file(pdf_path)
+    if is_cumulative_layout(reader):
+        rows = []
+        for page_no, table_row in split_cumulative_rows(reader):
+            row = parse_cumulative_row(table_row, page_no, year, round_name, source_url, pdf_path.name, content_hash)
+            if row:
+                rows.append(row)
+        return rows
     rows: list[dict[str, Any]] = []
     for index, page in enumerate(reader.pages, start=1):
         text = page.extract_text() or ""
@@ -336,6 +501,26 @@ def build_cutoffs(rows: list[dict[str, Any]], imported_at: str) -> dict[str, Any
     }
 
 
+def merge_into_existing(existing: dict[str, Any], new: dict[str, Any]) -> dict[str, Any]:
+    """Keep every existing cutoff group except the (year, round) slices being re-imported."""
+    replaced = {(row["year"], str(row["round"])) for row in new["cutoffs"]}
+    kept = [
+        row
+        for row in existing.get("cutoffs", [])
+        if (row.get("year"), str(row.get("round"))) not in replaced
+    ]
+    kept_raw = sum(int(row.get("allottedRows") or 0) for row in kept)
+    cutoffs = kept + new["cutoffs"]
+    cutoffs.sort(key=lambda item: (item["year"], str(item["round"]), item["closingRank"], item["collegeName"]))
+    return {
+        "generatedAt": new["generatedAt"],
+        "parser": new["parser"],
+        "rawRows": kept_raw + new["rawRows"],
+        "cutoffGroups": len(cutoffs),
+        "cutoffs": cutoffs,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Import MCC allotment/cutoff PDF into normalized JSON.")
     parser.add_argument("--pdf", required=True, help="Path to official MCC result/cutoff PDF.")
@@ -343,6 +528,11 @@ def main() -> None:
     parser.add_argument("--round", required=True, dest="round_name", help="Round label, e.g. R1, R2, R3, Stray.")
     parser.add_argument("--source-url", default=None, help="Official MCC PDF URL.")
     parser.add_argument("--out", default=str(DEFAULT_OUT), help="Output JSON path.")
+    parser.add_argument(
+        "--merge",
+        action="store_true",
+        help="Merge into the existing --out file: replace only this year+round, keep all other years/rounds.",
+    )
     args = parser.parse_args()
 
     pdf_path = Path(args.pdf).resolve()
@@ -352,11 +542,15 @@ def main() -> None:
     imported_at = datetime.now(timezone.utc).isoformat()
     rows = extract_rows(pdf_path, args.year, args.round_name, args.source_url)
     output = build_cutoffs(rows, imported_at)
+    imported = {"rawRows": output["rawRows"], "cutoffGroups": output["cutoffGroups"]}
 
     out_path = Path(args.out).resolve()
+    if args.merge and out_path.exists():
+        existing = json.loads(out_path.read_text(encoding="utf-8"))
+        output = merge_into_existing(existing, output)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(output, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(json.dumps({"out": str(out_path), "rawRows": output["rawRows"], "cutoffGroups": output["cutoffGroups"]}, indent=2))
+    print(json.dumps({"out": str(out_path), "imported": imported, "rawRows": output["rawRows"], "cutoffGroups": output["cutoffGroups"]}, indent=2))
 
 
 if __name__ == "__main__":
