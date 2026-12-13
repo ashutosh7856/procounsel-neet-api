@@ -1,0 +1,1580 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "PHY-01",
+      "section": "PHY",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Units and Measurement",
+      "subtopic": "Dimensional formulae of physical constants",
+      "difficulty": "medium",
+      "stemHtml": "<p>Match List-I (physical quantity) with List-II (dimensional formula).</p><table><thead><tr><th colspan=\"2\">List-I</th><th colspan=\"2\">List-II</th></tr></thead><tbody><tr><td>P.</td><td>Planck's constant</td><td>(1)</td><td>\\([ML^{-1}T^{-1}]\\)</td></tr><tr><td>Q.</td><td>Universal gravitational constant</td><td>(2)</td><td>\\([MT^{-2}]\\)</td></tr><tr><td>R.</td><td>Coefficient of viscosity</td><td>(3)</td><td>\\([ML^{2}T^{-1}]\\)</td></tr><tr><td>S.</td><td>Surface tension</td><td>(4)</td><td>\\([M^{-1}L^{3}T^{-2}]\\)</td></tr></tbody></table><p>Choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "P-(1), Q-(4), R-(3), S-(2)"
+        },
+        {
+          "id": "B",
+          "textHtml": "P-(3), Q-(4), R-(1), S-(2)"
+        },
+        {
+          "id": "C",
+          "textHtml": "P-(3), Q-(2), R-(1), S-(4)"
+        },
+        {
+          "id": "D",
+          "textHtml": "P-(4), Q-(3), R-(1), S-(2)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Planck's constant: \\(h = E/\\nu \\Rightarrow [ML^{2}T^{-2}]/[T^{-1}] = [ML^{2}T^{-1}]\\) → (3).</p><p>Gravitational constant: \\(G = Fr^{2}/(m_1m_2) \\Rightarrow [MLT^{-2}][L^{2}]/[M^{2}] = [M^{-1}L^{3}T^{-2}]\\) → (4).</p><p>Coefficient of viscosity: \\(\\eta = F/(A\\,dv/dx) \\Rightarrow [MLT^{-2}]/([L^{2}][T^{-1}]) = [ML^{-1}T^{-1}]\\) → (1).</p><p>Surface tension: \\(S = F/l \\Rightarrow [MLT^{-2}]/[L] = [MT^{-2}]\\) → (2).</p><p>So P-(3), Q-(4), R-(1), S-(2).</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-02",
+      "section": "PHY",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Units and Measurement",
+      "subtopic": "Significant figures in arithmetic operations",
+      "difficulty": "easy",
+      "stemHtml": "<p>The mass of a body is measured as 4.237 g and its volume as 2.51 cm<sup>3</sup>. Its density, expressed to the correct number of significant figures, is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(1.688\\ \\text{g cm}^{-3}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(1.7\\ \\text{g cm}^{-3}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(1.69\\ \\text{g cm}^{-3}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(1.6880\\ \\text{g cm}^{-3}\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>\\(\\rho = \\dfrac{4.237}{2.51} = 1.688\\ldots\\ \\text{g cm}^{-3}\\).</p><p>In multiplication or division, the result keeps as many significant figures as the least precise quantity. The mass has 4 significant figures and the volume has 3, so the answer must have 3 significant figures.</p><p>Rounding 1.688 to 3 significant figures gives \\(1.69\\ \\text{g cm}^{-3}\\).</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-03",
+      "section": "PHY",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Motion in a Straight Line",
+      "subtopic": "Distance travelled in the nth second",
+      "difficulty": "easy",
+      "stemHtml": "<p>A body starts from rest and moves along a straight line with uniform acceleration. The ratio of the distances covered by it in the 3rd second and in the 5th second of its motion is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "5 : 9"
+        },
+        {
+          "id": "B",
+          "textHtml": "9 : 25"
+        },
+        {
+          "id": "C",
+          "textHtml": "3 : 5"
+        },
+        {
+          "id": "D",
+          "textHtml": "5 : 7"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Distance in the \\(n\\)th second: \\(s_n = u + \\dfrac{a}{2}(2n-1)\\). With \\(u = 0\\), \\(s_n \\propto (2n-1)\\).</p><p>\\(s_3 : s_5 = (2\\times3-1) : (2\\times5-1) = 5 : 9\\).</p><p>(9 : 25 is the ratio of total distances in the first 3 s and first 5 s, not of the 3rd and 5th seconds.)</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-04",
+      "section": "PHY",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Motion in a Plane",
+      "subtopic": "Projectile motion: maximum height and range",
+      "difficulty": "medium",
+      "stemHtml": "<p>A projectile is fired from level ground such that its maximum height is equal to its horizontal range. The angle of projection with the horizontal is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(45^\\circ\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\tan^{-1}\\left(\\tfrac{1}{4}\\right)\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\tan^{-1}(2)\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\tan^{-1}(4)\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>\\(H = \\dfrac{u^{2}\\sin^{2}\\theta}{2g}\\) and \\(R = \\dfrac{u^{2}\\sin 2\\theta}{g} = \\dfrac{2u^{2}\\sin\\theta\\cos\\theta}{g}\\).</p><p>Setting \\(H = R\\): \\(\\dfrac{\\sin^{2}\\theta}{2} = 2\\sin\\theta\\cos\\theta \\Rightarrow \\tan\\theta = 4\\).</p><p>So \\(\\theta = \\tan^{-1}(4)\\).</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-05",
+      "section": "PHY",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Motion in a Plane",
+      "subtopic": "Uniform circular motion",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> In uniform circular motion, the acceleration of the particle is a constant vector.</p><p><strong>Statement II:</strong> In uniform circular motion, the velocity of the particle is perpendicular to its acceleration at every instant.</p><p>In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false."
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Statement I is false: the centripetal acceleration has constant magnitude \\(v^{2}/r\\), but its direction (always towards the centre) changes continuously, so it is not a constant vector.</p><p>Statement II is true: the velocity is along the tangent and the acceleration is along the radius towards the centre, so they are perpendicular at every instant.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-06",
+      "section": "PHY",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Laws of Motion",
+      "subtopic": "Apparent weight in an accelerating lift",
+      "difficulty": "easy",
+      "stemHtml": "<p>A man of mass 60 kg stands on a weighing machine placed on the floor of a lift. The lift is moving downward with an acceleration of \\(2\\ \\text{m s}^{-2}\\). The reading of the machine is (take \\(g = 10\\ \\text{m s}^{-2}\\))</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "600 N"
+        },
+        {
+          "id": "B",
+          "textHtml": "480 N"
+        },
+        {
+          "id": "C",
+          "textHtml": "720 N"
+        },
+        {
+          "id": "D",
+          "textHtml": "120 N"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Taking downward as positive for the man: \\(mg - N = ma\\).</p><p>\\(N = m(g - a) = 60 \\times (10 - 2) = 480\\ \\text{N}\\).</p><p>The machine reads the normal force, so it shows 480 N.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-07",
+      "section": "PHY",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Laws of Motion",
+      "subtopic": "Banking of roads with friction",
+      "difficulty": "hard",
+      "stemHtml": "<p>A circular road of radius 20 m is banked at an angle of \\(37^\\circ\\) (take \\(\\tan 37^\\circ = 3/4\\)). The coefficient of static friction between the tyres and the road is 0.5. The maximum speed with which a car can go round this curve without skidding is (take \\(g = 10\\ \\text{m s}^{-2}\\))</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(10\\ \\text{m s}^{-1}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(5\\sqrt{6}\\ \\text{m s}^{-1}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(20\\ \\text{m s}^{-1}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(25\\ \\text{m s}^{-1}\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>At maximum speed, friction acts down the slope. Resolving forces gives</p><p>\\[v_{\\max}^{2} = rg\\,\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\]</p><p>\\(v_{\\max}^{2} = 20 \\times 10 \\times \\dfrac{0.5 + 0.75}{1 - 0.5 \\times 0.75} = 200 \\times \\dfrac{1.25}{0.625} = 400\\).</p><p>\\(v_{\\max} = 20\\ \\text{m s}^{-1}\\).</p><p>(\\(5\\sqrt{6}\\ \\text{m s}^{-1}\\) is the optimum speed \\(\\sqrt{rg\\tan\\theta}\\), at which no friction is needed; it is not the maximum speed.)</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-08",
+      "section": "PHY",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Work, Energy and Power",
+      "subtopic": "Power and efficiency",
+      "difficulty": "medium",
+      "stemHtml": "<p>An electric pump lifts 300 kg of water per minute from a well to a height of 20 m. If the efficiency of the pump is 50%, the electrical power it consumes is (take \\(g = 10\\ \\text{m s}^{-2}\\))</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "2 kW"
+        },
+        {
+          "id": "B",
+          "textHtml": "1 kW"
+        },
+        {
+          "id": "C",
+          "textHtml": "0.5 kW"
+        },
+        {
+          "id": "D",
+          "textHtml": "4 kW"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Useful (output) power \\(= \\dfrac{mgh}{t} = \\dfrac{300 \\times 10 \\times 20}{60} = 1000\\ \\text{W}\\).</p><p>Efficiency \\(= \\dfrac{P_{\\text{out}}}{P_{\\text{in}}} \\Rightarrow P_{\\text{in}} = \\dfrac{1000}{0.5} = 2000\\ \\text{W} = 2\\ \\text{kW}\\).</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-09",
+      "section": "PHY",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "System of Particles and Rotational Motion",
+      "subtopic": "Moment of inertia: parallel axis theorem",
+      "difficulty": "medium",
+      "stemHtml": "<p>The moment of inertia of a uniform circular disc of mass 2 kg and radius 10 cm about a tangent perpendicular to its plane is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(0.010\\ \\text{kg m}^{2}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(0.030\\ \\text{kg m}^{2}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(0.025\\ \\text{kg m}^{2}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(0.020\\ \\text{kg m}^{2}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>About the central axis perpendicular to the plane, \\(I_{\\text{cm}} = \\tfrac{1}{2}MR^{2}\\).</p><p>The tangent perpendicular to the plane is parallel to this axis at distance \\(R\\). By the parallel axis theorem,</p><p>\\(I = \\tfrac{1}{2}MR^{2} + MR^{2} = \\tfrac{3}{2}MR^{2} = 1.5 \\times 2 \\times (0.1)^{2} = 0.030\\ \\text{kg m}^{2}\\).</p><p>(0.025 kg m<sup>2</sup> \\(= \\tfrac{5}{4}MR^{2}\\) is for a tangent in the plane of the disc.)</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-10",
+      "section": "PHY",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "System of Particles and Rotational Motion",
+      "subtopic": "Rotational dynamics of a pulley",
+      "difficulty": "hard",
+      "stemHtml": "<p>A light string is wound round a uniform solid cylinder of mass 4 kg and radius 0.2 m, which is free to rotate about its horizontal axis. A block of mass 2 kg hangs from the free end of the string. When the block is released, the string does not slip on the cylinder. The tension in the string is (take \\(g = 10\\ \\text{m s}^{-2}\\))</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "20 N"
+        },
+        {
+          "id": "B",
+          "textHtml": "5 N"
+        },
+        {
+          "id": "C",
+          "textHtml": "15 N"
+        },
+        {
+          "id": "D",
+          "textHtml": "10 N"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>For the block: \\(mg - T = ma\\).</p><p>For the cylinder: \\(TR = I\\alpha = \\tfrac{1}{2}MR^{2}\\cdot\\dfrac{a}{R} \\Rightarrow T = \\tfrac{1}{2}Ma\\).</p><p>Adding: \\(mg = \\left(m + \\tfrac{M}{2}\\right)a \\Rightarrow a = \\dfrac{2 \\times 10}{2 + 2} = 5\\ \\text{m s}^{-2}\\).</p><p>\\(T = \\tfrac{1}{2}Ma = \\tfrac{1}{2} \\times 4 \\times 5 = 10\\ \\text{N}\\). (Check: \\(m(g-a) = 2 \\times 5 = 10\\ \\text{N}\\).)</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-11",
+      "section": "PHY",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Gravitation",
+      "subtopic": "Escape speed",
+      "difficulty": "medium",
+      "stemHtml": "<p>The escape speed from the Earth's surface is \\(11.2\\ \\text{km s}^{-1}\\). A planet has the same mean density as the Earth but twice its radius. The escape speed from the surface of this planet is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(11.2\\ \\text{km s}^{-1}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(15.8\\ \\text{km s}^{-1}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(22.4\\ \\text{km s}^{-1}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(44.8\\ \\text{km s}^{-1}\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>\\(v_e = \\sqrt{\\dfrac{2GM}{R}}\\) with \\(M = \\tfrac{4}{3}\\pi R^{3}\\rho\\), so \\(v_e = R\\sqrt{\\tfrac{8}{3}\\pi G\\rho} \\propto R\\sqrt{\\rho}\\).</p><p>With the same density and twice the radius, \\(v_e' = 2 \\times 11.2 = 22.4\\ \\text{km s}^{-1}\\).</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-12",
+      "section": "PHY",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Gravitation",
+      "subtopic": "Energy of an orbiting satellite",
+      "difficulty": "hard",
+      "stemHtml": "<p>A satellite of mass \\(m\\) revolves round the Earth in a circular orbit of radius \\(2R\\), measured from the centre of the Earth (\\(R\\) = radius of the Earth, \\(g\\) = acceleration due to gravity at the Earth's surface). The minimum energy needed to shift it to a circular orbit of radius \\(3R\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac{mgR}{12}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac{mgR}{6}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac{mgR}{3}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{mgR}{24}\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Total energy in a circular orbit of radius \\(r\\): \\(E = -\\dfrac{GMm}{2r}\\).</p><p>\\(\\Delta E = E_{3R} - E_{2R} = \\dfrac{GMm}{2}\\left(\\dfrac{1}{2R} - \\dfrac{1}{3R}\\right) = \\dfrac{GMm}{12R}\\).</p><p>Using \\(GM = gR^{2}\\): \\(\\Delta E = \\dfrac{mgR}{12}\\).</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-13",
+      "section": "PHY",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Mechanical Properties of Solids",
+      "subtopic": "Elastic potential energy per unit volume",
+      "difficulty": "medium",
+      "stemHtml": "<p>A steel wire (Young's modulus \\(2 \\times 10^{11}\\ \\text{N m}^{-2}\\)) is stretched within its elastic limit so that the longitudinal strain is \\(1 \\times 10^{-3}\\). The elastic potential energy stored per unit volume of the wire is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(2 \\times 10^{5}\\ \\text{J m}^{-3}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(1 \\times 10^{5}\\ \\text{J m}^{-3}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(1 \\times 10^{8}\\ \\text{J m}^{-3}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(2 \\times 10^{8}\\ \\text{J m}^{-3}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Energy per unit volume \\(u = \\tfrac{1}{2} \\times \\text{stress} \\times \\text{strain} = \\tfrac{1}{2}Y(\\text{strain})^{2}\\).</p><p>\\(u = \\tfrac{1}{2} \\times 2 \\times 10^{11} \\times (10^{-3})^{2} = 1 \\times 10^{5}\\ \\text{J m}^{-3}\\).</p><p>(\\(2 \\times 10^{8}\\ \\text{N m}^{-2}\\) is the stress, not the energy density.)</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-14",
+      "section": "PHY",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Mechanical Properties of Fluids",
+      "subtopic": "Stokes' law and terminal velocity",
+      "difficulty": "medium",
+      "stemHtml": "<p>Eight identical spherical raindrops, each falling through air with a terminal velocity of \\(5\\ \\text{cm s}^{-1}\\), coalesce to form a single bigger drop. The terminal velocity of the bigger drop is (assume Stokes' law holds)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(10\\ \\text{cm s}^{-1}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(40\\ \\text{cm s}^{-1}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(20\\ \\text{cm s}^{-1}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(80\\ \\text{cm s}^{-1}\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Volume is conserved: \\(8 \\times \\tfrac{4}{3}\\pi r^{3} = \\tfrac{4}{3}\\pi R^{3} \\Rightarrow R = 2r\\).</p><p>Terminal velocity \\(v_t = \\dfrac{2r^{2}(\\rho - \\sigma)g}{9\\eta} \\propto r^{2}\\).</p><p>\\(v' = 5 \\times (2)^{2} = 20\\ \\text{cm s}^{-1}\\).</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-15",
+      "section": "PHY",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Thermal Properties of Matter",
+      "subtopic": "Thermal conduction through rods in series",
+      "difficulty": "medium",
+      "stemHtml": "<p>Two rods A and B of the same area of cross-section are joined end to end. Rod A has length 20 cm and thermal conductivity \\(2K\\); rod B has length 30 cm and thermal conductivity \\(K\\). The free end of A is kept at \\(100^\\circ\\text{C}\\) and the free end of B at \\(0^\\circ\\text{C}\\). The sides are insulated. In the steady state, the temperature of the junction is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(40^\\circ\\text{C}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(60^\\circ\\text{C}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(50^\\circ\\text{C}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(75^\\circ\\text{C}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>In the steady state the same heat current \\(H = \\dfrac{KA\\,\\Delta T}{L}\\) flows through both rods. Let the junction temperature be \\(T\\).</p><p>\\(\\dfrac{2K A(100 - T)}{20} = \\dfrac{K A(T - 0)}{30}\\)</p><p>\\(\\dfrac{100 - T}{10} = \\dfrac{T}{30} \\Rightarrow 300 - 3T = T \\Rightarrow T = 75^\\circ\\text{C}\\).</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-16",
+      "section": "PHY",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Thermodynamics",
+      "subtopic": "First law of thermodynamics: isobaric process",
+      "difficulty": "medium",
+      "stemHtml": "<p>An ideal diatomic gas (rigid molecules, no vibrational modes) is heated at constant pressure. The ratio of the work done by the gas \\(W\\), the increase in its internal energy \\(\\Delta U\\) and the heat supplied \\(Q\\), i.e. \\(W : \\Delta U : Q\\), is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "2 : 5 : 7"
+        },
+        {
+          "id": "B",
+          "textHtml": "2 : 3 : 5"
+        },
+        {
+          "id": "C",
+          "textHtml": "5 : 2 : 7"
+        },
+        {
+          "id": "D",
+          "textHtml": "2 : 7 : 5"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>At constant pressure: \\(W = P\\Delta V = nR\\Delta T\\).</p><p>For a rigid diatomic gas, \\(C_v = \\tfrac{5}{2}R\\) and \\(C_p = \\tfrac{7}{2}R\\), so \\(\\Delta U = \\tfrac{5}{2}nR\\Delta T\\) and \\(Q = \\tfrac{7}{2}nR\\Delta T\\).</p><p>\\(W : \\Delta U : Q = 1 : \\tfrac{5}{2} : \\tfrac{7}{2} = 2 : 5 : 7\\). (Check: \\(Q = \\Delta U + W\\).)</p><p>(2 : 3 : 5 would be the ratio for a monatomic gas.)</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-17",
+      "section": "PHY",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Thermodynamics",
+      "subtopic": "Adiabatic process and second law of thermodynamics",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> When an ideal gas expands reversibly and adiabatically, doing work on its surroundings, its temperature decreases.</p><p><strong>Statement II:</strong> Heat can never be transferred from a colder body to a hotter body, whatever arrangement is used.</p><p>In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false."
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Statement I is true: in an adiabatic process \\(Q = 0\\), so \\(\\Delta U = -W\\). During expansion the gas does positive work, so its internal energy, and hence its temperature, decreases.</p><p>Statement II is false: the Clausius statement of the second law says heat cannot flow from a colder to a hotter body <em>by itself</em> (with no other effect). A refrigerator does transfer heat from a cold body to a hot body when external work is done on it.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-18",
+      "section": "PHY",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Kinetic Theory",
+      "subtopic": "Root mean square speed",
+      "difficulty": "medium",
+      "stemHtml": "<p>The temperature at which the root mean square speed of oxygen molecules is equal to the root mean square speed of hydrogen molecules at \\(27^\\circ\\text{C}\\) is (molar masses: O<sub>2</sub> = 32 g mol<sup>-1</sup>, H<sub>2</sub> = 2 g mol<sup>-1</sup>)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "2400 K"
+        },
+        {
+          "id": "B",
+          "textHtml": "4800 K"
+        },
+        {
+          "id": "C",
+          "textHtml": "1200 K"
+        },
+        {
+          "id": "D",
+          "textHtml": "600 K"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>\\(v_{\\text{rms}} = \\sqrt{\\dfrac{3RT}{M}}\\). Equal speeds require \\(\\dfrac{T_{O}}{M_{O}} = \\dfrac{T_{H}}{M_{H}}\\).</p><p>\\(T_{O} = 300 \\times \\dfrac{32}{2} = 4800\\ \\text{K}\\).</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-19",
+      "section": "PHY",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Kinetic Theory",
+      "subtopic": "Law of equipartition of energy",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p><strong>Assertion (A):</strong> The molar specific heat at constant volume of a monatomic ideal gas is \\(\\tfrac{3}{2}R\\).</p><p><strong>Reason (R):</strong> A monatomic gas molecule has only three (translational) degrees of freedom, and by the law of equipartition each contributes \\(\\tfrac{1}{2}k_BT\\) to its average energy.</p><p>In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Assertion (A) and Reason (R) are true and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Assertion (A) and Reason (R) are true but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "textHtml": "Assertion (A) is true but Reason (R) is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Assertion (A) is false but Reason (R) is true."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>(R) is true: a monatomic molecule can only translate along x, y and z; each quadratic term contributes \\(\\tfrac{1}{2}k_BT\\).</p><p>So the internal energy of one mole is \\(U = 3 \\times \\tfrac{1}{2}k_BT \\times N_A = \\tfrac{3}{2}RT\\), giving \\(C_v = \\dfrac{dU}{dT} = \\tfrac{3}{2}R\\). (A) is true and follows directly from (R).</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-20",
+      "section": "PHY",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Oscillations",
+      "subtopic": "Simple pendulum in an accelerating frame",
+      "difficulty": "medium",
+      "stemHtml": "<p>A simple pendulum has a time period of 2 s when the lift in which it hangs is at rest. If the lift moves downward with an acceleration of \\(\\tfrac{3g}{4}\\), the time period of the pendulum becomes</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "1 s"
+        },
+        {
+          "id": "B",
+          "textHtml": "2 s"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(2\\sqrt{2}\\) s"
+        },
+        {
+          "id": "D",
+          "textHtml": "4 s"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>In the lift's frame, the effective gravity is \\(g_{\\text{eff}} = g - a = g - \\tfrac{3g}{4} = \\tfrac{g}{4}\\).</p><p>\\(T = 2\\pi\\sqrt{\\dfrac{l}{g_{\\text{eff}}}} \\Rightarrow T' = T\\sqrt{\\dfrac{g}{g/4}} = 2 \\times 2 = 4\\ \\text{s}\\).</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-21",
+      "section": "PHY",
+      "number": 21,
+      "type": "MCQ",
+      "topic": "Waves",
+      "subtopic": "Equation of a progressive wave",
+      "difficulty": "easy",
+      "stemHtml": "<p>A progressive wave on a string is described by \\(y = 0.05\\sin(20\\pi t - 0.5\\pi x)\\), where \\(x\\) and \\(y\\) are in metres and \\(t\\) is in seconds. The speed of the wave is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(10\\ \\text{m s}^{-1}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(0.025\\ \\text{m s}^{-1}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(40\\ \\text{m s}^{-1}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(20\\ \\text{m s}^{-1}\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Comparing with \\(y = a\\sin(\\omega t - kx)\\): \\(\\omega = 20\\pi\\ \\text{rad s}^{-1}\\) and \\(k = 0.5\\pi\\ \\text{rad m}^{-1}\\).</p><p>\\(v = \\dfrac{\\omega}{k} = \\dfrac{20\\pi}{0.5\\pi} = 40\\ \\text{m s}^{-1}\\).</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-22",
+      "section": "PHY",
+      "number": 22,
+      "type": "MCQ",
+      "topic": "Waves",
+      "subtopic": "Beats",
+      "difficulty": "medium",
+      "stemHtml": "<p>A tuning fork A of frequency 256 Hz produces 4 beats per second with another tuning fork B. When a little wax is stuck on the prongs of B, the number of beats falls to 2 per second. The original frequency of B is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "252 Hz"
+        },
+        {
+          "id": "B",
+          "textHtml": "260 Hz"
+        },
+        {
+          "id": "C",
+          "textHtml": "258 Hz"
+        },
+        {
+          "id": "D",
+          "textHtml": "254 Hz"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>From 4 beats per second, \\(f_B = 256 \\pm 4\\), i.e. 260 Hz or 252 Hz.</p><p>Loading B with wax lowers its frequency. If \\(f_B = 252\\) Hz, lowering it would increase the beats above 4. If \\(f_B = 260\\) Hz, lowering it (to about 258 Hz) brings it closer to 256 Hz and the beats fall to 2.</p><p>So \\(f_B = 260\\ \\text{Hz}\\).</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-23",
+      "section": "PHY",
+      "number": 23,
+      "type": "MCQ",
+      "topic": "Electric Charges and Fields",
+      "subtopic": "Coulomb's law and sharing of charge",
+      "difficulty": "medium",
+      "stemHtml": "<p>Two identical small conducting spheres carry charges \\(+q\\) and \\(-3q\\) and attract each other with a force \\(F\\) when kept a distance \\(r\\) apart. They are touched together and then placed again at distance \\(r\\). The force between them now is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(F/3\\), attractive"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(F\\), repulsive"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(3F\\), attractive"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(F/3\\), repulsive"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Initially \\(F = \\dfrac{k(q)(3q)}{r^{2}} = \\dfrac{3kq^{2}}{r^{2}}\\) (attractive).</p><p>On touching, identical spheres share the total charge equally: each gets \\(\\dfrac{q - 3q}{2} = -q\\).</p><p>New force \\(F' = \\dfrac{kq^{2}}{r^{2}} = \\dfrac{F}{3}\\). Both charges are negative, so the force is repulsive.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-24",
+      "section": "PHY",
+      "number": 24,
+      "type": "MCQ",
+      "topic": "Electric Charges and Fields",
+      "subtopic": "Electric field lines and field due to a charged sheet",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> The electric field due to a uniformly charged infinite plane sheet decreases inversely with the distance from the sheet.</p><p><strong>Statement II:</strong> Two electric field lines can cross each other at a point where the field is strong.</p><p>In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false."
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true."
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Statement I is false: by Gauss's law, the field of an infinite plane sheet is \\(E = \\dfrac{\\sigma}{2\\varepsilon_0}\\), independent of the distance from the sheet. (The \\(1/r\\) dependence is for an infinitely long line charge.)</p><p>Statement II is false: the field at a point has a single direction. If two field lines crossed, the field would have two directions at that point, which is impossible.</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-25",
+      "section": "PHY",
+      "number": 25,
+      "type": "MCQ",
+      "topic": "Electrostatic Potential and Capacitance",
+      "subtopic": "Potential energy of a system of charges",
+      "difficulty": "medium",
+      "stemHtml": "<p>Three point charges, each of \\(1\\ \\mu\\text{C}\\), are brought from infinity and placed at the vertices of an equilateral triangle of side 30 cm in vacuum. The work done in assembling this system is (take \\(\\dfrac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^{9}\\ \\text{N m}^{2}\\text{C}^{-2}\\))</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "0.03 J"
+        },
+        {
+          "id": "B",
+          "textHtml": "0.27 J"
+        },
+        {
+          "id": "C",
+          "textHtml": "0.09 J"
+        },
+        {
+          "id": "D",
+          "textHtml": "0.06 J"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>The work done equals the electrostatic potential energy of the system, the sum over all three pairs:</p><p>\\(U = 3 \\times \\dfrac{kq^{2}}{a} = 3 \\times \\dfrac{9 \\times 10^{9} \\times (10^{-6})^{2}}{0.3} = 3 \\times 0.03 = 0.09\\ \\text{J}\\).</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-26",
+      "section": "PHY",
+      "number": 26,
+      "type": "MCQ",
+      "topic": "Electrostatic Potential and Capacitance",
+      "subtopic": "Equipotential surfaces",
+      "difficulty": "easy",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p><strong>Assertion (A):</strong> The electric field at any point is always normal to the equipotential surface passing through that point.</p><p><strong>Reason (R):</strong> No work is done in moving a test charge from one point to another on an equipotential surface.</p><p>In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Assertion (A) and Reason (R) are true and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Assertion (A) and Reason (R) are true but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "textHtml": "Assertion (A) is true but Reason (R) is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Assertion (A) is false but Reason (R) is true."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>(R) is true: \\(W = q(V_B - V_A) = 0\\) because all points of an equipotential surface are at the same potential.</p><p>(A) is true, and (R) explains it: if the field had a component along the surface, moving a charge along the surface against that component would need work, which contradicts (R). So the field can have no component along the surface and must be normal to it.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-27",
+      "section": "PHY",
+      "number": 27,
+      "type": "MCQ",
+      "topic": "Current Electricity",
+      "subtopic": "Meter bridge",
+      "difficulty": "easy",
+      "stemHtml": "<p>In a meter bridge experiment, a resistance of \\(2\\ \\Omega\\) is placed in the left gap and an unknown resistance \\(X\\) in the right gap. The balance point is found at 40 cm from the left end of the wire. The value of \\(X\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(1.33\\ \\Omega\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(2\\ \\Omega\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(4\\ \\Omega\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(3\\ \\Omega\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>At balance: \\(\\dfrac{R}{X} = \\dfrac{l}{100 - l}\\).</p><p>\\(\\dfrac{2}{X} = \\dfrac{40}{60} \\Rightarrow X = \\dfrac{2 \\times 60}{40} = 3\\ \\Omega\\).</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-28",
+      "section": "PHY",
+      "number": 28,
+      "type": "MCQ",
+      "topic": "Current Electricity",
+      "subtopic": "Cells in parallel",
+      "difficulty": "hard",
+      "stemHtml": "<p>Two cells, one of emf 6 V and internal resistance \\(1\\ \\Omega\\) and the other of emf 3 V and internal resistance \\(2\\ \\Omega\\), are connected in parallel (positive terminal to positive terminal). This combination is connected across an external resistor of \\(\\tfrac{4}{3}\\ \\Omega\\). The current through the external resistor is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "4.5 A"
+        },
+        {
+          "id": "B",
+          "textHtml": "2.5 A"
+        },
+        {
+          "id": "C",
+          "textHtml": "1.5 A"
+        },
+        {
+          "id": "D",
+          "textHtml": "3.0 A"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>Equivalent emf: \\(\\varepsilon_{\\text{eq}} = \\dfrac{\\varepsilon_1 r_2 + \\varepsilon_2 r_1}{r_1 + r_2} = \\dfrac{6 \\times 2 + 3 \\times 1}{3} = 5\\ \\text{V}\\).</p><p>Equivalent internal resistance: \\(r_{\\text{eq}} = \\dfrac{r_1 r_2}{r_1 + r_2} = \\dfrac{2}{3}\\ \\Omega\\).</p><p>\\(I = \\dfrac{\\varepsilon_{\\text{eq}}}{r_{\\text{eq}} + R} = \\dfrac{5}{\\tfrac{2}{3} + \\tfrac{4}{3}} = 2.5\\ \\text{A}\\).</p><p>Check with Kirchhoff's rules: terminal voltage \\(V = 2.5 \\times \\tfrac{4}{3} = \\tfrac{10}{3}\\ \\text{V}\\); \\(I_1 = 6 - \\tfrac{10}{3} = \\tfrac{8}{3}\\ \\text{A}\\), \\(I_2 = \\dfrac{3 - 10/3}{2} = -\\tfrac{1}{6}\\ \\text{A}\\); \\(I_1 + I_2 = 2.5\\ \\text{A}\\).</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-29",
+      "section": "PHY",
+      "number": 29,
+      "type": "MCQ",
+      "topic": "Moving Charges and Magnetism",
+      "subtopic": "Magnetic field at the centre of a circular coil",
+      "difficulty": "easy",
+      "stemHtml": "<p>A circular coil of 100 turns and radius 10 cm carries a current of 1 A. The magnetic field at its centre is (take \\(\\mu_0 = 4\\pi \\times 10^{-7}\\ \\text{T m A}^{-1}\\))</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\pi \\times 10^{-4}\\ \\text{T}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(4\\pi \\times 10^{-4}\\ \\text{T}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(2\\pi \\times 10^{-4}\\ \\text{T}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(2\\pi \\times 10^{-5}\\ \\text{T}\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>\\(B = \\dfrac{\\mu_0 N I}{2R} = \\dfrac{4\\pi \\times 10^{-7} \\times 100 \\times 1}{2 \\times 0.1} = 2\\pi \\times 10^{-4}\\ \\text{T}\\).</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-30",
+      "section": "PHY",
+      "number": 30,
+      "type": "MCQ",
+      "topic": "Magnetism and Matter",
+      "subtopic": "Earth's magnetism: angle of dip",
+      "difficulty": "easy",
+      "stemHtml": "<p>At a certain place, the horizontal component of the Earth's magnetic field is \\(\\sqrt{3}\\) times its vertical component. The angle of dip at that place is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(30^\\circ\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(60^\\circ\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(45^\\circ\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(90^\\circ\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>\\(\\tan\\delta = \\dfrac{B_V}{B_H} = \\dfrac{B_V}{\\sqrt{3}B_V} = \\dfrac{1}{\\sqrt{3}} \\Rightarrow \\delta = 30^\\circ\\).</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-31",
+      "section": "PHY",
+      "number": 31,
+      "type": "MCQ",
+      "topic": "Magnetism and Matter",
+      "subtopic": "SI units of magnetic quantities",
+      "difficulty": "easy",
+      "stemHtml": "<p>Match List-I (physical quantity) with List-II (SI unit).</p><table><thead><tr><th colspan=\"2\">List-I</th><th colspan=\"2\">List-II</th></tr></thead><tbody><tr><td>P.</td><td>Magnetic dipole moment</td><td>(1)</td><td>\\(\\text{A m}^{-1}\\)</td></tr><tr><td>Q.</td><td>Magnetic field \\(B\\)</td><td>(2)</td><td>tesla (T)</td></tr><tr><td>R.</td><td>Magnetic flux</td><td>(3)</td><td>\\(\\text{A m}^{2}\\)</td></tr><tr><td>S.</td><td>Magnetisation</td><td>(4)</td><td>weber (Wb)</td></tr></tbody></table><p>Choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "P-(1), Q-(2), R-(4), S-(3)"
+        },
+        {
+          "id": "B",
+          "textHtml": "P-(3), Q-(4), R-(2), S-(1)"
+        },
+        {
+          "id": "C",
+          "textHtml": "P-(4), Q-(2), R-(3), S-(1)"
+        },
+        {
+          "id": "D",
+          "textHtml": "P-(3), Q-(2), R-(4), S-(1)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Magnetic dipole moment \\(m = NIA\\), unit \\(\\text{A m}^{2}\\) → (3).</p><p>Magnetic field \\(B\\): unit tesla → (2).</p><p>Magnetic flux \\(\\Phi = BA\\): unit \\(\\text{T m}^{2}\\) = weber → (4).</p><p>Magnetisation \\(M\\) = magnetic moment per unit volume: \\(\\text{A m}^{2}/\\text{m}^{3} = \\text{A m}^{-1}\\) → (1).</p><p>So P-(3), Q-(2), R-(4), S-(1).</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-32",
+      "section": "PHY",
+      "number": 32,
+      "type": "MCQ",
+      "topic": "Electromagnetic Induction",
+      "subtopic": "Emf induced in a rotating rod",
+      "difficulty": "medium",
+      "stemHtml": "<p>A metal rod of length 1 m is rotated about an axis through one of its ends, perpendicular to the rod, with an angular speed of \\(20\\ \\text{rad s}^{-1}\\). A uniform magnetic field of 0.5 T acts parallel to the axis of rotation. The emf induced between the two ends of the rod is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "10 V"
+        },
+        {
+          "id": "B",
+          "textHtml": "5 V"
+        },
+        {
+          "id": "C",
+          "textHtml": "2.5 V"
+        },
+        {
+          "id": "D",
+          "textHtml": "20 V"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>An element \\(dr\\) at distance \\(r\\) from the axis moves with speed \\(\\omega r\\), so \\(d\\varepsilon = B\\omega r\\,dr\\).</p><p>\\(\\varepsilon = \\int_0^{l} B\\omega r\\,dr = \\tfrac{1}{2}B\\omega l^{2} = \\tfrac{1}{2} \\times 0.5 \\times 20 \\times 1^{2} = 5\\ \\text{V}\\).</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-33",
+      "section": "PHY",
+      "number": 33,
+      "type": "MCQ",
+      "topic": "Alternating Current",
+      "subtopic": "Power in a purely inductive circuit",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p><strong>Assertion (A):</strong> The average power consumed over a complete cycle in a purely inductive ac circuit is zero.</p><p><strong>Reason (R):</strong> The inductive reactance of a coil does not depend on the frequency of the applied ac voltage.</p><p>In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Assertion (A) and Reason (R) are true and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Assertion (A) and Reason (R) are true but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "textHtml": "Assertion (A) is true but Reason (R) is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Assertion (A) is false but Reason (R) is true."
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>(A) is true: in a pure inductor the current lags the voltage by \\(\\pi/2\\), so \\(P_{\\text{av}} = V_{\\text{rms}}I_{\\text{rms}}\\cos\\dfrac{\\pi}{2} = 0\\).</p><p>(R) is false: \\(X_L = \\omega L = 2\\pi\\nu L\\), which is directly proportional to the frequency.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-34",
+      "section": "PHY",
+      "number": 34,
+      "type": "MCQ",
+      "topic": "Alternating Current",
+      "subtopic": "Series LCR circuit at resonance",
+      "difficulty": "hard",
+      "stemHtml": "<p>A series LCR circuit has \\(R = 10\\ \\Omega\\), \\(L = 0.1\\ \\text{H}\\) and \\(C = 10\\ \\mu\\text{F}\\). It is connected to a variable-frequency ac source of rms voltage 20 V, and the frequency is adjusted to resonance. The rms voltage across the inductor is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "200 V"
+        },
+        {
+          "id": "B",
+          "textHtml": "20 V"
+        },
+        {
+          "id": "C",
+          "textHtml": "100 V"
+        },
+        {
+          "id": "D",
+          "textHtml": "400 V"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Resonant angular frequency: \\(\\omega_0 = \\dfrac{1}{\\sqrt{LC}} = \\dfrac{1}{\\sqrt{0.1 \\times 10 \\times 10^{-6}}} = \\dfrac{1}{10^{-3}} = 1000\\ \\text{rad s}^{-1}\\).</p><p>At resonance \\(Z = R = 10\\ \\Omega\\), so \\(I_{\\text{rms}} = \\dfrac{20}{10} = 2\\ \\text{A}\\).</p><p>\\(X_L = \\omega_0 L = 1000 \\times 0.1 = 100\\ \\Omega\\), so \\(V_L = I X_L = 2 \\times 100 = 200\\ \\text{V}\\).</p><p>(The voltages across L and C are each 200 V but opposite in phase, so they cancel and the source voltage of 20 V appears across R.)</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-35",
+      "section": "PHY",
+      "number": 35,
+      "type": "MCQ",
+      "topic": "Electromagnetic Waves",
+      "subtopic": "Relation between electric and magnetic field amplitudes",
+      "difficulty": "easy",
+      "stemHtml": "<p>In a plane electromagnetic wave travelling in vacuum, the amplitude of the magnetic field is \\(2 \\times 10^{-8}\\ \\text{T}\\). The amplitude of the electric field is (take \\(c = 3 \\times 10^{8}\\ \\text{m s}^{-1}\\))</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(3\\ \\text{V m}^{-1}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(60\\ \\text{V m}^{-1}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(0.6\\ \\text{V m}^{-1}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(6\\ \\text{V m}^{-1}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>\\(E_0 = cB_0 = 3 \\times 10^{8} \\times 2 \\times 10^{-8} = 6\\ \\text{V m}^{-1}\\).</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-36",
+      "section": "PHY",
+      "number": 36,
+      "type": "MCQ",
+      "topic": "Ray Optics and Optical Instruments",
+      "subtopic": "Mirror formula and magnification",
+      "difficulty": "easy",
+      "stemHtml": "<p>An object is placed 15 cm in front of a concave mirror of focal length 10 cm. The image formed is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "30 cm behind the mirror, virtual and erect, magnification +2"
+        },
+        {
+          "id": "B",
+          "textHtml": "6 cm in front of the mirror, real and inverted, magnification &minus;0.4"
+        },
+        {
+          "id": "C",
+          "textHtml": "30 cm in front of the mirror, real and inverted, magnification &minus;2"
+        },
+        {
+          "id": "D",
+          "textHtml": "30 cm in front of the mirror, real and erect, magnification +2"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>Using the sign convention: \\(u = -15\\ \\text{cm}\\), \\(f = -10\\ \\text{cm}\\).</p><p>\\(\\dfrac{1}{v} = \\dfrac{1}{f} - \\dfrac{1}{u} = -\\dfrac{1}{10} + \\dfrac{1}{15} = -\\dfrac{1}{30} \\Rightarrow v = -30\\ \\text{cm}\\) (in front of the mirror, so real).</p><p>\\(m = -\\dfrac{v}{u} = -\\dfrac{-30}{-15} = -2\\): inverted and twice the size of the object.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-37",
+      "section": "PHY",
+      "number": 37,
+      "type": "MCQ",
+      "topic": "Ray Optics and Optical Instruments",
+      "subtopic": "Astronomical telescope",
+      "difficulty": "medium",
+      "stemHtml": "<p>An astronomical telescope has an objective of focal length 150 cm and an eyepiece of focal length 5 cm. In normal adjustment (final image at infinity), its magnifying power and the distance between the objective and the eyepiece are respectively</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "30 and 145 cm"
+        },
+        {
+          "id": "B",
+          "textHtml": "30 and 155 cm"
+        },
+        {
+          "id": "C",
+          "textHtml": "36 and 155 cm"
+        },
+        {
+          "id": "D",
+          "textHtml": "750 and 155 cm"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>In normal adjustment: \\(m = \\dfrac{f_o}{f_e} = \\dfrac{150}{5} = 30\\).</p><p>Tube length \\(L = f_o + f_e = 150 + 5 = 155\\ \\text{cm}\\).</p><p>(36 would be the magnifying power with the final image at the near point, 25 cm, which is not normal adjustment.)</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-38",
+      "section": "PHY",
+      "number": 38,
+      "type": "MCQ",
+      "topic": "Wave Optics",
+      "subtopic": "Single-slit diffraction: width of central maximum",
+      "difficulty": "medium",
+      "stemHtml": "<p>Light of wavelength 600 nm falls normally on a single slit of width 0.2 mm. The diffraction pattern is observed on a screen 2 m away. The linear width of the central bright maximum is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "12 mm"
+        },
+        {
+          "id": "B",
+          "textHtml": "6 mm"
+        },
+        {
+          "id": "C",
+          "textHtml": "24 mm"
+        },
+        {
+          "id": "D",
+          "textHtml": "3 mm"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>The first minima lie at \\(\\theta \\approx \\pm\\dfrac{\\lambda}{a}\\), so the central maximum has linear width</p><p>\\(w = \\dfrac{2\\lambda D}{a} = \\dfrac{2 \\times 600 \\times 10^{-9} \\times 2}{0.2 \\times 10^{-3}} = 1.2 \\times 10^{-2}\\ \\text{m} = 12\\ \\text{mm}\\).</p><p>(6 mm is the distance from the centre to the first minimum, i.e. half the width.)</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-39",
+      "section": "PHY",
+      "number": 39,
+      "type": "MCQ",
+      "topic": "Dual Nature of Radiation and Matter",
+      "subtopic": "de Broglie wavelength of accelerated charged particles",
+      "difficulty": "hard",
+      "stemHtml": "<p>A proton and an alpha particle are each accelerated from rest through the same potential difference \\(V\\). The ratio of the de Broglie wavelength of the proton to that of the alpha particle, \\(\\lambda_p/\\lambda_\\alpha\\), is (take \\(m_\\alpha = 4m_p\\) and \\(q_\\alpha = 2q_p\\))</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac{1}{2\\sqrt{2}}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "2"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\sqrt{2}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(2\\sqrt{2}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Kinetic energy gained \\(K = qV\\), so momentum \\(p = \\sqrt{2mqV}\\) and \\(\\lambda = \\dfrac{h}{\\sqrt{2mqV}}\\).</p><p>\\(\\dfrac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\dfrac{m_\\alpha q_\\alpha}{m_p q_p}} = \\sqrt{4 \\times 2} = 2\\sqrt{2}\\).</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-40",
+      "section": "PHY",
+      "number": 40,
+      "type": "MCQ",
+      "topic": "Dual Nature of Radiation and Matter",
+      "subtopic": "Effect of intensity in the photoelectric effect",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements:</p><p><strong>Statement I:</strong> For a given photosensitive metal and a given frequency of incident radiation (above the threshold frequency), the photoelectric saturation current is directly proportional to the intensity of the radiation.</p><p><strong>Statement II:</strong> The maximum kinetic energy of the emitted photoelectrons is independent of the intensity of the incident radiation.</p><p>In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Statement I and Statement II are true."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Statement I and Statement II are false."
+        },
+        {
+          "id": "C",
+          "textHtml": "Statement I is true but Statement II is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Statement I is false but Statement II is true."
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>Statement I is true: a higher intensity means more photons per second, so more photoelectrons are emitted per second and the saturation current rises in proportion.</p><p>Statement II is true: by Einstein's equation \\(K_{\\max} = h\\nu - \\phi_0\\), the maximum kinetic energy depends only on the frequency and the work function, not on the intensity.</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-41",
+      "section": "PHY",
+      "number": 41,
+      "type": "MCQ",
+      "topic": "Atoms",
+      "subtopic": "Energy levels of the hydrogen atom",
+      "difficulty": "easy",
+      "stemHtml": "<p>The minimum energy that must be given to a hydrogen atom in its ground state to excite it to the \\(n = 3\\) level is (ground-state energy \\(= -13.6\\ \\text{eV}\\))</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "10.2 eV"
+        },
+        {
+          "id": "B",
+          "textHtml": "12.09 eV"
+        },
+        {
+          "id": "C",
+          "textHtml": "1.51 eV"
+        },
+        {
+          "id": "D",
+          "textHtml": "13.6 eV"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p>\\(E_n = -\\dfrac{13.6}{n^{2}}\\ \\text{eV}\\), so \\(E_1 = -13.6\\ \\text{eV}\\) and \\(E_3 = -\\dfrac{13.6}{9} = -1.51\\ \\text{eV}\\).</p><p>Required energy \\(= E_3 - E_1 = -1.51 + 13.6 = 12.09\\ \\text{eV}\\).</p><p>(10.2 eV is the energy for excitation to \\(n = 2\\); 13.6 eV is the ionisation energy.)</p><p>Hence, the correct answer is option (B).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-42",
+      "section": "PHY",
+      "number": 42,
+      "type": "MCQ",
+      "topic": "Nuclei",
+      "subtopic": "Size of the nucleus and nuclear density",
+      "difficulty": "medium",
+      "stemHtml": "<p>The ratio of the nuclear radii of \\({}^{27}_{13}\\text{Al}\\) and \\({}^{125}_{52}\\text{Te}\\), and the ratio of their nuclear densities, are respectively</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "27 : 125 and 1 : 1"
+        },
+        {
+          "id": "B",
+          "textHtml": "3 : 5 and 125 : 27"
+        },
+        {
+          "id": "C",
+          "textHtml": "3 : 5 and 1 : 1"
+        },
+        {
+          "id": "D",
+          "textHtml": "3 : 5 and 27 : 125"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p>\\(R = R_0A^{1/3}\\), so \\(\\dfrac{R_{\\text{Al}}}{R_{\\text{Te}}} = \\left(\\dfrac{27}{125}\\right)^{1/3} = \\dfrac{3}{5}\\).</p><p>Nuclear density \\(= \\dfrac{A m}{\\tfrac{4}{3}\\pi R_0^{3}A} = \\dfrac{3m}{4\\pi R_0^{3}}\\), which is independent of \\(A\\). So the densities are in the ratio 1 : 1.</p><p>Hence, the correct answer is option (C).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-43",
+      "section": "PHY",
+      "number": 43,
+      "type": "MCQ",
+      "topic": "Nuclei",
+      "subtopic": "Mass defect and binding energy per nucleon",
+      "difficulty": "hard",
+      "stemHtml": "<p>Using the following atomic masses, the binding energy per nucleon of \\({}^{4}_{2}\\text{He}\\) is approximately: mass of \\({}^{1}_{1}\\text{H}\\) atom = 1.007825 u, mass of neutron = 1.008665 u, mass of \\({}^{4}_{2}\\text{He}\\) atom = 4.002603 u (take 1 u = 931.5 MeV/<em>c</em><sup>2</sup>)</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "28.3 MeV"
+        },
+        {
+          "id": "B",
+          "textHtml": "14.1 MeV"
+        },
+        {
+          "id": "C",
+          "textHtml": "3.54 MeV"
+        },
+        {
+          "id": "D",
+          "textHtml": "7.07 MeV"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>Mass defect: \\(\\Delta M = 2(1.007825) + 2(1.008665) - 4.002603 = 4.032980 - 4.002603 = 0.030377\\ \\text{u}\\). (Using atomic masses, the electron masses cancel.)</p><p>Binding energy \\(E_b = 0.030377 \\times 931.5 \\approx 28.3\\ \\text{MeV}\\).</p><p>Binding energy per nucleon \\(= \\dfrac{28.3}{4} \\approx 7.07\\ \\text{MeV}\\).</p><p>(28.3 MeV is the total binding energy, not the value per nucleon.)</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-44",
+      "section": "PHY",
+      "number": 44,
+      "type": "MCQ",
+      "topic": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+      "subtopic": "Ideal diodes in a dc circuit",
+      "difficulty": "hard",
+      "stemHtml": "<p>A 10 V battery is connected in series with a \\(5\\ \\Omega\\) resistor and a parallel combination of two branches. Branch 1 contains an ideal diode D<sub>1</sub>, connected in forward bias, in series with a \\(10\\ \\Omega\\) resistor. Branch 2 contains an ideal diode D<sub>2</sub>, connected in reverse bias, in series with another \\(10\\ \\Omega\\) resistor. The current drawn from the battery is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\tfrac{2}{3}\\) A"
+        },
+        {
+          "id": "B",
+          "textHtml": "1 A"
+        },
+        {
+          "id": "C",
+          "textHtml": "0.5 A"
+        },
+        {
+          "id": "D",
+          "textHtml": "2 A"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p>An ideal diode has zero resistance in forward bias and infinite resistance in reverse bias.</p><p>So branch 2 carries no current and branch 1 behaves as a plain \\(10\\ \\Omega\\) resistor.</p><p>Total resistance \\(= 5 + 10 = 15\\ \\Omega\\), so \\(I = \\dfrac{10}{15} = \\dfrac{2}{3}\\ \\text{A}\\).</p><p>(1 A would result if both branches conducted, giving \\(5 + 5 = 10\\ \\Omega\\).)</p><p>Hence, the correct answer is option (A).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "PHY-45",
+      "section": "PHY",
+      "number": 45,
+      "type": "MCQ",
+      "topic": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+      "subtopic": "p-n junction under forward bias",
+      "difficulty": "medium",
+      "stemHtml": "<p>Given below are two statements: one is labelled Assertion (A) and the other is labelled Reason (R).</p><p><strong>Assertion (A):</strong> When a p-n junction is forward biased, the width of its depletion region increases.</p><p><strong>Reason (R):</strong> In forward bias, the applied voltage opposes the built-in barrier potential of the junction.</p><p>In the light of the above statements, choose the correct answer from the options given below.</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "Both Assertion (A) and Reason (R) are true and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "textHtml": "Both Assertion (A) and Reason (R) are true but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "textHtml": "Assertion (A) is true but Reason (R) is false."
+        },
+        {
+          "id": "D",
+          "textHtml": "Assertion (A) is false but Reason (R) is true."
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p>(R) is true: in forward bias the p-side is connected to the positive terminal, so the applied voltage acts opposite to the barrier potential and the effective barrier height becomes \\(V_0 - V\\).</p><p>(A) is false: because the barrier is lowered, the depletion region becomes narrower in forward bias. It widens only under reverse bias.</p><p>Hence, the correct answer is option (D).</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (NEET UG pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    }
+  ]
+}
