@@ -1,0 +1,790 @@
+{
+  "sets": [],
+  "questions": [
+    {
+      "key": "MATH-01",
+      "section": "MATH",
+      "number": 1,
+      "type": "MCQ",
+      "topic": "Sets, Relations and Functions",
+      "subtopic": "Number of onto functions",
+      "difficulty": "easy",
+      "stemHtml": "<p>The number of onto (surjective) functions from the set \\(\\{1, 2, 3, 4\\}\\) to the set \\(\\{a, b, c\\}\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(81\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(24\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(64\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(36\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Total functions: \\(3^{4} = 81\\).</p><p><strong>Step 2:</strong> Inclusion&ndash;exclusion, removing functions that miss at least one element of the codomain: \\(3^{4} - \\binom31 2^{4} + \\binom32 1^{4} = 81 - 48 + 3 = 36\\).</p><p><strong>Step 3:</strong> Check: split \\(\\{1,2,3,4\\}\\) into 3 non-empty blocks in \\(\\binom42 = 6\\) ways and assign the blocks to \\(a, b, c\\) in \\(3! = 6\\) ways: \\(36\\).</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-02",
+      "section": "MATH",
+      "number": 2,
+      "type": "MCQ",
+      "topic": "Complex Numbers and Quadratic Equations",
+      "subtopic": "Equations in a complex variable",
+      "difficulty": "medium",
+      "stemHtml": "<p>The number of complex numbers \\(z\\) satisfying \\(z^{2} = \\bar{z}\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(1\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(4\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(2\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(3\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Taking moduli: \\(|z|^{2} = |z|\\), so \\(|z| = 0\\) or \\(|z| = 1\\).</p><p><strong>Step 2:</strong> \\(|z| = 0\\) gives \\(z = 0\\), which works.</p><p><strong>Step 3:</strong> If \\(|z| = 1\\) then \\(\\bar z = \\dfrac1z\\), so \\(z^{2} = \\dfrac1z \\Rightarrow z^{3} = 1\\): \\(z = 1, \\omega, \\omega^{2}\\) (three distinct values, all of modulus 1).</p><p><strong>Step 4:</strong> Total: \\(1 + 3 = 4\\).</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-03",
+      "section": "MATH",
+      "number": 3,
+      "type": "MCQ",
+      "topic": "Complex Numbers and Quadratic Equations",
+      "subtopic": "Symmetric functions of roots",
+      "difficulty": "easy",
+      "stemHtml": "<p>If \\(\\alpha\\) and \\(\\beta\\) are the roots of \\(x^{2} - 5x + 3 = 0\\), then \\(\\alpha^{4} + \\beta^{4}\\) is equal to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(361\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(325\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(343\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(379\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(\\alpha + \\beta = 5\\), \\(\\alpha\\beta = 3\\).</p><p><strong>Step 2:</strong> \\(\\alpha^{2} + \\beta^{2} = (\\alpha + \\beta)^{2} - 2\\alpha\\beta = 25 - 6 = 19\\).</p><p><strong>Step 3:</strong> \\(\\alpha^{4} + \\beta^{4} = (\\alpha^{2} + \\beta^{2})^{2} - 2(\\alpha\\beta)^{2} = 361 - 18 = 343\\).</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-04",
+      "section": "MATH",
+      "number": 4,
+      "type": "MCQ",
+      "topic": "Matrices and Determinants",
+      "subtopic": "Characteristic equation (Cayley&ndash;Hamilton)",
+      "difficulty": "easy",
+      "stemHtml": "<p>Let \\(A = \\begin{pmatrix} 2 & -1 \\\\ 3 & 4 \\end{pmatrix}\\). If \\(A^{2} - 6A + kI = O\\), where \\(I\\) is the \\(2 \\times 2\\) identity matrix and \\(O\\) the zero matrix, then \\(k\\) is equal to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(11\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(-11\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(5\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(6\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> For a \\(2 \\times 2\\) matrix, \\(A^{2} - (\\operatorname{tr}A)A + (\\det A)I = O\\).</p><p><strong>Step 2:</strong> \\(\\operatorname{tr}A = 6\\) and \\(\\det A = 8 - (-3) = 11\\), so \\(A^{2} - 6A + 11I = O\\) and \\(k = 11\\).</p><p><strong>Step 3:</strong> Direct check: \\(A^{2} = \\begin{pmatrix} 1 & -6 \\\\ 18 & 13 \\end{pmatrix}\\), \\(6A = \\begin{pmatrix} 12 & -6 \\\\ 18 & 24 \\end{pmatrix}\\), so \\(A^{2} - 6A = \\begin{pmatrix} -11 & 0 \\\\ 0 & -11 \\end{pmatrix} = -11I\\).</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-05",
+      "section": "MATH",
+      "number": 5,
+      "type": "MCQ",
+      "topic": "Permutations and Combinations",
+      "subtopic": "Arrangements with repeated letters",
+      "difficulty": "medium",
+      "stemHtml": "<p>The number of arrangements of the letters of the word BANANA in which the two N's are <strong>not</strong> next to each other is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(60\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(20\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(40\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(30\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> BANANA has 6 letters: A three times, N twice, B once. Total arrangements: \\(\\dfrac{6!}{3!\\,2!} = 60\\).</p><p><strong>Step 2:</strong> Arrangements with the two N's together: treat NN as one block, leaving B, NN, A, A, A: \\(\\dfrac{5!}{3!} = 20\\).</p><p><strong>Step 3:</strong> Required number \\(= 60 - 20 = 40\\).</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-06",
+      "section": "MATH",
+      "number": 6,
+      "type": "MCQ",
+      "topic": "Binomial Theorem and its Simple Applications",
+      "subtopic": "Coefficient in a product of expansions",
+      "difficulty": "medium",
+      "stemHtml": "<p>The coefficient of \\(x^{4}\\) in the expansion of \\((1 + x + x^{2})(1 - x)^{6}\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(10\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(15\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(-10\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(50\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> The coefficient of \\(x^{r}\\) in \\((1 - x)^{6}\\) is \\((-1)^{r}\\binom6r\\): \\(x^{2}\\): \\(15\\), \\(x^{3}\\): \\(-20\\), \\(x^{4}\\): \\(15\\).</p><p><strong>Step 2:</strong> \\(x^{4}\\) arises as \\(1 \\cdot x^{4}\\), \\(x \\cdot x^{3}\\) and \\(x^{2} \\cdot x^{2}\\): \\(15 + (-20) + 15 = 10\\).</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-07",
+      "section": "MATH",
+      "number": 7,
+      "type": "MCQ",
+      "topic": "Sequence and Series",
+      "subtopic": "Infinite geometric progression",
+      "difficulty": "medium",
+      "stemHtml": "<p>The sum of an infinite geometric progression with positive terms is \\(20\\), and the sum of the squares of its terms is \\(100\\). The common ratio of the progression is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac25\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac12\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac45\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac35\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(\\dfrac{a}{1 - r} = 20\\) and the squares form a GP with first term \\(a^{2}\\) and ratio \\(r^{2}\\): \\(\\dfrac{a^{2}}{1 - r^{2}} = 100\\).</p><p><strong>Step 2:</strong> Divide the second by the first: \\(\\dfrac{a}{1 + r} = 5\\).</p><p><strong>Step 3:</strong> So \\(20(1 - r) = 5(1 + r) \\Rightarrow 20 - 20r = 5 + 5r \\Rightarrow r = \\dfrac35\\) (and \\(a = 8\\)).</p><p><strong>Step 4:</strong> Check: \\(\\dfrac{8}{2/5} = 20\\) and \\(\\dfrac{64}{1 - 9/25} = \\dfrac{64 \\times 25}{16} = 100\\).</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-08",
+      "section": "MATH",
+      "number": 8,
+      "type": "MCQ",
+      "topic": "Limit, Continuity and Differentiability",
+      "subtopic": "Trigonometric limits",
+      "difficulty": "easy",
+      "stemHtml": "<p>\\[\\lim_{x \\to 0} \\frac{1 - \\cos 2x}{x \\tan 3x}\\] is equal to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac32\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac23\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac13\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(2\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(1 - \\cos 2x = 2\\sin^{2}x\\).</p><p><strong>Step 2:</strong> \\(\\dfrac{2\\sin^{2}x}{x\\tan 3x} = 2\\left(\\dfrac{\\sin x}{x}\\right)^{2}\\cdot\\dfrac{3x}{\\tan 3x}\\cdot\\dfrac13\\).</p><p><strong>Step 3:</strong> As \\(x \\to 0\\), \\(\\dfrac{\\sin x}{x} \\to 1\\) and \\(\\dfrac{3x}{\\tan 3x} \\to 1\\), so the limit is \\(\\dfrac23\\).</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-09",
+      "section": "MATH",
+      "number": 9,
+      "type": "MCQ",
+      "topic": "Limit, Continuity and Differentiability",
+      "subtopic": "Differentiation by trigonometric substitution",
+      "difficulty": "medium",
+      "stemHtml": "<p>If \\(y = \\tan^{-1}\\left(\\dfrac{\\sqrt{1 + x^{2}} - 1}{x}\\right)\\) for \\(x \\ne 0\\), then \\(\\dfrac{dy}{dx}\\) is equal to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac{1}{1 + x^{2}}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac{2}{1 + x^{2}}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac{x}{1 + x^{2}}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{1}{2(1 + x^{2})}\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Put \\(x = \\tan\\theta\\) with \\(\\theta \\in \\left(-\\dfrac\\pi2, \\dfrac\\pi2\\right)\\), \\(\\theta \\ne 0\\). Then \\(\\sqrt{1 + x^{2}} = \\sec\\theta\\).</p><p><strong>Step 2:</strong> \\(\\dfrac{\\sec\\theta - 1}{\\tan\\theta} = \\dfrac{1 - \\cos\\theta}{\\sin\\theta} = \\dfrac{2\\sin^{2}(\\theta/2)}{2\\sin(\\theta/2)\\cos(\\theta/2)} = \\tan\\dfrac\\theta2\\).</p><p><strong>Step 3:</strong> Since \\(\\dfrac\\theta2 \\in \\left(-\\dfrac\\pi4, \\dfrac\\pi4\\right)\\), \\(y = \\dfrac\\theta2 = \\dfrac12\\tan^{-1}x\\).</p><p><strong>Step 4:</strong> \\(\\dfrac{dy}{dx} = \\dfrac{1}{2(1 + x^{2})}\\).</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-10",
+      "section": "MATH",
+      "number": 10,
+      "type": "MCQ",
+      "topic": "Limit, Continuity and Differentiability",
+      "subtopic": "Maxima and minima: application",
+      "difficulty": "hard",
+      "stemHtml": "<p>The maximum area (in square units) of an isosceles triangle inscribed in a circle of radius \\(2\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(4\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(2\\sqrt3\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(3\\sqrt3\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(4\\sqrt3\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> Let the apex be at the top of the circle and the base be a horizontal chord at distance \\(h\\) below the centre (\\(-2 < h < 2\\)). Half-base \\(= \\sqrt{4 - h^{2}}\\), height \\(= 2 + h\\).</p><p><strong>Step 2:</strong> Area \\(A(h) = (2 + h)\\sqrt{4 - h^{2}}\\). Maximise \\(f(h) = A^{2} = (2 + h)^{2}(4 - h^{2}) = (2 + h)^{3}(2 - h)\\).</p><p><strong>Step 3:</strong> \\(f'(h) = (2 + h)^{2}\\left[3(2 - h) - (2 + h)\\right] = (2 + h)^{2}(4 - 4h)\\), which is zero at \\(h = 1\\); \\(f'\\) changes from positive to negative there, so it is a maximum.</p><p><strong>Step 4:</strong> At \\(h = 1\\): \\(A = 3\\sqrt{3}\\). The triangle is equilateral (side \\(2\\sqrt3\\)). (The right isosceles triangle, area \\(4\\), is smaller.)</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-11",
+      "section": "MATH",
+      "number": 11,
+      "type": "MCQ",
+      "topic": "Integral Calculus",
+      "subtopic": "Properties of definite integrals",
+      "difficulty": "medium",
+      "stemHtml": "<p>The value of \\[\\int_{0}^{\\pi} x\\sin^{3}x\\,dx\\] is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac{\\pi}{3}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac{2\\pi}{3}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac{4\\pi}{3}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{\\pi}{2}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Let \\(I = \\int_0^\\pi x\\sin^{3}x\\,dx\\). Using \\(\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx\\) and \\(\\sin(\\pi - x) = \\sin x\\): \\(I = \\int_0^\\pi (\\pi - x)\\sin^{3}x\\,dx\\).</p><p><strong>Step 2:</strong> Adding: \\(2I = \\pi\\int_0^\\pi \\sin^{3}x\\,dx\\).</p><p><strong>Step 3:</strong> \\(\\sin^{3}x = \\dfrac{3\\sin x - \\sin 3x}{4}\\), so \\(\\int_0^\\pi \\sin^{3}x\\,dx = \\dfrac{3(2) - \\tfrac23}{4} = \\dfrac43\\).</p><p><strong>Step 4:</strong> \\(I = \\dfrac\\pi2 \\cdot \\dfrac43 = \\dfrac{2\\pi}{3}\\).</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-12",
+      "section": "MATH",
+      "number": 12,
+      "type": "MCQ",
+      "topic": "Integral Calculus",
+      "subtopic": "Area between curves",
+      "difficulty": "hard",
+      "stemHtml": "<p>The area (in square units) of the region \\[\\{(x, y) : x^{2} \\le y \\le |x| + 2\\}\\] is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\dfrac{20}{3}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac92\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac{10}{3}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{16}{3}\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> The region is symmetric about the \\(y\\)-axis (both curves are even), so find the area for \\(x \\ge 0\\) and double it.</p><p><strong>Step 2:</strong> For \\(x \\ge 0\\) the upper boundary is \\(y = x + 2\\). It meets \\(y = x^{2}\\) where \\(x^{2} - x - 2 = 0\\), i.e. \\(x = 2\\) (taking \\(x \\ge 0\\)).</p><p><strong>Step 3:</strong> Area for \\(x \\ge 0\\): \\(\\int_0^2 (x + 2 - x^{2})\\,dx = \\left[\\dfrac{x^{2}}{2} + 2x - \\dfrac{x^{3}}{3}\\right]_0^2 = 2 + 4 - \\dfrac83 = \\dfrac{10}{3}\\).</p><p><strong>Step 4:</strong> Total area \\(= 2 \\times \\dfrac{10}{3} = \\dfrac{20}{3}\\).</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-13",
+      "section": "MATH",
+      "number": 13,
+      "type": "MCQ",
+      "topic": "Differential Equations",
+      "subtopic": "Homogeneous differential equations",
+      "difficulty": "medium",
+      "stemHtml": "<p>Let \\(y = y(x)\\), \\(x > 0\\), be the solution of \\[x\\frac{dy}{dx} = y + x e^{y/x},\\qquad y(1) = 0.\\] Then \\(y\\left(\\sqrt{e}\\right)\\) is equal to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\ln 2\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(e\\ln 2\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\sqrt{e}\\,\\ln 2\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{\\ln 2}{\\sqrt e}\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> Put \\(y = vx\\): \\(\\dfrac{dy}{dx} = v + x\\dfrac{dv}{dx}\\). The equation becomes \\(v + x\\dfrac{dv}{dx} = v + e^{v}\\), i.e. \\(e^{-v}\\,dv = \\dfrac{dx}{x}\\).</p><p><strong>Step 2:</strong> Integrate: \\(-e^{-v} = \\ln x + C\\). At \\(x = 1\\), \\(v = 0\\): \\(-1 = C\\). So \\(e^{-y/x} = 1 - \\ln x\\), valid for \\(0 < x < e\\).</p><p><strong>Step 3:</strong> At \\(x = \\sqrt e\\): \\(\\ln x = \\dfrac12\\), so \\(e^{-y/x} = \\dfrac12 \\Rightarrow \\dfrac yx = \\ln 2\\).</p><p><strong>Step 4:</strong> \\(y(\\sqrt e) = \\sqrt e\\,\\ln 2\\).</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-14",
+      "section": "MATH",
+      "number": 14,
+      "type": "MCQ",
+      "topic": "Coordinate Geometry",
+      "subtopic": "Distance between parallel lines",
+      "difficulty": "easy",
+      "stemHtml": "<p>The distance between the parallel lines \\(3x + 4y - 7 = 0\\) and \\(6x + 8y + 6 = 0\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(1\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac45\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\dfrac{13}{10}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(2\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Write both with the same coefficients: the second line is \\(3x + 4y + 3 = 0\\).</p><p><strong>Step 2:</strong> Distance \\(= \\dfrac{|c_1 - c_2|}{\\sqrt{a^{2} + b^{2}}} = \\dfrac{|-7 - 3|}{\\sqrt{9 + 16}} = \\dfrac{10}{5} = 2\\).</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-15",
+      "section": "MATH",
+      "number": 15,
+      "type": "MCQ",
+      "topic": "Coordinate Geometry",
+      "subtopic": "Circle: length of tangent",
+      "difficulty": "medium",
+      "stemHtml": "<p>A circle passes through the points \\((0, 0)\\), \\((4, 0)\\) and \\((0, 6)\\). The length of the tangent drawn to this circle from the point \\((6, 6)\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(2\\sqrt3\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\sqrt{13}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(2\\sqrt2\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(4\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Let the circle be \\(x^{2} + y^{2} + 2gx + 2fy + c = 0\\). Through \\((0,0)\\): \\(c = 0\\). Through \\((4,0)\\): \\(16 + 8g = 0 \\Rightarrow g = -2\\). Through \\((0,6)\\): \\(36 + 12f = 0 \\Rightarrow f = -3\\).</p><p><strong>Step 2:</strong> Circle: \\(S \\equiv x^{2} + y^{2} - 4x - 6y = 0\\).</p><p><strong>Step 3:</strong> Length of tangent from \\((x_1, y_1)\\) \\(= \\sqrt{S_1}\\): \\(S_1 = 36 + 36 - 24 - 36 = 12\\), so the length is \\(\\sqrt{12} = 2\\sqrt3\\).</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-16",
+      "section": "MATH",
+      "number": 16,
+      "type": "MCQ",
+      "topic": "Coordinate Geometry",
+      "subtopic": "Parabola: focal chord",
+      "difficulty": "hard",
+      "stemHtml": "<p>\\(PQ\\) is a focal chord of the parabola \\(y^{2} = 8x\\), and \\(P\\) is the point \\((8, 8)\\). The length of \\(PQ\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(10\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\dfrac{25}{2}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(9\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\dfrac{17}{2}\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> Here \\(4a = 8\\), so \\(a = 2\\); points are \\((2t^{2}, 4t)\\) and the focus is \\((2, 0)\\).</p><p><strong>Step 2:</strong> \\(P(8, 8)\\) corresponds to \\(t_1 = 2\\). For a focal chord \\(t_1t_2 = -1\\), so \\(t_2 = -\\dfrac12\\) and \\(Q = \\left(\\dfrac12, -2\\right)\\).</p><p><strong>Step 3:</strong> \\(PQ = \\sqrt{\\left(8 - \\tfrac12\\right)^{2} + (8 + 2)^{2}} = \\sqrt{56.25 + 100} = 12.5 = \\dfrac{25}{2}\\).</p><p><strong>Step 4:</strong> Check with the focal-distance property: \\(PS + QS = (8 + 2) + \\left(\\tfrac12 + 2\\right) = 12.5\\).</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-17",
+      "section": "MATH",
+      "number": 17,
+      "type": "MCQ",
+      "topic": "Three Dimensional Geometry",
+      "subtopic": "Foot of the perpendicular to a plane",
+      "difficulty": "medium",
+      "stemHtml": "<p>The foot of the perpendicular drawn from the point \\((1, 2, 3)\\) to the plane \\(x + y + z = 0\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\((-3, -2, -1)\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\((0, 1, 2)\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\((-1, 0, 1)\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\((1, 0, -1)\\)"
+        }
+      ],
+      "answer": "C",
+      "solutionHtml": "<p><strong>Step 1:</strong> The perpendicular has direction ratios \\((1, 1, 1)\\): points on it are \\((1 + t, 2 + t, 3 + t)\\).</p><p><strong>Step 2:</strong> On the plane: \\((1 + t) + (2 + t) + (3 + t) = 0 \\Rightarrow t = -2\\).</p><p><strong>Step 3:</strong> Foot: \\((-1, 0, 1)\\). (The image of the point in the plane would be at \\(t = -4\\): \\((-3, -2, -1)\\).)</p><p>Answer: <strong>(C)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-18",
+      "section": "MATH",
+      "number": 18,
+      "type": "MCQ",
+      "topic": "Vector Algebra",
+      "subtopic": "Scalar triple product: volume",
+      "difficulty": "easy",
+      "stemHtml": "<p>The volume (in cubic units) of the parallelepiped whose coterminous edges are \\(\\hat i + \\hat j\\), \\(\\hat j + \\hat k\\) and \\(\\hat k + \\hat i\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(1\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(3\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(0\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(2\\)"
+        }
+      ],
+      "answer": "D",
+      "solutionHtml": "<p><strong>Step 1:</strong> Volume \\(= \\left|[\\vec a\\ \\vec b\\ \\vec c]\\right| = \\left|\\begin{vmatrix} 1 & 1 & 0 \\\\ 0 & 1 & 1 \\\\ 1 & 0 & 1 \\end{vmatrix}\\right|\\).</p><p><strong>Step 2:</strong> Expand along the first row: \\(1(1 \\cdot 1 - 1 \\cdot 0) - 1(0 \\cdot 1 - 1 \\cdot 1) + 0 = 1 + 1 = 2\\).</p><p>Answer: <strong>(D)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-19",
+      "section": "MATH",
+      "number": 19,
+      "type": "MCQ",
+      "topic": "Statistics and Probability",
+      "subtopic": "Binomial distribution",
+      "difficulty": "hard",
+      "stemHtml": "<p>A fair coin is tossed \\(n\\) times. The least value of \\(n\\) for which the probability of getting at least two heads is at least \\(0.9\\) is</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(5\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(7\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(6\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(8\\)"
+        }
+      ],
+      "answer": "B",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(P(\\text{at least 2 heads}) = 1 - P(0) - P(1) = 1 - \\dfrac{1 + n}{2^{n}}\\).</p><p><strong>Step 2:</strong> We need \\(\\dfrac{n + 1}{2^{n}} \\le 0.1\\).</p><p><strong>Step 3:</strong> \\(n = 6\\): \\(\\dfrac{7}{64} \\approx 0.109 > 0.1\\) (fails). \\(n = 7\\): \\(\\dfrac{8}{128} = 0.0625 \\le 0.1\\) (works). The ratio keeps decreasing for larger \\(n\\).</p><p><strong>Step 4:</strong> Least \\(n = 7\\).</p><p>Answer: <strong>(B)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-20",
+      "section": "MATH",
+      "number": 20,
+      "type": "MCQ",
+      "topic": "Trigonometry",
+      "subtopic": "Inverse trigonometric functions",
+      "difficulty": "medium",
+      "stemHtml": "<p>\\(\\sin^{-1}\\dfrac35 + \\sin^{-1}\\dfrac{5}{13}\\) is equal to</p>",
+      "options": [
+        {
+          "id": "A",
+          "textHtml": "\\(\\sin^{-1}\\dfrac{56}{65}\\)"
+        },
+        {
+          "id": "B",
+          "textHtml": "\\(\\sin^{-1}\\dfrac{16}{65}\\)"
+        },
+        {
+          "id": "C",
+          "textHtml": "\\(\\cos^{-1}\\dfrac{56}{65}\\)"
+        },
+        {
+          "id": "D",
+          "textHtml": "\\(\\sin^{-1}\\dfrac{63}{65}\\)"
+        }
+      ],
+      "answer": "A",
+      "solutionHtml": "<p><strong>Step 1:</strong> Let \\(A = \\sin^{-1}\\dfrac35\\), \\(B = \\sin^{-1}\\dfrac5{13}\\); both are acute, with \\(\\cos A = \\dfrac45\\), \\(\\cos B = \\dfrac{12}{13}\\).</p><p><strong>Step 2:</strong> \\(\\sin(A + B) = \\dfrac35\\cdot\\dfrac{12}{13} + \\dfrac45\\cdot\\dfrac5{13} = \\dfrac{36 + 20}{65} = \\dfrac{56}{65}\\); \\(\\cos(A + B) = \\dfrac45\\cdot\\dfrac{12}{13} - \\dfrac35\\cdot\\dfrac5{13} = \\dfrac{33}{65} > 0\\).</p><p><strong>Step 3:</strong> So \\(A + B\\) is acute and \\(A + B = \\sin^{-1}\\dfrac{56}{65}\\) \\(\\left(= \\cos^{-1}\\dfrac{33}{65} = \\tan^{-1}\\dfrac{56}{33}\\right)\\).</p><p><strong>Step 4:</strong> \\(\\cos^{-1}\\dfrac{56}{65}\\) is the complementary angle \\(\\dfrac\\pi2 - (A + B)\\), \\(\\dfrac{16}{65}\\) is \\(\\sin(A - B)\\), and \\(\\sin^{-1}\\dfrac{63}{65}\\) (about \\(75.7^\\circ\\)) is larger than \\(A + B\\) (about \\(59.5^\\circ\\)).</p><p>Answer: <strong>(A)</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-21",
+      "section": "MATH",
+      "number": 21,
+      "type": "TITA",
+      "topic": "Matrices and Determinants",
+      "subtopic": "Invertible matrices with restricted entries",
+      "difficulty": "medium",
+      "stemHtml": "<p>The number of \\(2 \\times 2\\) matrices, each of whose entries is \\(0\\) or \\(1\\), that are invertible is ______.</p>",
+      "answer": "6",
+      "solutionHtml": "<p><strong>Step 1:</strong> For \\(\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}\\), \\(\\det = ad - bc\\), where \\(ad \\in \\{0, 1\\}\\) and \\(bc \\in \\{0, 1\\}\\). There are \\(2^{4} = 16\\) matrices.</p><p><strong>Step 2:</strong> Invertible \\(\\iff ad \\ne bc\\): either \\(ad = 1, bc = 0\\) or \\(ad = 0, bc = 1\\).</p><p><strong>Step 3:</strong> \\(ad = 1\\) only for \\(a = d = 1\\) (1 way); \\(bc = 0\\) in 3 ways. So \\(1 \\times 3 = 3\\) matrices. By symmetry, \\(ad = 0, bc = 1\\) gives another 3.</p><p><strong>Step 4:</strong> Total \\(= 6\\).</p><p>Answer: <strong>6</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-22",
+      "section": "MATH",
+      "number": 22,
+      "type": "TITA",
+      "topic": "Permutations and Combinations",
+      "subtopic": "Integer solutions with upper bounds",
+      "difficulty": "hard",
+      "stemHtml": "<p>The number of solutions of \\(x_1 + x_2 + x_3 = 10\\) in non-negative integers with \\(x_1, x_2, x_3 \\le 5\\) is ______.</p>",
+      "answer": "21",
+      "solutionHtml": "<p><strong>Step 1:</strong> Without the upper bound: \\(\\binom{10 + 2}{2} = 66\\) solutions.</p><p><strong>Step 2:</strong> Solutions with \\(x_1 \\ge 6\\): put \\(x_1 = 6 + y_1\\), then \\(y_1 + x_2 + x_3 = 4\\): \\(\\binom62 = 15\\). The same for \\(x_2\\) and \\(x_3\\): \\(3 \\times 15 = 45\\).</p><p><strong>Step 3:</strong> Two variables cannot both be \\(\\ge 6\\) (their sum would exceed 10), so nothing is subtracted twice.</p><p><strong>Step 4:</strong> Required number \\(= 66 - 45 = 21\\).</p><p>Answer: <strong>21</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-23",
+      "section": "MATH",
+      "number": 23,
+      "type": "TITA",
+      "topic": "Sequence and Series",
+      "subtopic": "Telescoping sums",
+      "difficulty": "medium",
+      "stemHtml": "<p>If \\(\\displaystyle\\sum_{r=1}^{10} r\\cdot r! + 1 = m!\\), then \\(m\\) is equal to ______.</p>",
+      "answer": "11",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(r\\cdot r! = (r + 1 - 1)\\,r! = (r + 1)! - r!\\).</p><p><strong>Step 2:</strong> The sum telescopes: \\(\\displaystyle\\sum_{r=1}^{10}\\left[(r + 1)! - r!\\right] = 11! - 1! = 11! - 1\\).</p><p><strong>Step 3:</strong> So the given expression equals \\(11!\\) and \\(m = 11\\).</p><p>Answer: <strong>11</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-24",
+      "section": "MATH",
+      "number": 24,
+      "type": "TITA",
+      "topic": "Integral Calculus",
+      "subtopic": "Reduction formula for definite integrals",
+      "difficulty": "hard",
+      "stemHtml": "<p>Let \\(I_n = \\displaystyle\\int_{0}^{\\pi/4} \\tan^{n}x\\,dx\\) for \\(n \\ge 1\\). Then \\[\\frac{1}{I_3 + I_5} + \\frac{1}{I_5 + I_7}\\] is equal to ______.</p>",
+      "answer": "10",
+      "solutionHtml": "<p><strong>Step 1:</strong> \\(I_n + I_{n+2} = \\displaystyle\\int_0^{\\pi/4}\\tan^{n}x(1 + \\tan^{2}x)\\,dx = \\int_0^{\\pi/4}\\tan^{n}x\\sec^{2}x\\,dx\\).</p><p><strong>Step 2:</strong> With \\(t = \\tan x\\): \\(\\displaystyle\\int_0^{1} t^{n}\\,dt = \\dfrac{1}{n + 1}\\).</p><p><strong>Step 3:</strong> \\(I_3 + I_5 = \\dfrac14\\) and \\(I_5 + I_7 = \\dfrac16\\).</p><p><strong>Step 4:</strong> Required value \\(= 4 + 6 = 10\\).</p><p>Answer: <strong>10</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    },
+    {
+      "key": "MATH-25",
+      "section": "MATH",
+      "number": 25,
+      "type": "TITA",
+      "topic": "Statistics and Probability",
+      "subtopic": "Variance of an arithmetic sequence",
+      "difficulty": "medium",
+      "stemHtml": "<p>The variance of the eleven observations \\(5, 8, 11, 14, \\ldots, 35\\) (each observation \\(3\\) more than the previous one) is ______. (Variance \\(\\sigma^{2} = \\frac1n\\sum (x_i - \\bar x)^{2}\\).)</p>",
+      "answer": "90",
+      "solutionHtml": "<p><strong>Step 1:</strong> The observations are \\(x_k = 3k + 2\\) for \\(k = 1, 2, \\ldots, 11\\).</p><p><strong>Step 2:</strong> Variance of \\(1, 2, \\ldots, n\\) is \\(\\dfrac{n^{2} - 1}{12}\\); for \\(n = 11\\) it is \\(\\dfrac{120}{12} = 10\\).</p><p><strong>Step 3:</strong> Adding a constant does not change the variance, and multiplying by 3 multiplies it by \\(3^{2} = 9\\): \\(\\sigma^{2} = 9 \\times 10 = 90\\).</p><p><strong>Step 4:</strong> Check: mean \\(= 20\\); deviations are \\(0, \\pm3, \\pm6, \\ldots, \\pm15\\); \\(\\sum (x - \\bar x)^{2} = 2 \\times 9(1 + 4 + 9 + 16 + 25) = 990\\); \\(990/11 = 90\\).</p><p>Answer: <strong>90</strong>.</p>",
+      "source": {
+        "kind": "original",
+        "title": "ProCounsel original (JEE Main pattern)",
+        "retrievedAt": "2026-12-13"
+      }
+    }
+  ]
+}
