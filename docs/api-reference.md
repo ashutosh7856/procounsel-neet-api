@@ -250,32 +250,108 @@ Prediction rows include `college`, `best_branch`, `branches`, `best_closing_rank
 
 ## JEE Main
 
-JEE Main rank and NIT college prediction under `/api/v1/jee-main`. Request and
-response bodies are the same as the chatbot backend's `/jee-main/predict-rank` and
-`/jee-main/predict-colleges` (the website calls this first and keeps that service
-as a backup). Read-only, no auth.
+JEE Main rank and JoSAA college prediction (NITs incl. IIEST Shibpur, IIITs, GFTIs)
+under `/api/v1/jee-main`. Request bodies the chatbot backend's `/jee-main/*` accepted
+still work (the website keeps that service as a backup); responses only add fields.
+IITs are not included (they admit on JEE Advanced rank). Read-only, no auth.
 
 ```http
 GET  /api/v1/jee-main/health
+GET  /api/v1/jee-main/states
 POST /api/v1/jee-main/predict-rank
 POST /api/v1/jee-main/predict-colleges
 ```
 
-`predict-rank` body: `{ "marks": 0-300, "shift_level": "easy" | "moderate" | "difficult" | "very_difficult" }`
-(default `moderate`). Response: `marks`, `shift_level`, `percentile_range` `[low, high]`,
-`estimated_rank`, `rank_range` `[low, high]`, `confidence` (`High` | `Medium`).
-Unknown `shift_level` returns 400.
+### GET /health
 
-`predict-colleges` body: exactly one of `marks` (0-300) or `percentile` (0-100), plus
-`shift_level` (used with marks), `category`, `quota`, `pool`. Response:
-`estimated_rank` and up to 10 `colleges`, each `institute_short`, `program_name`
-(list), `closing_rank`, `chance` (`High` | `Medium` | `Low`). Neither or both of
-marks/percentile returns 422.
+`{ "status": "ok", "rows_loaded": 28242, "source": "data/reference/jee-main/josaa_orcr.csv",
+"year": 2026, "round": 5, "rounds": { "2025": [6], "2026": [1, 5] } }`
 
-Data: `data/reference/jee-main/josaa_nit_closing_ranks.csv`, the NIT rows of the
-chatbot backend's JoSAA table (2016 R6, 2019 R7, 2020 R6, 2021 R1). It has no IIIT,
-GFTI or CSAB rows and nothing after 2021; replace it with JoSAA 2025 round-wise
-opening/closing ranks (josaa.admissions.nic.in) before the 2027 season.
+### GET /states
+
+The values `home_state` accepts (36 states and UTs, JoSAA names):
+`{ "states": ["Andaman and Nicobar Islands", "Andhra Pradesh", ..., "West Bengal"] }`.
+Matching is case-insensitive and ignores punctuation (`tamil nadu`, `Jammu & Kashmir`
+work); `Orissa`, `Pondicherry`, `NCT of Delhi`, `New Delhi`, `Uttaranchal`, `Daman and Diu`,
+`Dadra and Nagar Haveli` and `J&K` are accepted as aliases.
+
+### POST /predict-rank
+
+Body: `{ "marks": 0-300, "shift_level": "easy" | "moderate" | "difficult" | "very_difficult" }`
+(default `moderate`). Marks are rounded to a whole mark and looked up in the published
+2026 and 2025 marks-vs-percentile rows (the same rows as the website's
+`src/content/jeeMarksVsPercentile.ts`); the percentile range is the union of both years,
+and rank ≈ (100 − percentile) / 100 × 13,04,653 (2026 Session 1 candidates).
+`rank_range` = `[rank at the top percentile, rank at the bottom percentile]`;
+`estimated_rank` is the middle of it for `moderate`, nearer the better end for
+`difficult` (35%) / `very_difficult` (20%) and nearer the worse end for `easy` (65%).
+
+```json
+{ "marks": 200, "shift_level": "moderate", "percentile_range": [99.5731, 99.7825],
+  "estimated_rank": 4203, "rank_range": [2838, 5568], "confidence": "High" }
+```
+
+`confidence` is `High` from 120 marks, else `Medium`. Errors: marks outside 0-300 → 422;
+unknown `shift_level` → 400.
+
+### POST /predict-colleges
+
+Body (exactly one of `marks` / `percentile`):
+
+| field | type | default | notes |
+|---|---|---|---|
+| `marks` | number 0-300 | – | converted with `/predict-rank` (uses `shift_level`) |
+| `percentile` | number 0-100 | – | rank = (100 − p) / 100 × 13,04,653 |
+| `shift_level` | string | `moderate` | only with `marks` |
+| `category` | string | required | `GEN`, `OBC-NCL`, `GEN-EWS`, `SC`, `ST`; also `General`, `OPEN`, `OBC`, `EWS`. PwD: add ` (PwD)` or `-PwD` (e.g. `OBC-NCL (PwD)`) |
+| `quota` | string | `OS` behaviour | `OS`, `HS`, `AI` (also `All India`, `Home State`, `GO`, `JK`, `LA`). Ignored when `home_state` is set |
+| `pool` | string | `Gender-Neutral` | `Gender-Neutral` or `Female-Only` (female candidates get both pools) |
+| `home_state` | string | null | one of `GET /states`. NEW |
+| `category_rank` | int ≥ 1 | null | category (or PwD) rank; compared with category seats' closing ranks. Without it the CRL is used for every seat (conservative). NEW |
+| `institute_types` | `["NIT","IIIT","GFTI"]` subset | all | NEW |
+| `year`, `round` | int | latest year, its last round | NEW |
+| `top_n` | int 1-50 | 30 | NEW (was a fixed 10) |
+
+Quota rules: AI seats (all IIITs, most GFTIs) are open to everyone. With `home_state`,
+HS seats are returned only at institutes whose HS quota covers that state and OS seats
+everywhere else (JoSAA rule). Special cases: Goa candidates get the GO quota at NIT Goa;
+Jammu and Kashmir / Ladakh candidates get JK / LA at NIT Srinagar; NIT Goa's HS quota
+covers Dadra and Nagar Haveli and Daman and Diu and Lakshadweep; NIT Puducherry's HS
+covers Puducherry and Andaman and Nicobar Islands. Without `home_state`: `HS` (or GO/JK/LA)
+returns those seats wherever they exist; anything else returns OS seats.
+OPEN seats are open to every category; a category candidate also gets their own seats.
+
+Each institute is listed once with its best chance label; `closing_rank`, `seat_type`,
+`quota` and `gender` come from the hardest seat row that earned that label, and
+`program_name` lists every programme with that label. `chance`: `High` if the closing
+rank is at or above (numerically ≥) the candidate's rank, `Medium` if it is up to 1,000
+better than it; rows further away are dropped, so `Low` stays in the enum but is not
+produced today (unchanged rule). Order: best chance first, then closest closing rank.
+
+```json
+{
+  "estimated_rank": 12000, "year": 2026, "round": 5, "home_state": "Tamil Nadu",
+  "colleges": [
+    { "institute": "National Institute of Technology, Tiruchirappalli",
+      "institute_short": "NIT Tiruchirappalli", "institute_type": "NIT", "state": "Tamil Nadu",
+      "program_name": ["Civil Engineering (4 Years, Bachelor of Technology)", "..."],
+      "closing_rank": 12200, "seat_type": "OPEN", "quota": "HS", "gender": "Gender-Neutral",
+      "chance": "High" }
+  ]
+}
+```
+
+Errors: neither or both of marks/percentile, `top_n` outside 1-50, `institute_types`
+other than NIT/IIIT/GFTI → 422; unknown `category`, `quota`, `pool`, `home_state`,
+`year` or `round`, unknown `shift_level` → 400 (`detail` says which).
+
+Data: `data/reference/jee-main/josaa_orcr.csv`, scraped from the official JoSAA
+opening/closing ranks pages (josaa.admissions.nic.in: `CurrentORCR.aspx` for 2026,
+`OpeningClosingRankArchieve.aspx` for 2025), NIT, IIIT and GFTI rows only. Columns:
+`year, round, institute_type, institute, institute_short, state, home_states,
+program_name, quota, seat_type, gender, opening_rank, closing_rank`. Rows whose rank has
+the preparatory-list `P` suffix are left out. OPEN ranks are CRL; category ranks are
+category ranks; PwD ranks are PwD ranks within the category.
 
 ## MCC Cutoffs
 
