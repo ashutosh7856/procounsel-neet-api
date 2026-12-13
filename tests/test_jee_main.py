@@ -59,7 +59,14 @@ def test_predict_rank_rejects_unknown_shift(client):
     assert res.status_code == 400
 
 
-def test_predict_colleges_by_marks_matches_the_old_service(client):
+def _assert_labels_match_ranks(colleges, user_rank):
+    predictor = get_college_predictor()
+    for c in colleges:
+        # The label shown must be the one this closing rank earns at this rank.
+        assert c["chance"] == predictor._chance(c["closing_rank"] - user_rank), c
+
+
+def test_predict_colleges_by_marks(client):
     res = client.post(
         "/api/v1/jee-main/predict-colleges",
         json={"marks": 180, "shift_level": "moderate", "category": "General", "quota": "All India", "pool": "Gender-Neutral"},
@@ -67,38 +74,30 @@ def test_predict_colleges_by_marks_matches_the_old_service(client):
     assert res.status_code == 200
     body = res.json()
     assert body["estimated_rank"] == 12000
-    assert [(c["institute_short"], c["closing_rank"], c["chance"], len(c["program_name"])) for c in body["colleges"]] == [
-        ("NIT-Calicut", 11022, "High", 10),
-        ("NIT-Durgapur", 11114, "High", 10),
-        ("NIT-Silchar", 11127, "High", 6),
-        ("NIT-Raipur", 11195, "High", 11),
-        ("NIT-Karnataka-Surathkal", 11204, "High", 6),
-        ("NIT-Surat", 11217, "High", 8),
-        ("NIT-Rourkela", 11232, "High", 18),
-        ("NIT-Allahabad", 11267, "High", 6),
-        ("NIT-Hamirpur", 11312, "High", 9),
-        ("NIT-Warangal", 11356, "High", 5),
-    ]
-    assert body["colleges"][0]["program_name"] == sorted(body["colleges"][0]["program_name"])
+    assert len(body["colleges"]) == 10
+    _assert_labels_match_ranks(body["colleges"], 12000)
+    assert all(c["program_name"] == sorted(c["program_name"]) and c["program_name"] for c in body["colleges"])
+    # Best chance first, then lowest closing rank.
+    order = [(get_college_predictor().PRIORITY[c["chance"]], c["closing_rank"]) for c in body["colleges"]]
+    assert order == sorted(order)
 
 
-def test_predict_colleges_by_percentile_matches_the_old_service(client):
+def test_predict_colleges_by_percentile(client):
     body = client.post(
         "/api/v1/jee-main/predict-colleges",
         json={"percentile": 97.5, "category": "GEN", "quota": "OS", "pool": "Gender-Neutral"},
     ).json()
     assert body["estimated_rank"] == 35000
-    assert [c["institute_short"] for c in body["colleges"]][:3] == ["NIT-Durgapur", "NIT-Arunachal-Pradesh", "NIT-Patna"]
     assert len(body["colleges"]) == 10
+    _assert_labels_match_ranks(body["colleges"], 35000)
 
 
 def test_predictor_category_quota_and_pool_filters():
     rows = get_college_predictor().predict(user_rank=15000, category="OBC-NCL", quota="HS", pool="Female-Only")
-    assert [(r["institute_short"], r["closing_rank"]) for r in rows][:3] == [
-        ("NIT-Delhi", 14000),
-        ("NIT-Karnataka-Surathkal", 14004),
-        ("NIT-Kurukshetra", 14007),
-    ]
+    assert rows
+    _assert_labels_match_ranks(rows, 15000)
+    general = get_college_predictor().predict(user_rank=15000, category="GEN", quota="OS", pool="Gender-Neutral")
+    assert [(r["institute_short"], r["closing_rank"]) for r in rows] != [(r["institute_short"], r["closing_rank"]) for r in general]
 
 
 def test_predictor_returns_nothing_when_no_rank_reaches():

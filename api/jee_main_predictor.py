@@ -176,6 +176,11 @@ class NITCollegePredictor:
 
         df = df.assign(chance=df["rank_gap"].apply(self._chance))
         df = df.assign(priority=df["chance"].map(self.PRIORITY))
+        # One institute = its best-chance rows only, so the closing rank and the
+        # programmes shown are the ones that earned the label (the chatbot version
+        # mixed the min rank of every row with the best label of any row).
+        best = df.groupby("institute_short")["priority"].transform("min")
+        df = df[df["priority"] == best]
 
         grouped = (
             df.groupby("institute_short")
