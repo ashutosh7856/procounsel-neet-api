@@ -92,6 +92,7 @@ Full API reference: `docs/api-reference.md`
 
 - `data/reference/`: college directory, score-rank anchors, fee-benefit guidance
 - `data/reference/mht-cet/`: MHT-CET college cutoff CSV
+- `data/reference/jee-main/`: JoSAA opening/closing ranks (NIT, IIIT, GFTI) for the JEE Main college predictor
 - `data/official/normalized/`: normalized MCC and official state cutoff JSON
 
 ## Import Official PDFs
